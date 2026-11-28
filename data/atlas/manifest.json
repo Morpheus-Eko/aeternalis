@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-culto-principal-luell-istak-rhoroe-minoritario",
+  "revision": "2026-11-28-escudos-bergheim-codice-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -193,6 +193,12 @@
         "place-021"
       ],
       "note": "La elección de patronazgos por ciudad representa predominancias locales, no porcentajes censales de fieles."
+    },
+    "heraldryAssets": {
+      "count": 17,
+      "folder": "assets/codice/heraldica/bergheim",
+      "format": "WebP transparente",
+      "catalog": "assets/codice/heraldica/bergheim/catalogo.json"
     }
   },
   "kargastVorhelRoads": {
