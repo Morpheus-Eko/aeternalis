@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-escudos-cabecera-ciudades-v1",
+  "revision": "2026-11-28-bergheim-escudos-margen-derecho-v2",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -210,7 +210,8 @@
       "source": "assets/codice/heraldica/bergheim",
       "placement": "a la derecha del título de la ciudad",
       "format": "WebP transparente",
-      "scope": "sólo ciudades de Bergheim con heraldry.image"
+      "scope": "sólo ciudades de Bergheim con heraldry.image",
+      "margin": "Margen derecho 28–44 px escritorio, 22 px tabletas, 10 px móviles"
     }
   },
   "kargastVorhelRoads": {

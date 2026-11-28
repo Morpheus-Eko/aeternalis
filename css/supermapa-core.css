@@ -1085,7 +1085,7 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__city-heading .ae-atlas__city-subtitle{margin:9px 0 0}
 #aeternalis-atlas .ae-atlas__city-shield{
   display:flex;justify-content:center;align-items:center;flex:0 0 clamp(110px,13vw,152px);
-  width:clamp(110px,13vw,152px);min-width:0;margin:0 6px 0 0;padding:0;
+  width:clamp(110px,13vw,152px);min-width:0;margin:0 clamp(28px,3.5vw,44px) 0 0;padding:0;
   aspect-ratio:5/6;max-height:180px;
 }
 #aeternalis-atlas .ae-atlas__city-shield img{
@@ -1095,10 +1095,10 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 }
 @media(max-width:800px){
   #aeternalis-atlas .ae-atlas__city-heading{gap:16px}
-  #aeternalis-atlas .ae-atlas__city-shield{flex-basis:112px;width:112px;max-height:135px;margin-right:0}
+  #aeternalis-atlas .ae-atlas__city-shield{flex-basis:112px;width:112px;max-height:135px;margin-right:22px}
 }
 @media(max-width:520px){
   #aeternalis-atlas .ae-atlas__city-heading{gap:10px;align-items:center}
-  #aeternalis-atlas .ae-atlas__city-shield{flex-basis:76px;width:76px;max-height:95px}
+  #aeternalis-atlas .ae-atlas__city-shield{flex-basis:76px;width:76px;max-height:95px;margin-right:10px}
   #aeternalis-atlas .ae-atlas__city-heading__identity h2{overflow-wrap:break-word}
 }
