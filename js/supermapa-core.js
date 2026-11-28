@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.1',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.2',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -862,8 +862,17 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       </aside>
       <article class="ae-atlas__modal-article ae-atlas__city-v4">
         <div class="ae-atlas__eyebrow">${svgIcon(place.faction)} ${esc(factionNames[place.faction])} · ${esc(place.kind||'Localidad')}</div>
-        <h2 id="ae-map-modal-title">${esc(place.name)}</h2>
-        ${place.subtitle?`<p class="ae-atlas__city-subtitle">${esc(place.subtitle)}</p>`:''}
+        <div class="ae-atlas__city-heading">
+          <div class="ae-atlas__city-heading__identity">
+            <h2 id="ae-map-modal-title">${esc(place.name)}</h2>
+            ${place.subtitle?`<p class="ae-atlas__city-subtitle">${esc(place.subtitle)}</p>`:''}
+          </div>
+          ${civic.heraldry?.image && civic.chronicle?.text
+            ? `<figure class="ae-atlas__city-shield" title="${esc(civic.heraldry.name||'Escudo de '+place.name)}">
+              <img src="${esc(civic.heraldry.image)}" alt="Escudo de ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
+            </figure>`
+            : ''}
+        </div>
         <nav class="ae-atlas__civic-tabs" role="tablist" aria-label="Secciones de ${esc(place.name)}">
           ${tabs.map(([key,label],i)=>`<button type="button" role="tab" id="${prefix}-tab-${key}" data-ae-city-tab="${key}" aria-selected="${i===0}" aria-controls="${prefix}-panel-${key}" tabindex="${i===0?0:-1}">${esc(label)}</button>`).join('')}
         </nav>

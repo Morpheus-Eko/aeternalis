@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-escudos-bergheim-codice-png-webp-v1",
+  "revision": "2026-11-28-bergheim-escudos-cabecera-ciudades-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -204,6 +204,13 @@
       "catalog": "assets/codice/heraldica/bergheim/catalogo.json",
       "atlasUses": "WebP",
       "codexCanUse": "PNG"
+    },
+    "heraldryHeader": {
+      "count": 17,
+      "source": "assets/codice/heraldica/bergheim",
+      "placement": "a la derecha del título de la ciudad",
+      "format": "WebP transparente",
+      "scope": "sólo ciudades de Bergheim con heraldry.image"
     }
   },
   "kargastVorhelRoads": {
