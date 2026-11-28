@@ -46,35 +46,116 @@
   },
   "place-316": {
     "basic": {
-      "government": "Orden feudal Yūgen; autoridad local por documentar",
-      "capital": null,
+      "capital": "Gran ciudad fortificada de los territorios Iwagiri",
+      "government": "Autoridad territorial Iwagiri, magistratura urbana, intendencia de abastos y mandos de guarnición",
       "religion": null,
       "language": null
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": {
+        "intro": "Yukishima reúne mercados, depósitos y talleres que abastecen tanto a sus habitantes como a las guarniciones del norte de Amatsura.",
+        "items": [
+          "Los valles y asentamientos dependientes aportan cosechas estacionales, animales, madera y carbón; la mayor parte de los cereales almacenables llega mediante caravanas desde regiones de clima más templado.",
+          "Las casas mercantiles administran depósitos de alimentos, transportes, crédito y suministro de combustible. Los almacenes del dominio mantienen inventarios independientes para las fuerzas militares.",
+          "Los talleres de Kurogane reparan armaduras, armas, herramientas, ruedas, arreos y herrajes; también reciben suministros metalúrgicos procedentes de Tetsumori.",
+          "Los molinos, cisternas, canales y cuadrillas de conservación de caminos sostienen las actividades urbanas durante los meses de nieve."
+        ]
+      },
+      "defenses": {
+        "intro": "El sistema defensivo combina las fortificaciones urbanas con una red de torres, puestos de montaña y pequeños baluartes que protegen el valle.",
+        "garrison": {
+          "total": 22000,
+          "composition": [
+            {
+              "pct": 36,
+              "name": "Infantería de guarnición y defensa de murallas"
+            },
+            {
+              "pct": 28,
+              "name": "Tropas de montaña, exploradores y arqueros"
+            },
+            {
+              "pct": 14,
+              "name": "Guardias de accesos, caminos y convoyes"
+            },
+            {
+              "pct": 12,
+              "name": "Zapadores, ingenieros y personal de arsenales"
+            },
+            {
+              "pct": 10,
+              "name": "Caballerizas, sanidad y auxiliares logísticos"
+            }
+          ],
+          "note": "Estimación de efectivos permanentes para la ficha de la ciudad; no incluye levas extraordinarias ni refuerzos de otras provincias."
+        },
+        "items": [
+          "Shirogane conserva tres cinturones de fortificación y los archivos de movilización del dominio.",
+          "Hyakuki concentra academias de armas, patios de instrucción, cuarteles, hospitales militares y residencias de oficiales.",
+          "Las tropas practican maniobras en pendientes, protección de convoyes, reconocimiento de pasos, fortificación provisional y retirada bajo nieve.",
+          "Los arsenales llevan registros de equipo, animales, raciones y mantenimiento de las compañías destinadas a las rutas septentrionales."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Cierre de los pasos",
+            "description": "Las tormentas y los desprendimientos pueden interrumpir durante días los convoyes procedentes del sur. Las autoridades mantienen puestos de relevo y depósitos de emergencia a lo largo de las rutas transitables."
+          },
+          {
+            "title": "Incendios en las terrazas",
+            "description": "La proximidad entre viviendas, talleres y almacenes facilita la propagación del fuego. Los distritos conservan cisternas, campanas de alarma y cuadrillas vecinales, aunque los accesos estrechos dificultan la llegada de grandes equipos."
+          },
+          {
+            "title": "Avenidas del deshielo",
+            "description": "Al finalizar el invierno, los cauces reciben grandes volúmenes de agua y arrastran residuos y sedimentos. Los barrios de Shimogawa protegen sus canales mediante compuertas, defensas de piedra y brigadas de limpieza."
+          }
+        ]
+      }
     },
     "npcs": [],
     "districts": [
       {
         "id": "place-316-d1",
-        "name": "Terrazas de la Nieve",
-        "description": "Propuesta editorial, pendiente de canon. Viviendas y almacenes entre los pasos y terrazas altas, preparados para las estaciones de nieve.",
-        "image": ""
+        "name": "Shirogane — La Ciudadela Alta",
+        "image": "",
+        "description": "Núcleo administrativo asentado sobre las terrazas más elevadas. Tres cinturones de murallas protegen las residencias de los principales linajes Iwagiri, dependencias de gobierno, tesorerías, archivos fiscales y cuarteles de la guardia. Los patios interiores comunican salas de audiencia, depósitos documentales y viviendas del personal de servicio. El acceso a algunos recintos requiere autorización de las magistraturas o de los mandos militares."
       },
       {
         "id": "place-316-d2",
-        "name": "Barrio de la Piedra",
-        "description": "Propuesta editorial, pendiente de canon. Talleres, depósitos y construcciones defensivas que resguardan los pasos de montaña.",
-        "image": ""
+        "name": "Senkaidan — Los Mil Escalones",
+        "image": "",
+        "description": "Es el distrito de mayor densidad residencial. Escaleras y pasarelas enlazan edificios de varias plantas, mercados cubiertos, escuelas, baños, talleres domésticos y casas de té. En las calles principales trabajan porteadores y pequeños comerciantes; los accesos secundarios desembocan en patios compartidos por numerosas familias. Las asociaciones vecinales mantienen reservas de carbón y herramientas para despejar nieve."
       },
       {
         "id": "place-316-d3",
-        "name": "Umbral de los Santuarios",
-        "description": "Propuesta editorial, pendiente de canon. Templos y espacios de memoria familiar levantados al amparo de las alturas.",
-        "image": ""
+        "name": "Kurogane — Los Patios Negros",
+        "image": "",
+        "description": "Conjunto de talleres, herrerías, carpinterías, almacenes y fundiciones menores. Aquí se fabrican y reparan piezas de armaduras, herramientas, carros, cierres de puertas, herrajes y equipo de campaña. Los talleres reciben metal de Tetsumori y combustible de los territorios forestales. El movimiento de materiales comienza antes del amanecer y las chimeneas permanecen encendidas durante buena parte del invierno."
+      },
+      {
+        "id": "place-316-d4",
+        "name": "Hyakuki — Las Cien Banderas",
+        "image": "",
+        "description": "Distrito militar que alberga cuarteles, campos de instrucción, academias marciales, caballerizas, hospitales y residencias de oficiales. Las oficinas llevan registros de reclutamiento, paga, suministros y traslados. Compañías de distinta procedencia ocupan patios separados y utilizan los caminos altos para ejercicios de marcha, reconocimiento y transporte de equipo."
+      },
+      {
+        "id": "place-316-d5",
+        "name": "Komachi — El Distrito Mercantil",
+        "image": "",
+        "description": "Centro de intercambios mayoristas, depósitos de alimentos, casas de cambio, hospederías, prestamistas y gremios. Sus calles principales admiten el paso de carros y animales de carga. Los contratos de suministro, transporte y almacenamiento se inscriben en oficinas vinculadas a la magistratura comercial. Algunos edificios combinan tiendas en el nivel inferior, almacenes intermedios y viviendas en las plantas altas."
+      },
+      {
+        "id": "place-316-d6",
+        "name": "Shimogawa — Las Terrazas del Río",
+        "image": "",
+        "description": "Los barrios se extienden junto a canales, molinos y cauces de deshielo. Reúnen lavanderías, curtidurías, mataderos, talleres de bajo costo y conjuntos de viviendas colectivas. Durante el invierno se acumulan hielo y residuos en las calles cercanas al agua; en primavera, las brigadas locales retiran sedimentos y reparan compuertas. Los muelles fluviales de servicio permiten trasladar leña y materiales en los períodos de mayor caudal."
+      },
+      {
+        "id": "place-316-d7",
+        "name": "Reizan — La Montaña de los Espíritus",
+        "image": "",
+        "description": "Recinto de templos, cementerios, santuarios familiares y escuelas de estudio situadas en las laderas superiores. Los custodios mantienen genealogías, registros funerarios, bibliotecas y espacios de ceremonia. Parte de las academias instruye en filosofía y prácticas asociadas al Kushidō, la Senda del Sacrificio. Durante las festividades de invierno, procesiones con faroles recorren los caminos de piedra y las escalinatas del distrito."
       }
     ]
   },
