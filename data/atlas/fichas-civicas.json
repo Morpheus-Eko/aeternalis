@@ -150,7 +150,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Thorvald Roblegris y Hetjuþing de linajes forestales",
-      "religion": null,
+      "religion": "Juramento de las Dos Puertas y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -165,9 +165,9 @@
       "shareSlavery": 10
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Bosques, grandes maderas, canteras y comercio subterráneo enano",
+      "defenses": "Compañías de hachas, escoltas y fortificaciones forestales",
+      "threats": "Presiones de Grimskar y tensiones por pactos con los enanos"
     },
     "indicators": {
       "gold": 0,
@@ -190,7 +190,11 @@
       "blazon": "Un arco de madera oscura y otro de piedra blanca se unen sobre verde bosque",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Rabbenjorg, el Juramento de las Dos Puertas",
+      "text": "En Rabbenjorg crecen árboles donde las otras Montañas apenas encuentran piedra. Sus hogares conocen la abundancia, aunque nadie olvida que un invierno severo puede convertir la riqueza del bosque en leña húmeda. Dos arcos, uno de madera oscura y otro de piedra blanca, forman las Dos Puertas, emblema del juramento que unió a montaraces y enanos en días de derrumbes y hambre.\n\nThorvald Roblegris recibe a los viajeros con generosidad, pero deja de sonreír cuando los emisarios reclaman sus bosques. Arne del Umbral, Hersir de las caravanas, vigila los accesos de superficie mientras los aliados enanos mantienen abiertos los corredores profundos. Ninguna de las dos comunidades podría sostener sola aquel paso.\n\nGrimskar exige grandes troncos para sus flotas y las ciudades del interior reclaman madera y suministros. Thorvald responde que el Lífsátt no fue concebido para entregar la tierra de una ciudad a voluntad de sus vecinos. En el Concilio murmuran que Rabbenjorg se aferra demasiado a sus riquezas. Sus habitantes replican que el juramento con los enanos es anterior a muchas de las ambiciones que hoy pretenden gobernarlos.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -199,7 +203,7 @@
     "basic": {
       "capital": "Capital histórica de Bergheim",
       "government": "Höfðingi Hákon Hroldsen y Hetjuþing; sede del Concilio de las Cuatro Montañas",
-      "religion": null,
+      "religion": "Lífsátt y culto ancestral",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -213,9 +217,9 @@
       "shareSlavery": 11
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Almacenes y graneros confederales, artesanías, forjas y redistribución de recursos",
+      "defenses": "Murallas monumentales, guardia permanente y salones fortificados",
+      "threats": "Autonomía de las otras Montañas y pugnas por el suministro común"
     },
     "indicators": {
       "gold": 0,
@@ -238,7 +242,11 @@
       "blazon": "Cuatro cumbres plateadas rodean una única llama dorada sobre hierro oscuro",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Mossgard, donde arden las Cuatro Brasas",
+      "text": "En Mossgard jamás se apagan los fuegos. Cuando una hoguera muere, otra ocupa su lugar, pues cuentan los ancianos que la última vez que la ciudad conoció la oscuridad, sus antepasados todavía vagaban por las montañas buscando un hogar al que llamar suyo. Sobre el Gran Salón de los Juramentos ondean las Cuatro Brasas, cuatro cumbres plateadas inclinadas hacia una llama que ninguno de los clanes debe permitir que se extinga.\n\nHákon Hroldsen, Höfðingi de Mossgard, gobierna desde un asiento de madera vieja, más antiguo que su propio linaje. Eirik Rompeescudos custodia los depósitos comunes y las compañías que vigilan las puertas. Los jarls llegan al Concilio acompañados por guerreros, sacerdotes y skáld que recitan las hazañas de los antiguos Hedda. Aquí se proclama a los héroes llamados a conducir a Bergheim en tiempos de crisis, pero ninguna corona permanece eternamente sobre la misma frente.\n\nLos graneros están provistos, aunque menos de cuanto aseguran sus guardianes. Rabbenjorg discute la entrega de madera, Fjellgard reclama víveres y Torvask protesta por los tributos. Hákon desea fortalecer los pactos; sus enemigos murmuran que pretende convertirlos en órdenes. Mossgard es el corazón de las Cuatro Montañas, pero ningún corazón puede exigir a los demás miembros del cuerpo que renuncien a su voluntad.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -247,7 +255,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Bjorn Halvarsen y Hersir de las escuelas militares",
-      "religion": null,
+      "religion": "Lífsátt y disciplina guerrera",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -261,9 +269,9 @@
       "shareSlavery": 12
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Academias, instrucción de guerreros, oficiales y oficios militares",
+      "defenses": "Falanges, compañías disciplinadas, hacheros y ballesteros de huargo",
+      "threats": "Lealtad de las compañías frente a la autoridad de los clanes"
     },
     "indicators": {
       "gold": 0,
@@ -286,7 +294,11 @@
       "blazon": "Tres escudos blancos unidos por una lanza horizontal sobre rojo oscuro",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Fjoll, la ciudad de la Línea Rehecha",
+      "text": "Aquel que llega a Fjoll antes del amanecer escucha primero las botas. Después vienen las hachas, los virotes y el estruendo de los escudos. Solo más tarde descubre que existe una ciudad detrás de aquel ruido. Tres escudos blancos enlazados por una lanza flamean sobre los patios: la Línea Rehecha, recuerdo de una compañía que supo reagruparse cuando todos daban por perdida la batalla.\n\nBjorn Halvarsen conserva el asiento del Höfðingi, aunque en las escuelas ninguno goza de tanta autoridad como Ragnvald Hachatorcida, Hersir veterano que perdió varios dedos durante una campaña. Allí se forman falanges acorazadas, lanzadores de hachas y ballesteros montados en huargos. No conocen el trance de las Pieles Juradas; su fortaleza es la obediencia mutua, la disciplina y la certeza de que ningún hombre debe abandonar a sus compañeros.\n\nLa última Prueba de la Línea Rota dejó un resultado incómodo. Jóvenes procedentes de linajes enfrentados se negaron a separarse al concluir el entrenamiento, alegando que sus juramentos de compañía eran tan sagrados como los de nacimiento. Sus padres exigen que regresen. Ragnvald pregunta quién habrá de responder por ellos si mueren juntos en la próxima guerra. Algunos jarls temen que Fjoll forme una hueste que ya no responda a sus propias ciudades.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -295,7 +307,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Stenvar el Tuerto; Maestros de Ruta; Círculo de Faëandir autónomo",
-      "religion": null,
+      "religion": "Lífsátt y ritos ancestrales",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -310,9 +322,9 @@
       "shareSlavery": 13.1
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Cartografía, convoyes y estaciones de relevo; investigaciones y expediciones del Círculo de Faëandir",
+      "defenses": "Almenaras, pasos fortificados, exploradores y guardia de caminos; hermandad autónoma ante amenazas extraordinarias",
+      "threats": "Avalanchas, disputas por rutas y aparición de criaturas desconocidas"
     },
     "indicators": {
       "gold": 0,
@@ -335,7 +347,11 @@
       "blazon": "Tres fuegos dorados unidos por una ruta plateada sobre azul tormentoso",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Jorundathr, bajo las Tres Almenaras",
+      "text": "No todos los caminos de Jorundathr conducen a alguna parte. Algunos terminan bajo la nieve y otros desaparecen para regresar con el deshielo. Tres almenaras doradas, unidas por una senda de plata, se levantan sobre sus estandartes. Mientras una llama alcance a verse desde la siguiente, aseguran sus habitantes, todavía existe esperanza de regresar.\n\nStenvar el Tuerto gobierna con el Hetjuþing, pero los caminos obedecen a Torald Vientonieve, Maestro Mayor de Ruta. Los jinetes de huargo llevan mensajes entre desfiladeros y los escribas cuentan los hogares que dependen de cada caravana. En uno de los edificios más antiguos permanece el Salón Lunar, casa matriz del Círculo de Faëandir. La hermandad nació para perseguir criaturas que ninguna cacería común podía abatir. Sus exploradores recorren los confines de Bergheim, sus Escribas completan el Bestiario y las Capas Negras regresan con cicatrices y noticias de horrores que pocos hombres han visto. El Círculo no pertenece al Höfðingi, aunque ambos conocen el valor de su alianza.\n\nUn convoy destinado a Fjellgard recibió prioridad sobre las reservas que aguardaban varias aldeas. Los guardianes hablan de una guerra que podría llegar; las familias recuerdan el hambre que ya conocen. Por otro camino han regresado cazadores de Faëandir con marcas de una criatura desconocida. Torald contempla ambos mensajes sobre un mapa. El Concilio puede ordenar distribuir los suministros, pero no puede hacer transitable una montaña cerrada.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": {
       "title": "El Círculo de Faëandir",
       "subtitle": "El Salón Lunar · Jorundathr",
@@ -381,7 +397,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Ulfrik Dientegris; Hersir veteranos y Hetjuþing",
-      "religion": null,
+      "religion": "Juramento del Hierro y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -395,9 +411,9 @@
       "shareSlavery": 18
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Arsenales militares, tributos defensivos, hornos y máquinas de asedio",
+      "defenses": "Gran fortaleza del paso, compañías pesadas y murallas escalonadas",
+      "threats": "Derecho del Yunque, requisiciones y rivalidades con el Concilio"
     },
     "indicators": {
       "gold": 0,
@@ -420,7 +436,11 @@
       "blazon": "Escudo de hierro atravesado por una espada sobre paño rojo",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Fortaleza Fjellgard, el Escudo Inconmovible",
+      "text": "Fjellgard no parece una ciudad levantada para vivir, sino una fortaleza construida para resistir el fin del mundo. Sus muros negros cierran el desfiladero, y sobre ellos flamea un escudo atravesado por una espada. Cuando sopla el viento de las montañas, el paño rojo parece una herida que se niega a cerrar.\n\nUlfrik Dientegris preside el Hetjuþing, aunque Gunnar Rompefilas conserva la obediencia de los veteranos. Los hijos de la Sangre Heroica aprenden a ocupar la primera línea y juran sobre un escudo abollado que no abandonarán el paso mientras todavía quede un compañero capaz de sostenerlo. Los cautivos trabajan en canteras y hornos, mientras los herreros preparan armas para la siguiente guerra, sea cual fuere el tiempo que tarde en llegar.\n\nGunnar invocó el Derecho del Yunque durante un invierno de rumores y requirió hombres, víveres y animales de las ciudades vecinas. La invasión nunca llegó. Sus partidarios aseguran que la preparación salvó Bergheim; sus rivales recuerdan las aldeas que quedaron sin reservas. El Concilio reclama límites para aquella prerrogativa. Los defensores responden que, cuando aparezca el enemigo, serán ellos quienes deban morir sobre los muros.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -429,7 +449,7 @@
     "basic": {
       "capital": null,
       "government": "Jarl Ivar Olaffson; Stýrimaðr Hákon Rompequillas",
-      "religion": null,
+      "religion": "Lífsátt y Juramento de la Marea Negra",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -443,9 +463,9 @@
       "shareSlavery": 31
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Saqueos, rescates, tributos costeros, comercio de cautivos y talleres portuarios",
+      "defenses": "Flotillas de incursión, cadenas de puerto, murallas y torres de señales",
+      "threats": "Represalias extranjeras y conflicto con Fjellgard por las Banderas Prestadas"
     },
     "indicators": {
       "gold": 0,
@@ -468,7 +488,11 @@
       "blazon": "Rostro pálido que emerge de tres olas de plata sobre negro verdoso",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Alhem, donde el mar devuelve a sus muertos",
+      "text": "En Alhem dicen que el mar jamás devuelve aquello que reclama. No obstante, sus habitantes han aprendido a contradecirlo, pues cada primavera regresan a sus muelles embarcaciones cargadas de riquezas arrebatadas a pueblos que apenas conocen el nombre de Bergheim. Cuando las naves vuelven, resuenan las campanas y los hombres se congregan para saber quién ha regresado cubierto de gloria y quién habrá de ser recordado únicamente por su nombre.\n\nIvar Olaffson gobierna con mano dura desde un salón ennegrecido por los inviernos. Su mano derecha, Hákon Rompequillas, reúne a los marineros más temidos para las próximas incursiones. Los últimos ataques contra mercaderes de las Islas Zafiro han llenado las bodegas de especias, armas y tejidos extranjeros; el mercado de cautivos apenas puede contener a quienes esperan comprador. Sobre las murallas ondea el Estandarte del Ahogado, un rostro pálido que emerge de las aguas oscuras con los ojos vacíos y la boca abierta en un grito que nadie escucha. Quien lo distingue en el mástil de un barco comprende que quizá la huida sea su única esperanza.\n\nDesde la Noche de las Banderas Prestadas, los hombres de Fjellgard todavía reprochan a Alhem haber utilizado sus enseñas en una incursión que atrajo represalias contra soldados inocentes. Ivar sostiene que la astucia salvó sangre montaraz; los guardianes recuerdan a sus muertos. Las tabernas rebosan de riqueza y vino. Algunos ancianos, sin embargo, murmuran que tanta fortuna no puede anunciar sino una desgracia.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -477,7 +501,7 @@
     "basic": {
       "capital": null,
       "government": "Jarl Asgeir Valdsen y Hetjuþing de señores de las naves",
-      "religion": null,
+      "religion": "Juramento de la Última Marea y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -491,9 +515,9 @@
       "shareSlavery": 32.1
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Pesca, navegación, botines, marinería y comercio costero",
+      "defenses": "Flotillas guerreras, fortalezas portuarias y capitanes de abordaje",
+      "threats": "Exclusión sucesoria de marineros elfos de ascendencia mixta y tensiones de linaje"
     },
     "indicators": {
       "gold": 0,
@@ -516,7 +540,11 @@
       "blazon": "Dos proas de plata emergen de una ola azul oscura",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Vatnar, las Proas Rotas",
+      "text": "En Vatnar los niños aprenden a reconocer los vientos antes que los caminos. Conocen las corrientes, los arrecifes y los nombres de los capitanes cuyas proas regresaron de las grandes tempestades. Dos naves plateadas emergen de una ola azul en su estandarte, memoria de aquella tormenta en la que estuvieron cerca de perderlo todo.\n\nAsgeir Valdsen, Jarl de los señores de las naves, gobierna entre linajes cuya descendencia legítima conserva los derechos de sucesión. Eydar Mano de Sal conoce los arrecifes mejor que muchos hombres sus propias casas. Una parte creciente de los jóvenes que sirven bajo sus órdenes son elfos nacidos de concubinas cautivas, hijos bastardos de capitanes montaraces. Saben navegar, combatir y regresar con las naves, pero ninguna hazaña les ha concedido el derecho a heredarlas.\n\nDurante la Tormenta de las Proas Rotas salvaron guerreros, cautivos y provisiones cuando los señores legítimos habían perdido el rumbo. Ahora se reúnen entre los muelles y celebran aquella jornada como una victoria propia. Una noche apareció una enseña semejante a la de Vatnar, pero con las olas dibujadas por encima de las proas. El Jarl busca al responsable. En las tabernas susurran que una ciudad no puede negar para siempre la voz a quienes conocen mejor que nadie sus aguas.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -525,7 +553,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Sigvald de las Tres Mareas y maestros constructores",
-      "religion": null,
+      "religion": "Entrega de la Quilla y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -539,9 +567,9 @@
       "shareSlavery": 25
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Construcción de naves de guerra, diques, carpintería y talleres de velamen",
+      "defenses": "Astillero insular amurallado con torres y guarniciones navales",
+      "threats": "Falta de madera y competencia por entregas entre puertos"
     },
     "indicators": {
       "gold": 0,
@@ -564,7 +592,11 @@
       "blazon": "Quilla negra con tres remaches de bronce sobre gris acero",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Grimskar, la Quilla de Hierro",
+      "text": "No existen bosques suficientes en Grimskar para construir una gran flota. Cada viga que llega a sus astilleros ha atravesado caminos peligrosos, y cada pieza de hierro lleva en ella las manos de otras Montañas. Sobre su puerto ondea una quilla negra sujeta por tres remaches de bronce, símbolo de una ciudad que prefiere un barco capaz de regresar a muchos navíos destinados a hundirse.\n\nSigvald de las Tres Mareas gobierna entre maestros constructores y señores que costean los astilleros. Hrolf Quillalarga, cuya paciencia es tan célebre como su mal carácter, afirma que el mar descubre inmediatamente la mentira de una mala construcción. Bajo los cobertizos reposan naves encargadas por capitanes de Vatnar, expedicionarios de Alhem y mercenarios de Torvask.\n\nLa madera de Rabbenjorg llega con demora; algunas forjas exigen mejores condiciones y los tres puertos reclaman prioridad. Sigvald convoca a sus maestros, sabiendo que una quilla entregada al señor equivocado podría inclinar el poder de toda la costa. Cuando un navío se termina, el juramento de la Entrega de la Quilla recuerda que perderlo por vanidad es desperdiciar años de trabajo de una nación entera.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -573,7 +605,7 @@
     "basic": {
       "capital": "Puerto neutral de las Cuatro Montañas",
       "government": "Höfðingi Gormund Valke y Hetjuþing de mercenarios y mercaderes",
-      "religion": null,
+      "religion": "Lífsátt y Juramento del Ancla",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -587,9 +619,9 @@
       "shareSlavery": 34
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Aranceles, comercio marítimo, compañías mercenarias y mercado de cautivos",
+      "defenses": "Puerto neutral vigilado, compañías de guerra y naves de escolta",
+      "threats": "Paz precaria, rivalidades mercenarias y saqueos vecinos que amenazan los tratados"
     },
     "indicators": {
       "gold": 0,
@@ -612,7 +644,11 @@
       "blazon": "Ancla de plata rodeada por una cuerda cerrada sobre verde marino",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Torvask, bajo el Ancla Jurada",
+      "text": "Torvask siempre tiene sitio para otro extranjero, siempre que traiga algo que vender. Entre los muelles se negocian armas, provisiones, contratos de guerra y vidas humanas. El Ancla Jurada, plata sobre verde marino, ondea por encima de compañías que acaso se maten entre ellas cuando abandonen la protección de la bahía.\n\nGormund Valke ocupa el asiento del Höfðingi en un salón donde las armas deben permanecer envainadas. A su lado trabaja Leif Cienpuertos, antiguo capitán mercenario que conoce las guerras y los señores de tierras lejanas. Ninguno ignora que la riqueza de Torvask depende tanto del miedo que inspiran los montaraces como de la confianza que sus comerciantes todavía consiguen conservar.\n\nHace poco dos jefes mercenarios desafiaron el Juramento del Ancla por una deuda contraída en una guerra extranjera. Gormund les retiró el derecho a atracar durante una temporada. Entretanto, las incursiones de Alhem han inquietado a comerciantes que preguntan si los pactos de Torvask protegen sus naves de los mismos montaraces que hacen posible su riqueza. El Höfðingi responde que dentro de la bahía hay paz. Fuera de ella, cada capitán responde por sus propios juramentos.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -621,7 +657,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Harald Einarson, Goðar y jefes de caza",
-      "religion": null,
+      "religion": "Rhoroe y los pactos de caza",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -635,9 +671,9 @@
       "shareSlavery": 7.1
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Caza, curtidos, carne preservada y recolección",
+      "defenses": "Rastreadores, cercados y guerreros de montaña",
+      "threats": "Controversia ancestral sobre la matanza de bestias sagradas"
     },
     "indicators": {
       "gold": 0,
@@ -660,7 +696,11 @@
       "blazon": "Dos astas blancas protegen una piedra roja sobre cuero oscuro",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Skaldal, las Astas del Pacto",
+      "text": "Los hombres de Skaldal dejan una parte de sus presas para la montaña. Los extranjeros lo consideran superstición, pero sus cazadores aseguran que Rhoroe recuerda cuanto se toma sin gratitud. Dos astas blancas rodean una piedra roja en su paño de cuero oscuro, memoria de pactos que los antepasados pronunciaron antes de conocer la abundancia.\n\nHarald Einarson escucha al Hetjuþing y a los Goðar, mas ningún jefe de guerra supera en autoridad a Kjell Nieveprofunda cuando los cazadores parten hacia los desfiladeros. Kjell ha salvado a tantas familias del hambre que algunos lo consideran digno de la Sangre Heroica, aunque no posea gran tesoro.\n\nLa próxima Gran Cacería amenaza con reabrir una vieja herida. Durante una hambruna, un caudillo ordenó exterminar bestias sagradas y salvó con su carne al pueblo. Algunos desean grabar su nombre entre los mayores héroes; otros lo llaman sacrílego. Harald teme que el juicio sobre un hombre muerto divida a quienes todavía necesitan compartir la mesa durante el invierno.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -669,7 +709,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Torstein Haldsen; grandes casas de criadores",
-      "religion": null,
+      "religion": "Rhoroe y Prueba de la Primera Correa",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -683,9 +723,9 @@
       "shareSlavery": 9.1
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Crianza de huargos, grandes alces y animales de carga",
+      "defenses": "Bestias de guerra y escoltas montadas",
+      "threats": "Derecho de la Camada y carestía de alimento para bestias"
     },
     "indicators": {
       "gold": 0,
@@ -708,7 +748,11 @@
       "blazon": "Un huargo oscuro cruzado por correa dorada sobre verde profundo",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Valgard, la Primera Correa",
+      "text": "Los huargos de Valgard recorren los cercados con los colmillos descubiertos. Los cuidadores hablan a las bestias en órdenes breves, mientras los grandes alces golpean la tierra y esperan las primeras nieves. El estandarte del pueblo muestra un huargo oscuro atravesado por una correa dorada, recuerdo de que dominar no siempre exige destruir.\n\nTorstein Haldsen gobierna entre casas que recuerdan la ascendencia de sus camadas mejor que la de algunos parientes. Ragna Colmillo Blanco conserva los linajes más preciados y sus animales han servido a los exploradores de Jorundathr y a los guerreros de Fjoll. Cada huargo que regresa vivo de una expedición lleva también el prestigio de quienes lo criaron.\n\nLas últimas nevadas han reducido el alimento disponible. El Concilio exige monturas, Fjoll reclama guerreros de huargo y los artesanos de Vargheim necesitan animales para probar armaduras. Ragna se niega a ceder las mejores hembras reproductoras. Torstein negocia mientras sus vecinos recuerdan el Lífsátt y la obligación de compartir. En Valgard responden que ningún juramento permitirá recuperar una camada perdida para siempre.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -717,7 +761,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Bjarne Hieloscuro; Pieljurados y Goðar",
-      "religion": null,
+      "religion": "Rhoroe y Rito del Nombre",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -731,9 +775,9 @@
       "shareSlavery": 7.9
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Caza, curtidos, amuletos de pieles y equipamiento ritual",
+      "defenses": "Pieljurados, guerreros de choque y guardianes de santuarios",
+      "threats": "Desaparecidos atribuidos a los Nueve Despojados"
     },
     "indicators": {
       "gold": 0,
@@ -756,7 +800,11 @@
       "blazon": "Piel negra extendida con nueve marcas de hueso sobre paño rojo",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Valstath, la Piel que no Duerme",
+      "text": "Las hogueras iluminan en Valstath pieles consagradas que ya eran viejas cuando los abuelos de los ancianos todavía empuñaban armas. Una piel negra ocupa su estandarte rojo y nueve marcas de hueso recuerdan a los héroes que salvaron la ciudad y nunca regresaron a sus propios nombres.\n\nBjarne Hieloscuro reconoce la autoridad de los Pieljurados, mas sabe que ni el guerrero más formidable puede reclamar obediencia solo por su ferocidad. Thorgil Pieldeoso conduce las compañías de choque y vigila a aquellos que regresan de sus trances sin recordar quiénes eran. Los Goðar exigen que cada aspirante pronuncie su linaje antes de combatir y lo repita después, cuando la bestia haya abandonado su cuerpo.\n\nÚltimamente han desaparecido cazadores en los desfiladeros. Se habla de los Nueve Despojados, héroes que todavía andarían vestidos de pieles y de cuya desaparición no se conservan testimonios seguros. Las familias descendientes de aquellos guerreros se oponen a perseguirlos. Thorgil sostiene que matar a los antiguos salvadores sin conocer la verdad quebraría el Lífsátt. Los vecinos recuerdan que los nuevos desaparecidos también tienen derecho a volver a casa.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -765,7 +813,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Ormund Hierrofrío; linajes de Maestros del Yunque",
-      "religion": null,
+      "religion": "Prueba de la Última Brasa y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -779,9 +827,9 @@
       "shareSlavery": 16
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Hierro, carbón, armas, armaduras y hornos de guerra",
+      "defenses": "Murallas de montaña, infantería pesada y fortificaciones industriales",
+      "threats": "Escándalo de las armas vendidas a quienes atacaron Bergheim"
     },
     "indicators": {
       "gold": 0,
@@ -804,7 +852,11 @@
       "blazon": "Un martillo negro sobre yunque plateado levanta tres chispas rojas",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Fjjord, donde nunca muere la Última Brasa",
+      "text": "Hay noches en que las montañas de Fjjord parecen sangrar. Bajo la roca se oye el martilleo de las forjas, y tres chispas rojas se levantan del yunque de plata que adorna su estandarte. La Última Brasa no debe morir, porque mientras exista fuego habrá acero y mientras exista acero Bergheim conservará la fuerza para defenderse.\n\nOrmund Hierrofrío gobierna con un Hetjuþing dominado por los Maestros del Yunque. Entre ellos sobresale Einar Manonegra, cuyas espadas equipan a guerreros de muchas Montañas. Los cautivos extraen mineral, arrastran carbón y avivan los hornos mientras los maestros reservan para sí el conocimiento de las mejores hojas.\n\nDesde que aparecieron armas marcadas con el yunque de Einar entre los enemigos caídos, los salones no conocen la paz. Las familias reclaman castigo; los comerciantes recuerdan que aquellas espadas fueron vendidas cuando Bergheim necesitaba grano para sobrevivir. Ormund exige ver los libros comerciales. Einar se niega a entregarlos sin un fallo del Hetjuþing. Los hornos continúan ardiendo mientras los hombres discuten si es peor vender acero al enemigo o negar pan a los propios hijos.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -813,7 +865,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Arvid Kolsen, Goðar y los Eidvard",
-      "religion": null,
+      "religion": "Goðar, Eidvard y culto al Último Juramento",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -827,9 +879,9 @@
       "shareSlavery": 7.2
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Templos, formación sacerdotal, custodias de reliquias y oficios funerarios",
+      "defenses": "Eidvard, guardianes religiosos y recintos de piedra negra",
+      "threats": "Disputa con Ulfvik por reliquias y tensiones con Mossgard"
     },
     "indicators": {
       "gold": 0,
@@ -852,7 +904,11 @@
       "blazon": "Alabarda de plata ante una llama azul, rodeada de ramas funerarias",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Haldra, el Último Juramento",
+      "text": "Las escalinatas de Haldra son tan antiguas que nadie recuerda cuántos hombres murieron levantándolas. Atraviesan estatuas, osarios y altares hasta los grandes templos, donde ondea una alabarda plateada frente a una llama azul. Los habitantes aseguran que el Último Juramento no termina cuando se apaga la vida.\n\nArvid Kolsen ocupa el asiento del Höfðingi, pero ningún caudillo prudente desoye a los Goðar. Vidar de las Cenizas, un anciano capaz de recordar centenares de nombres sin consultar pergaminos, preside consagraciones y aconseja a los Eidvard, veteranos que han entregado sus armas y sus recuerdos al sacerdocio. Su nigromancia preserva juramentos y estudia los límites entre el cuerpo reanimado, la memoria y el Eco imperfecto de los muertos.\n\nLas familias de Ulfvik reclaman la devolución de antiguas reliquias. Algunos sacerdotes de Haldra consideran que un héroe venerado por toda Bergheim debe descansar bajo custodia común. Mossgard observa la disputa con inquietud: ¿qué ocurrirá cuando los Goðar no deseen bendecir al próximo Hedda? La ciudad no posee una corona sacerdotal, pero a veces un silencio puede pesar más que un ejército.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -861,7 +917,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Haldrek el Breve y maestros herreros",
-      "religion": null,
+      "religion": "Prueba de la Manada y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -875,9 +931,9 @@
       "shareSlavery": 6.9
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Corazas de huargo, arreos, cuero y herrería especializada",
+      "defenses": "Pequeños refugios protegidos y equipos de monturas",
+      "threats": "Demanda de armaduras superior al suministro disponible"
     },
     "indicators": {
       "gold": 0,
@@ -900,7 +956,11 @@
       "blazon": "Cabeza de huargo negro protegida por tres placas de bronce sobre azul glacial",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Vargheim, la Coraza del Huargo",
+      "text": "En Vargheim las corazas no se cuelgan únicamente a medida de los hombres. Bajo sus tejados reposan placas curvadas para grandes bestias, correas capaces de resistir colmillos y anillas que no deben lastimar al animal que las lleva. Una cabeza de huargo negro bajo tres placas de bronce ocupa su estandarte azul.\n\nHaldrek el Breve gobierna pocos hogares. Asmund Trescorreas, en cambio, posee un conocimiento que ni los grandes caudillos pueden comprar sin esperar su turno. Antes de dar por terminada una armadura acompaña al huargo por los desfiladeros y comprueba que todavía puede combatir y regresar con vida. Los cautivos realizan los trabajos más pesados, pero ningún maestro entrega a otro la responsabilidad del último ajuste.\n\nLas recientes partidas de hierro no alcanzan para todas las encomiendas. Valgard quiere proteger sus mejores bestias, Fjoll reclama monturas para la guerra y Jorundathr necesita correas y placas para los convoyes. Asmund se niega a entregar hierro defectuoso por obedecer a un caudillo impaciente. Haldrek teme que la dignidad de los artesanos termine por enemistar al pequeño pueblo con toda Bergheim.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -909,7 +969,7 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Einar Sombraelmo y Custodia de los Nombres",
-      "religion": null,
+      "religion": "Culto de la manada, memoria ancestral y Lífsátt",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -923,9 +983,9 @@
       "shareSlavery": 5.9
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Archivos de memoria, reliquias, saber ritual y nigromancia",
+      "defenses": "Gargantas vigiladas, custodios de reliquias y ritos protectores",
+      "threats": "Disputa con Haldra por la custodia de los antepasados"
     },
     "indicators": {
       "gold": 0,
@@ -948,7 +1008,11 @@
       "blazon": "Lobo plateado inclinado ante un menhir funerario sobre azul ennegrecido",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Ulfvik, el Lobo en Vigilia",
+      "text": "En Ulfvik no se pronuncia el nombre de un muerto sin motivo. Sus figuras de piedra y madera petrificada honran al gran guerrero, pero también al mensajero que salvó una aldea del hambre. El Lobo en Vigilia inclina la cabeza ante un menhir sobre el estandarte, pues allí se cree que ninguna manada termina con la muerte de uno de los suyos.\n\nEinar Sombraelmo gobierna junto a un Hetjuþing que escucha con atención a los custodios de nombres y reliquias. Svarr Cabezalobo, Goði de los antiguos ritos, enseña que los Ecos no devuelven completamente a los difuntos y que ninguna memoria debe tratarse como prueba infalible. Sus sacerdotes portan yelmos y tocados de pieles de lobo y recuerdan a los vivos cuánto deben a quienes ya no pueden hablar.\n\nHaldra reclama reliquias pertenecientes a héroes venerados por todas las Montañas. Las familias de Ulfvik sostienen que ningún templo puede apropiarse de sus muertos por mucha gloria que estos hayan alcanzado. Durante la Vigilia de la Marea, Svarr permaneció hasta el amanecer escuchando el mar desde los riscos. Dicen que regresó preocupado y no quiso explicar qué había oído.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
@@ -957,7 +1021,7 @@
     "basic": {
       "capital": null,
       "government": "Dagr el Silente y Svarn de las Plumas Negras, autoridades de galería y ritual",
-      "religion": null,
+      "religion": "Nigromancia, ritos del Nox y culto ancestral",
       "language": "Lengua montaraz"
     },
     "demographic": {
@@ -971,9 +1035,9 @@
       "shareSlavery": 8.9
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": "Nox, minerales, galerías y ritos de extracción",
+      "defenses": "Cámaras fortificadas, sellos rúnicos y guardianes subterráneos",
+      "threats": "Peligro de excavar galerías clausuradas y relatos sobre Náheimr"
     },
     "indicators": {
       "gold": 0,
@@ -996,7 +1060,11 @@
       "blazon": "Puerta negra marcada por runa plateada sobre violeta oscuro",
       "image": null
     },
-    "chronicle": null,
+    "chronicle": {
+      "title": "Varnok, el Umbral Sellado",
+      "text": "No hay amaneceres en las Cavernas de Varnok. Bajo la montaña, donde el viento desaparece y la roca parece respirar, viven hombres que saben distinguir la noche de la noche más profunda. Una puerta negra cerrada bajo una runa de plata ocupa su estandarte, recuerdo de que no todo camino debe ser atravesado.\n\nDagr el Silente dirige las galerías superiores, pero las excavaciones profundas exigen el consentimiento de Svarn de las Plumas Negras y sus custodios rituales. De aquellas vetas extraen Nox, mineral extraordinario que alimenta armas y prácticas rúnicas. Los mineros hablan de golpes detrás de paredes selladas y criaturas cuyos ojos jamás conocieron la luz. Nadie sabe si las leyendas que conducen hacia Náheimr poseen algo de verdad.\n\nLos maestros de las forjas reclaman más metal y el Concilio exige nuevas galerías. Svarn advierte que ciertos signos protectores han comenzado a quebrarse. Dagr sostiene que la necesidad justifica el riesgo; los custodios responden que la montaña no distingue entre hambre y codicia. Hay puertas que siguen cerradas, aunque los hombres que las custodian olvidaron hace siglos qué se encuentra detrás.",
+      "status": "Crónica editorial · personajes y sucesos recientes propuestos para aprobación"
+    },
     "circle": null,
     "npcs": [],
     "districts": []
