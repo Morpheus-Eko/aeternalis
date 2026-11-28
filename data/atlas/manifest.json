@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-religiones-panteon-aonen-aehnir-v1",
+  "revision": "2026-11-28-bergheim-perfiles-estrategicos-pnj-panteon-v2",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -85,7 +85,7 @@
     "roadMagentaComplement": "data/atlas/caminos-magenta-complementarios-2026-11-27.json"
   },
   "core": "js/supermapa-core.js",
-  "note": "122 localidades, 175 conexiones terrestres registradas. Los corredores náuticos del sector oriental se trazan sobre la máscara 3.3 y solo aceptan acceso litoral de <=25 píxeles; se excluyen conexiones fluviales sin continuidad. Corrección de integridad: cinco conexiones terrestres fueron normalizadas de pares [x,y] a objetos {x,y}, y endpoints() tolera borradores antiguos sin interrumpir todo el Atlas. Incorporado camino Kale–Ifnolir por bosque y montaña.",
+  "note": "122 localidades, 176 conexiones terrestres registradas. Los corredores náuticos del sector oriental se trazan sobre la máscara 3.3 y solo aceptan acceso litoral de <=25 píxeles; se excluyen conexiones fluviales sin continuidad. Corrección de integridad: cinco conexiones terrestres fueron normalizadas de pares [x,y] a objetos {x,y}, y endpoints() tolera borradores antiguos sin interrumpir todo el Atlas. Incorporado camino Kale–Ifnolir por bosque y montaña.",
   "navalReview": {
     "sourceRaster": "Mapa_Nelson_1.1.png: todo el rojo representa agua",
     "pendingRaster": null,
@@ -165,7 +165,22 @@
     ],
     "faeandir": "Sede del Salón Lunar en place-010",
     "chronicles": 17,
-    "religion": "Cultos locales a Aonen y Aehnir; Lífsátt y juramentos no se consignan como religiones"
+    "religion": "Cultos locales a Aonen y Aehnir; Lífsátt y juramentos no se consignan como religiones",
+    "strategicProfile": {
+      "cities": 17,
+      "resourceSections": 17,
+      "defenseRosters": 17,
+      "threats": 34,
+      "npcs": 36,
+      "religiousCults": 17,
+      "gold": "0 provisional",
+      "excludedFromCivic": [
+        "Paso de Lory’ell",
+        "Rhunorat"
+      ],
+      "chronicleSignatures": 17
+    },
+    "pantheon": "Aonen: Anue, Nyeru, Rhoroe, Istak. Cada localidad destaca algunos cultos a los Aonen y sus Aehnir; la lista completa consta en Génesis."
   },
   "kargastVorhelRoads": {
     "correction": "Colina Vorhel (place-006), nombre verificado en data/atlas/localidades/kargast.json",
