@@ -64,7 +64,7 @@
       "defenses": {
         "intro": "El sistema defensivo combina las fortificaciones urbanas con una red de torres, puestos de montaña y pequeños baluartes que protegen el valle.",
         "garrison": {
-          "total": 22000,
+          "total": 48000,
           "composition": [
             {
               "pct": 36,
@@ -350,7 +350,7 @@
         "Enanos": 3,
         "Otros": 1
       },
-      "enslaved": 280,
+      "enslaved": 11000,
       "shareSlavery": 10
     },
     "strategic": {
@@ -364,7 +364,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 380,
+          "total": 3800,
           "composition": [
             {
               "pct": 45,
@@ -379,7 +379,7 @@
               "name": "Milicias de leñadores y cazadores"
             }
           ],
-          "note": "Estimación de efectivos locales y milicias movilizables."
+          "note": "Estimación de efectivos locales y milicias movilizables. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los guardabosques vigilan los pasos de superficie y cooperan con los enanos en la protección de los accesos profundos.",
@@ -467,7 +467,7 @@
         "Humanos": 7,
         "Otros": 1
       },
-      "enslaved": 990,
+      "enslaved": 35200,
       "shareSlavery": 11
     },
     "strategic": {
@@ -481,7 +481,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 1120,
+          "total": 14800,
           "composition": [
             {
               "pct": 56,
@@ -496,7 +496,7 @@
               "name": "Milicias de clanes y reservas"
             }
           ],
-          "note": "Estimación de movilización local, sin huestes temporales de otras Montañas."
+          "note": "Estimación de movilización local, sin huestes temporales de otras Montañas. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las murallas protegen puertas, graneros y el Gran Salón de los Juramentos; los vigías conservan postas avanzadas para avisar de convoyes perdidos.",
@@ -586,8 +586,8 @@
         "Humanos": 6,
         "Otros": 1
       },
-      "enslaved": 295,
-      "shareSlavery": 12
+      "enslaved": 8000,
+      "shareSlavery": 11.9
     },
     "strategic": {
       "resources": {
@@ -600,7 +600,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 650,
+          "total": 8400,
           "composition": [
             {
               "pct": 58,
@@ -615,7 +615,7 @@
               "name": "Aprendices y milicias"
             }
           ],
-          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados."
+          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los patios fortificados y arsenales mantienen una guardia permanente y rutas vigiladas hacia Fjellgard.",
@@ -705,7 +705,7 @@
         "Amarant": 3,
         "Otros": 2
       },
-      "enslaved": 295,
+      "enslaved": 9800,
       "shareSlavery": 13.1
     },
     "strategic": {
@@ -719,7 +719,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 340,
+          "total": 3200,
           "composition": [
             {
               "pct": 47,
@@ -734,7 +734,7 @@
               "name": "Milicias de aldeas y convoyes"
             }
           ],
-          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados."
+          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las Tres Almenaras comunican los peligros mediante fuego, y los vigías protegen los pasos.",
@@ -875,7 +875,7 @@
         "Humanos": 8,
         "Otros": 1
       },
-      "enslaved": 395,
+      "enslaved": 7200,
       "shareSlavery": 18
     },
     "strategic": {
@@ -889,7 +889,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 860,
+          "total": 8500,
           "composition": [
             {
               "pct": 83,
@@ -904,7 +904,7 @@
               "name": "Auxiliares y reservas"
             }
           ],
-          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim."
+          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los muros escalonados cierran el desfiladero, dominado por torres de arqueros y puestos de tiro.",
@@ -993,8 +993,8 @@
         "Humanos": 12,
         "Otros": 2
       },
-      "enslaved": 1115,
-      "shareSlavery": 31
+      "enslaved": 26400,
+      "shareSlavery": 31.1
     },
     "strategic": {
       "resources": {
@@ -1007,7 +1007,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 540,
+          "total": 4200,
           "composition": [
             {
               "pct": 38,
@@ -1022,7 +1022,7 @@
               "name": "Milicias de clan y cazadores"
             }
           ],
-          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso."
+          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Atalayas sobre los acantilados avisan de las velas enemigas y las cadenas portuarias dificultan el desembarco.",
@@ -1110,7 +1110,7 @@
         "Humanos": 12,
         "Otros": 2
       },
-      "enslaved": 1090,
+      "enslaved": 25000,
       "shareSlavery": 32.1
     },
     "strategic": {
@@ -1124,7 +1124,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 530,
+          "total": 3800,
           "composition": [
             {
               "pct": 22,
@@ -1139,7 +1139,7 @@
               "name": "Milicias de pescadores y talleres"
             }
           ],
-          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso."
+          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las torres y fondeaderos protegidos permiten alertar a las flotillas de un ataque, y las grandes familias mantienen barcos armados.",
@@ -1227,7 +1227,7 @@
         "Humanos": 11,
         "Otros": 2
       },
-      "enslaved": 525,
+      "enslaved": 15500,
       "shareSlavery": 25
     },
     "strategic": {
@@ -1241,7 +1241,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 320,
+          "total": 4800,
           "composition": [
             {
               "pct": 39,
@@ -1256,7 +1256,7 @@
               "name": "Milicias de carpinteros y herreros"
             }
           ],
-          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso."
+          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Murallas insulares, torres y cadenas portuarias protegen las gradas de construcción contra ataques de sorpresa.",
@@ -1345,7 +1345,7 @@
         "Humanos": 18,
         "Otros": 3
       },
-      "enslaved": 1770,
+      "enslaved": 66300,
       "shareSlavery": 34
     },
     "strategic": {
@@ -1359,7 +1359,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 720,
+          "total": 6200,
           "composition": [
             {
               "pct": 43,
@@ -1374,7 +1374,7 @@
               "name": "Milicias de comerciantes y almacenes"
             }
           ],
-          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso."
+          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las torres, los baluartes y las naves armadas controlan la entrada de la bahía neutral.",
@@ -1462,8 +1462,8 @@
         "Humanos": 2,
         "Otros": 1
       },
-      "enslaved": 120,
-      "shareSlavery": 7.1
+      "enslaved": 3800,
+      "shareSlavery": 7.2
     },
     "strategic": {
       "resources": {
@@ -1476,7 +1476,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 280,
+          "total": 2700,
           "composition": [
             {
               "pct": 36,
@@ -1491,7 +1491,7 @@
               "name": "Milicias y guardias de santuarios"
             }
           ],
-          "note": "Fuerza local movilizable estimada, sin ejércitos aliados."
+          "note": "Fuerza local movilizable estimada, sin ejércitos aliados. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los desfiladeros y trampas de aviso favorecen a pequeñas partidas de cazadores que conocen el territorio.",
@@ -1579,8 +1579,8 @@
         "Humanos": 4,
         "Otros": 1
       },
-      "enslaved": 145,
-      "shareSlavery": 9.1
+      "enslaved": 4500,
+      "shareSlavery": 9.2
     },
     "strategic": {
       "resources": {
@@ -1593,7 +1593,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 310,
+          "total": 2900,
           "composition": [
             {
               "pct": 28,
@@ -1608,7 +1608,7 @@
               "name": "Milicias de criadores y cazadores"
             }
           ],
-          "note": "Estimación de fuerzas propias y reservas convocables."
+          "note": "Estimación de fuerzas propias y reservas convocables. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los cercados y manadas adiestradas avisan de intrusos antes de que lleguen a las viviendas.",
@@ -1696,7 +1696,7 @@
         "Humanos": 3,
         "Otros": 1
       },
-      "enslaved": 95,
+      "enslaved": 3000,
       "shareSlavery": 7.9
     },
     "strategic": {
@@ -1710,7 +1710,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 340,
+          "total": 3800,
           "composition": [
             {
               "pct": 29,
@@ -1725,7 +1725,7 @@
               "name": "Cazadores y milicias de clan"
             }
           ],
-          "note": "Estimación de fuerzas propias y reservas convocables."
+          "note": "Estimación de fuerzas propias y reservas convocables. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las compañías de Pieljurados son guerreros de choque capaces de romper formaciones durante asaltos breves.",
@@ -1813,7 +1813,7 @@
         "Humanos": 8,
         "Otros": 1
       },
-      "enslaved": 480,
+      "enslaved": 11500,
       "shareSlavery": 16
     },
     "strategic": {
@@ -1827,7 +1827,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 470,
+          "total": 5200,
           "composition": [
             {
               "pct": 64,
@@ -1842,7 +1842,7 @@
               "name": "Milicias de mineros y artesanos"
             }
           ],
-          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim."
+          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Los pozos de extracción y hornos más valiosos están protegidos por puertas y muros de piedra.",
@@ -1930,8 +1930,8 @@
         "Humanos": 3,
         "Otros": 1
       },
-      "enslaved": 90,
-      "shareSlavery": 7.2
+      "enslaved": 2400,
+      "shareSlavery": 7.1
     },
     "strategic": {
       "resources": {
@@ -1944,7 +1944,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 250,
+          "total": 2100,
           "composition": [
             {
               "pct": 48,
@@ -1959,7 +1959,7 @@
               "name": "Milicias de santuarios y residentes"
             }
           ],
-          "note": "Fuerza local estimada de guardianes, combatientes y reservas."
+          "note": "Fuerza local estimada de guardianes, combatientes y reservas. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las escalinatas elevadas permiten defender los templos con pocos hombres y las reliquias están vigiladas día y noche.",
@@ -2047,8 +2047,8 @@
         "Humanos": 4,
         "Otros": 1
       },
-      "enslaved": 55,
-      "shareSlavery": 6.9
+      "enslaved": 1200,
+      "shareSlavery": 6.7
     },
     "strategic": {
       "resources": {
@@ -2061,7 +2061,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 130,
+          "total": 900,
           "composition": [
             {
               "pct": 38,
@@ -2076,7 +2076,7 @@
               "name": "Milicias de artesanos y cazadores"
             }
           ],
-          "note": "Estimación de efectivos locales y milicias movilizables."
+          "note": "Estimación de efectivos locales y milicias movilizables. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las empalizadas, corrales y refugios de roca detienen incursiones pequeñas, pero no un ejército numeroso.",
@@ -2164,8 +2164,8 @@
         "Humanos": 2,
         "Otros": 1
       },
-      "enslaved": 85,
-      "shareSlavery": 5.9
+      "enslaved": 2200,
+      "shareSlavery": 5.8
     },
     "strategic": {
       "resources": {
@@ -2178,7 +2178,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 200,
+          "total": 1700,
           "composition": [
             {
               "pct": 53,
@@ -2193,7 +2193,7 @@
               "name": "Milicias y custodios rituales"
             }
           ],
-          "note": "Fuerza local movilizable estimada, sin ejércitos aliados."
+          "note": "Fuerza local movilizable estimada, sin ejércitos aliados. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Las gargantas estrechas y los pasos funerarios son vigilados por familias que conocen cada risco.",
@@ -2281,8 +2281,8 @@
         "Humanos": 2,
         "Otros": 1
       },
-      "enslaved": 65,
-      "shareSlavery": 8.9
+      "enslaved": 180,
+      "shareSlavery": 9
     },
     "strategic": {
       "resources": {
@@ -2295,7 +2295,7 @@
       },
       "defenses": {
         "garrison": {
-          "total": 120,
+          "total": 300,
           "composition": [
             {
               "pct": 40,
@@ -2310,7 +2310,7 @@
               "name": "Mineros armados y custodios rituales"
             }
           ],
-          "note": "Fuerza local estimada de guardianes, combatientes y reservas."
+          "note": "Fuerza local estimada de guardianes, combatientes y reservas. Cifra revisada conforme al nuevo censo urbano de Bergheim."
         },
         "items": [
           "Entradas estrechas, portones de piedra y marcas protectoras dificultan un asalto a las galerías conocidas.",
