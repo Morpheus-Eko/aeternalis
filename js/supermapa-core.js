@@ -793,12 +793,13 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       </dl>`;
     if(tab==='demography') {
       const distribution=civic.demographic.distribution||{};
+      const raceGroups=civic.demographic.aggregateOtherRaces===true?CITY_RACES.filter(([name])=>name==='Yūgen'||name==='Otros'):CITY_RACES;
       return `<h3>Población y composición racial</h3><div class="ae-atlas__civic-population">${civicFact('Población total',place.population)}${civic.demographic.enslaved!=null?civicFact('Personas esclavizadas',Number(civic.demographic.enslaved).toLocaleString('es-CL')+' · '+civic.demographic.shareSlavery+' %'):''}</div>
-      <div class="ae-atlas__races-grid">${CITY_RACES.map(([name,color,glyph])=>{
+      <div class="ae-atlas__races-grid">${raceGroups.map(([name,color,glyph])=>{
         const v=distribution[name]??null;
         return `<div class="ae-atlas__race-card" style="--ae-race-color:${color}"><span>${esc(name)}</span><span aria-hidden="true">${esc(glyph)}</span>${metricValue(v)}</div>`;
       }).join('')}</div>
-      <p class="ae-atlas__civic-disclaimer">Los porcentajes no documentados se muestran con «—»; no representan una población del 0 %.</p>`;
+      ${civic.demographic.aggregateOtherRaces&&civic.demographic.otherRacesLabel?'<p class="ae-atlas__civic-lead">'+esc(civic.demographic.otherRacesLabel)+'</p>':''}`;
     }
 
     if(tab==='chronicle'&&civic.chronicle){
