@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-archipielago-esclavos-tres-puertos-lore-v17",
+  "revision": "2026-11-28-piratas-pestanas-recursos-costumbres-indicadores-v18",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -376,6 +376,44 @@
     ],
     "atlasPresentation": "Descripción general, recursos y curiosidades completos",
     "demography": "No definida",
-    "npcStatus": "Pendiente"
+    "npcStatus": "Pendiente",
+    "tabs": [
+      "Presentación",
+      "Gobierno y datos",
+      "Demografía",
+      "Entorno estratégico",
+      "Costumbres y curiosidades",
+      "Indicadores"
+    ],
+    "reorganization": "Recursos y economía pasan a Entorno estratégico; las 3 costumbres de cada ciudad a pestaña propia; la Presentación no muestra duplicados",
+    "metrics": "12 indicadores editoriales (escala 0-100) por localidad; no hay cifras estadísticas canónicas",
+    "populations": {
+      "Puerto Ramera": {
+        "estimate": 100000,
+        "provisional": true
+      },
+      "Costa Sangrienta": {
+        "estimate": 75000,
+        "provisional": true
+      },
+      "Bahía Kraken": {
+        "estimate": 50000,
+        "provisional": true
+      }
+    },
+    "garrisons": {
+      "Puerto Ramera": {
+        "estimate": 4000,
+        "provisional": true
+      },
+      "Costa Sangrienta": {
+        "estimate": 8000,
+        "provisional": true
+      },
+      "Bahía Kraken": {
+        "estimate": 3500,
+        "provisional": true
+      }
+    }
   }
 }
