@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-tetsumori-civico-npcs-12-demografia-distritos-cronica-v13",
+  "revision": "2026-11-28-kazehara-shiranui-kirimori-casas-espada-v14",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -291,14 +291,49 @@
       "npcs": 12,
       "chronicle": true,
       "pending": [
-        "Clan soberano",
         "Estandarte e ilustraciones",
         "Sistema económico monetario"
-      ]
+      ],
+      "rulingClan": "Hanamori"
     },
     "languages": [
       "Yamato",
       "Lengua común"
-    ]
+    ],
+    "kazehara": {
+      "placeId": "place-318",
+      "rulingClan": "Shiranui",
+      "urbanPopulationEstimated": 420000,
+      "ruralPopulationEstimated": 180000,
+      "totalPopulationEstimated": 600000,
+      "garrisonEstimated": 28000,
+      "districts": 9,
+      "importantNpcs": 12,
+      "forest": {
+        "name": "Kirimori",
+        "description": "Gran bosque antiguo con criaturas raras, extrañas y feroces",
+        "mapGeometry": "Pendiente; no se atribuyen polígonos sin coordenadas"
+      },
+      "swordHouses": [
+        "Arakida",
+        "Kiryū",
+        "Hoshikawa",
+        "Tsukishiro",
+        "Kagetsu"
+      ],
+      "kuroTemple": "Entre fiordos y acantilados; estudio y custodia de la bendición de Eko",
+      "onlyDistrictOfDescarriadosInAmatsura": true,
+      "religion": "Eko",
+      "languages": [
+        "Yamato",
+        "Lengua común"
+      ],
+      "chronicle": true,
+      "pending": [
+        "Estandarte e ilustraciones",
+        "Cartografía interior del bosque",
+        "Confirmación final de cifras y nombres editoriales"
+      ]
+    }
   }
 }
