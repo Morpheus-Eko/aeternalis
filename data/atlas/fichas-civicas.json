@@ -234,9 +234,50 @@
       "shareSlavery": 11
     },
     "strategic": {
-      "resources": "Almacenes y graneros confederales, artesanías, forjas y redistribución de recursos",
-      "defenses": "Murallas monumentales, guardia permanente y salones fortificados",
-      "threats": "Autonomía de las otras Montañas y pugnas por el suministro común"
+      "resources": {
+        "items": [
+          "Los graneros reciben cereales y raíces de las aldeas dependientes; la caza y los rebaños aportan carne, mientras los convoyes confederales aseguran el abastecimiento durante el invierno.",
+          "El agua desciende de fuentes de montaña y se almacena en pozos y cisternas fortificadas; las reservas internas se protegen ante un posible asedio.",
+          "Forjas, talabarterías, mercados y almacenes administran suministros de las Cuatro Montañas; la capital es tanto un centro de redistribución como un lugar de producción.",
+          "La madera de Rabbenjorg y el hierro de Fjjord siguen siendo esenciales para sostener y ampliar sus murallas."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 1120,
+          "composition": [
+            {
+              "pct": 56,
+              "name": "Infantería y guardianes de muralla"
+            },
+            {
+              "pct": 14,
+              "name": "Escoltas y jinetes"
+            },
+            {
+              "pct": 30,
+              "name": "Milicias de clanes y reservas"
+            }
+          ],
+          "note": "Estimación de movilización local, sin huestes temporales de otras Montañas."
+        },
+        "items": [
+          "Las murallas protegen puertas, graneros y el Gran Salón de los Juramentos; los vigías conservan postas avanzadas para avisar de convoyes perdidos.",
+          "El mando de las guarniciones recae en Hersir vinculados al Hetjuþing, mientras las milicias responden a sus propios linajes."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Las Brasas Divididas",
+            "description": "Hákon Hroldsen propone que el Concilio pueda exigir el cumplimiento efectivo de los pactos de aprovisionamiento. Varios jarls sostienen que el Lífsátt impone socorro mutuo, pero no convierte la capital en soberana de sus ciudades. A medida que llegan los emisarios, crece la sospecha de que un acuerdo para sobrevivir al invierno pueda terminar convertido en una corona permanente."
+          },
+          {
+            "title": "Los graneros del invierno",
+            "description": "Las caravanas de Rabbenjorg han llegado con parte de su carga perdida y Fjellgard reclama nuevas remesas. En el Gran Salón todavía se sirve carne a los visitantes, pero los guardianes de los depósitos han comenzado a pesar cada saco de cebada con severidad. Si los pasos se cierran antes de la siguiente entrega, nueve mil habitantes descubrirán que las murallas no detienen el hambre."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -268,7 +309,26 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Hákon Hroldsen",
+        "role": "Höfðingi de Mossgard",
+        "epithet": "El Guardián de las Cuatro Brasas",
+        "description": "Caudillo de barba encanecida que gobierna desde el antiguo salón y recibe a los jarls del Concilio. Prefiere un pacto difícil antes que la obediencia obtenida por la fuerza.",
+        "feats": "Durante un invierno de hambre abrió sus depósitos familiares a los refugiados y convenció a dos clanes rivales de compartir la última cosecha.",
+        "conflict": "Pretende fortalecer los mecanismos de socorro confederal sin convertirse en un rey permanente.",
+        "image": null
+      },
+      {
+        "name": "Eirik Rompeescudos",
+        "role": "Hersir de las puertas y graneros",
+        "epithet": "El Guardián del Último Saco",
+        "description": "Veterano severo, encargado de las guarniciones que resguardan los depósitos de alimentos y los accesos al Gran Salón.",
+        "feats": "Sostuvo los portones ante una multitud hambrienta y evitó que sus propios guardias atacaran a familias de la ciudad.",
+        "conflict": "Desconfía de los discursos de los emisarios cuando las caravanas no llegan.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-009": {
