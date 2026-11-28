@@ -113,7 +113,88 @@
         ]
       }
     },
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Iwagiri Masanobu",
+        "role": "Cabeza del clan Iwagiri · señor de Yukishima",
+        "epithet": "El Señor de las Nueve Llaves",
+        "description": "A sus sesenta y tres años preside el consejo Iwagiri desde Shirogane. Fue oficial de frontera antes de heredar la jefatura del clan. Conserva la última palabra sobre movilizaciones, nombramientos superiores y contratos de aprovisionamiento de mayor cuantía. Nueve sellos, custodiados por distintas dependencias, autentifican las órdenes más importantes del gobierno. Sus hijos Shizue y Tadayoshi dirigen las defensas septentrionales y la intendencia de abastos, respectivamente. Masanobu aún no ha anunciado públicamente una designación sucesoria.",
+        "feats": "Durante su gobierno se reorganizaron los registros de las guarniciones y se separaron los inventarios de armas, víveres y animales de carga.",
+        "image": ""
+      },
+      {
+        "name": "Iwagiri Shizue",
+        "role": "Samurái · comandante de las defensas septentrionales",
+        "epithet": "La Custodia del Paso Blanco",
+        "description": "Hija mayor de Masanobu, de treinta y nueve años. Inspecciona los baluartes exteriores, las torres de aviso y los puestos de relevo entre Yukishima y los pasos de montaña. Ha servido en campañas de invierno y mantiene una escolta de veteranos de sus antiguas unidades. Sus exploradores llevan mensajes por senderos que no admiten caballos. Habita alternativamente en Hyakuki y en las fortalezas septentrionales; sus órdenes de patrulla llegan a las compañías de las puertas antes del amanecer.",
+        "feats": "En una retirada por el valle condujo a las tropas disponibles a través de una senda elevada y ordenó inutilizar un puente de servicio para cerrar el paso a sus perseguidores.",
+        "image": ""
+      },
+      {
+        "name": "Iwagiri Tadayoshi",
+        "role": "Intendente general de abastos · miembro del clan Iwagiri",
+        "epithet": "El Hombre de los Graneros",
+        "description": "Hijo menor de Masanobu, de treinta y cuatro años. Supervisa depósitos de grano, combustible, transporte militar y contratos de suministro, apoyado por una extensa oficina de escribanos y contadores en Komachi. Sus agentes revisan pesos, sellos de carga y fechas de entrega en las entradas de la ciudad. Convoca a los gremios de carreteros antes de las primeras nevadas y mantiene libros separados para las reservas urbanas y las de las guarniciones. Sus reuniones con mercaderes y autoridades distritales son frecuentes.",
+        "feats": "Introdujo un registro de convoyes extraviados y cargamentos recuperados, cuyos informes se remiten simultáneamente a la intendencia y a los oficiales de caminos.",
+        "image": ""
+      },
+      {
+        "name": "Hasegawa Jinbei",
+        "role": "Rōnin · capitán de la Compañía de la Cuerda Gris",
+        "epithet": "El Capitán sin Casa",
+        "description": "Espadachín de cuarenta y siete años que recorre Amatsura con una compañía de rōnin, arqueros, exploradores, porteadores y sus familias. Sus hombres han escoltado caravanas, vigilado pasos y combatido por contrato bajo distintos estandartes. Jinbei sirvió antaño a una casa vasalla de los Iwagiri, desaparecida después de una disputa de sucesión. La Cuerda Gris carece de residencia fija: conserva carros con herramientas, tiendas remendadas, registros de pago y un pequeño santuario portátil dedicado a Eko. Acampa extramuros cuando regresa a Yukishima.",
+        "feats": "Reunió a los supervivientes de tres pequeñas compañías desbandadas en una única hueste y estableció un reparto escrito de paga, equipo capturado y gastos funerarios.",
+        "image": ""
+      },
+      {
+        "name": "Shiba Toranobu",
+        "role": "Samurái · comandante de la guarnición urbana",
+        "epithet": "El Viejo de Hyakuki",
+        "description": "Veterano de cincuenta y seis años a cargo de la disciplina y el adiestramiento de varias unidades acuarteladas en Hyakuki. Camina con dificultad por una antigua lesión de cadera, pero sigue presenciando los ejercicios de armas y los cambios de guardia. Insiste en que los oficiales conozcan las calles, accesos y depósitos que deberían defender. Lleva décadas al servicio de los Iwagiri y ha instruido a varias promociones de jóvenes samuráis, entre ellas algunos oficiales que hoy sirven bajo Shizue.",
+        "feats": "Redactó las órdenes de defensa por sectores que distribuyen las reservas y las responsabilidades de cada puerta durante incendios, disturbios y asedios.",
+        "image": ""
+      },
+      {
+        "name": "Sakai Rin",
+        "role": "Samurái · oficial de reconocimiento de montaña",
+        "epithet": "La del Farol Rojo",
+        "description": "Oficial de treinta y un años adscrita a las patrullas de los pasos exteriores. Procede de una familia de servidores militares sin grandes propiedades. Coordina mensajeros, guías de montaña y cuadrillas encargadas de reconocer el estado de las sendas tras los temporales. Lleva en su equipo un farol con pantalla roja, empleado para distinguir las señales de su patrulla entre la nieve y la niebla. Los comandantes de Shizue reciben sus partes de exploración al finalizar cada relevo.",
+        "feats": "Localizó un antiguo sendero de mantenimiento que permite rodear un tramo del camino principal cuando las avalanchas lo dejan bloqueado.",
+        "image": ""
+      },
+      {
+        "name": "Kuroda Etsuko",
+        "role": "Magistrada de Yukishima · responsable de ordenanzas urbanas",
+        "epithet": "La Magistrada de las Campanas",
+        "description": "Funcionaria de cuarenta y nueve años que dirige audiencias sobre comercio, arrendamientos, obras y delitos comunes. Sus alguaciles coordinan los pregones, las inspecciones de mercados y la aplicación de ordenanzas distritales. Mantiene escribanos en Komachi y Shimogawa y convoca a los representantes vecinales cuando se revisan las obligaciones de limpieza, vigilancia o reparación de canales. Conserva los testimonios y las resoluciones de cada audiencia en registros encuadernados por distrito.",
+        "feats": "Organizó un sistema de avisos mediante campanas y banderas para comunicar incendios entre barrios construidos a diferentes alturas.",
+        "image": ""
+      },
+      {
+        "name": "Kiyohara Nao",
+        "role": "Mercader mayorista · representante del gremio de almacenistas",
+        "epithet": "La Señora de las Medidas",
+        "description": "Comerciante de cincuenta y dos años cuya familia controla depósitos de grano, sal, aceite y tejidos en Komachi. Presta adelantos a transportistas y arrienda espacios de almacenamiento a mercaderes que llegan de otras provincias. Su compañía emplea pesadores, contadores, vigilantes y cuadrillas de carga. Negocia suministros con la oficina de Tadayoshi y financia el mantenimiento de varios almacenes situados junto a las rutas de acceso. Recibe a sus socios en una casa comercial de tres patios.",
+        "feats": "Consolidó varios depósitos menores en una red de almacenes con medidas y sellos de peso uniformes, utilizada en contratos con gremios y autoridades del dominio.",
+        "image": ""
+      },
+      {
+        "name": "Fujimoto Daisuke",
+        "role": "Maestro armero · portavoz de los talleres de Kurogane",
+        "epithet": "El Tasador del Hierro",
+        "description": "Armero de cuarenta y cuatro años que comenzó como aprendiz de forja y ahora representa a varios talleres ante el Registro de Armas. Su casa fabrica y repara piezas de armadura, puntas de lanza, bisagras fortificadas y herramientas para zapadores. Mantiene contactos entre los proveedores de Tetsumori y los capataces de Yukishima. Inspecciona materiales antes de aceptar un pedido y conserva las piezas rechazadas como muestras para sus aprendices.",
+        "feats": "Durante una escasez de hierro organizó la recuperación de equipo inutilizado de varias guarniciones y su redistribución entre los talleres de reparación.",
+        "image": ""
+      },
+      {
+        "name": "Mori Chiyo",
+        "role": "Custodia del santuario de Eko · maestra de Reizan",
+        "epithet": "La Guardiana de los Nombres",
+        "description": "Religiosa de sesenta años que dirige un complejo de santuarios y archivos funerarios en Reizan. Sus ayudantes mantienen listas de difuntos, genealogías familiares y registros de ofrendas; también reciben tablillas con nombres de soldados fallecidos fuera de la ciudad. Chiyo instruye a novicios, oficia ceremonias vinculadas a Eko y recibe a familias que solicitan copias de los registros. En determinadas fechas, las academias militares acuden al santuario para las lecturas tradicionales del Kushidō.",
+        "feats": "Supervisó la recopilación de tablillas funerarias procedentes de santuarios menores que fueron trasladados durante una ampliación de las murallas.",
+        "image": ""
+      }
+    ],
     "districts": [
       {
         "id": "place-316-d1",
