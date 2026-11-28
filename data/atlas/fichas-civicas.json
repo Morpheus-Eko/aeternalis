@@ -2996,5 +2996,128 @@
       }
     ],
     "districts": []
+  },
+  "place-062": {
+    "basic": {
+      "capital": "Capital militar de la Confederación de las Aguas Libres",
+      "government": "Capital militar del archipiélago; liderazgo portuario sometido a desafíos a muerte; organización formal pendiente de definir.",
+      "religion": null,
+      "language": null
+    },
+    "strategic": {
+      "resources": {
+        "intro": "El poder económico y militar del puerto descansa sobre el tráfico de personas, los cargamentos capturados, el armamento de abordaje y los recursos marinos.",
+        "items": [
+          "Pesca masiva en el Mar del Invierno y caza de tiburones; granos saqueados y bebidas almacenadas en barriles.",
+          "Cascadas subterráneas y cisternas de lluvia; agua dulce racionada para las travesías.",
+          "Compra y venta de esclavos de distintas razas y fundición de garfios, cadenas y espolones."
+        ]
+      },
+      "defenses": {
+        "intro": "La ciudad está fortificada sobre acantilados rojizos, rodeada de arrecifes cortantes y protegida por cascos de galeones encallados, unidos por puentes, pasarelas y torres artilladas.",
+        "items": [
+          "El laberinto de arrecifes dificulta el acceso a la bahía.",
+          "Los restos de galeones forman una muralla artificial conectada mediante estructuras suspendidas.",
+          "La Campana de los Ahogados anuncia la partida de una flota a la guerra o un desafío mortal al líder del puerto."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Racionamiento de agua dulce",
+            "description": "Las cisternas de lluvia y las cascadas subterráneas deben suministrar agua a los habitantes y a las flotas que parten a travesías."
+          },
+          {
+            "title": "Violencia y disputas de mando",
+            "description": "La autoridad del puerto puede ser disputada mediante desafío a muerte; los fosos de las Arenas de Salmuera forman parte de sus prácticas de coerción."
+          }
+        ]
+      }
+    },
+    "npcs": [],
+    "districts": []
+  },
+  "place-063": {
+    "basic": {
+      "capital": "Principal astillero de la Confederación",
+      "government": "Astillero fuera de la jurisdicción de los gremios imperiales; autoridades navales locales pendientes de individualización.",
+      "religion": "Entre los marineros existe devoción a Syran, dios de la locura.",
+      "language": null
+    },
+    "strategic": {
+      "resources": {
+        "intro": "El cráter inundado aloja los principales astilleros piratas, instalaciones de reparación y talleres de despiece de criaturas abisales.",
+        "items": [
+          "Lago de agua dulce situado en la cima del volcán extinto, con cascadas que descienden hasta los muelles.",
+          "Pesca de altura, carne ahumada de monstruos marinos, jabalíes y frutas de selva.",
+          "Construcción, reparación, blindaje y modificación de embarcaciones de gran resistencia y potencia ofensiva.",
+          "Despiece de bestias marinas para obtener aceite combustible, escamas resistentes y huesos gigantescos.",
+          "Fuego de Abismo: aceite de bestias profundas que arde con llama verdosa y no se apaga con agua de mar."
+        ]
+      },
+      "defenses": {
+        "intro": "La única entrada al puerto es un canal estrecho de piedra que desemboca en el cráter inundado y está rodeado de infraestructuras de gran escala.",
+        "items": [
+          "Grúas colosales, cadenas, poleas y muelles suspendidos flanquean el canal de entrada.",
+          "Los talleres modifican y blindan naves para resistir las condiciones del Mar del Invierno.",
+          "Edificios construidos con cráneos y cajas torácicas de monstruos marinos colosales."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Cacerías en las fosas marinas",
+            "description": "Las grandes criaturas abisales proporcionan los materiales más valiosos para sus astilleros, pero su captura exige internarse en aguas profundas."
+          },
+          {
+            "title": "El Silencio del Cráter",
+            "description": "Los marineros evitan silbar en el cráter inundado y rezan a Syran antes de partir a las fosas, temiendo despertar a las criaturas que descansan en sus profundidades."
+          }
+        ]
+      }
+    },
+    "npcs": [],
+    "districts": []
+  },
+  "place-061": {
+    "basic": {
+      "capital": "Centro del mercado negro y negociaciones neutrales",
+      "government": "Terreno neutral de negociación entre piratas, mercaderes y contrabandistas; sus líderes imponen la Ley del Terciopelo y reconocen sellos de protección.",
+      "religion": null,
+      "language": null
+    },
+    "strategic": {
+      "resources": {
+        "intro": "La ciudad concentra el mercado negro, los intercambios de mercancías saqueadas, la información política y los servicios de ocio del archipiélago.",
+        "items": [
+          "Agua de manantiales interiores conducida hasta fuentes y casas de baños.",
+          "Pesca costera, vinos y especias de contrabando, frutas y producción de ron especiado y otros licores.",
+          "Casas de apuestas, burdeles de lujo, información y secretos políticos.",
+          "Alquimia ilegal, sustancias venenosas y narcóticas, reliquias y comercio de esclavos de compañía.",
+          "Redes clandestinas de acogida y trabajo para humanos con afinidad mágica que huyen de Ávalon."
+        ]
+      },
+      "defenses": {
+        "intro": "Puerto neutral que mantiene una prohibición local de desenvainar armas de filo en burdeles, casinos y salones de subastas, respaldada por castigos impuestos por los poderes del puerto.",
+        "items": [
+          "La Ley del Terciopelo restringe el uso de espadas en los establecimientos de negociación y ocio.",
+          "Las Monedas de Cera son sellos de protección concedidos por los líderes del puerto y reconocidos frente a cazarrecompensas locales."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Traición contra los magos fugitivos",
+            "description": "Los humanos con afinidad mágica que se ocultan en la ciudad corren el riesgo de ser descubiertos y vendidos para recargar Piedra Umbra."
+          },
+          {
+            "title": "Ruptura de la Ley del Terciopelo",
+            "description": "El uso de espadas en espacios protegidos rompe la paz local y es castigado por las autoridades del puerto."
+          }
+        ]
+      }
+    },
+    "npcs": [],
+    "districts": []
   }
 }
