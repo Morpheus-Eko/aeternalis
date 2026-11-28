@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-cultos-locales-uno-dos-dioses-v1",
+  "revision": "2026-11-28-bergheim-culto-principal-luell-istak-rhoroe-minoritario",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -165,7 +165,7 @@
     ],
     "faeandir": "Sede del Salón Lunar en place-010",
     "chronicles": 17,
-    "religion": "Cada asentamiento montáraz profesa principalmente culto a uno o dos Aonen/Aehnir (no a todo el panteón). Otros dioses pueden ser conocidos, ignorados o despreciados según sus costumbres. El Lífsátt es una doctrina social y jurídica, no un dios.",
+    "religion": "Luell recibe la devoción ampliamente predominante entre los montaraces; Istak es venerado por una parte de sus comunidades; Rhoroe conserva cultos minoritarios, particularmente entre las ciudades de las Bestias. No hay obligación de venerar otros dioses.",
     "strategicProfile": {
       "cities": 17,
       "resourceSections": 17,
@@ -182,9 +182,17 @@
     },
     "pantheon": "Aonen: Anue, Nyeru, Rhoroe, Istak. Cada localidad destaca algunos cultos a los Aonen y sus Aehnir; la lista completa consta en Génesis.",
     "worshipModel": {
+      "primary": "Luell",
+      "secondary": "Istak",
+      "minority": "Rhoroe",
       "cityPatronsPerSettlement": "1-2",
-      "mandatoryPanTheonWorship": false,
-      "culturalRule": "El conocimiento de un dios no implica su culto; no presupone respeto por todos los dioses."
+      "mandatoryPantheonWorship": false,
+      "exceptionalLocalCults": [
+        "place-019",
+        "place-020",
+        "place-021"
+      ],
+      "note": "La elección de patronazgos por ciudad representa predominancias locales, no porcentajes censales de fieles."
     }
   },
   "kargastVorhelRoads": {

@@ -18,6 +18,16 @@ Sus vidas están en completa sintonía con los dioses a cada respiro que dan. Su
 
 La cultura guerrera impregna cada aspecto de la vida de los Montaraces. Sus tatuajes, intrincados diseños que recorren sus cuerpos, no son meros adornos, sino símbolos de rango, clan y hazañas. Las exuberantes barbas, cuidadosamente cuidadas, son un signo de madurez y sabiduría. En el campo de batalla, estos guerreros demuestran una valentía y una destreza con las armas que los convierten en temibles oponentes.
 
+# Religión
+
+La devoción de los montaraces recae, por encima de cualquier otra divinidad, en **Luell**, señora de la muerte y lo oculto. Su auxilio durante el éxodo, el precio del Olvido Ancestral y la afinidad con la nigromancia que recibió el pueblo han dejado una marca profunda en sus ritos. El culto a Luell atraviesa ciudades, clanes y montañas: los nombres de los antepasados, la custodia de sus restos y los juramentos que sobreviven a la muerte forman parte de esa religiosidad.
+
+**Istak** también recibe veneración, aunque en una parte menor de los clanes y comunidades. Su intervención en el destino de los exiliados y la bendición que les permitió resistir el frío siguen presentes en determinados ritos. Es posible encontrar devotos suyos entre viajeros, marineros y habitantes de los pasos, sin que eso convierta a Istak en una divinidad igualmente venerada por todos.
+
+**Rhoroe**, creador de los antepasados Raleryon, conserva un culto minoritario entre los montaraces de la actualidad. Algunas comunidades, especialmente Skaldal y las ciudades de las Bestias ligadas a antiguos pactos con los animales, mantienen una devoción particular hacia él. La importancia de Rhoroe en el origen de la raza no significa que la mayoría lo adore.
+
+Los montaraces conocen la existencia de otras divinidades y de los Aehnir, pero no se sienten obligados a reverenciarlos: muchos son indiferentes a sus cultos o incluso los desprecian. Las diferencias entre ciudades y familias pueden ser hondas. El **Lífsátt** es una doctrina moral, jurídica y comunitaria de supervivencia, no una deidad ni una obligación de rendir culto a un panteón entero.
+
 # División Política
 
 El sistema de gobierno montaraz es complejo y se rige por tradiciones ancestrales. Si bien la primogenitura masculina predomina en la sucesión de títulos y propiedades, el poder político supremo no es hereditario. Este recae en el Hedda, un líder elegido en un combate singular conocido como Blóðbað (blót-bad) o baño de sangre. En este ritual sangriento, dos guerreros de cada clan se enfrentan a muerte en un círculo sagrado. El último en pie es coronado Hedda, convirtiéndose así en el gobernante indiscutible de todo el reino.
