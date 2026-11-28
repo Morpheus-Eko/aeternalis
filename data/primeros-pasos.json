@@ -1,12 +1,18 @@
 {
   "schema": "aeternalis-primeros-pasos-v1",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "nota": "Guía de acogida basada en Primeros Pasos. No reemplaza ni modifica normas oficiales. Las URLs se mantienen desactivadas hasta publicar las páginas actualizadas.",
   "guia": {
     "titulo": "La senda del aventurero",
     "subtitulo": "Tu primer viaje por Aeternalis",
     "bienvenida": "Todo gran relato comienza con un primer paso. Recorre estas cinco etapas para conocer el mundo, preparar a tu personaje y empezar a escribir su historia.",
-    "despedida": "Que los dioses guíen tu camino."
+    "despedida": "Que los dioses guíen tu camino.",
+    "avisoPrincipal": {
+      "titulo": "No necesitas conocerlo todo para comenzar",
+      "destacado": "Para empezar a rolear, basta con conocer la normativa, la ambientación general de Aeternalis y la descripción de la zona donde transcurrirá tu historia.",
+      "cuerpo": "Sabemos que la información de este mundo es extensa y que, al descubrirla por primera vez, puede parecer abrumadora. No está pensada para que la memorices ni para que tengas que leerla por completo antes de participar. Cada crónica, mapa, códice y relato existe para dar profundidad a tus aventuras, acompañarte en tus descubrimientos y enriquecer el mundo a medida que te adentres en él.",
+      "cierre": "Empieza por lo que necesitas, explora a tu propio ritmo y deja que tu historia te lleve hacia lo demás. ¡Disfruta de Aeternalis!"
+    }
   },
   "assets": {
     "compass": "assets/codex/astrolabios/brujula_vientos_01.webp",
@@ -20,8 +26,8 @@
       "id": "cimientos",
       "titulo": "Antes de partir",
       "subtitulo": "Conoce las leyes y el mundo que vas a habitar",
-      "resumen": "Antes de crear tu personaje, conoce las reglas de convivencia y la historia de Aeternalis. La ambientación inicial es una puerta de entrada, no la totalidad del mundo.",
-      "recomendacion": "Empieza por la Normativa; después lee Ambientación y Cronología para comprender qué historias puedes contar.",
+      "resumen": "Para iniciar tu aventura, conoce la normativa y la ambientación general del foro. Basta con la descripción de la zona donde deseas rolear; las crónicas y la historia más extensa pueden descubrirse después.",
+      "recomendacion": "Lee la Normativa y una introducción al mundo y a tu región. La Cronología y los códices son una invitación a profundizar a tu ritmo, no una lectura obligatoria antes de empezar.",
       "insignia": "assets/codex/astrolabios/brujula_vientos_01.webp",
       "recursos": [
         "normativa",
@@ -95,7 +101,7 @@
       "id": "ambientacion",
       "titulo": "Ambientación",
       "resumen": "Una introducción al mundo de Aeternalis.",
-      "detalle": "Descubre el contexto general, sus pueblos y conflictos. El texto introductorio es deliberadamente resumido: más adelante podrás profundizar en otras fuentes del mundo.",
+      "detalle": "Conoce el contexto general del foro y la zona donde quieres desarrollar tu historia. No hace falta estudiar todos los reinos y acontecimientos para comenzar a rolear: el resto de la ambientación está pensado para descubrirse mientras participas.",
       "prioridad": "Imprescindible",
       "imagen": "assets/codex/emblemas/castillo_01.webp"
     },
@@ -103,7 +109,7 @@
       "id": "cronologia",
       "titulo": "Cronología",
       "resumen": "Las eras y acontecimientos del mundo.",
-      "detalle": "Sitúa tu historia en el tiempo. Conocer las eras y los sucesos importantes ayuda a escribir una biografía y una trama coherentes con la ambientación.",
+      "detalle": "Consulta las eras y los acontecimientos cuando te ayuden a situar a tu personaje o a comprender una trama. No es necesario leer ni descifrar toda la Cronología antes de escribir tus primeras escenas.",
       "prioridad": "Recomendado",
       "imagen": "assets/codex/objetos/reloj_arena_01.webp"
     },
