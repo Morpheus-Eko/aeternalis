@@ -768,9 +768,50 @@
       "shareSlavery": 31
     },
     "strategic": {
-      "resources": "Saqueos, rescates, tributos costeros, comercio de cautivos y talleres portuarios",
-      "defenses": "Flotillas de incursión, cadenas de puerto, murallas y torres de señales",
-      "threats": "Represalias extranjeras y conflicto con Fjellgard por las Banderas Prestadas"
+      "resources": {
+        "items": [
+          "Pescado, caza costera y carne salada abastecen a la población, aunque el grano procede de mercantes capturados o del comercio con otras ciudades.",
+          "El agua se recoge de arroyos sobre los acantilados y cisternas; las tripulaciones y cautivos recién desembarcados consumen rápidamente las reservas.",
+          "Las incursiones, rescates, tributos y ventas de cautivos son la mayor fuente de riqueza; los almacenes se llenan de mercancías procedentes de las Islas Zafiro.",
+          "Los talleres reparan cascos y jarcias, pero necesitan madera de otros territorios y hierro de las forjas de Bergheim."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 540,
+          "composition": [
+            {
+              "pct": 38,
+              "name": "Guardias de murallas y puerto"
+            },
+            {
+              "pct": 49,
+              "name": "Marineros de saqueo y abordaje"
+            },
+            {
+              "pct": 13,
+              "name": "Milicias de clan y cazadores"
+            }
+          ],
+          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso."
+        },
+        "items": [
+          "Atalayas sobre los acantilados avisan de las velas enemigas y las cadenas portuarias dificultan el desembarco.",
+          "Los capitanes pueden reunir flotillas para combatir, pero una larga interrupción del comercio provocaría escasez."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La Noche de las Banderas Prestadas",
+            "description": "Fjellgard no ha perdonado que las naves de Alhem emplearan enseñas ajenas en una incursión que atrajo represalias contra soldados inocentes. Ivar presenta aquella estratagema como una victoria sin sangre montaraz; los guardianes recuerdan nombres y entierros. El conflicto se transmite ahora entre los jóvenes capitanes como una disputa de honor todavía sin reparación."
+          },
+          {
+            "title": "Las velas de la venganza",
+            "description": "Los últimos ataques a mercantes de las Islas Zafiro llenaron el mercado de esclavos y los almacenes. Los vigías afirman haber divisado velas desconocidas lejos de la costa, demasiado pacientes para ser simples pescadores. Algunos creen que una flota extranjera llegará a exigir su botín; otros sospechan que el temor sirve a los capitanes para solicitar más barcos."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -802,7 +843,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Ivar Olaffson",
+        "role": "Jarl de Alhem",
+        "description": "Gobernante severo que mide la fortaleza de los linajes por el número de proas capaces de navegar bajo su estandarte.",
+        "feats": "Logró mantener unidas a las casas de capitanes durante las expediciones que enriquecieron el puerto.",
+        "conflict": "Sus justificaciones de las Banderas Prestadas mantienen abierta la herida con Fjellgard.",
+        "image": null
+      },
+      {
+        "name": "Hákon Rompequillas",
+        "role": "Stýrimaðr y jefe de las incursiones",
+        "description": "Marino de mirada sombría que reúne a los tripulantes más temidos y conoce los fondeaderos donde los mercantes creen hallarse seguros.",
+        "feats": "Condujo las últimas capturas de naves procedentes de las Islas Zafiro.",
+        "conflict": "Su prestigio depende de regresar con botines suficientes para contentar a linajes rivales.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-016": {
@@ -954,9 +1012,50 @@
       "shareSlavery": 34
     },
     "strategic": {
-      "resources": "Aranceles, comercio marítimo, compañías mercenarias y mercado de cautivos",
-      "defenses": "Puerto neutral vigilado, compañías de guerra y naves de escolta",
-      "threats": "Paz precaria, rivalidades mercenarias y saqueos vecinos que amenazan los tratados"
+      "resources": {
+        "items": [
+          "La pesca y los cargamentos de cereal extranjero alimentan los barrios; sus tierras apenas producen grano suficiente.",
+          "El agua procede de manantiales de los riscos, pozos de los barrios altos y aljibes instalados cerca de los muelles.",
+          "El tráfico comercial, los aranceles, contratos de compañías mercenarias, el hospedaje y el mercado de cautivos sostienen las arcas privadas.",
+          "La bahía importa madera de Rabbenjorg, hierro de Fjjord y grandes barcos de Grimskar; una interrupción de esos suministros paralizaría los muelles."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 720,
+          "composition": [
+            {
+              "pct": 43,
+              "name": "Guardia terrestre y del puerto"
+            },
+            {
+              "pct": 42,
+              "name": "Guerreros navales y mercenarios residentes"
+            },
+            {
+              "pct": 15,
+              "name": "Milicias de comerciantes y almacenes"
+            }
+          ],
+          "note": "Cálculo orientativo de fuerzas locales movilizables; no incluye marineros extranjeros de paso."
+        },
+        "items": [
+          "Las torres, los baluartes y las naves armadas controlan la entrada de la bahía neutral.",
+          "El Juramento del Ancla prohíbe combatir dentro del puerto, pero obliga a la guardia a contener a compañías rivales."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "El Juramento a prueba",
+            "description": "Dos compañías que regresaron de una guerra extranjera disputaron una deuda y casi desenvainaron frente a los almacenes. La guardia confiscó armas y Gormund suspendió los derechos de atraque de los capitanes. Sus hombres siguen reuniéndose en tabernas distintas y cualquier riña podría quebrar la neutralidad que sostiene la riqueza de Torvask."
+          },
+          {
+            "title": "Mercantes sin escolta",
+            "description": "Los saqueos recientes de Alhem han persuadido a mercaderes extranjeros de evitar rutas próximas a Bergheim. El Hetjuþing de Torvask recuerda que la paz de su bahía no obliga a las otras ciudades; los comerciantes responden que un juramento incapaz de proteger las mercancías no merece el precio de sus aranceles."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -988,7 +1087,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Gormund Valke",
+        "role": "Höfðingi de Torvask",
+        "description": "Diplomático mercantil que recibe enemigos bajo el mismo techo y concede más valor a la confianza que a una victoria inútil.",
+        "feats": "Hizo que dos compañías rivales depusieran las armas sin derramar sangre bajo el Ancla Jurada.",
+        "conflict": "Debe mantener la neutralidad ante las incursiones de sus propios aliados.",
+        "image": null
+      },
+      {
+        "name": "Leif Cienpuertos",
+        "role": "Stýrimaðr y fundador de una compañía mercenaria",
+        "description": "Viejo capitán que conoce las guerras y los mercados extranjeros mejor que muchos comerciantes de los muelles.",
+        "feats": "Condujo guerreros montaraces de regreso desde una guerra lejana cuando sus empleadores dejaron de pagarles.",
+        "conflict": "Sus contratos con señores extranjeros pueden arrastrar a Torvask a conflictos que el Höfðingi no desea.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-019": {
