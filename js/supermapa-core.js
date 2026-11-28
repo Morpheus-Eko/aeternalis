@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.1.0',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.2.0',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -678,8 +678,9 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   const htmlText = value => esc(optional(value)).replace(/\n\n+/g,'</p><p>').replace(/\n/g,'<br>');
   const blankCity = () => ({
     basic:{capital:null,government:null,religion:null,language:null},
-    demographic:{distribution:{}},
+    demographic:{distribution:{},enslaved:null,shareSlavery:null},
     strategic:{resources:null,defenses:null,threats:null},
+    chronicle:null,heraldry:null,circle:null,goldPending:false,
     indicators:{gold:null,army:null,ships:null,walls:null,buildings:null,security:null,trade:null,food:null,education:null,health:null,mining:null,housing:null,popularity:null},
     npcs:[], districts:[]
   });
@@ -691,7 +692,11 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       strategic:{...base.strategic,...(patch.strategic||{})},
       indicators:{...base.indicators,...(patch.indicators||{})},
       npcs:Array.isArray(patch.npcs)?patch.npcs:[],
-      districts:Array.isArray(patch.districts)?patch.districts:[]
+      districts:Array.isArray(patch.districts)?patch.districts:[],
+      chronicle:patch.chronicle||null,
+      heraldry:patch.heraldry||null,
+      circle:place.id==='place-010'?(patch.circle||null):null,
+      goldPending:patch.goldPending===true
     };
   }
   const civicFact = (label,value) => `<div class="ae-atlas__civic-fact"><dt>${esc(label)}</dt><dd>${esc(optional(value))}</dd></div>`;
@@ -716,8 +721,17 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['demography','Demografía'],['strategic','Entorno estratégico'],
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
+    if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
     if(civic.districts.length||place.hasDistricts)entries.push(['districts','Distritos']);
+    if(place.id==='place-010'&&civic.circle?.sections?.length)entries.push(['faeandir','Círculo de Faëandir']);
     return entries;
+  }
+
+  const civicParagraphs=text=>String(text||'').trim().split(/\n\s*\n/).filter(Boolean)
+    .map(p=>'<p>'+esc(p).replace(/\n/g,'<br>')+'</p>').join('');
+  function civicArt(src,title,cls){
+    if(src&&/^https?:\/\//i.test(src))return '<img class="'+cls+'__image" src="'+esc(src)+'" alt="'+esc(title)+'" loading="lazy">';
+    return '<div class="'+cls+'__placeholder" role="img" aria-label="Imagen pendiente: '+esc(title)+'"><span aria-hidden="true">✧</span><small>ILUSTRACIÓN PENDIENTE</small></div>';
   }
   function renderCityPanel(place,civic,tab) {
     const firstImage=place.image
@@ -752,19 +766,38 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       </dl>`;
     if(tab==='demography') {
       const distribution=civic.demographic.distribution||{};
-      return `<h3>Población y composición racial</h3><div class="ae-atlas__civic-population">${civicFact('Población total',place.population)}</div>
+      return `<h3>Población y composición racial</h3><div class="ae-atlas__civic-population">${civicFact('Población total',place.population)}${civic.demographic.enslaved!=null?civicFact('Personas esclavizadas',Number(civic.demographic.enslaved).toLocaleString('es-CL')+' · '+civic.demographic.shareSlavery+' %'):''}</div>
       <div class="ae-atlas__races-grid">${CITY_RACES.map(([name,color,glyph])=>{
         const v=distribution[name]??null;
         return `<div class="ae-atlas__race-card" style="--ae-race-color:${color}"><span>${esc(name)}</span><span aria-hidden="true">${esc(glyph)}</span>${metricValue(v)}</div>`;
       }).join('')}</div>
       <p class="ae-atlas__civic-disclaimer">Los porcentajes no documentados se muestran con «—»; no representan una población del 0 %.</p>`;
     }
+
+    if(tab==='chronicle'&&civic.chronicle){
+      const h=civic.heraldry||{},r=civic.chronicle;
+      return '<div class="ae-atlas__chronicle">'+
+        '<div class="ae-atlas__heraldry"><div><small>ESTANDARTE DE LA LOCALIDAD</small><strong>'+esc(h.name||'Sin estandarte')+'</strong><p>'+esc(h.blazon||'')+'</p></div>'+
+        civicArt(h.image,h.name||place.name,'ae-atlas__heraldry-art')+'</div>'+
+        '<div class="ae-atlas__chronicle__folio"><small>ANALES DE BERGHEIM · '+esc(place.name)+'</small><h3>'+esc(r.title||place.name)+'</h3><div class="ae-atlas__prose">'+civicParagraphs(r.text)+'</div></div>'+
+        '<p class="ae-atlas__chronicle__editorial">'+esc(r.status||'Propuesta narrativa pendiente de revisión')+'</p></div>';
+    }
+    if(tab==='faeandir'&&place.id==='place-010'&&civic.circle){
+      const c=civic.circle,blocks=(c.sections||[]).map(s=>
+        '<section class="ae-atlas__faeandir__section"><h3>'+esc(s.title||'Crónica')+'</h3><div class="ae-atlas__prose">'+civicParagraphs(s.text)+'</div></section>').join('');
+      return '<div class="ae-atlas__faeandir"><header class="ae-atlas__faeandir__header">'+
+        civicArt(c.image,c.title||'Faëandir','ae-atlas__faeandir-art')+
+        '<div class="ae-atlas__faeandir__heading"><small>HERMANDAD AUTÓNOMA · SALÓN LUNAR</small><h3>'+esc(c.title||'Círculo de Faëandir')+'</h3><p>'+esc(c.subtitle||'Jorundathr')+'</p>'+
+        (c.origin?'<span>Fundación · '+esc(c.origin)+'</span>':'')+'</div></header>'+blocks+
+        (Array.isArray(c.founders)?'<footer class="ae-atlas__faeandir__founders">Fundadores · '+esc(c.founders.join(' · '))+'</footer>':'')+
+        '</div>';
+    }
     if(tab==='strategic')return `<h3>Entorno estratégico</h3><div class="ae-atlas__strategic-table">${[
       ['Recursos',civic.strategic.resources],['Defensas',civic.strategic.defenses],['Amenazas',civic.strategic.threats]
     ].map(([label,val])=>`<section class="ae-atlas__strategic-row"><h4>${esc(label)}</h4><div class="ae-atlas__prose"><p>${htmlText(val)}</p></div></section>`).join('')}</div>`;
     if(tab==='metrics')return `<h3>Indicadores de la localidad</h3><div class="ae-atlas__gold-tile"><div><span>Oro del distrito</span><strong>${metricValue(civic.indicators.gold,'')}</strong></div><span class="ae-atlas__gold-icon" aria-hidden="true">◈</span></div>
       <div class="ae-atlas__metrics-grid">${CITY_STATS.map(([key,label,icon])=>metricCard(key,label,icon,civic.indicators[key])).join('')}</div>
-      <p class="ae-atlas__civic-disclaimer">Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.</p>`;
+      <p class="ae-atlas__civic-disclaimer">${civic.goldPending?'Oro = 0 provisional hasta implementar el sistema económico. No significa ausencia de riqueza.':'Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.'}</p>`;
     if(tab==='npcs') {
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>

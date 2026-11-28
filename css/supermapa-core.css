@@ -1009,3 +1009,32 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__connection-card button[data-ae-city-route]:focus-visible{outline:2px solid #f5d7a2;outline-offset:3px}
 @media(max-width:680px){#aeternalis-atlas .ae-atlas__connection-card{padding:14px;gap:12px}#aeternalis-atlas .ae-atlas__connection-card button[data-ae-city-route]{min-height:44px;width:100%}}
 @media(prefers-reduced-motion:reduce){#aeternalis-atlas .ae-atlas__connection-card button[data-ae-city-route]{transition:none}#aeternalis-atlas .ae-atlas__connection-card button[data-ae-city-route]:hover{transform:none}}
+
+
+/* Bergheim · Anales de las ciudades y hermandad de Faëandir */
+#aeternalis-atlas .ae-atlas__chronicle,#aeternalis-atlas .ae-atlas__faeandir{max-width:88ch;margin:0 auto;}
+#aeternalis-atlas .ae-atlas__chronicle__folio{padding:20px 4px 5px}
+#aeternalis-atlas .ae-atlas__chronicle__folio small,#aeternalis-atlas .ae-atlas__heraldry small,#aeternalis-atlas .ae-atlas__faeandir__heading small{display:block;color:#c9a77b;font:700 10px/1.6 Georgia,serif;letter-spacing:.17em;text-transform:uppercase}
+#aeternalis-atlas .ae-atlas__chronicle__folio h3{color:#e8c995;font:normal clamp(24px,3.2vw,38px)/1.3 Georgia,serif;margin:14px 0 23px}
+#aeternalis-atlas .ae-atlas__chronicle .ae-atlas__prose p,#aeternalis-atlas .ae-atlas__faeandir .ae-atlas__prose p{font:normal clamp(15px,1.7vw,17px)/1.95 Georgia,serif;color:#e1d5c5;text-align:justify;margin:0 0 1.4em}
+#aeternalis-atlas .ae-atlas__chronicle__editorial{color:#b6a590!important;font:italic 12px/1.6 Georgia,serif!important;border-top:1px solid #97785255;padding:17px 0}
+#aeternalis-atlas .ae-atlas__heraldry{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:20px;padding:22px;background:linear-gradient(135deg,#40352b,#222126);border:1px solid #ae906369}
+#aeternalis-atlas .ae-atlas__heraldry strong{display:block;margin:7px 0;font:normal 23px/1.35 Georgia,serif;color:#ebd1a6}
+#aeternalis-atlas .ae-atlas__heraldry p{font:14px/1.65 Georgia,serif!important;margin:0!important;color:#cbbfae!important}
+#aeternalis-atlas .ae-atlas__heraldry-art__placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:145px;background:#1c1c21;border:1px dashed #a786665e;color:#bca282}
+#aeternalis-atlas .ae-atlas__heraldry-art__placeholder span{font-size:37px}
+#aeternalis-atlas .ae-atlas__heraldry-art__placeholder small{font:9px/1.4 Georgia,serif;text-align:center}
+#aeternalis-atlas .ae-atlas__heraldry-art__image{width:100%;max-height:180px;object-fit:contain}
+#aeternalis-atlas .ae-atlas__faeandir__header{display:grid;grid-template-columns:minmax(155px,37%) minmax(0,1fr);gap:23px;margin:0 0 28px;padding:20px;border:1px solid #a48b625e;background:radial-gradient(ellipse at 18% 10%,#4f4d54,#29252a 68%)}
+#aeternalis-atlas .ae-atlas__faeandir-art__placeholder{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:240px;padding:15px;border:1px dashed #a58f725a;color:#dbbc89;text-align:center;background:linear-gradient(155deg,#24262d,#313038)}
+#aeternalis-atlas .ae-atlas__faeandir-art__placeholder span{font-size:68px}
+#aeternalis-atlas .ae-atlas__faeandir-art__placeholder small{font:10px/1.4 Georgia,serif;letter-spacing:.12em}
+#aeternalis-atlas .ae-atlas__faeandir-art__image{width:100%;height:290px;object-fit:contain}
+#aeternalis-atlas .ae-atlas__faeandir__heading{display:flex;flex-direction:column;justify-content:center;gap:12px}
+#aeternalis-atlas .ae-atlas__faeandir__heading h3{color:#e8d6b6;font:normal clamp(27px,3vw,39px)/1.2 Georgia,serif;margin:0}
+#aeternalis-atlas .ae-atlas__faeandir__heading p{font:italic 15px/1.5 Georgia,serif;margin:0}
+#aeternalis-atlas .ae-atlas__faeandir__heading span{color:#bcae9c;font:12px Georgia,serif}
+#aeternalis-atlas .ae-atlas__faeandir__section{margin:18px 0 31px;padding:0 6px}
+#aeternalis-atlas .ae-atlas__faeandir__section h3{border-bottom:1px solid #a68a654d;padding-bottom:10px}
+#aeternalis-atlas .ae-atlas__faeandir__founders{border-top:1px solid #a48b6266;padding:17px 7px;color:#c8b395;font:italic 14px/1.6 Georgia,serif}
+@media(max-width:650px){#aeternalis-atlas .ae-atlas__heraldry{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__faeandir__header{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__faeandir-art__placeholder{min-height:190px}}
