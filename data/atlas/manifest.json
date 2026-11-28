@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-escudos-bergheim-codice-v1",
+  "revision": "2026-11-28-escudos-bergheim-codice-png-webp-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -197,8 +197,13 @@
     "heraldryAssets": {
       "count": 17,
       "folder": "assets/codice/heraldica/bergheim",
-      "format": "WebP transparente",
-      "catalog": "assets/codice/heraldica/bergheim/catalogo.json"
+      "formats": [
+        "PNG transparente",
+        "WebP transparente"
+      ],
+      "catalog": "assets/codice/heraldica/bergheim/catalogo.json",
+      "atlasUses": "WebP",
+      "codexCanUse": "PNG"
     }
   },
   "kargastVorhelRoads": {

@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-heraldica-bergheim-v1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "folder": "assets/codice/heraldica/bergheim",
   "assets": [
     {
@@ -10,7 +10,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/alhem.png"
     },
     {
       "id": "fjellgard",
@@ -19,7 +20,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/fjellgard.png"
     },
     {
       "id": "fjjord",
@@ -28,7 +30,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/fjjord.png"
     },
     {
       "id": "fjoll",
@@ -37,7 +40,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/fjoll.png"
     },
     {
       "id": "grimskar",
@@ -46,7 +50,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/grimskar.png"
     },
     {
       "id": "haldra",
@@ -55,7 +60,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/haldra.png"
     },
     {
       "id": "jorundathr",
@@ -64,7 +70,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/jorundathr.png"
     },
     {
       "id": "mossgard",
@@ -73,7 +80,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/mossgard.png"
     },
     {
       "id": "rabbenjorg",
@@ -82,7 +90,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/rabbenjorg.png"
     },
     {
       "id": "skaldal",
@@ -91,7 +100,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/skaldal.png"
     },
     {
       "id": "torvask",
@@ -100,7 +110,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/torvask.png"
     },
     {
       "id": "ulfvik",
@@ -109,7 +120,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/ulfvik.png"
     },
     {
       "id": "valgard",
@@ -118,7 +130,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/valgard.png"
     },
     {
       "id": "valstath",
@@ -127,7 +140,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/valstath.png"
     },
     {
       "id": "vargheim",
@@ -136,7 +150,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/vargheim.png"
     },
     {
       "id": "varnok",
@@ -145,7 +160,8 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/varnok.png"
     },
     {
       "id": "vatnar",
@@ -154,7 +170,12 @@
       "usage": [
         "codice",
         "atlas"
-      ]
+      ],
+      "png": "assets/codice/heraldica/bergheim/vatnar.png"
     }
+  ],
+  "formats": [
+    "PNG transparente",
+    "WebP transparente"
   ]
 }
