@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-publicacion-sin-notas-tecnicas-v1",
+  "revision": "2026-11-28-bergheim-religiones-panteon-aonen-aehnir-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -164,7 +164,8 @@
       "place-024"
     ],
     "faeandir": "Sede del Salón Lunar en place-010",
-    "chronicles": 17
+    "chronicles": 17,
+    "religion": "Cultos locales a Aonen y Aehnir; Lífsátt y juramentos no se consignan como religiones"
   },
   "kargastVorhelRoads": {
     "correction": "Colina Vorhel (place-006), nombre verificado en data/atlas/localidades/kargast.json",

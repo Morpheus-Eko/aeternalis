@@ -150,8 +150,15 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Thorvald Roblegris y Hetjuþing de linajes forestales",
-      "religion": "Juramento de las Dos Puertas y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Gea, Mirhlo y Neoh.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Gea",
+        "Mirhlo",
+        "Neoh"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -206,8 +213,15 @@
     "basic": {
       "capital": "Capital histórica de Bergheim",
       "government": "Höfðingi Hákon Hroldsen y Hetjuþing; sede del Concilio de las Cuatro Montañas",
-      "religion": "Lífsátt y culto ancestral",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Anue, Adros y Mirhlo.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Anue",
+        "Adros",
+        "Mirhlo"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -261,8 +275,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Bjorn Halvarsen y Hersir de las escuelas militares",
-      "religion": "Lífsátt y disciplina guerrera",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Anue, Tyrian y Adros.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Anue",
+        "Tyrian",
+        "Adros"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -316,8 +336,15 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Stenvar el Tuerto; Maestros de Ruta; Círculo de Faëandir autónomo",
-      "religion": "Lífsátt y ritos ancestrales",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Mirhlo, Aero y Nimue.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Mirhlo",
+        "Aero",
+        "Nimue"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -409,8 +436,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Ulfrik Dientegris; Hersir veteranos y Hetjuþing",
-      "religion": "Juramento del Hierro y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Anue, Tyrian y Mirhlo.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Anue",
+        "Tyrian",
+        "Mirhlo"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -464,8 +497,15 @@
     "basic": {
       "capital": null,
       "government": "Jarl Ivar Olaffson; Stýrimaðr Hákon Rompequillas",
-      "religion": "Lífsátt y Juramento de la Marea Negra",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Nyeru, Rhodas, Tyrian y Eko.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Nyeru",
+        "Rhodas",
+        "Tyrian",
+        "Eko"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -519,8 +559,15 @@
     "basic": {
       "capital": null,
       "government": "Jarl Asgeir Valdsen y Hetjuþing de señores de las naves",
-      "religion": "Juramento de la Última Marea y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Nyeru, Rhodas, Nyx y Tyrian.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Nyeru",
+        "Rhodas",
+        "Nyx",
+        "Tyrian"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -574,8 +621,15 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Sigvald de las Tres Mareas y maestros constructores",
-      "religion": "Entrega de la Quilla y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Nyeru, Rhodas, Anue y Mirhlo.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Nyeru",
+        "Rhodas",
+        "Anue",
+        "Mirhlo"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -629,8 +683,15 @@
     "basic": {
       "capital": "Puerto neutral de las Cuatro Montañas",
       "government": "Höfðingi Gormund Valke y Hetjuþing de mercenarios y mercaderes",
-      "religion": "Lífsátt y Juramento del Ancla",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Nyeru, Neoh, Rhodas y Adros.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Nyeru",
+        "Neoh",
+        "Rhodas",
+        "Adros"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -684,8 +745,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Harald Einarson, Goðar y jefes de caza",
-      "religion": "Rhoroe y los pactos de caza",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Gea y Rowan.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Gea",
+        "Rowan"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -739,8 +806,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Torstein Haldsen; grandes casas de criadores",
-      "religion": "Rhoroe y Prueba de la Primera Correa",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Gea y Rowan.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Gea",
+        "Rowan"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -794,8 +867,15 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Bjarne Hieloscuro; Pieljurados y Goðar",
-      "religion": "Rhoroe y Rito del Nombre",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Tyrian, Luell y Eko.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Tyrian",
+        "Luell",
+        "Eko"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -849,8 +929,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Ormund Hierrofrío; linajes de Maestros del Yunque",
-      "religion": "Prueba de la Última Brasa y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Anue, Mirhlo y Tyrian.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Anue",
+        "Mirhlo",
+        "Tyrian"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -904,8 +990,15 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Arvid Kolsen, Goðar y los Eidvard",
-      "religion": "Goðar, Eidvard y culto al Último Juramento",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Luell, Aysu y Adros.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Luell",
+        "Aysu",
+        "Adros"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -959,8 +1052,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Haldrek el Breve y maestros herreros",
-      "religion": "Prueba de la Manada y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Gea y Mirhlo.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Gea",
+        "Mirhlo"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -1014,8 +1113,14 @@
     "basic": {
       "capital": null,
       "government": "Höfðingi Einar Sombraelmo y Custodia de los Nombres",
-      "religion": "Culto de la manada, memoria ancestral y Lífsátt",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Luell y Nyx.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Luell",
+        "Nyx"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
@@ -1069,8 +1174,15 @@
     "basic": {
       "capital": null,
       "government": "Dagr el Silente y Svarn de las Plumas Negras, autoridades de galería y ritual",
-      "religion": "Nigromancia, ritos del Nox y culto ancestral",
-      "language": "Lengua montaraz"
+      "religion": "Cultos a Rhoroe, Mirhlo, Luell y Eko.",
+      "language": "Lengua montaraz",
+      "religiousPatrons": [
+        "Rhoroe",
+        "Mirhlo",
+        "Luell",
+        "Eko"
+      ],
+      "religiousScope": "Patronazgos locales no excluyentes; el panteón de los cuatro Aonen y los veinte Aehnir es común."
     },
     "demographic": {
       "distribution": {
