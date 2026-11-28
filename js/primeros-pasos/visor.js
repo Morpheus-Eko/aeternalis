@@ -1,4 +1,4 @@
-/* AETERNALIS · LA SENDA DEL AVENTURERO v1.2.0
+/* AETERNALIS · LA SENDA DEL AVENTURERO v1.3.0
    Módulo de acogida independiente. Todo el contenido/las URLs se leen del JSON.
    No altera reglas del foro ni utiliza CSS/JS de otros sistemas.
 */
@@ -23,10 +23,18 @@ function boot(db){
  var steps=db.etapas, byId=Object.create(null), resourceStep=Object.create(null);
  db.recursos.forEach(function(r){byId[r.id]=r;});
  steps.forEach(function(step,i){step.recursos.forEach(function(id){if(!byId[id])throw Error('Recurso inexistente '+id);resourceStep[id]=i;});});
- var selected=0,opened=null;
+ var selected=0,opened=null,notice=db.guia&&db.guia.avisoPrincipal;
  host.innerHTML='<section class="ap-shell" aria-label="Manual de primeros pasos">'
  +'<header class="ap-hero"><div class="ap-hero__intro"><span class="ap-eyebrow">AETERNALIS · GUÍA DE INICIACIÓN</span><h1>'+esc(db.guia.titulo)+'</h1><p class="ap-subtitle">'+esc(db.guia.subtitulo)+'</p><p class="ap-lead">'+esc(db.guia.bienvenida)+'</p></div>'
  +'<div class="ap-hero__illustration" aria-hidden="true"><img class="ap-hero__compass" src="'+image(db.assets.compass)+'" alt=""><img class="ap-hero__map" src="'+image(db.assets.route)+'" alt=""></div></header>'
+
+ +(notice?'<section class="ap-first-note" aria-labelledby="ap-first-note-title">'
+ +'<img class="ap-first-note__seal" src="'+image(db.assets.star)+'" alt="" aria-hidden="true">'
+ +'<div class="ap-first-note__copy"><span class="ap-first-note__eyebrow">UNA PALABRA ANTES DE PARTIR</span>'
+ +'<h2 id="ap-first-note-title">'+esc(notice.titulo)+'</h2>'
+ +'<p class="ap-first-note__key">'+esc(notice.destacado)+'</p>'
+ +'<p>'+esc(notice.cuerpo)+'</p>'
+ +'<p class="ap-first-note__close">'+esc(notice.cierre)+'</p></div></section>':'')
  +'<div class="ap-milestones" aria-label="Hitos del viaje">'+(db.hitos||[]).map(function(h){return '<div class="ap-milestone"><img src="'+image(h.icono)+'" alt="" loading="lazy"><div><strong>'+esc(h.titulo)+'</strong><small>'+esc(h.subtitulo)+'</small></div></div>';}).join('')+'</div>'
  +'<div class="ap-shortcuts"><p>Consulta rápida</p><div class="ap-shortcuts__actions"></div></div>'
  +'<div class="ap-layout"><nav class="ap-trail" aria-label="Etapas del manual"><div class="ap-trail__heading">Tu itinerario <small>Cinco paradas para comenzar</small></div><div class="ap-trail__steps"></div></nav>'
@@ -87,7 +95,7 @@ function boot(db){
  });
  show();host.dataset.apBoot='ready';
 }
-fetch(BASE+'data/primeros-pasos.json?v=1.2.0',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(boot).catch(function(e){
+fetch(BASE+'data/primeros-pasos.json?v=1.3.0',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(boot).catch(function(e){
  host.dataset.apBoot='error';host.innerHTML='<p>No pudo cargarse la guía de iniciación. <a href="'+BASE+'primeros-pasos-preview.html">Abrir la vista alternativa</a>.</p>';console.error('[Aeternalis/Primeros Pasos]',e);
 });
 })();
