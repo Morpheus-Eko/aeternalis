@@ -264,8 +264,8 @@
   },
   "place-317": {
     "basic": {
-      "government": "Autoridad territorial por definir; magistraturas urbanas, administradores de graneros, agua y mercados",
-      "capital": "Gran ciudad agrícola y mercantil de Amatsura",
+      "government": "Magistratura mayor, escribanía de tierras, intendencia de graneros, gobernación de aguas, autoridad portuaria y mandos de guarnición; adscripción al clan señorial todavía por determinar",
+      "capital": "Cabecera administrativa y mercantil de las comarcas agrícolas de Tetsumori",
       "religion": "Culto a Eko",
       "language": "Yamato y lengua común"
     },
@@ -333,61 +333,158 @@
         ]
       }
     },
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Asakura Tomonari",
+        "role": "Magistrado mayor de Tetsumori",
+        "epithet": "El Guardián de los Padrones",
+        "description": "Tiene sesenta y un años y preside las audiencias civiles celebradas en Shirohara. Su escribanía reúne registros de propiedades, cargas de cosecha, tributos de aldeas y nombramientos de administradores locales. Antes de ocupar el cargo fue inspector de caminos en las tierras de regadío y conserva mapas de antiguas acequias. Cada estación convoca a los representantes de los distritos para revisar el estado de los graneros, las vías de transporte y las obligaciones de las comunidades. Su función es urbana y administrativa: la casa señorial a la que corresponde el dominio de Tetsumori aún no ha sido individualizada en el Códice.",
+        "feats": "Mandó unificar los sellos de los padrones rurales para que los hogares registrados en dos oficinas distintas no recibieran convocatorias duplicadas.",
+        "image": ""
+      },
+      {
+        "name": "Kobayashi Sayo",
+        "role": "Intendenta de graneros y reservas territoriales",
+        "epithet": "La Señora de las Cien Llaves",
+        "description": "A sus cincuenta y cuatro años dirige los depósitos administrados desde Kuranomachi. Su oficina controla inventarios, turnos de descarga, conservación de semillas y reservas destinadas a ciudades y guarniciones de Amatsura. Sayo procede de una familia de escribanos agrícolas y ascendió mediante la inspección de graneros periféricos. Mantiene correspondencia con la intendencia de Iwagiri Tadayoshi en Yukishima para fijar cantidades, fechas de entrega y condiciones de transporte. Conserva llaves y sellos de varios depósitos de emergencia que solo se abren por orden registrada.",
+        "feats": "Dispuso que los cargamentos de cereal registraran procedencia, humedad y fecha de almacenamiento antes de distribuirlos a las caravanas de larga distancia.",
+        "image": ""
+      },
+      {
+        "name": "Nakajima Genzō",
+        "role": "Gobernador de aguas y maestro de canales",
+        "epithet": "El Hombre de las Compuertas",
+        "description": "Ingeniero de cuarenta y ocho años al frente de las cuadrillas de Aomizu. Supervisa compuertas, presas menores, estanques y canales que alimentan tierras de varios distritos. Su oficina conserva planos, medidas de caudal y registros de turnos de riego. Durante la estación de lluvias desplaza personal a los puntos donde los diques pueden desbordarse; durante las siembras recibe delegaciones de agricultores que solicitan cambios de horario o reparaciones. Ha formado aprendices procedentes de aldeas alejadas que regresaron a sus propias comunidades para mantener acequias.",
+        "feats": "Organizó una red de señales mediante tambores y banderas que permite advertir de una crecida a los puestos hidráulicos situados aguas abajo.",
+        "image": ""
+      },
+      {
+        "name": "Fujita Makoto",
+        "role": "Representante de las casas mercantiles de Ōichi",
+        "epithet": "El Corredor del Arroz",
+        "description": "Mercader de cuarenta y tres años cuya firma negocia cereal, aceite, conservas y contratos de transporte. Sus agentes recorren las ferias de las comarcas agrícolas y mantienen cuentas con comerciantes establecidos en los muelles de Minatogawa. Makoto coordina una mesa de negociación donde se inscriben anticipos de cosechas, depósitos en garantía y entregas futuras. Su casa emplea contadores que conocen tanto el yamato como la lengua común y mantienen correspondencia con compradores de otros territorios.",
+        "feats": "Estableció un servicio de mensajeros que lleva diariamente los precios de varias lonjas hasta los principales graneros y casas de contratación.",
+        "image": ""
+      },
+      {
+        "name": "Ishida Ranmaru",
+        "role": "Samurái · comandante de la guarnición urbana",
+        "epithet": "El Vigía de las Cuatro Puertas",
+        "description": "Oficial de cincuenta y un años responsable de coordinar las unidades permanentes destinadas a fortificaciones, depósitos, mercados y accesos. Sirvió durante años en caminos rurales y conoce las dificultades de desplazar tropas por los senderos de las cosechas. Sus mandos de distrito practican simulacros de incendio, cierre de puertas, protección de convoyes y defensa de canales. Ranmaru reside cerca de Shirohara y preside una reunión semanal con los capitanes de guardia de los mercados y muelles.",
+        "feats": "Reorganizó los puestos de vigilancia para que los mismos corredores utilizados por los convoyes de alimentos pudieran despejarse rápidamente durante una movilización.",
+        "image": ""
+      },
+      {
+        "name": "Ueda Katsuhiko",
+        "role": "Samurái · prefecto de las levas campesinas",
+        "epithet": "El Contador de Hoces",
+        "description": "Tiene treinta y siete años y administra los padrones militares de aldeas y distritos rurales. Sus oficiales mantienen listas de hogares, herramientas disponibles, animales de carga, posibles capataces y lugares de reunión para contingentes extraordinarios. Coordina las obligaciones de leva con la magistratura civil y solicita a los representantes de las aldeas información sobre el calendario de cosecha. Cuando se anuncian ejercicios de armas, los instructores recorren los campos para reunir grupos de aldeanos por comunidad.",
+        "feats": "Dividió los registros de movilización en contingentes de transporte, defensa de caminos y combatientes, para facilitar su convocatoria por separado.",
+        "image": ""
+      },
+      {
+        "name": "Shimada Koharu",
+        "role": "Portavoz de las aldeas de Inahata",
+        "epithet": "La Voz de los Arrozales",
+        "description": "Agricultora de cuarenta y seis años elegida por los representantes de varias comunidades para gestionar sus solicitudes ante las magistraturas de la ciudad. Su familia cultiva tierras cercanas a un canal secundario; ella pasó años organizando el reparto de turnos de riego y la reparación de caminos rurales. Visita con frecuencia Shirohara y Kuranomachi para tratar asuntos de semillas, almacenaje, cargas comunitarias y transporte. Conserva copias de los acuerdos escritos para entregarlas a las aldeas que representa.",
+        "feats": "Dirigió la reparación de un camino elevado utilizado por distintas comunidades cuando las lluvias cortaron la vía habitual hacia los mercados.",
+        "image": ""
+      },
+      {
+        "name": "Moriyama Kiyone",
+        "role": "Custodia principal de los templos de Eko en Ekōzan",
+        "epithet": "La Lectora de las Estaciones",
+        "description": "Religiosa de cuarenta y un años encargada de ceremonias y archivos familiares en el conjunto de santuarios de Ekōzan. Sus discípulos recopilan calendarios de siembra y cosecha, registros funerarios y nombres de comunidades que participan en las celebraciones. Kiyone dirige lecturas de textos vinculados al culto a Eko y recibe peregrinos de los pueblos del interior. Algunos de sus escribanos acompañan las procesiones rurales y registran reparaciones de templos sostenidas mediante aportaciones colectivas.",
+        "feats": "Coordinó el traslado de archivos y tablillas de varios santuarios rurales cuando una crecida dañó sus edificios.",
+        "image": ""
+      },
+      {
+        "name": "Ogiwara Haru",
+        "role": "Maestra del puerto y los transportes de Minatogawa",
+        "epithet": "La Señora de los Cargamentos",
+        "description": "Funcionaria de cuarenta y cinco años que inspecciona embarcaderos, horarios de carga y autorizaciones de almacenaje. Comenzó su carrera como contadora en una casa naviera y aprendió a distinguir las capacidades y necesidades de diferentes tipos de embarcación. Su oficina recibe listas de carga, certificados de mercancías, avisos meteorológicos y reclamaciones de mercaderes. Mantiene funcionarios de la lengua común en los muelles para atender a tripulaciones extranjeras y viajeros.",
+        "feats": "Introdujo un sistema de muelles asignados por clase de carga, separando alimentos perecederos, grano almacenado y mercancías de taller.",
+        "image": ""
+      },
+      {
+        "name": "Matsui Tsunekichi",
+        "role": "Maestro de carreteros y transportistas rurales",
+        "epithet": "El de las Ruedas Largas",
+        "description": "Tiene cuarenta y dos años y representa a un gremio de carreteros que une las aldeas agrícolas con Ōichi, Kuranomachi y los muelles. Su organización mantiene establos, talleres de ruedas, patios de descanso y refugios de ruta. Tsunekichi negocia tarifas, asigna animales y reúne cuadrillas cuando es necesario abrir un camino inundado. Sus capataces transportan tanto productos frescos como reservas destinadas a las guarniciones que reciben suministros desde Tetsumori.",
+        "feats": "Registró una red de patios de relevo donde los transportistas pueden cambiar animales, reparar carros y dejar mensajes para otras caravanas.",
+        "image": ""
+      },
+      {
+        "name": "Hoshino Akari",
+        "role": "Herborista y observadora de los huertos de Hanazono",
+        "epithet": "La Caminante de los Frutales",
+        "description": "A sus treinta y dos años recorre huertos, lindes de bosque y pequeños santuarios de Hanazono recolectando plantas para remedios comunes y registrando cambios estacionales en los cultivos. Las familias agricultoras acuden a ella para tratar heridas menores, fiebres y enfermedades de animales. Conserva cuadernos sobre plantas, frutos y avistamientos de kitsune y tanuki en zonas de cultivo y depósitos. Sus observaciones también son consultadas por guardas rurales cuando cambian los patrones de presencia de estas criaturas.",
+        "feats": "Recopiló un registro de brotes de enfermedad en los huertos y de los remedios empleados por las familias de varias aldeas.",
+        "image": ""
+      },
+      {
+        "name": "Tachibana Seijūrō",
+        "role": "Samurái · capitán de escoltas de caminos",
+        "epithet": "La Lanza de la Calzada",
+        "description": "Veterano de cuarenta y nueve años al mando de destacamentos que acompañan convoyes y patrullan los caminos entre Tetsumori, sus aldeas y la ruta hacia Yukishima. Sus escoltas suelen viajar con arqueros, guías y cuadrillas de reparación. Seijūrō ha trabajado con la intendencia de graneros y con los capitanes de puertas, conoce los puntos donde los carros quedan inmovilizados y conserva una relación directa con los encargados de los puestos de relevo. Instruye a los reclutas campesinos destinados a proteger convoyes y almacenes durante las movilizaciones.",
+        "feats": "Elaboró un catálogo de vados, puentes, pendientes y sitios de descanso para convoyes de alimentos que viajan hacia las montañas.",
+        "image": ""
+      }
+    ],
     "districts": [
       {
         "id": "place-317-d1",
         "name": "Shirohara — La Ciudadela de los Registros",
         "image": "",
-        "description": "Centro de gobierno y administración territorial. Alberga residencias oficiales, magistraturas, archivos tributarios, registros de tierras, salas de contratación pública y dependencias encargadas de caminos y graneros. Sus escribanos revisan los inventarios de cosechas, los contratos de abastecimiento y las obligaciones de las comunidades rurales."
+        "description": "Centro de gobierno y administración territorial. Alberga residencias oficiales, magistraturas, archivos tributarios, registros de tierras, salas de contratación pública y dependencias encargadas de caminos y graneros. Sus escribanos revisan los inventarios de cosechas, los contratos de abastecimiento y las obligaciones de las comunidades rurales. El recinto conserva varios patios amurallados, un archivo de sellos oficiales, escribanías abiertas al público y alojamientos para delegaciones rurales. Ante la magistratura comparecen representantes de aldeas, transportistas y comerciantes para presentar acuerdos, reclamaciones sobre lindes y solicitudes de obras. Los funcionarios cotejan los padrones de tierras con los registros de agua y cosecha antes de emitir autorizaciones. Desde este distrito se remiten órdenes a los encargados de graneros, canales y puertas. Sus salas de audiencia permanecen especialmente concurridas después de cada cosecha."
       },
       {
         "id": "place-317-d2",
         "name": "Inahata — Los Campos del Arroz",
         "image": "",
-        "description": "Distrito de transición entre los barrios urbanos y la gran llanura cultivada. Sus acequias riegan arrozales y parcelas de temporada; numerosos caminos unen las casas de los agricultores con los molinos, las eras de secado y los mercados. En las cosechas, los carros y las cuadrillas de trabajadores ocupan las vías principales desde el amanecer. Los representantes de las aldeas conservan padrones de hogares y turnos de servicio que la autoridad utiliza para convocar contingentes de leva en situaciones extraordinarias."
+        "description": "Distrito de transición entre los barrios urbanos y la gran llanura cultivada. Sus acequias riegan arrozales y parcelas de temporada; numerosos caminos unen las casas de los agricultores con los molinos, las eras de secado y los mercados. En las cosechas, los carros y las cuadrillas de trabajadores ocupan las vías principales desde el amanecer. Los representantes de las aldeas conservan padrones de hogares y turnos de servicio que la autoridad utiliza para convocar contingentes de leva en situaciones extraordinarias. La zona combina parcelas cultivadas con caseríos, talleres de aperos y espacios para secar o aventar grano. Los responsables de cada comunidad reúnen a los vecinos para la limpieza de acequias, el mantenimiento de diques y las labores comunes antes de la siembra. Los reclutadores consultan los padrones rurales para organizar instrucción y levas extraordinarias, sin confundir estas obligaciones con los efectivos permanentes de la ciudad. Las casas de mayor tamaño conservan aperos, semillas y pequeñas reservas de alimento para varias familias."
       },
       {
         "id": "place-317-d3",
         "name": "Hanazono — Los Huertos",
         "image": "",
-        "description": "Amplia zona de huertos frutales, jardines productivos, campos de hortalizas y pequeñas aldeas absorbidas por la expansión urbana. Entre arboledas y graneros se encuentran posadas, puestos de venta y santuarios rurales. Kitsune y tanuki son frecuentes en los lindes de las parcelas, los caminos y las proximidades de viviendas y depósitos."
+        "description": "Amplia zona de huertos frutales, jardines productivos, campos de hortalizas y pequeñas aldeas absorbidas por la expansión urbana. Entre arboledas y graneros se encuentran posadas, puestos de venta y santuarios rurales. Kitsune y tanuki son frecuentes en los lindes de las parcelas, los caminos y las proximidades de viviendas y depósitos. Los caminos atraviesan arboledas, pequeños puentes y canales de riego antes de alcanzar las plazas de compraventa de frutas y verduras. Casas familiares procesan mermeladas, frutos secos, aceites y conservas que se distribuyen a otros distritos. Los habitantes registran avistamientos de kitsune y tanuki, especialmente cerca de viejos árboles, depósitos de alimentos y santuarios de las aldeas. Los guardas de huertos y los vendedores conocen las rutas por las que estas criaturas llegan a las zonas habitadas."
       },
       {
         "id": "place-317-d4",
         "name": "Kuranomachi — Los Grandes Graneros",
         "image": "",
-        "description": "Distrito de silos, almacenes elevados, patios de clasificación y oficinas de pesaje. Los administradores mantienen registros de cantidades, procedencia y destino de los cargamentos. Los comerciantes alquilan espacios de depósito, mientras las autoridades conservan reservas destinadas al abastecimiento urbano y a los contratos con otras provincias."
+        "description": "Distrito de silos, almacenes elevados, patios de clasificación y oficinas de pesaje. Los administradores mantienen registros de cantidades, procedencia y destino de los cargamentos. Los comerciantes alquilan espacios de depósito, mientras las autoridades conservan reservas destinadas al abastecimiento urbano y a los contratos con otras provincias. Cada depósito posee escribanos de entrada y salida, inspectores de humedad y operarios dedicados a reparar techumbres y suelos elevados. Los grandes patios admiten filas de carros y cuentan con marquesinas para proteger cargas bajo la lluvia. Algunas bodegas pertenecen a mercaderes privados; otras se mantienen bajo la autoridad de la intendencia. Los cargamentos destinados a Yukishima reciben marcas de origen, medidas y destino, y se almacenan apartados de las reservas locales. Los mercados consultan diariamente los registros de existencias."
       },
       {
         "id": "place-317-d5",
         "name": "Ōichi — El Gran Mercado",
         "image": "",
-        "description": "Núcleo comercial donde confluyen agricultores, mayoristas, prestamistas, compradores de otras provincias y representantes de gremios. En sus calles se negocian cosechas futuras, animales, semillas, conservas, herramientas y contratos de transporte. Casas de cambio y alojamientos para mercaderes ocupan varias manzanas del distrito."
+        "description": "Núcleo comercial donde confluyen agricultores, mayoristas, prestamistas, compradores de otras provincias y representantes de gremios. En sus calles se negocian cosechas futuras, animales, semillas, conservas, herramientas y contratos de transporte. Casas de cambio y alojamientos para mercaderes ocupan varias manzanas del distrito. Las lonjas principales funcionan mediante subastas, contratos escritos y mesas de tasación, mientras las calles laterales albergan vendedores de comida, artesanos y pequeñas casas de préstamo. Grandes fondas reciben a comerciantes procedentes de Amatsura y del resto del archipiélago. Hay espacios para intérpretes de yamato y lengua común, escribanos de cartas mercantiles y mensajeros que transportan noticias de las cosechas. Las asociaciones de productores y las casas mercantiles mantienen representantes permanentes en el distrito."
       },
       {
         "id": "place-317-d6",
         "name": "Minatogawa — Los Muelles del Estuario",
         "image": "",
-        "description": "Sector portuario dedicado a recibir mercancías y embarcar alimentos hacia otros territorios. Comprende muelles de carga, lonjas, aduanas, almacenes, talleres de mantenimiento y alojamientos para transportistas y marineros. Las rutas terrestres conectan este distrito con los graneros y mercados interiores."
+        "description": "Sector portuario dedicado a recibir mercancías y embarcar alimentos hacia otros territorios. Comprende muelles de carga, lonjas, aduanas, almacenes, talleres de mantenimiento y alojamientos para transportistas y marineros. Las rutas terrestres conectan este distrito con los graneros y mercados interiores. Los embarcaderos se distribuyen según el tipo de mercancía y la profundidad del agua. Las lonjas trabajan con pescado conservado, grano, aceite, herramientas y productos importados, mientras las aduanas registran procedencia, tonelaje y contratos de transporte. Las cuadrillas del puerto trasladan sacos y barriles a grandes almacenes techados, y los carpinteros reparan barcazas y embarcaciones mercantes. Los viajeros extranjeros encuentran intérpretes, alojamientos y casas de contratación en las calles cercanas a los muelles."
       },
       {
         "id": "place-317-d7",
         "name": "Aomizu — Los Canales de Agua",
         "image": "",
-        "description": "Distrito de instalaciones hidráulicas, molinos, estanques y depósitos de agua. Sus administradores mantienen compuertas y acequias que alimentan tanto barrios urbanos como tierras cultivadas. Los trabajos de limpieza y reparación se organizan según el calendario agrícola y los períodos de lluvias."
+        "description": "Distrito de instalaciones hidráulicas, molinos, estanques y depósitos de agua. Sus administradores mantienen compuertas y acequias que alimentan tanto barrios urbanos como tierras cultivadas. Los trabajos de limpieza y reparación se organizan según el calendario agrícola y los períodos de lluvias. Las cuadrillas revisan el estado de las presas menores y mantienen escalas para medir los cambios de nivel durante las estaciones de lluvia. Los turnos de apertura de compuertas se registran en libros compartidos entre varias comunidades de regantes. Los talleres fabrican ruedas de molino, cierres de madera y herrajes, mientras los barqueros recorren los canales navegables transportando herramientas y materiales. Los vecinos conservan rutas elevadas para desplazarse cuando algunos caminos quedan anegados."
       },
       {
         "id": "place-317-d8",
         "name": "Shitamachi — Los Barrios de Oficios",
         "image": "",
-        "description": "Área residencial y artesanal densamente poblada. Reúne viviendas colectivas, cocinas, baños públicos, carpinterías, talleres de carros, herrerías de herramientas agrícolas, casas de té y pequeños establecimientos de servicios. Buena parte del personal que trabaja en mercados, muelles y almacenes reside en estas calles."
+        "description": "Área residencial y artesanal densamente poblada. Reúne viviendas colectivas, cocinas, baños públicos, carpinterías, talleres de carros, herrerías de herramientas agrícolas, casas de té y pequeños establecimientos de servicios. Buena parte del personal que trabaja en mercados, muelles y almacenes reside en estas calles. Los edificios reúnen talleres y comercios en sus plantas bajas, con viviendas familiares y habitaciones de alquiler en los pisos superiores. Las calles de tránsito albergan herreros de herramientas agrícolas, fabricantes de cestos, costureros, cocineros y reparadores de carros. Los patios compartidos tienen fuentes, lavaderos y espacios de reunión. Los gremios administran algunas escuelas de aprendizaje y los vecinos organizan cuadrillas de limpieza y protección contra incendios. Numerosos trabajadores parten antes del amanecer hacia mercados, graneros y muelles."
       },
       {
         "id": "place-317-d9",
         "name": "Ekōzan — La Colina de Eko",
         "image": "",
-        "description": "Complejo de templos, escuelas, bibliotecas, cementerios y recintos ceremoniales dedicados a Eko. Sus instituciones conservan registros familiares y reciben peregrinos de los asentamientos rurales. Durante las festividades de siembra y cosecha, comunidades agrícolas y gremios comerciales realizan procesiones y ofrendas."
+        "description": "Complejo de templos, escuelas, bibliotecas, cementerios y recintos ceremoniales dedicados a Eko. Sus instituciones conservan registros familiares y reciben peregrinos de los asentamientos rurales. Durante las festividades de siembra y cosecha, comunidades agrícolas y gremios comerciales realizan procesiones y ofrendas. Las escalinatas unen patios de piedra, jardines ceremoniales, santuarios y edificios de enseñanza donde se conservan registros familiares y textos religiosos. Los custodios reciben tablillas con nombres de difuntos, ofrendas de comunidades agrícolas y peticiones para celebrar ceremonias de siembra y cosecha. Los caminos hacia la colina se llenan de peregrinos durante las festividades. El culto a Eko está presente también en los santuarios menores distribuidos por los campos, cuyos encargados mantienen relaciones con los templos principales."
       }
     ],
     "indicators": {
@@ -403,6 +500,19 @@
       "mining": 12,
       "housing": 65,
       "popularity": 82
+    },
+    "demographic": {
+      "distribution": {},
+      "urban": 1500000,
+      "rural": 1500000
+    },
+    "chronicle": {
+      "title": "El libro de los campos y las mareas",
+      "text": "Los registros más antiguos conservados en Tetsumori mencionan pequeñas comunidades asentadas junto a las corrientes de agua que descendían hasta la costa. Entre los primeros trabajos públicos figuran acequias, diques de tierra, puentes de madera y patios donde las familias podían reunir la cosecha antes de llevarla al mercado. La mejora de los caminos permitió que los poblados interiores enviaran alimentos a los embarcaderos y recibieran herramientas y materiales de otras regiones.\n\nCon la expansión de los cultivos se levantaron depósitos de grano más grandes y surgieron asociaciones de transportistas, compradores y comunidades de regantes. Los magistrados comenzaron a mantener registros de campos, hogares, turnos de riego y tributos. A medida que crecían los mercados, los barrios de comerciantes se extendieron sobre antiguos caminos rurales, mientras las aldeas conservaban sus propias asambleas y administradores.\n\nLas obras hidráulicas transformaron sucesivamente el territorio. Los canales principales se ramificaron hacia nuevos campos, varios molinos fueron reconstruidos y los antiguos puestos de carga quedaron integrados en la ciudad. Las casas mercantiles instalaron escribanías, los templos de Eko reunieron archivos familiares y las guarniciones organizaron puestos de vigilancia para proteger graneros, puentes y convoyes.\n\nActualmente, los padrones de Tetsumori reúnen a los habitantes del núcleo urbano y de las comarcas rurales. Durante las cosechas se registran cantidades, cargas y destinos; cuando se anuncia una movilización, las mismas comunidades presentan los contingentes que les corresponden. Los archivos de Shirohara conservan decretos, planos de canales, contratos de transporte y registros de las familias que han trabajado los campos a lo largo de generaciones.",
+      "byline": {
+        "name": "Archivo de Shirohara",
+        "role": "Relaciones de tierras, mercados y obras públicas"
+      }
     }
   },
   "place-318": {
