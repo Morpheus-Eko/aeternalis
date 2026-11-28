@@ -271,17 +271,18 @@
     },
     "strategic": {
       "resources": {
-        "intro": "Tetsumori concentra una extensa producción agraria, almacenes y mercados desde los que se abastecen numerosas ciudades de Amatsura.",
+        "intro": "La ciudad de Tetsumori y sus comarcas agrícolas reúnen aproximadamente 3.000.000 de habitantes. Las aldeas, granjas, canales de regadío, grandes almacenes y mercados sostienen una de las mayores regiones productoras y distribuidoras de alimentos de Amatsura.",
         "items": [
           "Sus llanuras y comarcas interiores mantienen arrozales, campos de cereales, huertos de frutales, cultivos de verduras, legumbres y granjas de animales.",
           "Los canales de riego, acequias, molinos y depósitos de agua sostienen la actividad agrícola de las comunidades que rodean la ciudad.",
           "Mercados mayoristas, graneros públicos y privados, cooperativas de transportistas, casas de contratación y muelles organizan la recepción y distribución de grandes cargamentos de alimentos.",
           "Tetsumori envía alimentos a los territorios montañosos de Yukishima y recibe hierro, herramientas y piezas fabricadas a partir de sus minas.",
-          "La disponibilidad de alimentos y otros recursos favorece la presencia frecuente de kitsune y tanuki en huertos, caminos rurales y zonas habitadas de la periferia."
+          "La disponibilidad de alimentos y otros recursos favorece la presencia frecuente de kitsune y tanuki en huertos, caminos rurales y zonas habitadas de la periferia.",
+          "Los padrones de hogares rurales y comunidades agrícolas permiten organizar turnos de obras públicas, transporte de cosechas y obligaciones extraordinarias de servicio."
         ]
       },
       "defenses": {
-        "intro": "La ciudad protege sus mercados, graneros, caminos agrícolas, obras de riego y muelles mediante una guarnición permanente y cuerpos de vigilancia de mercancías.",
+        "intro": "La ciudad protege sus mercados, graneros, caminos agrícolas, obras de riego y muelles mediante una guarnición permanente; las comunidades campesinas pueden ser convocadas a levas extraordinarias por las autoridades del dominio.",
         "garrison": {
           "total": 32000,
           "composition": [
@@ -306,12 +307,13 @@
               "name": "Zapadores, sanidad y auxiliares de transporte"
             }
           ],
-          "note": "Estimación inicial; no incluye levas rurales, guardias privadas ni refuerzos de otras provincias."
+          "note": "32.000 efectivos permanentes estimados. Las levas campesinas, de hasta 90.000 personas movilizables, se registran por separado y no forman parte de esta guarnición."
         },
         "items": [
           "Las rutas de los campos a los graneros cuentan con puestos de vigilancia, puntos de pesaje y patrullas de escolta.",
           "Las puertas de la ciudad controlan el ingreso de convoyes agrícolas y animales, con inspecciones de cargas y documentación comercial.",
-          "Los muelles y depósitos de mercancías disponen de guardias destinados a la protección del comercio y el orden portuario."
+          "Los muelles y depósitos de mercancías disponen de guardias destinados a la protección del comercio y el orden portuario.",
+          "Los padrones rurales permiten convocar contingentes campesinos, distribuidos por comunidades y aldeas. El potencial estimado de leva es de hasta 90.000 personas, sujetas a instrucción, equipamiento y las necesidades de cosecha."
         ]
       },
       "threats": {
@@ -343,7 +345,7 @@
         "id": "place-317-d2",
         "name": "Inahata — Los Campos del Arroz",
         "image": "",
-        "description": "Distrito de transición entre los barrios urbanos y la gran llanura cultivada. Sus acequias riegan arrozales y parcelas de temporada; numerosos caminos unen las casas de los agricultores con los molinos, las eras de secado y los mercados. En las cosechas, los carros y las cuadrillas de trabajadores ocupan las vías principales desde el amanecer."
+        "description": "Distrito de transición entre los barrios urbanos y la gran llanura cultivada. Sus acequias riegan arrozales y parcelas de temporada; numerosos caminos unen las casas de los agricultores con los molinos, las eras de secado y los mercados. En las cosechas, los carros y las cuadrillas de trabajadores ocupan las vías principales desde el amanecer. Los representantes de las aldeas conservan padrones de hogares y turnos de servicio que la autoridad utiliza para convocar contingentes de leva en situaciones extraordinarias."
       },
       {
         "id": "place-317-d3",
@@ -389,7 +391,7 @@
       }
     ],
     "indicators": {
-      "army": 72,
+      "army": 84,
       "ships": 52,
       "walls": 72,
       "buildings": 92,
