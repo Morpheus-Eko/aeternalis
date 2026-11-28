@@ -37,3 +37,7 @@ Se ha integrado una capa de estética sobria: cuatro hitos con ilustraciones ori
 
 ## v1.2.0 · Navegación sin revisión
 Se retiraron el botón de marcar como revisada, el contador/barra de progreso y el almacenamiento local de etapas. Las cinco paradas, botones anterior/siguiente, recursos y accesos rápidos siguen funcionando igual.
+
+## v1.3.0 · Una palabra antes de partir
+
+Se añadió inmediatamente bajo la cabecera y antes de las cinco etapas un pergamino destacado que aclara que basta conocer la normativa, la ambientación general y la descripción de la zona elegida para empezar a rolear. Los códices, los mapas y la Cronología están pensados para profundizar cuando la historia los requiera, no como lecturas iniciales obligatorias. La nota es editable desde `data/primeros-pasos.json` → `guia.avisoPrincipal`.
