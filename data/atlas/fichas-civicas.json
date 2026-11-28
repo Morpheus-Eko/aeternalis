@@ -264,7 +264,7 @@
   },
   "place-317": {
     "basic": {
-      "government": "Magistratura mayor, escribanía de tierras, intendencia de graneros, gobernación de aguas, autoridad portuaria y mandos de guarnición; adscripción al clan señorial todavía por determinar",
+      "government": "Clan Hanamori; magistratura mayor, escribanía de tierras, intendencia de graneros, gobernación de aguas, autoridad portuaria y mandos de guarnición",
       "capital": "Cabecera administrativa y mercantil de las comarcas agrícolas de Tetsumori",
       "religion": "Culto a Eko",
       "language": "Yamato y lengua común"
@@ -517,37 +517,264 @@
   },
   "place-318": {
     "basic": {
-      "government": "Orden feudal Yūgen; autoridad local por documentar",
-      "capital": null,
+      "government": "Clan Shiranui; señoría territorial, consejo de las Grandes Casas de la Espada, magistraturas portuarias y mandos de guarnición",
+      "capital": "Principal sede del clan Shiranui en El Tridente",
       "religion": "Culto a Eko",
       "language": "Yamato y lengua común"
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": {
+        "intro": "La economía de Kazehara combina pesca, navegación, comercio marítimo, talleres de armamento y servicios vinculados a las casas guerreras. Una parte extensa del interior está ocupada por el gran bosque de Kirimori.",
+        "items": [
+          "Las pesquerías y salazones abastecen los mercados locales y los cargamentos destinados a otras regiones. Numerosas familias trabajan en barcos pequeños y en la preparación de pescado y otros productos del mar.",
+          "Los puertos reciben barcos mercantes y embarcaciones de patrulla; sus almacenes conservan redes, jarcias, madera, herramientas, pescado seco y mercancías de intercambio.",
+          "Las Grandes Casas de la Espada mantienen academias, herrerías, talleres de mantenimiento de armas y contratos de aprendizaje para sus guerreros.",
+          "El bosque de Kirimori contiene árboles antiguos, cursos de agua, plantas de uso medicinal y parajes donde viven criaturas extraordinarias. La extracción de madera y la circulación por sus senderos se concentran cerca de los accesos vigilados.",
+          "Kazehara adquiere parte de sus cereales y otras provisiones mediante intercambios con las comarcas agrícolas de Tetsumori, mientras los circuitos comerciales de Yukishima aportan hierro y herramientas."
+        ]
+      },
+      "defenses": {
+        "intro": "El clan Shiranui mantiene fuerzas permanentes para la defensa de las ensenadas, los accesos urbanos, los caminos del bosque y sus casas de espada. La excelencia marcial de sus samuráis distingue al dominio, aunque dispone de menos efectivos que las grandes movilizaciones de Tetsumori.",
+        "garrison": {
+          "total": 28000,
+          "composition": [
+            {
+              "pct": 32,
+              "name": "Samuráis, compañías de espada y guardias de casas guerreras"
+            },
+            {
+              "pct": 24,
+              "name": "Infantería costera y defensa de fortalezas"
+            },
+            {
+              "pct": 16,
+              "name": "Exploradores del bosque, cazadores y vigías de caminos"
+            },
+            {
+              "pct": 12,
+              "name": "Infantería de marina, patrullas y defensas portuarias"
+            },
+            {
+              "pct": 8,
+              "name": "Custodios del Distrito de los Descarriados y del acceso al templo"
+            },
+            {
+              "pct": 8,
+              "name": "Zapadores, sanidad, transporte y apoyo logístico"
+            }
+          ],
+          "note": "Estimación de efectivos permanentes; no incluye marineros civiles, guardias privados ni movilizaciones extraordinarias. Las compañías especializadas de las casas de espada forman parte de este total."
+        },
+        "items": [
+          "Las grandes casas guerreras mantienen escuelas propias y patrullas de servicio destinadas a las guarniciones Shiranui.",
+          "Los patios de instrucción utilizan terreno irregular, pasos estrechos, puentes de madera y explanadas barridas por el viento para practicar combate cercano.",
+          "Torres y puestos de observación vigilan los fiordos, puertos, estrechos y accesos principales al bosque de Kirimori.",
+          "Los caminos forestales permanecen bajo inspección de exploradores y cazadores que registran movimientos de criaturas y desapariciones de viajeros.",
+          "El Distrito de los Descarriados dispone de guardias y personal de acompañamiento; los traslados al Templo de Kuro se registran por separado."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Criaturas del gran bosque",
+            "description": "Los senderos interiores atraviesan zonas frecuentadas por grandes depredadores y criaturas poco conocidas. Los vigías revisan rastros, cierran tramos peligrosos y organizan partidas de reconocimiento cuando una especie se aproxima a los asentamientos."
+          },
+          {
+            "title": "Temporales y desprendimientos",
+            "description": "Las lluvias y los vientos marinos afectan los muelles, las viviendas escalonadas y los caminos sobre acantilados. Las cuadrillas revisan puentes y escalinatas después de los temporales."
+          },
+          {
+            "title": "Deterioro por Corrupción",
+            "description": "El uso de Kuro puede dejar secuelas irreversibles en el Yūgen bendecido. Los custodios del templo y del distrito llevan registros de síntomas, incidentes, atención y traslados de personas afectadas."
+          },
+          {
+            "title": "Interrupción de suministros",
+            "description": "La producción agrícola local es limitada respecto del tamaño de la población. Las demoras de las rutas mercantes y terrestres afectan la llegada de cereales y otros alimentos de las provincias vecinas."
+          }
+        ]
+      }
     },
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Shiranui Ryūsen",
+        "role": "Cabeza del clan Shiranui · señor de Kazehara",
+        "epithet": "El Señor del Acantilado",
+        "description": "A sus cincuenta y ocho años gobierna desde la ciudadela costera. Convoca a los dirigentes de las Grandes Casas de la Espada para asignar servicios y campañas, mientras los funcionarios de puerto supervisan los contratos marítimos y el abastecimiento. Su casa conserva archivos de juramentos de vasallaje y mantiene una guardia formada por miembros de varios linajes guerreros.",
+        "feats": "Estableció la obligación de registrar los destacamentos enviados a los estrechos y los accesos principales del bosque de Kirimori.",
+        "image": ""
+      },
+      {
+        "name": "Shiranui Akane",
+        "role": "Samurái · comandante de las compañías de espada",
+        "epithet": "La Hoja de la Marea",
+        "description": "Pariente del señor Shiranui y veterana de campañas costeras, de treinta y seis años. Coordina los turnos militares aportados por las grandes casas y dirige ejercicios conjuntos en Senjō. Ha combatido en abordajes y en pasos de acantilado, donde prefiere compañías reducidas que conocen bien el terreno. Los maestros de Gokenmon remiten sus listas de guerreros disponibles a sus oficiales.",
+        "feats": "Dirigió una retirada de patrullas por puentes de madera durante un temporal que dejó aislados varios puestos costeros.",
+        "image": ""
+      },
+      {
+        "name": "Arakida Seitarō",
+        "role": "Maestro de la Casa Arakida · escuela de ataque continuo",
+        "epithet": "El Primer Corte",
+        "description": "Samurái de cuarenta y nueve años que preside una de las Grandes Casas de la Espada. Su escuela entrena encadenamientos de golpes, cambios bruscos de distancia y ataques en terrenos escarpados. Los aprendices de Arakida realizan ejercicios prolongados con armas de madera y llevan registros de lesiones y progresos. Sus instructores prestan servicio en compañías Shiranui y forman a guerreros procedentes de linajes menores.",
+        "feats": "Reorganizó los patios de la casa para permitir entrenamiento simultáneo de combatientes de distintas promociones.",
+        "image": ""
+      },
+      {
+        "name": "Kiryū Mina",
+        "role": "Maestra de la Casa Kiryū · escuela de precisión y respuesta",
+        "epithet": "La Hoja que Espera",
+        "description": "A sus cuarenta años dirige una escuela conocida por el estudio de distancias, guardias y contraataques. Mantiene un archivo de enfrentamientos documentados por sus predecesores y exige a los instructores explicar cada ejercicio antes de repetirlo. Participa en los encuentros entre las casas de espada y envía alumnos destacados a los puestos de defensa de pasos y fortalezas.",
+        "feats": "Elaboró una secuencia de entrenamiento para proteger escaleras y puentes estrechos sin romper la formación.",
+        "image": ""
+      },
+      {
+        "name": "Hoshikawa Genzaburō",
+        "role": "Maestro de la Casa Hoshikawa · combate costero",
+        "epithet": "La Espada de la Espuma",
+        "description": "Veterano de cincuenta y tres años cuya casa instruye en combate sobre cubiertas inestables, embarcaderos y pasarelas. Los miembros de su escuela practican con calzado húmedo y protecciones ligeras, y muchos sirven en las patrullas de los estrechos. Su residencia dispone de un patio elevado sobre el agua donde se reúnen los aprendices durante las mareas bajas.",
+        "feats": "Compiló instrucciones de escolta para tripulaciones que deben defender una nave sin impedir las maniobras de sus marineros.",
+        "image": ""
+      },
+      {
+        "name": "Tsukishiro Raika",
+        "role": "Maestra de la Casa Tsukishiro · exploración y escolta",
+        "epithet": "La del Sendero Silente",
+        "description": "Dirigente de treinta y ocho años que mantiene exploradores, rastreadores y espadachines destinados a caminos boscosos. Sus compañías inspeccionan pasos de Kirimori y escoltan a botánicos, cartógrafos y cazadores cuando se internan más allá de los puestos de aviso. Sus alumnos aprenden lectura de rastros, atención a sonidos del bosque y combate en vegetación cerrada.",
+        "feats": "Organizó puestos de señales entre el primer lindero de Kirimori y los refugios situados en barrancos interiores.",
+        "image": ""
+      },
+      {
+        "name": "Kagetsu Nobumasa",
+        "role": "Maestro de la Casa Kagetsu · armas de gran peso",
+        "epithet": "El Rompedor de Guardias",
+        "description": "Samurái de cincuenta años, responsable de una escuela que practica con espadas largas y armas de gran peso. Sus patios cuentan con postes reforzados y estructuras utilizadas para ejercitar rupturas de línea y ataques a distancia corta. Antiguos discípulos de Kagetsu sirven en los destacamentos de choque del clan Shiranui.",
+        "feats": "Documentó técnicas de combate para abrir paso en puertas estrechas y escalinatas defendidas.",
+        "image": ""
+      },
+      {
+        "name": "Saionji Michika",
+        "role": "Custodia del Templo de Kuro",
+        "epithet": "La Guardiana de los Registros Negros",
+        "description": "Religiosa de sesenta y dos años que dirige los archivos del templo situado entre los fiordos. Sus asistentes registran el uso de Kuro, las secuelas descritas por los afectados y las solicitudes de ingreso. El templo conserva prácticas ceremoniales vinculadas al culto a Eko, aunque su especialidad es el estudio y la custodia de personas marcadas por la Corrupción. Michika recibe informes del Distrito de los Descarriados y de las casas guerreras que remiten antiguos combatientes.",
+        "feats": "Dispuso un registro separado de manifestaciones, síntomas y acompañantes para facilitar el seguimiento de quienes ingresan al templo.",
+        "image": ""
+      },
+      {
+        "name": "Yamase Sōji",
+        "role": "Antiguo samurái · residente de Mayoi",
+        "epithet": "El Veterano del Brazo Negro",
+        "description": "Guerrero de cuarenta y cinco años retirado del servicio tras varias manifestaciones de Kuro. Vive en el Distrito de los Descarriados, donde sufre temblores persistentes y períodos de desorientación. Antiguos compañeros lo visitan y algunos aprendices consultan sus recuerdos sobre los combates en que participó. Conserva una espada sin filo y cuadernos de nombres y fechas que utiliza para recordar acontecimientos.",
+        "feats": "Durante una retirada defendió un paso estrecho mediante una manifestación de materia negra; el uso aumentó de forma irreversible su Corrupción.",
+        "image": ""
+      },
+      {
+        "name": "Mori Haruna",
+        "role": "Exploradora mayor de Kirimori",
+        "epithet": "La Vigía del Bosque Profundo",
+        "description": "Rastreadora de treinta y tres años al frente de guías y cazadores que recorren los accesos al gran bosque. Su trabajo consiste en reconocer huellas, señalar zonas de anidación y comprobar el estado de refugios forestales. Conserva mapas incompletos de quebradas y rutas estacionales y suele acompañar expediciones especializadas cuando aparecen rastros de criaturas poco documentadas.",
+        "feats": "Instaló marcas de aviso y puntos de reunión para los grupos que deben retirarse después de detectar grandes depredadores.",
+        "image": ""
+      },
+      {
+        "name": "Hamada Ryō",
+        "role": "Maestro de puertos y pesquerías",
+        "epithet": "El Contador de Mareas",
+        "description": "Funcionario de cuarenta y siete años que controla licencias de carga, fondeaderos, salazones y turnos de amarre en Arashihama. Recibe informes de temporales, pérdidas de barcos y cambios en las zonas de pesca. Sus inspectores trabajan con escribanos que atienden en yamato y lengua común y coordinan reparaciones de muelles con los talleres de Funeura.",
+        "feats": "Organizó refugios y puestos de señalización para las embarcaciones pequeñas que regresan durante temporales.",
+        "image": ""
+      },
+      {
+        "name": "Takeda Etsuna",
+        "role": "Administradora del Distrito de los Descarriados",
+        "epithet": "La Escribana del Umbral",
+        "description": "Funcionaria de cuarenta y dos años responsable de los padrones, traslados y dependencias de atención de Mayoi. Trabaja con custodios, cuidadores y delegaciones familiares para registrar ingresos y visitas. Cuando una persona presenta deterioro grave tras usar Kuro, sus agentes consultan al Templo de Kuro y preparan el traslado correspondiente. Mantiene registros de viviendas, suministros y personal de servicio del distrito.",
+        "feats": "Reunió en una misma oficina los registros de residencias, cuidados y visitas que antes llevaban por separado diversas instituciones.",
+        "image": ""
+      }
+    ],
     "districts": [
       {
         "id": "place-318-d1",
-        "name": "Muelles del Viento",
-        "description": "Propuesta editorial, pendiente de canon. Embarcaderos, lonjas, almacenes y posadas para pescadores y navegantes.",
-        "image": ""
+        "name": "Shiranui-jō — La Ciudadela de las Mareas",
+        "image": "",
+        "description": "Recinto de gobierno del clan Shiranui, asentado sobre terrazas de roca que dominan el principal puerto. Reúne las residencias señoriales, dependencias de audiencia, archivos de vasallaje, tesorerías y cuarteles de guardia. Los representantes de las casas de espada acuden a sus salones para presentar solicitudes, informar de compañías de servicio y recibir encargos militares. Los puestos de observación controlan los accesos desde las escalinatas superiores."
       },
       {
         "id": "place-318-d2",
-        "name": "Astilleros del Tridente",
-        "description": "Propuesta editorial, pendiente de canon. Carpinteros de ribera, talleres de velamen y reparaciones navales.",
-        "image": ""
+        "name": "Gokenmon — Las Grandes Casas de la Espada",
+        "image": "",
+        "description": "Distrito de residencias fortificadas y escuelas pertenecientes a cinco importantes linajes marciales: Arakida, Kiryū, Hoshikawa, Tsukishiro y Kagetsu. Cada casa conserva archivos de enseñanza, maestros, patios privados y compañías de guerreros. Arakida instruye en ataques continuos y desplazamientos rápidos; Kiryū cultiva la precisión defensiva; Hoshikawa ejercita el combate en cubiertas y muelles; Tsukishiro forma exploradores y escoltas; Kagetsu emplea armas de gran peso en combates de proximidad. Sus linajes prestan servicio al clan Shiranui."
       },
       {
         "id": "place-318-d3",
-        "name": "Barrio de las Linternas",
-        "description": "Propuesta editorial, pendiente de canon. Residencias de comerciantes y navegantes, con mercados y ceremonias junto al mar.",
-        "image": ""
+        "name": "Senjō — Los Patios de Duelo",
+        "image": "",
+        "description": "Conjunto de academias, patios de arena, explanadas de piedra, talleres de armas y espacios de instrucción utilizados por samuráis, servidores militares y aprendices de distintas casas. Las sesiones incluyen combate en escaleras y pasos estrechos, defensa de puentes, maniobras en terreno costero y ejercicios de formación. Los maestros mantienen registros de exámenes, desafíos autorizados y equipos de entrenamiento. En las hospederías se alojan guerreros llegados para estudiar con escuelas reconocidas."
+      },
+      {
+        "id": "place-318-d4",
+        "name": "Arashihama — Los Puertos del Temporal",
+        "image": "",
+        "description": "Distrito de muelles pesqueros y comerciales situado en las ensenadas protegidas. Alberga lonjas, salazones, casas de contratación, posadas para marineros y puestos de vigilancia. Las embarcaciones de pesca comparten las aguas con navíos mercantes y patrullas Shiranui. Los responsables del puerto registran descargas, reparaciones y salidas hacia los estrechos del Tridente. Durante los temporales, las cuadrillas aseguran amarras, retiran carga de los muelles exteriores y vigilan los rompeolas."
+      },
+      {
+        "id": "place-318-d5",
+        "name": "Funeura — Los Astilleros de las Ensenadas",
+        "image": "",
+        "description": "Área de talleres de carpintería naval, cobertizos de velamen, reparación de cascos, depósitos de madera y almacenes de redes y herrajes. Los maestros de ribera trabajan para pescadores, mercaderes y las embarcaciones de patrulla. Las pequeñas caletas permiten varar naves protegidas del mar abierto. Los trabajadores comparten patios de herramientas y reservan zonas específicas para secar tablas, cuerdas y velas."
+      },
+      {
+        "id": "place-318-d6",
+        "name": "Shimokaze — Los Barrios del Viento Bajo",
+        "image": "",
+        "description": "Zona residencial de gran densidad bajo las terrazas militares. Sus callejones agrupan viviendas de pescadores, cargadores, artesanos, servidores y familias de soldados. Entre las casas hay baños públicos, tiendas, cocinas, pequeños santuarios de Eko y mercados de productos marinos. Las escaleras que conducen a los puertos y talleres mantienen un tránsito continuo. Los edificios más próximos a los acantilados cuentan con muros de contención y depósitos comunes de agua."
+      },
+      {
+        "id": "place-318-d7",
+        "name": "Mayoi — El Distrito de los Descarriados",
+        "image": "",
+        "description": "Recinto diferenciado de Kazehara destinado a personas afectadas por el deterioro de la Corrupción asociada al empleo de Kuro. Es el único distrito de estas características reconocido en Amatsura. Comprende viviendas, dependencias de observación, establecimientos de cuidado, patios de descanso y edificios de custodia. Allí residen antiguos combatientes, practicantes afectados y personas que han perdido apoyo familiar, junto a trabajadores y acompañantes. Los registros consignan síntomas, visitas y traslados al Templo de Kuro; la situación personal de sus habitantes es diversa."
+      },
+      {
+        "id": "place-318-d8",
+        "name": "Kurozaki — Los Fiordos del Templo",
+        "image": "",
+        "description": "Distrito costero y de acantilados, separado del núcleo más poblado por caminos vigilados y puentes sobre gargantas. En él se encuentra el Templo de Kuro, complejo de observación, archivo e instrucción dedicado al estudio de las consecuencias de la bendición de Eko. Sus custodios documentan manifestaciones, atienden a personas con secuelas y resguardan recintos de prácticas controladas. Kuro no es una divinidad ni una criatura del bosque: es materia sobrenatural creada por los Yūgen bendecidos al sacrificar su propia esencia."
+      },
+      {
+        "id": "place-318-d9",
+        "name": "Kirimori — El Umbral del Gran Bosque",
+        "image": "",
+        "description": "Franja de asentamientos forestales y puestos de vigilancia que marca el acceso al extenso bosque de Kirimori. Los caminos transitan entre árboles centenarios, quebradas, cursos de agua y laderas de niebla persistente. Guías, cazadores y exploradores registran avistamientos de nue, okuri-inu, jorōgumo, jubokko, raijū de tormenta y otras criaturas descritas en el bestiario de Amatsura. Los tengu de acantilado frecuentan los barrancos costeros. Las aldeas exteriores conservan refugios, señales de advertencia y rutas de retirada para expediciones."
       }
-    ]
+    ],
+    "demographic": {
+      "distribution": {},
+      "urban": 420000,
+      "rural": 180000
+    },
+    "indicators": {
+      "army": 95,
+      "ships": 82,
+      "walls": 84,
+      "buildings": 77,
+      "security": 69,
+      "trade": 67,
+      "food": 51,
+      "education": 79,
+      "health": 58,
+      "mining": 21,
+      "housing": 55,
+      "popularity": 66
+    },
+    "chronicle": {
+      "title": "Los juramentos del filo y los caminos de niebla",
+      "text": "Los primeros poblados de Kazehara se establecieron en ensenadas protegidas por grandes promontorios. Pescadores, marineros y familias de artesanos compartieron los pequeños puertos con guarniciones encargadas de vigilar los estrechos. Con el crecimiento de las rutas marítimas se construyeron muelles más resistentes, depósitos y fortificaciones sobre los acantilados.\n\nLos Shiranui reunieron bajo su señoría varias casas de guerreros que conservaron sus propias escuelas de espada. Las familias Arakida, Kiryū, Hoshikawa, Tsukishiro y Kagetsu establecieron residencias y patios de enseñanza en las terrazas superiores. La instrucción se extendió a las defensas de puentes, cubiertas de embarcaciones y caminos de montaña, de acuerdo con los lugares donde servían sus compañías.\n\nEl bosque de Kirimori figuró desde antiguo en los relatos de guías, cazadores y viajeros. Sus senderos conducen a cursos de agua, quebradas y barrancos habitados por especies que apenas aparecen en los asentamientos. Los registros de patrullas, las listas de expediciones y los cuadernos de observación forman hoy parte de los archivos del dominio.\n\nEntre los fiordos se desarrolló el Templo de Kuro como institución de registro, custodia y enseñanza sobre la bendición de Eko. La creación del Distrito de los Descarriados permitió concentrar dependencias de atención, vivienda y vigilancia para personas afectadas por la Corrupción. Sus libros de ingreso se conservan junto a los documentos de las autoridades urbanas.\n\nEn la actualidad Kazehara mantiene sus flotas pesqueras, rutas mercantiles, casas de espada y puestos de observación forestal. Las familias Shiranui administran el dominio con el servicio de las casas guerreras, mientras los mercados y las embarcaciones conectan los distintos asentamientos del Tridente.",
+      "byline": {
+        "name": "Archivo del clan Shiranui",
+        "role": "Relaciones de puerto, casas de espada y territorios forestales"
+      }
+    }
   },
   "place-007": {
     "basic": {
