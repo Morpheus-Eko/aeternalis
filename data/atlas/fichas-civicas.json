@@ -145,5 +145,860 @@
         "image": ""
       }
     ]
+  },
+  "place-007": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Thorvald Roblegris y Hetjuþing de linajes forestales",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 84,
+        "Elfos": 6,
+        "Humanos": 6,
+        "Enanos": 3,
+        "Otros": 1
+      },
+      "enslaved": 280,
+      "shareSlavery": 10
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 67,
+      "ships": 0,
+      "walls": 71,
+      "buildings": 71,
+      "security": 76,
+      "trade": 72,
+      "food": 76,
+      "education": 55,
+      "health": 58,
+      "mining": 54,
+      "housing": 74,
+      "popularity": 80
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "Las Dos Puertas",
+      "blazon": "Un arco de madera oscura y otro de piedra blanca se unen sobre verde bosque",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-008": {
+    "basic": {
+      "capital": "Capital histórica de Bergheim",
+      "government": "Höfðingi Hákon Hroldsen y Hetjuþing; sede del Concilio de las Cuatro Montañas",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 84,
+        "Elfos": 8,
+        "Humanos": 7,
+        "Otros": 1
+      },
+      "enslaved": 990,
+      "shareSlavery": 11
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 91,
+      "ships": 0,
+      "walls": 96,
+      "buildings": 89,
+      "security": 88,
+      "trade": 74,
+      "food": 68,
+      "education": 72,
+      "health": 70,
+      "mining": 38,
+      "housing": 65,
+      "popularity": 92
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "Las Cuatro Brasas",
+      "blazon": "Cuatro cumbres plateadas rodean una única llama dorada sobre hierro oscuro",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-009": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Bjorn Halvarsen y Hersir de las escuelas militares",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 86,
+        "Elfos": 7,
+        "Humanos": 6,
+        "Otros": 1
+      },
+      "enslaved": 295,
+      "shareSlavery": 12
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 91,
+      "ships": 0,
+      "walls": 78,
+      "buildings": 61,
+      "security": 83,
+      "trade": 45,
+      "food": 46,
+      "education": 67,
+      "health": 45,
+      "mining": 30,
+      "housing": 60,
+      "popularity": 83
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Línea Rehecha",
+      "blazon": "Tres escudos blancos unidos por una lanza horizontal sobre rojo oscuro",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-010": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Stenvar el Tuerto; Maestros de Ruta; Círculo de Faëandir autónomo",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 78,
+        "Elfos": 9,
+        "Humanos": 8,
+        "Amarant": 3,
+        "Otros": 2
+      },
+      "enslaved": 295,
+      "shareSlavery": 13.1
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 68,
+      "ships": 0,
+      "walls": 76,
+      "buildings": 69,
+      "security": 85,
+      "trade": 61,
+      "food": 52,
+      "education": 77,
+      "health": 55,
+      "mining": 28,
+      "housing": 67,
+      "popularity": 81
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "Las Tres Almenaras",
+      "blazon": "Tres fuegos dorados unidos por una ruta plateada sobre azul tormentoso",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": {
+      "title": "El Círculo de Faëandir",
+      "subtitle": "El Salón Lunar · Jorundathr",
+      "image": null,
+      "origin": "Año 5804 de la Tercera Era",
+      "founders": [
+        "Elenyca",
+        "Sylven Pasoveloz",
+        "Khlos Hachadesangre"
+      ],
+      "sections": [
+        {
+          "title": "El origen del Círculo",
+          "text": "En el año 5800 de la Tercera Era comenzaron a conocerse encuentros con bestias y monstruos desconocidos en las inmediaciones de Mossgard y en los bosques de Veridia. Algunos eran tan grandes que bastaba su paso para arruinar caminos y sembradíos; otros aparecían una sola noche y dejaban tras de sí aldeas enteras en silencio. Las partidas de guerra salieron a cazarlos como habían cazado a sus enemigos durante generaciones, pero encontraron presas cuyos hábitos, fuerzas y debilidades ignoraban. Las muertes se contaron por millares. En respuesta a aquella calamidad se fundó, en el año 5804 y en la ciudad de Jorundathr, el Círculo de Faëandir. La cazadora Elenyca, Sylven Pasoveloz y el guerrero montaraz Khlos Hachadesangre figuran entre sus fundadores. Los primeros compañeros fueron, principalmente, montaraces y Amarant: pueblos de tradiciones muy distintas, pero habituados a vivir cerca de la naturaleza y a comprender los peligros de los territorios salvajes. Faëandir nació para cazar monstruos, no para exterminar animales ni ofrecer diversión a los nobles. Sus presas son criaturas extraordinarias: gigantes y titanes, depredadores de dimensiones descomunales, seres sin nombre en los bestiarios y monstruos capaces de arrasar una comunidad o amenazar una región. Si una fiera común puede ser abatida por los cazadores de una aldea, no corresponde al Círculo hacerse cargo. Sus miembros intervienen allí donde la experiencia ordinaria deja de bastar. La caza sigue siendo el centro de su existencia. Estudian rastros, migraciones, heridas, nidos y hábitos para descubrir cómo encontrar, enfrentar y abatir a cada presa; cuando la muerte de la criatura no es necesaria o resulta imposible, pueden optar por ahuyentarla, aislarla o impedir que alcance poblaciones habitadas. Pero Faëandir no es una sociedad académica: el conocimiento que reúne nace en el terreno y se prueba frente a las garras, los dientes y el peso de aquello que persigue."
+        },
+        {
+          "title": "El Salón Lunar",
+          "text": "Su casa matriz es el Salón Lunar, una de las edificaciones más antiguas de Jorundathr. El conjunto ha crecido en torno a un salón de piedra y madera donde arden enormes hogares, se apilan armas gastadas y se reúnen los compañeros antes y después de cada expedición. Junto a cráneos de criaturas colosales, placas de caparazones y herramientas quebradas cuelgan cartas de navegación, cuadernos empapados, mapas tachados y pieles con rutas dibujadas a mano. El Salón no guarda el silencio de una academia. Es una casa de cazadores: allí se come, se entrena, se cuentan historias y se discute acaloradamente sobre la mejor manera de abatir una bestia. Los recién llegados encuentran veteranos marcados por antiguas heridas, viajeros que hablan lenguas desconocidas y cazadores que vuelven después de meses con una nueva cicatriz, un mapa incompleto o la cabeza de una criatura que nadie había visto antes. De sus expediciones procede el Bestiario de Faëandir. No es la obra de un colegio de escribas, sino un registro colectivo de campo: contiene dibujos, descripciones, relatos de ataques, rutas de aparición, señales de reproducción y métodos de caza. Cada anotación puede ser corregida por quien regresa con pruebas mejores. Allí figuran también las criaturas que nadie ha conseguido matar. En el Círculo, reconocer que una presa sigue siendo desconocida nunca constituye una vergüenza; fingir conocerla, sí."
+        },
+        {
+          "title": "Los compañeros y su orden",
+          "text": "Faëandir tiene autoridad y disciplina, pero no vive bajo la rigidez de un ejército. Sus miembros se llaman entre sí compañeros y comparten el Salón, el entrenamiento, los peligros y las recompensas de las cacerías. La experiencia pesa más que los títulos de sangre. Aunque acoge a caballeros, magos, alquimistas, sanadores y especialistas de muchos pueblos, montaraces y Amarant continúan siendo la mayoría de sus integrantes y dan al Círculo gran parte de su carácter. Al frente se encuentra el Gran Custodio, elegido entre los veteranos de mayor respeto. Representa a la hermandad, vela por sus pactos y resuelve las decisiones que comprometen a todo el Círculo. No necesita ser el más poderoso ni el más instruido: debe ser alguien a quien sus compañeros estén dispuestos a seguir incluso cuando la cacería parece perdida. Los Exploradores y Cartógrafos recorren las montañas, los pasos olvidados, los bosques más cerrados y las costas peligrosas. Su cometido es reconocer el bioma, abrir y corregir rutas, advertir migraciones anómalas y localizar señales de criaturas extraordinarias. Su cartografía no describe solamente dónde se puede caminar: señala dónde anidan las presas, qué caminos quedan sepultados en invierno, dónde se mueven las manadas y qué cambios del terreno anuncian un peligro. Algunos son formidables cazadores por derecho propio. Los Capas Negras son el núcleo de choque del Círculo: veteranos capaces de combatir a las criaturas más peligrosas. Entre ellos hay guerreros pesados, arqueros, magos, alquimistas de combate y cazadores especializados en trampas, armas y venenos. Forman pequeñas partidas adaptadas a cada presa. No vencen por el número ni por una táctica única, sino por coordinación, preparación y la disposición a acercarse cuando los demás retroceden. Finalmente están los Iniciados, aspirantes que todavía no han demostrado ser dignos de permanecer en el Salón Lunar. Algunos llegan como combatientes ya experimentados; otros son rastreadores o especialistas que quieren aprender a sobrevivir a una cacería verdadera. Todos deben superar una preparación brutal. La afiliación a una rama no es una división de castas: un Capa Negra puede trazar un mapa y un Explorador puede intervenir en el combate cuando la situación lo exige."
+        },
+        {
+          "title": "El Rastro Invertido",
+          "text": "La iniciación no comienza con una ceremonia, sino con meses de pruebas de fuerza, resistencia, orientación y combate. Los aspirantes marchan cargados por los pasos de la montaña, entrenan con frío y agotamiento y aprenden a reconocer la diferencia entre el miedo que advierte de un peligro y el pánico que condena a una partida. Los instructores no buscan únicamente cuerpos resistentes: someten a los Iniciados a presión, incertidumbre y decisiones ingratas para descubrir quién se vuelve imprudente, quién se paraliza y quién sabe actuar cuando deja de confiar en sus propios sentidos. La última prueba recibe el nombre de el Rastro Invertido. Los aspirantes son conducidos a una zona agreste que no conocen, despojados de sus mapas habituales y provistos de equipo limitado. Deben reconocer el terreno, marcar una ruta de regreso y alcanzar un punto señalado antes de que concluya la prueba. Pero hay una condición que transforma el ejercicio: durante esos días, los cazadores son ellos mismos la presa. Pequeñas partidas de Capas Negras y rastreadores veteranos, a veces auxiliados por huargos adiestrados, siguen sus huellas, les cortan los pasos, los obligan a mudar de rumbo y someten sus decisiones a una persecución constante. Los iniciados desconocen dónde terminarán las emboscadas o cuántos perseguidores tienen detrás. Pueden resistir, ocultarse, engañar, reagruparse o intentar abrir un camino alternativo, pero no pueden olvidar la segunda exigencia: regresar con un reconocimiento útil del territorio atravesado. Una huida sin orientación, o una ruta trazada sin comprobar su seguridad, no basta.\n La captura significa el fracaso de la prueba. Quienes regresan son interrogados por sus perseguidores: deben explicar sus decisiones, los indicios que malinterpretaron y los riesgos que asumieron. El Círculo no espera que un iniciado venza a un monstruo extraordinario, pero sí que conozca el terror de ser perseguido por algo más hábil que él. Solo quien ha aprendido a ser presa puede aspirar a convertirse en cazador de aquello que aterra a los demás."
+        },
+        {
+          "title": "Jorundathr y las Cuatro Montañas",
+          "text": "La presencia del Círculo en Jorundathr es una alianza de conveniencia y respeto, no una sumisión. La ciudad mantiene las grandes rutas de Bergheim, distribuye suministros, forma exploradores y jinetes de huargo y vigila los caminos que comunican las Cuatro Montañas. Faëandir, por su parte, explora las zonas más difíciles y salvajes de la región, identifica criaturas peligrosas y devuelve información sobre terrenos que incluso los lugareños conocen apenas de nombre. Los mapas del Círculo, sus avistamientos y sus informes de cacería permiten a Jorundathr decidir qué pasos cerrar, dónde movilizar patrullas y cómo prevenir que una criatura extraordinaria arrase una aldea o interrumpa el abastecimiento del reino. Su presencia atrae además cazadores y visitantes, patrocinadores de expediciones, mercancías, armas, especialistas y dinero. Para los montaraces, mantener esa hermandad en su territorio es una ventaja demasiado importante como para desperdiciarla. Faëandir también obtiene mucho de Bergheim. Sus compañeros admiran la crianza y el adiestramiento de huargos de Valgard, la capacidad montaraz para atravesar montañas implacables y el conocimiento que sus clanes poseen de las bestias y de los ciclos del invierno. Los Amarant aportan otras tradiciones de rastreo y lectura de ecosistemas. El intercambio enriquece a ambos pueblos sin borrar sus diferencias. Aunque el Gran Custodio conserva autonomía sobre sus miembros y expediciones, la hermandad respeta las leyes locales y los compromisos que justifican su presencia en la ciudad. No sirve como ejército privado de los jarls ni se ofrece para sus guerras ordinarias. Cuando aparece una amenaza excepcional, no obstante, la ayuda mutua entre el Salón Lunar y Jorundathr rara vez necesita ser exigida: ambos saben cuánto costaría perderla."
+        },
+        {
+          "title": "Más allá de las montañas",
+          "text": "Las partidas de Faëandir han terminado por extenderse a regiones muy distantes de Bergheim. Sus cazadores pueden embarcarse tras criaturas marinas, internarse en selvas desconocidas o perseguir rastros de titanes a través de territorios que apenas aparecen en los mapas. También podrían participar en expediciones a Ushios y otras tierras vinculadas con sucesos extraordinarios, cooperando cuando sea conveniente con paladines, magos o exploradores de otras facciones. Sin embargo, por lejos que viajen, todos los caminos importantes del Círculo vuelven al mismo lugar: el Salón Lunar de Jorundathr, donde los compañeros comparten lo que han visto y preparan la siguiente cacería. Faëandir no existe para contar monstruos muertos, sino para perseguir aquellos que nadie más puede enfrentar y aprender lo necesario para que la próxima partida tenga una oportunidad de regresar."
+        }
+      ],
+      "source": "Propuesta - El Círculo de Faëandir - Rework.docx"
+    },
+    "npcs": [],
+    "districts": []
+  },
+  "place-013": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Ulfrik Dientegris; Hersir veteranos y Hetjuþing",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 80,
+        "Elfos": 11,
+        "Humanos": 8,
+        "Otros": 1
+      },
+      "enslaved": 395,
+      "shareSlavery": 18
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 98,
+      "ships": 0,
+      "walls": 100,
+      "buildings": 82,
+      "security": 91,
+      "trade": 35,
+      "food": 48,
+      "education": 56,
+      "health": 43,
+      "mining": 50,
+      "housing": 55,
+      "popularity": 86
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Escudo Inconmovible",
+      "blazon": "Escudo de hierro atravesado por una espada sobre paño rojo",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-015": {
+    "basic": {
+      "capital": null,
+      "government": "Jarl Ivar Olaffson; Stýrimaðr Hákon Rompequillas",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 68,
+        "Elfos": 18,
+        "Humanos": 12,
+        "Otros": 2
+      },
+      "enslaved": 1115,
+      "shareSlavery": 31
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 77,
+      "ships": 85,
+      "walls": 79,
+      "buildings": 70,
+      "security": 61,
+      "trade": 75,
+      "food": 52,
+      "education": 42,
+      "health": 47,
+      "mining": 62,
+      "housing": 51,
+      "popularity": 45
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Estandarte del Ahogado",
+      "blazon": "Rostro pálido que emerge de tres olas de plata sobre negro verdoso",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-016": {
+    "basic": {
+      "capital": null,
+      "government": "Jarl Asgeir Valdsen y Hetjuþing de señores de las naves",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 51,
+        "Elfos": 35,
+        "Humanos": 12,
+        "Otros": 2
+      },
+      "enslaved": 1090,
+      "shareSlavery": 32.1
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 81,
+      "ships": 93,
+      "walls": 82,
+      "buildings": 74,
+      "security": 68,
+      "trade": 78,
+      "food": 59,
+      "education": 47,
+      "health": 50,
+      "mining": 39,
+      "housing": 49,
+      "popularity": 57
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "Las Proas Rotas",
+      "blazon": "Dos proas de plata emergen de una ola azul oscura",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-017": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Sigvald de las Tres Mareas y maestros constructores",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 73,
+        "Elfos": 14,
+        "Humanos": 11,
+        "Otros": 2
+      },
+      "enslaved": 525,
+      "shareSlavery": 25
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 66,
+      "ships": 90,
+      "walls": 94,
+      "buildings": 87,
+      "security": 85,
+      "trade": 87,
+      "food": 35,
+      "education": 66,
+      "health": 49,
+      "mining": 24,
+      "housing": 46,
+      "popularity": 78
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Quilla de Hierro",
+      "blazon": "Quilla negra con tres remaches de bronce sobre gris acero",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-018": {
+    "basic": {
+      "capital": "Puerto neutral de las Cuatro Montañas",
+      "government": "Höfðingi Gormund Valke y Hetjuþing de mercenarios y mercaderes",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 58,
+        "Elfos": 21,
+        "Humanos": 18,
+        "Otros": 3
+      },
+      "enslaved": 1770,
+      "shareSlavery": 34
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 72,
+      "ships": 88,
+      "walls": 72,
+      "buildings": 89,
+      "security": 67,
+      "trade": 98,
+      "food": 68,
+      "education": 64,
+      "health": 60,
+      "mining": 18,
+      "housing": 42,
+      "popularity": 62
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Ancla Jurada",
+      "blazon": "Ancla de plata rodeada por una cuerda cerrada sobre verde marino",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-019": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Harald Einarson, Goðar y jefes de caza",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 93,
+        "Elfos": 4,
+        "Humanos": 2,
+        "Otros": 1
+      },
+      "enslaved": 120,
+      "shareSlavery": 7.1
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 68,
+      "ships": 0,
+      "walls": 52,
+      "buildings": 42,
+      "security": 72,
+      "trade": 43,
+      "food": 85,
+      "education": 32,
+      "health": 52,
+      "mining": 17,
+      "housing": 78,
+      "popularity": 70
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "Las Astas del Pacto",
+      "blazon": "Dos astas blancas protegen una piedra roja sobre cuero oscuro",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-020": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Torstein Haldsen; grandes casas de criadores",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 90,
+        "Elfos": 5,
+        "Humanos": 4,
+        "Otros": 1
+      },
+      "enslaved": 145,
+      "shareSlavery": 9.1
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 73,
+      "ships": 0,
+      "walls": 64,
+      "buildings": 48,
+      "security": 75,
+      "trade": 47,
+      "food": 59,
+      "education": 35,
+      "health": 52,
+      "mining": 21,
+      "housing": 62,
+      "popularity": 76
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Primera Correa",
+      "blazon": "Un huargo oscuro cruzado por correa dorada sobre verde profundo",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-021": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Bjarne Hieloscuro; Pieljurados y Goðar",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 91,
+        "Elfos": 5,
+        "Humanos": 3,
+        "Otros": 1
+      },
+      "enslaved": 95,
+      "shareSlavery": 7.9
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 84,
+      "ships": 0,
+      "walls": 64,
+      "buildings": 53,
+      "security": 79,
+      "trade": 39,
+      "food": 54,
+      "education": 46,
+      "health": 40,
+      "mining": 37,
+      "housing": 61,
+      "popularity": 69
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Piel que no Duerme",
+      "blazon": "Piel negra extendida con nueve marcas de hueso sobre paño rojo",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-022": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Ormund Hierrofrío; linajes de Maestros del Yunque",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 81,
+        "Elfos": 10,
+        "Humanos": 8,
+        "Otros": 1
+      },
+      "enslaved": 480,
+      "shareSlavery": 16
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 88,
+      "ships": 0,
+      "walls": 83,
+      "buildings": 84,
+      "security": 79,
+      "trade": 70,
+      "food": 36,
+      "education": 65,
+      "health": 43,
+      "mining": 96,
+      "housing": 49,
+      "popularity": 77
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Última Brasa",
+      "blazon": "Un martillo negro sobre yunque plateado levanta tres chispas rojas",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-023": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Arvid Kolsen, Goðar y los Eidvard",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 91,
+        "Elfos": 5,
+        "Humanos": 3,
+        "Otros": 1
+      },
+      "enslaved": 90,
+      "shareSlavery": 7.2
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 58,
+      "ships": 0,
+      "walls": 89,
+      "buildings": 71,
+      "security": 92,
+      "trade": 29,
+      "food": 36,
+      "education": 82,
+      "health": 62,
+      "mining": 26,
+      "housing": 63,
+      "popularity": 90
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Último Juramento",
+      "blazon": "Alabarda de plata ante una llama azul, rodeada de ramas funerarias",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-100": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Haldrek el Breve y maestros herreros",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 91,
+        "Elfos": 4,
+        "Humanos": 4,
+        "Otros": 1
+      },
+      "enslaved": 55,
+      "shareSlavery": 6.9
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 38,
+      "ships": 0,
+      "walls": 41,
+      "buildings": 54,
+      "security": 67,
+      "trade": 58,
+      "food": 42,
+      "education": 48,
+      "health": 35,
+      "mining": 30,
+      "housing": 68,
+      "popularity": 73
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "La Coraza del Huargo",
+      "blazon": "Cabeza de huargo negro protegida por tres placas de bronce sobre azul glacial",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-101": {
+    "basic": {
+      "capital": null,
+      "government": "Höfðingi Einar Sombraelmo y Custodia de los Nombres",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 93,
+        "Elfos": 4,
+        "Humanos": 2,
+        "Otros": 1
+      },
+      "enslaved": 85,
+      "shareSlavery": 5.9
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 52,
+      "ships": 0,
+      "walls": 72,
+      "buildings": 45,
+      "security": 81,
+      "trade": 22,
+      "food": 46,
+      "education": 72,
+      "health": 48,
+      "mining": 19,
+      "housing": 65,
+      "popularity": 70
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Lobo en Vigilia",
+      "blazon": "Lobo plateado inclinado ante un menhir funerario sobre azul ennegrecido",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
+  },
+  "place-102": {
+    "basic": {
+      "capital": null,
+      "government": "Dagr el Silente y Svarn de las Plumas Negras, autoridades de galería y ritual",
+      "religion": null,
+      "language": "Lengua montaraz"
+    },
+    "demographic": {
+      "distribution": {
+        "Montaraces": 94,
+        "Elfos": 3,
+        "Humanos": 2,
+        "Otros": 1
+      },
+      "enslaved": 65,
+      "shareSlavery": 8.9
+    },
+    "strategic": {
+      "resources": null,
+      "defenses": null,
+      "threats": null
+    },
+    "indicators": {
+      "gold": 0,
+      "army": 48,
+      "ships": 0,
+      "walls": 95,
+      "buildings": 51,
+      "security": 89,
+      "trade": 21,
+      "food": 21,
+      "education": 89,
+      "health": 27,
+      "mining": 97,
+      "housing": 38,
+      "popularity": 48
+    },
+    "goldPending": true,
+    "heraldry": {
+      "name": "El Umbral Sellado",
+      "blazon": "Puerta negra marcada por runa plateada sobre violeta oscuro",
+      "image": null
+    },
+    "chronicle": null,
+    "circle": null,
+    "npcs": [],
+    "districts": []
   }
 }

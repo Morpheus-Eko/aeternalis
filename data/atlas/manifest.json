@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-carta-nautica-v38-rio-rojo-kargast",
+  "revision": "2026-11-28-bergheim-17-censo-faeandir-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -151,5 +151,16 @@
     "kaleEsseaNoDirectPass": "La ruta base-087 y todas sus variantes quedan excluidas del grafo vial; el motor v22 elimina las copias locales antiguas, respalda los borradores y bloquea su reconstrucción. No se crea un desvío alternativo sin trazo autorizado por el mapa.",
     "navalNearPorts20261128": "Version 3.7: rutas marítimas de proximidad generadas por puerto con un máximo de 3 enlaces preferentes y 5 de apoyo, recorridos A* no mayores de 50 hexágonos y razón de rodeo limitada; cuencas fluviales marcadas sin generar líneas por tierra.",
     "rioRojoKargast20261128": "Se corrige la duplicación de Faro Dugarth (identidad canónica Faro Durgath, place-014). Se crean dos aristas fluviales verificadas y un punto de transición al mar; navegación por río sin inventar horas de travesía."
+  },
+  "bergheim": {
+    "settlements": 17,
+    "population": 44730,
+    "enslaved": 7890,
+    "gold": "0 provisional hasta diseñar economía",
+    "excludedFromCivic": [
+      "place-011",
+      "place-024"
+    ],
+    "faeandir": "Sede del Salón Lunar en place-010"
   }
 }
