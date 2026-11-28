@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-amatsura-agraria-minas-demografia-pendiente-v9",
+  "revision": "2026-11-28-tetsumori-3000000-levas-campesinas-v10",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -273,7 +273,7 @@
     "tetsumori": {
       "placeId": "place-317",
       "identity": "Ciudad comercial y principal abastecedora agrícola de Amatsura",
-      "urbanPopulationEstimated": 1200000,
+      "urbanPopulationEstimated": 1500000,
       "garrisonEstimated": 32000,
       "districts": 9,
       "frequentCreatures": [
@@ -282,7 +282,11 @@
       ],
       "tradeLink": "Alimentos hacia Yukishima; herramientas e hierro desde Yukishima",
       "loreStatus": "propuesta editorial sujeta a revisión",
-      "demography": "Por definir; la presencia de kitsune y tanuki se documenta sin inferir composición racial"
+      "demography": "Por definir; la presencia de kitsune y tanuki se documenta sin inferir composición racial",
+      "ruralPopulationEstimated": 1500000,
+      "totalPopulationEstimated": 3000000,
+      "peasantLevyEstimated": 90000,
+      "permanentGarrisonEstimated": 32000
     }
   }
 }
