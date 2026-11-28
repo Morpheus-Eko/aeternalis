@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-tetsumori-descripcion-general-extensa-v11",
+  "revision": "2026-11-28-amatsura-yamato-lengua-comun-v12",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -288,6 +288,10 @@
       "peasantLevyEstimated": 90000,
       "permanentGarrisonEstimated": 32000,
       "generalDescriptionParagraphs": 9
-    }
+    },
+    "languages": [
+      "Yamato",
+      "Lengua común"
+    ]
   }
 }
