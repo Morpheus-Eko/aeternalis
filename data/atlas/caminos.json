@@ -8802,5 +8802,74 @@
       "waterIntersection": "no evaluado visualmente",
       "status": "ruta_registrada_geometria_provisional"
     }
+  },
+  {
+    "id": "atlas-elf-coast-elorian-elv-thilion",
+    "from": "place-310",
+    "to": "place-089",
+    "kind": "trail",
+    "terrain": "coast",
+    "climate": "normal",
+    "status": "propuesta",
+    "priority": "alta",
+    "via": [
+      {
+        "x": 112,
+        "y": 1083
+      },
+      {
+        "x": 126,
+        "y": 1091
+      },
+      {
+        "x": 126,
+        "y": 1107
+      },
+      {
+        "x": 112,
+        "y": 1115
+      },
+      {
+        "x": 112,
+        "y": 1132
+      },
+      {
+        "x": 98,
+        "y": 1140
+      },
+      {
+        "x": 98,
+        "y": 1156
+      },
+      {
+        "x": 98,
+        "y": 1172
+      },
+      {
+        "x": 112,
+        "y": 1180
+      },
+      {
+        "x": 126,
+        "y": 1188
+      }
+    ],
+    "origin": "correccion_costera_elorian_baelwyn_solicitud_autor_2026_11_28",
+    "reason": "Completa la senda costera occidental desde Elorian hasta Elv’Thilion, donde enlaza con atlas-elf-coast-001 hacia Baelwyn. Sigue hexágonos con pigmentos negros y bordea las ensenadas sin dibujar rectas a través del mar. Se conserva la antigua vía interior Elorian–Elv’Thilion como alternativa.",
+    "cartographicEvidence": {
+      "source": [
+        "data/atlas/caminos-pigmentos-verdanteyl-elfos.json",
+        "data/atlas/naval/hexagonos-navegables.json"
+      ],
+      "method": "Rastro de puntos negros y cadena de hexágonos costeros en el mapa 3.21, con ajuste a la máscara de agua.",
+      "routeEnds": [
+        "Elorian",
+        "Elv’Thilion",
+        "Baelwyn"
+      ],
+      "avoidsExistingDuplicate": "Elv’Thilion–Baelwyn se conserva sin duplicar el enlace.",
+      "verified": "Polilínea y nodos comprobados frente a evidencia hexagonal; pendiente del cotejo visual sobre Mapa 3.3",
+      "status": "trazado_costero_provisional"
+    }
   }
 ]

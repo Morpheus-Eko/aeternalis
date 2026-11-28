@@ -1,10 +1,10 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-kargast-colina-vorhel-dos-senderos-v1",
+  "revision": "2026-11-28-elfos-costa-elorian-baelwyn-v1",
   "counts": {
     "places": 122,
     "regions": 26,
-    "roads": 175,
+    "roads": 176,
     "navalCells": 4851,
     "marineZones": 6,
     "nauticalCorridors": null,
@@ -41,7 +41,8 @@
     "fluvialSites": 12,
     "verifiedFluvialSegments": 2,
     "verifiedRiverMouths": 1,
-    "kargastVorhelConnectionsAdded": 2
+    "kargastVorhelConnectionsAdded": 2,
+    "elfCoastalConnectionsAdded": 1
   },
   "files": {
     "catalog": "data/atlas/catalogo.json",
@@ -185,5 +186,19 @@
     ],
     "source": "Solicitud del autor del 28 de noviembre de 2026",
     "note": "Las rutas existen según el autor; la polilínea se ajustó con evidencia de puntos ocres del mapa y queda pendiente de revisión visual para obtener el calco definitivo."
+  },
+  "elfCoastElorianBaelwyn": {
+    "purpose": "Camino litoral continuo desde Elorian a Baelwyn pasando por Elv’Thilion",
+    "newLink": "atlas-elf-coast-elorian-elv-thilion",
+    "conservedLink": "atlas-elf-coast-001",
+    "alternativeInlandLink": "base-034",
+    "places": [
+      "place-310",
+      "place-089",
+      "place-308"
+    ],
+    "source": "Corrección cartográfica del autor (28-11-2026)",
+    "verification": "Centros de hexágonos y pigmento negro cotejados con máscara de agua 3.21, sin inspección visual del raster 3.3",
+    "warning": "La exactitud fina respecto a las letras y accidentes de costa del nuevo raster debe confirmarse visualmente"
   }
 }
