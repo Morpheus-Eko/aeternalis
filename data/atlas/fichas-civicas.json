@@ -1424,9 +1424,50 @@
       "shareSlavery": 9.1
     },
     "strategic": {
-      "resources": "Crianza de huargos, grandes alces y animales de carga",
-      "defenses": "Bestias de guerra y escoltas montadas",
-      "threats": "Derecho de la Camada y carestía de alimento para bestias"
+      "resources": {
+        "items": [
+          "La caza, rebaños y huertos de montaña alimentan a las familias, pero una gran parte de sus reservas debe apartarse para las manadas de huargos.",
+          "Los abrevaderos y fuentes de deshielo se mantienen vigilados para evitar enfermedades entre las bestias.",
+          "La crianza, selección y doma de huargos, lobos y alces constituye su principal oficio; también se comercian pieles y arreos.",
+          "Vargheim proporciona corazas especializadas y los cerealistas de otras Montañas venden el alimento que los criaderos no pueden producir."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 310,
+          "composition": [
+            {
+              "pct": 28,
+              "name": "Guerreros de guarnición"
+            },
+            {
+              "pct": 57,
+              "name": "Jinetes de huargo y escoltas"
+            },
+            {
+              "pct": 15,
+              "name": "Milicias de criadores y cazadores"
+            }
+          ],
+          "note": "Estimación de fuerzas propias y reservas convocables."
+        },
+        "items": [
+          "Los cercados y manadas adiestradas avisan de intrusos antes de que lleguen a las viviendas.",
+          "Los jinetes ofrecen movilidad extraordinaria, aunque movilizarlos en exceso deja los criaderos indefensos."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "El Derecho de la Camada",
+            "description": "El Concilio exige monturas para las guarniciones y Ragna Colmillo Blanco se niega a entregar las hembras reproductoras. Los jefes de guerra la acusan de anteponer sus linajes animales al Lífsátt. Los criadores responden que sacrificar los mejores ejemplares hoy dejará sin monturas a los hijos que deban combatir en el próximo invierno."
+          },
+          {
+            "title": "El invierno de los corrales",
+            "description": "Una temporada de caza escasa ha reducido el alimento de las manadas. Aprendices hambrientos conducen a sus huargos a terrenos que Skaldal considera reservados, donde ya se han registrado enfrentamientos entre guardianes. Torstein Haldsen debe decidir entre sacrificar animales valiosos o afrontar una disputa con sus vecinos."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1458,7 +1499,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Torstein Haldsen",
+        "role": "Höfðingi de Valgard",
+        "description": "Caudillo que gobierna entre familias más celosas de la ascendencia de sus bestias que de sus propias riquezas.",
+        "feats": "Organizó una evacuación de las manadas cuando una ventisca destruyó parte de los corrales exteriores.",
+        "conflict": "Intenta responder a las demandas del Concilio sin destruir la capacidad reproductora de Valgard.",
+        "image": null
+      },
+      {
+        "name": "Ragna Colmillo Blanco",
+        "role": "Maestra mayor de criadores",
+        "description": "Domadora de gran prestigio, conoce las camadas de huargos por sus movimientos y voces.",
+        "feats": "Formó a las monturas que llevaron exploradores de Jorundathr por los pasos nevados y regresaron con ellos.",
+        "conflict": "Se niega a vender las mejores hembras pese a la presión militar de los demás jarls.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-021": {
@@ -1486,9 +1544,50 @@
       "shareSlavery": 7.9
     },
     "strategic": {
-      "resources": "Caza, curtidos, amuletos de pieles y equipamiento ritual",
-      "defenses": "Pieljurados, guerreros de choque y guardianes de santuarios",
-      "threats": "Desaparecidos atribuidos a los Nueve Despojados"
+      "resources": {
+        "items": [
+          "La caza y el ahumado de carne sostienen a las familias; los huertos solo prosperan durante el deshielo.",
+          "Las fuentes de altura y la nieve fundida se acumulan en refugios usados por cazadores y guerreros.",
+          "Pieles, amuletos, armas rituales y equipos de los Pieljurados se intercambian con otras ciudades.",
+          "Las pieles sagradas tienen valor por los recuerdos de quienes las portaron, no solo por su precio mercantil."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 340,
+          "composition": [
+            {
+              "pct": 29,
+              "name": "Guardias de la ciudad"
+            },
+            {
+              "pct": 51,
+              "name": "Pieljurados de choque"
+            },
+            {
+              "pct": 20,
+              "name": "Cazadores y milicias de clan"
+            }
+          ],
+          "note": "Estimación de fuerzas propias y reservas convocables."
+        },
+        "items": [
+          "Las compañías de Pieljurados son guerreros de choque capaces de romper formaciones durante asaltos breves.",
+          "Los Goðar vigilan el Rito del Nombre y los accesos a la Casa de las Pieles, donde se conserva la memoria de antiguos combatientes."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Los Nueve Despojados",
+            "description": "Cazadores han desaparecido en pasos donde se asegura haber visto figuras enormes cubiertas con pieles antiguas. Los descendientes de los Nueve Despojados creen que se trata de los guerreros que salvaron la ciudad y nunca recuperaron sus nombres; otros exigen perseguir a cualquier criatura que amenace a sus familias. Thorgil Pieldeoso se niega a dar la orden de caza sin conocer antes la verdad."
+          },
+          {
+            "title": "La piel sin nombre",
+            "description": "Un joven Pieljurado regresó del trance sin recordar su juramento. Los Goðar lo mantienen bajo observación para determinar si la furia abandonó su cuerpo; su familia lo reclama de vuelta al hogar. Bjarne teme que el rito, concebido para preservar la identidad de los guerreros, se convierta en instrumento de condena contra quienes no logren recordar."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1520,7 +1619,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Bjarne Hieloscuro",
+        "role": "Höfðingi de Valstath",
+        "description": "Caudillo que reconoce el prestigio de los Pieljurados pero exige que también ellos se sometan a los pactos y juicios de la ciudad.",
+        "feats": "Evitó que dos linajes se enfrentaran por la posesión de una piel ritual al someter la disputa al Hetjuþing.",
+        "conflict": "Debe decidir qué hacer con los guerreros que no recuperan su identidad después del trance.",
+        "image": null
+      },
+      {
+        "name": "Thorgil Pieldeoso",
+        "role": "Hersir de las Pieles Juradas",
+        "description": "Veterano capaz de identificar la furia de un combatiente antes de que este olvide su nombre.",
+        "feats": "Condujo a una partida de Pieljurados hasta un refugio cuando varios habían perdido la memoria de su camino.",
+        "conflict": "Prometió no perseguir a los Nueve Despojados sin averiguar antes si todavía queda algo de los héroes en ellos.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-022": {
