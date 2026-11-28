@@ -5,12 +5,12 @@
     "x": 888.1,
     "y": 780.9,
     "faction": "yugen",
-    "description": "Ciudad Yūgen situada entre las montañas nevadas de la isla principal de Amatsura. Una senda de puntos violetas la une con Tetsumori. Sus distritos existen, aunque todavía no se han documentado sus nombres y organización.",
-    "population": "",
-    "climate": "Montaña con influencia marina (referencial)",
-    "biome": "Montaña nevada",
+    "description": "Yukishima ocupa las laderas de un amplio valle glaciar en las montañas septentrionales de la isla principal de Amatsura, dentro de los territorios del linaje Iwagiri. Sus barrios descienden por terrazas excavadas en la roca, atraviesan antiguos recintos amurallados y alcanzan los cauces que reciben las aguas del deshielo. Desde las fortalezas superiores se vigilan los pasos hacia el interior y la ruta que enlaza la ciudad con Tetsumori.\n\nCon una población urbana estimada en 320.000 habitantes, Yukishima es una gran concentración de viviendas, mercados, arsenales, almacenes, templos y cuarteles. Las construcciones se superponen en las laderas y las calles se prolongan mediante escalinatas, galerías de madera y puentes entre edificios. El trazado conserva las murallas de varias épocas: algunos antiguos baluartes se han convertido en depósitos, escuelas, viviendas o plazas comerciales.\n\nDurante el invierno, las nevadas bloquean escaleras y pasos secundarios; el transporte de víveres se concentra en las vías despejadas por cuadrillas municipales y militares. En los distritos bajos, la nieve se mezcla con ceniza, barro, residuos de talleres y agua de los canales. Los tejados inclinados, los corredores cubiertos, las cisternas y los depósitos de combustible forman parte de la arquitectura cotidiana.\n\nLas guarniciones del dominio, las compañías auxiliares, las casas mercantiles y las organizaciones de artesanos mantienen una actividad constante. Yukishima concentra registros de reclutamiento, instrucción de tropas de montaña, mantenimiento de equipo y aprovisionamiento de convoyes. A su alrededor se extiende una red de aldeas, granjas, puestos de vigilancia, bosques explotados y asentamientos de paso.\n\nLa ciudad está organizada en siete grandes distritos: Shirogane, Senkaidan, Kurogane, Hyakuki, Komachi, Shimogawa y Reizan. Cada uno conserva magistraturas subordinadas, asociaciones vecinales, mercados y redes de servicios propias.",
+    "population": "320.000 habitantes (estimación urbana)",
+    "climate": "Montaña septentrional: inviernos largos y nevados; veranos breves y deshielos",
+    "biome": "Valle glaciar y laderas de montaña nevada",
     "race": "Yūgen",
-    "loreStatus": "parcial",
+    "loreStatus": "actualizado",
     "regionId": "yugen-amatsura",
     "kind": "Ciudad",
     "symbolType": "ciudad",
@@ -19,14 +19,49 @@
     "extraFacts": [
       [
         "Territorio",
-        "Amatsura · isla principal"
+        "Amatsura · isla principal · dominio Iwagiri"
       ],
       [
-        "Distritos",
-        "Existentes; por documentar"
+        "Población urbana",
+        "320.000 habitantes (estimación)"
+      ],
+      [
+        "Guarnición permanente",
+        "22.000 efectivos (estimación)"
+      ],
+      [
+        "Organización urbana",
+        "7 grandes distritos"
+      ],
+      [
+        "Ruta principal",
+        "Paso montañoso hacia Tetsumori"
+      ],
+      [
+        "Actividad principal",
+        "Administración militar, abastecimiento, talleres y mercados"
       ]
     ],
-    "curiosities": []
+    "curiosities": [],
+    "aspects": [
+      {
+        "title": "Construcción y movimiento urbano",
+        "text": "Las viviendas suelen tener dos o tres niveles y comparten muros, patios y escaleras. Los mercados de las terrazas inferiores reciben carros y animales de carga; en las calles altas los porteadores trasladan mercancías en cestas, trineos y plataformas. Las pasarelas cubiertas se cierran durante los temporales, mientras las guardias de barrio mantienen despejadas las salidas de incendios."
+      },
+      {
+        "title": "Alimentos, combustible y depósitos",
+        "text": "La ciudad recibe cereales, legumbres, carne conservada, raíces, pescados secos, madera y carbón desde asentamientos del valle y otras provincias de Amatsura. Los graneros del dominio funcionan junto a depósitos mercantiles y almacenes de las casas militares. Durante el invierno se registran los convoyes entrantes y se regulan determinados suministros destinados a cuarteles, hospitales y servicios urbanos."
+      },
+      {
+        "title": "Costumbres y oficios",
+        "text": "Los baños públicos, las casas de té, los pequeños teatros y las escuelas de escritura se reparten entre los barrios residenciales. Los gremios celebran reuniones en sus propios salones y los vecindarios organizan turnos para retirar la nieve. En los templos y academias se estudia el Kushidō, la Senda del Sacrificio, mediante lectura, ejercicios, prácticas marciales y transmisión oral. Las procesiones de invierno iluminan las escalinatas con faroles y recuerdan a los difuntos de cada casa."
+      },
+      {
+        "title": "Formación de la ciudad",
+        "text": "El asentamiento original surgió alrededor de una fortificación destinada a vigilar el valle y sus pasos. El aumento de los contingentes militares y el tránsito de mercancías llevó a levantar sucesivas líneas de murallas, depósitos y viviendas extramuros. Con el tiempo se incorporaron nuevos sectores a la administración urbana y se reorganizaron los arsenales y las oficinas de abastecimiento. Los recintos defensivos de distintos períodos todavía pueden reconocerse en su trazado."
+      }
+    ],
+    "tension": ""
   },
   {
     "id": "place-317",
