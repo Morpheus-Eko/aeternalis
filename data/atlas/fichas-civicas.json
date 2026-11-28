@@ -172,9 +172,50 @@
       "shareSlavery": 10
     },
     "strategic": {
-      "resources": "Bosques, grandes maderas, canteras y comercio subterráneo enano",
-      "defenses": "Compañías de hachas, escoltas y fortificaciones forestales",
-      "threats": "Presiones de Grimskar y tensiones por pactos con los enanos"
+      "resources": {
+        "items": [
+          "La caza, recolección, huertos de bosque y pequeños rebaños sostienen a una población mejor abastecida que la de muchas montañas.",
+          "El agua procede de fuentes forestales, arroyos y deshielo; las familias protegen los nacimientos de agua entre las raíces.",
+          "La tala, el carbón vegetal, los tablones de quilla y la madera de construcción alimentan sus intercambios con Grimskar y Mossgard.",
+          "El corredor enano permite adquirir metal, herramientas, piedra labrada y alimentos que no llegan por los pasos nevados."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 380,
+          "composition": [
+            {
+              "pct": 45,
+              "name": "Guardias de puertas y empalizadas"
+            },
+            {
+              "pct": 25,
+              "name": "Exploradores y escoltas de caravanas"
+            },
+            {
+              "pct": 30,
+              "name": "Milicias de leñadores y cazadores"
+            }
+          ],
+          "note": "Estimación de efectivos locales y milicias movilizables."
+        },
+        "items": [
+          "Los guardabosques vigilan los pasos de superficie y cooperan con los enanos en la protección de los accesos profundos.",
+          "Los refugios ocultos entre los bosques permiten defender a las familias sin grandes murallas continuas."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "El precio de un árbol",
+            "description": "Grimskar reclama madera para sus barcos y Mossgard exige reservas para el invierno, pero las familias de Rabbenjorg se niegan a talar bosques sagrados y laderas cuyos árboles protegen los manantiales. Thorvald recuerda que la abundancia no justifica acabar con aquello que la produce; sus vecinos responden que negar un tronco también puede condenar a un guerrero."
+          },
+          {
+            "title": "Las Dos Puertas en disputa",
+            "description": "Algunos comerciantes quieren elevar los tributos del paso enano, alegando que el mantenimiento de los caminos resulta demasiado costoso. Los custodios del pacto recuerdan que la alianza nació del auxilio mutuo y no de una subasta. Si un desacuerdo por mercancías se convirtiera en afrenta diplomática, las Montañas de la Ventisca perderían su corredor más seguro."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -206,7 +247,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Thorvald Roblegris",
+        "role": "Höfðingi de Rabbenjorg",
+        "description": "Gobernante del bosque, generoso con los viajeros y firme cuando otros jarls reclaman sus árboles.",
+        "feats": "Renovó el Juramento de las Dos Puertas después de un derrumbe que aisló a los aliados enanos.",
+        "conflict": "Se resiste a las requisiciones de madera que podrían agotar los bosques de su pueblo.",
+        "image": null
+      },
+      {
+        "name": "Arne del Umbral",
+        "role": "Hersir y custodio de las caravanas",
+        "description": "Conoce las rutas forestales y las salidas de las galerías enanas; escucha con respeto a los guías de ambos pueblos.",
+        "feats": "Defendió una caravana conjunta durante un invierno en que los pasos exteriores habían desaparecido bajo nieve.",
+        "conflict": "Busca impedir que los tributos mercantiles quebranten la antigua alianza.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-008": {
@@ -1670,9 +1728,50 @@
       "shareSlavery": 6.9
     },
     "strategic": {
-      "resources": "Corazas de huargo, arreos, cuero y herrería especializada",
-      "defenses": "Pequeños refugios protegidos y equipos de monturas",
-      "threats": "Demanda de armaduras superior al suministro disponible"
+      "resources": {
+        "items": [
+          "La caza, los rebaños y pequeños cargamentos de grano alimentan a los artesanos; las laderas no permiten cosechas suficientes.",
+          "El agua se almacena desde fuentes de piedra y nieve fundida en los patios de los talleres.",
+          "La fabricación de corazas de huargo, correas, arreos reforzados y cuero endurecido constituye el oficio central.",
+          "Las placas de hierro llegan de Fjjord y las bestias destinadas a pruebas proceden de los criadores de Valgard."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 130,
+          "composition": [
+            {
+              "pct": 38,
+              "name": "Guardias y combatientes de los hogares"
+            },
+            {
+              "pct": 0,
+              "name": "Caballería permanente"
+            },
+            {
+              "pct": 62,
+              "name": "Milicias de artesanos y cazadores"
+            }
+          ],
+          "note": "Estimación de efectivos locales y milicias movilizables."
+        },
+        "items": [
+          "Las empalizadas, corrales y refugios de roca detienen incursiones pequeñas, pero no un ejército numeroso.",
+          "Las armaduras probadas en huargos permiten a los exploradores aliados aumentar su resistencia, aunque los talleres deben conservar sus reservas."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La coraza incompleta",
+            "description": "Valgard, Fjoll y Jorundathr reclaman equipos que no pueden fabricarse en la misma estación. Asmund Trescorreas se niega a entregar piezas sin someterlas a la Prueba de la Manada. Haldrek teme que un pedido incumplido atraiga el resentimiento de un gran jarl, pero también sabe que una coraza defectuosa podría matar a una bestia irremplazable."
+          },
+          {
+            "title": "El hierro de nadie",
+            "description": "Un convoy de hierro destinado a Vargheim se detuvo después de un derrumbe y ciertos comerciantes quieren vender la carga a mejor precio en otro lugar. Los talleres han comenzado a reutilizar placas antiguas, una práctica que algunos maestros consideran deshonrosa. Si no llega metal nuevo, el pueblo tendrá que escoger a qué ciudad dejar esperando."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1704,7 +1803,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Haldrek el Breve",
+        "role": "Höfðingi de Vargheim",
+        "description": "Caudillo de un asentamiento pequeño que debe negociar con ciudades mucho mayores y proteger el orgullo de sus artesanos.",
+        "feats": "Conservó el suministro de cuero y armas durante un invierno en que el camino de Fjjord permaneció cerrado.",
+        "conflict": "Teme que negarse a una entrega provoque represalias económicas de sus vecinos.",
+        "image": null
+      },
+      {
+        "name": "Asmund Trescorreas",
+        "role": "Maestro de corazas y arreos de huargo",
+        "description": "Artesano que conoce los movimientos de las bestias y se niega a construir una placa que dificulte sus saltos.",
+        "feats": "Diseñó una coraza que permitió a una montura herida regresar con su explorador desde un paso nevado.",
+        "conflict": "Prefiere desafiar a un caudillo antes que entregar un equipo sin probar.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-101": {
