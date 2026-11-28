@@ -1,4 +1,4 @@
-/* AETERNALIS · La Senda del Aventurero v1.2.0 · CSS propio, encapsulado */
+/* AETERNALIS · La Senda del Aventurero v1.3.0 · CSS propio, encapsulado */
 #ae-primeros-pasos{
 --ap-leather:#28201b;--ap-ink:#37291f;--ap-muted:#725c47;--ap-gold:#ba8d4b;--ap-paper:#e4cea0;--ap-border:#aa8658;
 position:relative;isolation:isolate;max-width:1170px;margin:20px auto 50px;
@@ -246,3 +246,51 @@ background:#2d231e;color:#d7bf97}
 }
 @media(prefers-reduced-motion:reduce){#ae-primeros-pasos .ap-resource{transition:none}}
 
+
+
+/* Primeros Pasos 1.3 · Una palabra antes de partir */
+#ae-primeros-pasos .ap-first-note{
+ position:relative;display:flex;align-items:flex-start;gap:25px;
+ margin:0;padding:24px 48px 26px;
+ border-top:1px solid rgba(255,233,187,.64);
+ border-bottom:4px double #a6814e;
+ background:linear-gradient(110deg,rgba(248,230,184,.94),rgba(226,199,147,.92)),url("https://morpheus-eko.github.io/aeternalis/assets/codex/texturas/pergamino_01.webp") center/cover;
+ box-shadow:inset 0 2px 15px rgba(83,54,28,.15);color:#3a281c;
+}
+#ae-primeros-pasos .ap-first-note::before{
+ content:"";position:absolute;left:28px;right:28px;top:10px;bottom:10px;
+ border:1px solid rgba(136,92,42,.26);pointer-events:none;
+}
+#ae-primeros-pasos .ap-first-note__seal{
+ flex:0 0 75px;width:75px;height:75px;object-fit:contain;position:relative;z-index:1;
+ margin-top:13px;filter:sepia(.3) drop-shadow(0 4px 6px rgba(76,47,20,.17));
+}
+#ae-primeros-pasos .ap-first-note__copy{position:relative;z-index:1;max-width:900px}
+#ae-primeros-pasos .ap-first-note__eyebrow{
+ display:block;font:700 11px/1.5 Georgia,serif;letter-spacing:.14em;
+ color:#896134;text-transform:uppercase;
+}
+#ae-primeros-pasos .ap-first-note h2{
+ font:normal clamp(24px,2.8vw,34px)/1.23 Georgia,serif!important;
+ color:#392315!important;margin:7px 0 13px!important;
+}
+#ae-primeros-pasos .ap-first-note p{
+ font:normal 15px/1.78 Georgia,serif;color:#4b3522;margin:0 0 9px;
+}
+#ae-primeros-pasos .ap-first-note .ap-first-note__key{
+ font:bold 17px/1.65 Georgia,serif;color:#4a2d18;margin:0 0 12px;
+}
+#ae-primeros-pasos .ap-first-note .ap-first-note__close{
+ font:italic 16px/1.7 Georgia,serif;color:#6c4a26;margin-top:11px;margin-bottom:0;
+}
+@media(max-width:760px){
+ #ae-primeros-pasos .ap-first-note{padding:23px 24px;gap:13px}
+ #ae-primeros-pasos .ap-first-note::before{left:10px;right:10px;top:9px;bottom:9px}
+ #ae-primeros-pasos .ap-first-note__seal{width:52px;height:52px;flex-basis:52px}
+}
+@media(max-width:480px){
+ #ae-primeros-pasos .ap-first-note{padding:21px 20px;display:block}
+ #ae-primeros-pasos .ap-first-note__seal{width:43px;height:43px;margin:0 0 6px}
+ #ae-primeros-pasos .ap-first-note .ap-first-note__key{font-size:16px}
+ #ae-primeros-pasos .ap-first-note p{font-size:14px}
+}
