@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.0',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.1',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -807,7 +807,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         '<div class="ae-atlas__heraldry"><div><small>ESTANDARTE DE LA LOCALIDAD</small><strong>'+esc(h.name||'Sin estandarte')+'</strong><p>'+esc(h.blazon||'')+'</p></div>'+
         civicArt(h.image,h.name||place.name,'ae-atlas__heraldry-art')+'</div>'+
         '<div class="ae-atlas__chronicle__folio"><small>ANALES DE BERGHEIM · '+esc(place.name)+'</small><h3>'+esc(r.title||place.name)+'</h3><div class="ae-atlas__prose">'+civicParagraphs(r.text)+'</div></div>'+
-        '<p class="ae-atlas__chronicle__editorial">'+esc(r.status||'Propuesta narrativa pendiente de revisión')+'</p></div>';
+        (r.byline?.name?'<footer class="ae-atlas__chronicle__signature"><span>De la pluma de</span><strong>'+esc(r.byline.name)+'</strong><em>'+esc(r.byline.role||'Cronista montaraz')+'</em></footer>':'')+'</div>';
     }
     if(tab==='faeandir'&&place.id==='place-010'&&civic.circle){
       const c=civic.circle,blocks=(c.sections||[]).map(s=>

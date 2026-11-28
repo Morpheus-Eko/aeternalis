@@ -1068,3 +1068,8 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__npc-feats p,#aeternalis-atlas .ae-atlas__npc-conflict p{margin:4px 0 0!important;color:#d0c2b0;font:14px/1.75 Georgia,serif}
 @media(max-width:650px){#aeternalis-atlas .ae-atlas__strategic-row{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__force-composition{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){#aeternalis-atlas .ae-atlas__force-composition{grid-template-columns:1fr}}
+
+#aeternalis-atlas .ae-atlas__chronicle__signature{display:flex;flex-direction:column;align-items:flex-end;gap:3px;padding:20px 7px 9px;margin:15px 0 0;border-top:1px solid #a58d6552;color:#d8c39e;text-align:right}
+#aeternalis-atlas .ae-atlas__chronicle__signature span{font:italic 12px/1.6 Georgia,serif;color:#b29b7a}
+#aeternalis-atlas .ae-atlas__chronicle__signature strong{font:italic 24px/1.4 Georgia,serif;letter-spacing:.02em;color:#e6cd9b}
+#aeternalis-atlas .ae-atlas__chronicle__signature em{font:italic 13px/1.5 Georgia,serif;color:#c0ae95}
