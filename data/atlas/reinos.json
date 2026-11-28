@@ -302,7 +302,7 @@
   },
   "yugen-amatsura": {
     "intro": [
-      "Amatsura es hogar de los Yūgen. Sus habitantes rinden culto a Eko. Los clanes Iwagiri, Hanamori y Shiranui participan en su organización feudal."
+      "Amatsura reúne los tres grandes dominios Yūgen: los Iwagiri de Yukishima, los Hanamori de Tetsumori y los Shiranui de Kazehara. Los Iwagiri concentran minas de hierro, arsenales y fortalezas septentrionales; los Hanamori administran extensas tierras cultivadas, graneros y las principales rutas comerciales del centro de la isla; los Shiranui gobiernan las costas del Tridente, sus casas de espada, puertos y territorios forestales. Sus habitantes veneran a Eko y hablan yamato y lengua común."
     ],
     "sections": [
       {
@@ -312,18 +312,47 @@
           "Tetsumori posee una presencia frecuente de kitsune y tanuki en sus zonas de cultivo, huertos y mercados, favorecida por la abundancia de alimentos y recursos.",
           "La adscripción de Tetsumori a uno de los grandes clanes de Amatsura todavía no está establecida."
         ]
+      },
+      {
+        "title": "Organización de los dominios",
+        "paragraphs": [
+          "Las casas Hanamori disponen de numerosos hogares sujetos a tributos agrícolas, contratos comerciales y obligaciones de servicio. Sus graneros y puestos de ruta concentran buena parte del movimiento de mercancías de Amatsura.",
+          "Yukishima obtiene hierro de sus montañas y mantiene numerosas tropas y defensas, pero recibe provisiones desde las comarcas agrícolas de Tetsumori. Kazehara cuenta con menos habitantes; sus grandes casas guerreras forman samuráis célebres por su ferocidad y custodian los accesos al bosque de Kirimori.",
+          "En las grandes ciudades se levantan residencias señoriales, templos, mercados y oficinas de registro. La mayor parte de los hogares de Amatsura depende del trabajo en campos, talleres, muelles y transportes, y dispone de recursos modestos."
+        ]
       }
     ]
   },
   "yugen-tridente": {
     "intro": [
-      "El Tridente reúne islas menores de Amatsura y el puerto costero Yūgen de Kazehara. Como en el resto de Amatsura, sus habitantes rinden culto a Eko."
+      "El Tridente reúne las islas y costas del dominio Shiranui. Su principal ciudad, Kazehara, es célebre por sus Grandes Casas de la Espada y por la ferocidad de los samuráis que se forman en sus academias. El territorio comprende puertos, fiordos, acantilados y el gran bosque de Kirimori, refugio de criaturas extraordinarias. Sus habitantes veneran a Eko, como en el resto de Amatsura."
     ],
     "sections": [
       {
-        "title": "Navegación",
+        "title": "El clan Shiranui y las Grandes Casas de la Espada",
         "paragraphs": [
-          "Kazehara se incorpora a la Carta Náutica como escala insular."
+          "El clan Shiranui administra Kazehara con el servicio de cinco grandes linajes marciales: Arakida, Kiryū, Hoshikawa, Tsukishiro y Kagetsu. Sus escuelas conservan métodos propios de esgrima y forman compañías utilizadas en guardias, expediciones y campañas.",
+          "El dominio dispone de menos habitantes y tropas que las grandes concentraciones de Yukishima y Tetsumori, pero sus samuráis son especialmente reconocidos por su ferocidad y destreza en el combate cercano."
+        ]
+      },
+      {
+        "title": "El bosque de Kirimori",
+        "paragraphs": [
+          "Un gran bosque antiguo ocupa una porción considerable del territorio Shiranui. Contiene árboles centenarios, quebradas, corrientes de agua y extensos parajes apenas transitados. Sus habitantes y las expediciones han registrado criaturas extraordinariamente raras y peligrosas, incluidas algunas de las especies forestales descritas en el bestiario de Amatsura.",
+          "Los caminos de acceso están vigilados y los mapas de las zonas interiores siguen incompletos. Las presencias registradas en el bosque son criaturas del entorno natural y no manifestaciones de la magia Kuro."
+        ]
+      },
+      {
+        "title": "El Templo de Kuro y los Descarriados",
+        "paragraphs": [
+          "El Templo de Kuro está situado entre fiordos y acantilados. Registra el uso de la bendición de Eko y sus consecuencias irreversibles para los Yūgen que la manifiestan.",
+          "Kazehara mantiene el único Distrito de los Descarriados de Amatsura, con dependencias de vivienda, custodia y atención para personas afectadas por la Corrupción. El templo no es sede de una divinidad distinta de Eko."
+        ]
+      },
+      {
+        "title": "Navegación y sustento",
+        "paragraphs": [
+          "Pesquerías, salazones, navegación, comercio marítimo y servicios a las compañías guerreras sostienen la economía de Kazehara. Las rutas de intercambio permiten adquirir parte de los alimentos y materiales necesarios para su población."
         ]
       }
     ]
