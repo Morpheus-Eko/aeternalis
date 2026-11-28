@@ -3007,10 +3007,15 @@
     "strategic": {
       "resources": {
         "intro": "El poder económico y militar del puerto descansa sobre el tráfico de personas, los cargamentos capturados, el armamento de abordaje y los recursos marinos.",
-        "items": [
-          "Pesca masiva en el Mar del Invierno y caza de tiburones; granos saqueados y bebidas almacenadas en barriles.",
-          "Cascadas subterráneas y cisternas de lluvia; agua dulce racionada para las travesías.",
-          "Compra y venta de esclavos de distintas razas y fundición de garfios, cadenas y espolones."
+        "entries": [
+          {
+            "title": "Alimentos y bebida",
+            "description": "Sobreviven de la pesca masiva en el Mar del Invierno y la caza de tiburones, acompañados de guisos espesos de granos saqueados y barriles interminables de ron y cerveza aguada, ya que el agua dulce de sus cascadas subterráneas y cisternas de lluvia se raciona para las travesías."
+          },
+          {
+            "title": "Economía",
+            "description": "Su motor principal es la compra, doma y venta de esclavos de todas las razas, además de la fundición de armamento de abordaje (garfios, cadenas y espolones)."
+          }
         ]
       },
       "defenses": {
@@ -3019,7 +3024,33 @@
           "El laberinto de arrecifes dificulta el acceso a la bahía.",
           "Los restos de galeones forman una muralla artificial conectada mediante estructuras suspendidas.",
           "La Campana de los Ahogados anuncia la partida de una flota a la guerra o un desafío mortal al líder del puerto."
-        ]
+        ],
+        "garrison": {
+          "total": 8000,
+          "composition": [
+            {
+              "pct": 42,
+              "name": "Infantería de fortaleza y guardias de acantilados"
+            },
+            {
+              "pct": 23,
+              "name": "Artilleros y defensores de torres y naufragios"
+            },
+            {
+              "pct": 17,
+              "name": "Compañías de abordaje destinadas al puerto"
+            },
+            {
+              "pct": 10,
+              "name": "Guardias de calabozos, fosos y depósitos"
+            },
+            {
+              "pct": 8,
+              "name": "Zapadores, transporte y auxiliares"
+            }
+          ],
+          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+        }
       },
       "threats": {
         "entries": [
@@ -3035,7 +3066,42 @@
       }
     },
     "npcs": [],
-    "districts": []
+    "districts": [],
+    "customs": [
+      {
+        "title": "Las Arenas de Salmuera",
+        "description": "En las playas bajas bajo los acantilados hay fosos de pelea enrejados donde los prisioneros rebeldes son obligados a batirse a duelo durante la marea baja; si ninguno mata a su oponente rápido, la subida de la marea los ahoga a ambos."
+      },
+      {
+        "title": "Bautizo de Escualo",
+        "description": "Ningún timonel es reconocido como capitán en Costa Sangrienta hasta que salta a las aguas rojas atado solo con una cuerda para cazar con arpón a un tiburón del invierno."
+      },
+      {
+        "title": "La Campana de los Ahogados",
+        "description": "En el muelle principal cuelga la campana de bronce del primer navío de la Compañía Solaria que desertó; solo se toca cuando una flota entera zarpa a la guerra o cuando el líder del puerto es desafiado a muerte."
+      }
+    ],
+    "demographic": {
+      "distribution": {},
+      "note": "Población estable estimada: 75.000 habitantes (intervalo orientativo: 60.000–90.000). Incluye residentes de diferentes condiciones jurídicas; no existe censo de esclavos ni de personas en tránsito. Cifra editorial propuesta a partir de la escala y funciones de la localidad, pendiente de validación del autor."
+    },
+    "indicators": {
+      "army": 91,
+      "ships": 82,
+      "walls": 96,
+      "buildings": 66,
+      "security": 29,
+      "trade": 78,
+      "food": 43,
+      "education": 25,
+      "health": 30,
+      "mining": 12,
+      "housing": 34,
+      "popularity": 37,
+      "gold": null
+    },
+    "metricsNote": "Capital militar y enclave esclavista extraordinariamente fortificado, con tropas y capitanes armados, pero violencia interna, agua dulce racionada y dependencia del saqueo y la pesca. Índices editoriales comparativos (0–100), inferidos de la descripción de la localidad; no son cifras económicas ni militares verificadas. El oro permanece sin cuantificar hasta definir el sistema monetario.",
+    "goldPending": false
   },
   "place-063": {
     "basic": {
@@ -3047,12 +3113,15 @@
     "strategic": {
       "resources": {
         "intro": "El cráter inundado aloja los principales astilleros piratas, instalaciones de reparación y talleres de despiece de criaturas abisales.",
-        "items": [
-          "Lago de agua dulce situado en la cima del volcán extinto, con cascadas que descienden hasta los muelles.",
-          "Pesca de altura, carne ahumada de monstruos marinos, jabalíes y frutas de selva.",
-          "Construcción, reparación, blindaje y modificación de embarcaciones de gran resistencia y potencia ofensiva.",
-          "Despiece de bestias marinas para obtener aceite combustible, escamas resistentes y huesos gigantescos.",
-          "Fuego de Abismo: aceite de bestias profundas que arde con llama verdosa y no se apaga con agua de mar."
+        "entries": [
+          {
+            "title": "Alimentos y agua",
+            "description": "Cuentan con el mejor suministro de agua dulce del archipiélago gracias a un lago de cráter en la cima de la montaña cuyas cascadas caen directamente hacia los muelles. Se alimentan de carne ahumada de monstruos marinos, pesca de altura, jabalíes salvajes y frutas tropicales de la jungla interior."
+          },
+          {
+            "title": "Economía",
+            "description": "Su riqueza proviene de la construcción y modificación de barcos (especializados en resistencia y poder de ataque) y del despiece de grandes criaturas marinas para extraer aceite combustible, cuero de escamas impenetrable y huesos gigantescos."
+          }
         ]
       },
       "defenses": {
@@ -3061,7 +3130,33 @@
           "Grúas colosales, cadenas, poleas y muelles suspendidos flanquean el canal de entrada.",
           "Los talleres modifican y blindan naves para resistir las condiciones del Mar del Invierno.",
           "Edificios construidos con cráneos y cajas torácicas de monstruos marinos colosales."
-        ]
+        ],
+        "garrison": {
+          "total": 3500,
+          "composition": [
+            {
+              "pct": 32,
+              "name": "Defensores del canal de entrada y muelles"
+            },
+            {
+              "pct": 24,
+              "name": "Guardias de astilleros, grúas y depósitos"
+            },
+            {
+              "pct": 20,
+              "name": "Infantería naval y escoltas de expediciones"
+            },
+            {
+              "pct": 14,
+              "name": "Vigías costeros y patrullas del cráter"
+            },
+            {
+              "pct": 10,
+              "name": "Ingenieros, sanidad y auxiliares"
+            }
+          ],
+          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+        }
       },
       "threats": {
         "entries": [
@@ -3077,7 +3172,42 @@
       }
     },
     "npcs": [],
-    "districts": []
+    "districts": [],
+    "customs": [
+      {
+        "title": "Arquitectura de Leviatán",
+        "description": "Los edificios más importantes, incluyendo la taberna principal y las oficinas de los maestres carpinteros, están construidos literalmente dentro de las cajas torácicas y cráneos blanqueados de monstruos marinos colosales varados hace siglos."
+      },
+      {
+        "title": "Fuego de Abismo",
+        "description": "El aceite que extraen de las bestias de aguas profundas arde con una llama verdosa que no se apaga con el agua de mar, siendo el recurso más codiciado para las catapultas y flechas incendiarias del archipiélago."
+      },
+      {
+        "title": "El Silencio del Cráter",
+        "description": "Los marineros locales rezan a Syran (dios de la locura) antes de salir a cazar en las fosas marinas, y tienen la estricta superstición de no silbar jamás dentro de la caldera para no despertar a las criaturas que duermen en el fondo del volcán inundado."
+      }
+    ],
+    "demographic": {
+      "distribution": {},
+      "note": "Población estable estimada: 50.000 habitantes (intervalo orientativo: 40.000–65.000). Incluye residentes de diferentes condiciones jurídicas; no existe censo de esclavos ni de personas en tránsito. Cifra editorial propuesta a partir de la escala y funciones de la localidad, pendiente de validación del autor."
+    },
+    "indicators": {
+      "army": 62,
+      "ships": 98,
+      "walls": 87,
+      "buildings": 88,
+      "security": 57,
+      "trade": 89,
+      "food": 76,
+      "education": 70,
+      "health": 55,
+      "mining": 19,
+      "housing": 54,
+      "popularity": 69,
+      "gold": null
+    },
+    "metricsNote": "Centro técnico e industrial de la flota pirata: astilleros, caza de bestias abisales y único canal de acceso. Alta capacidad naval y de talleres, abundante agua dulce, pero menos tropas de tierra que Costa Sangrienta. Índices editoriales comparativos (0–100), inferidos de la descripción de la localidad; no son cifras económicas ni militares verificadas. El oro permanece sin cuantificar hasta definir el sistema monetario.",
+    "goldPending": false
   },
   "place-061": {
     "basic": {
@@ -3089,12 +3219,15 @@
     "strategic": {
       "resources": {
         "intro": "La ciudad concentra el mercado negro, los intercambios de mercancías saqueadas, la información política y los servicios de ocio del archipiélago.",
-        "items": [
-          "Agua de manantiales interiores conducida hasta fuentes y casas de baños.",
-          "Pesca costera, vinos y especias de contrabando, frutas y producción de ron especiado y otros licores.",
-          "Casas de apuestas, burdeles de lujo, información y secretos políticos.",
-          "Alquimia ilegal, sustancias venenosas y narcóticas, reliquias y comercio de esclavos de compañía.",
-          "Redes clandestinas de acogida y trabajo para humanos con afinidad mágica que huyen de Ávalon."
+        "entries": [
+          {
+            "title": "Alimentos y agua",
+            "description": "Obtienen agua de manantiales en las colinas interiores, canalizada hacia fuentes y lujosas casas de baños. Aunque pescan en sus costas, su verdadera mesa se nutre del contrabando: vinos finos robados, especias exóticas, frutas dulces y la mayor producción de ron especiado y licores destilados de las islas."
+          },
+          {
+            "title": "Economía",
+            "description": "El motor local es el mercado negro, los burdeles de lujo, las casas de apuestas, la venta de información y secretos políticos, la alquimia ilegal (venenos y narcóticos) y el comercio de reliquias o esclavos de compañía."
+          }
         ]
       },
       "defenses": {
@@ -3102,7 +3235,33 @@
         "items": [
           "La Ley del Terciopelo restringe el uso de espadas en los establecimientos de negociación y ocio.",
           "Las Monedas de Cera son sellos de protección concedidos por los líderes del puerto y reconocidos frente a cazarrecompensas locales."
-        ]
+        ],
+        "garrison": {
+          "total": 4000,
+          "composition": [
+            {
+              "pct": 35,
+              "name": "Vigilantes portuarios y control de canales"
+            },
+            {
+              "pct": 25,
+              "name": "Guardias de mercados, casinos y salones protegidos"
+            },
+            {
+              "pct": 20,
+              "name": "Escoltas contratadas y fuerzas de la autoridad portuaria"
+            },
+            {
+              "pct": 12,
+              "name": "Patrullas de muelles y embarcaciones de vigilancia"
+            },
+            {
+              "pct": 8,
+              "name": "Servicios auxiliares y apoyo logístico"
+            }
+          ],
+          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+        }
       },
       "threats": {
         "entries": [
@@ -3118,6 +3277,41 @@
       }
     },
     "npcs": [],
-    "districts": []
+    "districts": [],
+    "customs": [
+      {
+        "title": "El Santuario de los Magos Fugitivos",
+        "description": "Los sótanos y callejones de Puerto Ramera son el mayor refugio clandestino para los humanos nacidos con afinidad mágica que escapan de Ávalon; aquí sobreviven ocultos fabricando pociones, leyendo la fortuna o sirviendo como guardaespaldas secretos, siempre con el miedo constante de ser traicionados y vendidos como baterías humanas para recargar Piedra Umbra."
+      },
+      {
+        "title": "La Ley del Terciopelo",
+        "description": "En el interior de los burdeles, casinos y salones de subastas está prohibido desenvainar acero. Si dos enemigos se encuentran dentro, solo pueden atacarse con palabras, apuestas o veneno disimulado; quien derrame sangre con espada rompe la paz del puerto y amanece flotando en el canal con los bolsillos llenos de piedras."
+      },
+      {
+        "title": "Las Monedas de Cera",
+        "description": "Cuando un capitán o fugitivo compra la protección de los líderes del puerto, recibe un sello de cera roja endurecida con una marca secreta; mientras lo porte, ningún cazarrecompensas dentro de la isla tiene permitido tocarlo."
+      }
+    ],
+    "demographic": {
+      "distribution": {},
+      "note": "Población estable estimada: 100.000 habitantes (intervalo orientativo: 80.000–120.000). Incluye residentes de diferentes condiciones jurídicas; no existe censo de esclavos ni de personas en tránsito. Cifra editorial propuesta a partir de la escala y funciones de la localidad, pendiente de validación del autor."
+    },
+    "indicators": {
+      "army": 43,
+      "ships": 79,
+      "walls": 48,
+      "buildings": 86,
+      "security": 54,
+      "trade": 98,
+      "food": 63,
+      "education": 52,
+      "health": 60,
+      "mining": 8,
+      "housing": 50,
+      "popularity": 76,
+      "gold": null
+    },
+    "metricsNote": "Polo principal de intercambio, información y mercado negro, con actividad portuaria intensa pero sin grandes fortificaciones ni ejército convencional. El orden interno depende de la Ley del Terciopelo y de fuerzas privadas. Índices editoriales comparativos (0–100), inferidos de la descripción de la localidad; no son cifras económicas ni militares verificadas. El oro permanece sin cuantificar hasta definir el sistema monetario.",
+    "goldPending": false
   }
 }
