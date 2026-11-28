@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-amatsura-yamato-lengua-comun-v12",
+  "revision": "2026-11-28-tetsumori-civico-npcs-12-demografia-distritos-cronica-v13",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -282,12 +282,19 @@
       ],
       "tradeLink": "Alimentos hacia Yukishima; herramientas e hierro desde Yukishima",
       "loreStatus": "descripción general incorporada; desarrollo de distritos y personajes en curso",
-      "demography": "Por definir; la presencia de kitsune y tanuki se documenta sin inferir composición racial",
+      "demography": "Censo urbano y rural; proporciones raciales todavía por definir",
       "ruralPopulationEstimated": 1500000,
       "totalPopulationEstimated": 3000000,
       "peasantLevyEstimated": 90000,
       "permanentGarrisonEstimated": 32000,
-      "generalDescriptionParagraphs": 9
+      "generalDescriptionParagraphs": 9,
+      "npcs": 12,
+      "chronicle": true,
+      "pending": [
+        "Clan soberano",
+        "Estandarte e ilustraciones",
+        "Sistema económico monetario"
+      ]
     },
     "languages": [
       "Yamato",
