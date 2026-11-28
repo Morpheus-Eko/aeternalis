@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-2700000-yukishima-900000-v7",
+  "revision": "2026-11-28-amatsura-yukishima-minas-tetsumori-granja-v8",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -265,8 +265,23 @@
       "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones",
       "indicatorScale": "0–100 (valoración editorial para el Atlas)",
       "indicatorSet": 12,
-      "importantNpcs": 10
+      "importantNpcs": 10,
+      "primaryMining": "Hierro en las montañas próximas a Yukishima",
+      "miningIndicator": 94
     },
-    "religion": "Eko; culto compartido por toda Amatsura, incluyendo El Tridente"
+    "religion": "Eko; culto compartido por toda Amatsura, incluyendo El Tridente",
+    "tetsumori": {
+      "placeId": "place-317",
+      "identity": "Ciudad comercial y principal abastecedora agrícola de Amatsura",
+      "urbanPopulationEstimated": 1200000,
+      "garrisonEstimated": 32000,
+      "districts": 9,
+      "frequentCreatures": [
+        "kitsune",
+        "tanuki"
+      ],
+      "tradeLink": "Alimentos hacia Yukishima; herramientas e hierro desde Yukishima",
+      "loreStatus": "propuesta editorial sujeta a revisión"
+    }
   }
 }
