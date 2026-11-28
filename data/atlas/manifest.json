@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-kazehara-presentacion-descripcion-visible-v16",
+  "revision": "2026-11-28-archipielago-esclavos-tres-puertos-lore-v17",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -342,5 +342,40 @@
       "generalDescriptionSource": "localidades/yugen.json y respaldo en fichas-civicas.json",
       "generalDescriptionTab": "Presentación"
     }
+  },
+  "piratas": {
+    "designation": "Archipiélago de los Esclavos · Confederación de las Aguas Libres",
+    "originEra": "Quinta Era",
+    "originYear": 220,
+    "origin": "Deserciones de la Compañía Solaria",
+    "cities": [
+      {
+        "name": "Costa Sangrienta",
+        "id": "place-062",
+        "founded": 222,
+        "specialty": "El Bastión de la Esclavitud y la Guerra",
+        "resources": 2,
+        "curiosities": 3
+      },
+      {
+        "name": "Bahía Kraken",
+        "id": "place-063",
+        "founded": 224,
+        "specialty": "La Caldera de los Monstruos y el Astillero",
+        "resources": 2,
+        "curiosities": 3
+      },
+      {
+        "name": "Puerto Ramera",
+        "id": "place-061",
+        "founded": 224,
+        "specialty": "El Nido de Terciopelo y el Mercado Negro",
+        "resources": 2,
+        "curiosities": 3
+      }
+    ],
+    "atlasPresentation": "Descripción general, recursos y curiosidades completos",
+    "demography": "No definida",
+    "npcStatus": "Pendiente"
   }
 }
