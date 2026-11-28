@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-yukishima-indicadores-completos-v5",
+  "revision": "2026-11-28-amatsura-yukishima-pnj-v6",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -258,7 +258,8 @@
       "status": "ficha descriptiva ampliada",
       "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones",
       "indicatorScale": "0–100 (valoración editorial para el Atlas)",
-      "indicatorSet": 12
+      "indicatorSet": 12,
+      "importantNpcs": 10
     },
     "religion": "Eko; culto compartido por toda Amatsura, incluyendo El Tridente"
   }
