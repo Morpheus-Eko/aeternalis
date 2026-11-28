@@ -6,7 +6,7 @@
     "y": 669.6,
     "faction": "pirate",
     "description": "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.\n\nEs una ciudad laberíntica, húmeda y seductora, levantada sobre pilotes de madera, canales estrechos y cascos de barcos viejos reconvertidos en salones de fiesta. A diferencia de la oscuridad de Bahía Kraken o la brutalidad de Costa Sangrienta, Puerto Ramera brilla toda la noche bajo miles de faroles de papel y cristal en tonos púrpuras y carmesíes, haciendo honor a su emblema: una vela roja y llama luminosa en la oscuridad sobre fondo morado oscuro.",
-    "population": "",
+    "population": "100.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Litoral de canales estrechos, pilotes de madera, viejos cascos navales y colinas de manantiales",
     "race": "Mixta",
@@ -55,28 +55,8 @@
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
-    "aspects": [
-      {
-        "title": "Recursos · Alimentos y agua",
-        "text": "Obtienen agua de manantiales en las colinas interiores, canalizada hacia fuentes y lujosas casas de baños. Aunque pescan en sus costas, su verdadera mesa se nutre del contrabando: vinos finos robados, especias exóticas, frutas dulces y la mayor producción de ron especiado y licores destilados de las islas."
-      },
-      {
-        "title": "Recursos · Economía",
-        "text": "El motor local es el mercado negro, los burdeles de lujo, las casas de apuestas, la venta de información y secretos políticos, la alquimia ilegal (venenos y narcóticos) y el comercio de reliquias o esclavos de compañía."
-      },
-      {
-        "title": "Datos curiosos · El Santuario de los Magos Fugitivos",
-        "text": "Los sótanos y callejones de Puerto Ramera son el mayor refugio clandestino para los humanos nacidos con afinidad mágica que escapan de Ávalon; aquí sobreviven ocultos fabricando pociones, leyendo la fortuna o sirviendo como guardaespaldas secretos, siempre con el miedo constante de ser traicionados y vendidos como baterías humanas para recargar Piedra Umbra."
-      },
-      {
-        "title": "Datos curiosos · La Ley del Terciopelo",
-        "text": "En el interior de los burdeles, casinos y salones de subastas está prohibido desenvainar acero. Si dos enemigos se encuentran dentro, solo pueden atacarse con palabras, apuestas o veneno disimulado; quien derrame sangre con espada rompe la paz del puerto y amanece flotando en el canal con los bolsillos llenos de piedras."
-      },
-      {
-        "title": "Datos curiosos · Las Monedas de Cera",
-        "text": "Cuando un capitán o fugitivo compra la protección de los líderes del puerto, recibe un sello de cera roja endurecida con una marca secreta; mientras lo porte, ningún cazarrecompensas dentro de la isla tiene permitido tocarlo."
-      }
-    ]
+    "aspects": [],
+    "curiosities": []
   },
   {
     "id": "place-062",
@@ -85,7 +65,7 @@
     "y": 637.8,
     "faction": "pirate",
     "description": "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.\n\nLa ciudad se alza sobre acantilados de roca rojiza rodeados por un laberinto de arrecifes afilados. Los cascos destrozados de docenas de galeones encallados forman una muralla artificial alrededor de la bahía, conectados entre sí por puentes colgantes, pasarelas de madera húmeda y torres de vigilancia artilladas. El aire huele permanentemente a salitre, óxido, sangre y humo de forja.",
-    "population": "",
+    "population": "75.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Acantilados de roca rojiza, bahía rodeada de arrecifes y cascos de galeones encallados",
     "race": "Mixta",
@@ -130,28 +110,8 @@
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
-    "aspects": [
-      {
-        "title": "Recursos · Alimentos y bebida",
-        "text": "Sobreviven de la pesca masiva en el Mar del Invierno y la caza de tiburones, acompañados de guisos espesos de granos saqueados y barriles interminables de ron y cerveza aguada, ya que el agua dulce de sus cascadas subterráneas y cisternas de lluvia se raciona para las travesías."
-      },
-      {
-        "title": "Recursos · Economía",
-        "text": "Su motor principal es la compra, doma y venta de esclavos de todas las razas, además de la fundición de armamento de abordaje (garfios, cadenas y espolones)."
-      },
-      {
-        "title": "Datos curiosos · Las Arenas de Salmuera",
-        "text": "En las playas bajas bajo los acantilados hay fosos de pelea enrejados donde los prisioneros rebeldes son obligados a batirse a duelo durante la marea baja; si ninguno mata a su oponente rápido, la subida de la marea los ahoga a ambos."
-      },
-      {
-        "title": "Datos curiosos · Bautizo de Escualo",
-        "text": "Ningún timonel es reconocido como capitán en Costa Sangrienta hasta que salta a las aguas rojas atado solo con una cuerda para cazar con arpón a un tiburón del invierno."
-      },
-      {
-        "title": "Datos curiosos · La Campana de los Ahogados",
-        "text": "En el muelle principal cuelga la campana de bronce del primer navío de la Compañía Solaria que desertó; solo se toca cuando una flota entera zarpa a la guerra o cuando el líder del puerto es desafiado a muerte."
-      }
-    ]
+    "aspects": [],
+    "curiosities": []
   },
   {
     "id": "place-063",
@@ -160,7 +120,7 @@
     "y": 646.3,
     "faction": "pirate",
     "description": "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.\n\nLa localidad está construida de forma vertical dentro del cráter inundado de un volcán extinto rodeado de selva espesa. Sus aguas interiores son tan profundas que lucen casi negras, reflejando los colores de su estandarte: un Kraken de plata sobre fondo azul oscuro casi negro. La única entrada es un estrecho canal de piedra flanqueado por grúas colosales, poleas, cadenas oxidadas y muelles suspendidos donde cuelgan los cadáveres de bestias abisales recién cazadas.",
-    "population": "",
+    "population": "50.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Cráter de volcán extinto inundado, selva espesa y lago de cráter en la cima",
     "race": "Mixta",
@@ -209,27 +169,7 @@
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
-    "aspects": [
-      {
-        "title": "Recursos · Alimentos y agua",
-        "text": "Cuentan con el mejor suministro de agua dulce del archipiélago gracias a un lago de cráter en la cima de la montaña cuyas cascadas caen directamente hacia los muelles. Se alimentan de carne ahumada de monstruos marinos, pesca de altura, jabalíes salvajes y frutas tropicales de la jungla interior."
-      },
-      {
-        "title": "Recursos · Economía",
-        "text": "Su riqueza proviene de la construcción y modificación de barcos (especializados en resistencia y poder de ataque) y del despiece de grandes criaturas marinas para extraer aceite combustible, cuero de escamas impenetrable y huesos gigantescos."
-      },
-      {
-        "title": "Datos curiosos · Arquitectura de Leviatán",
-        "text": "Los edificios más importantes, incluyendo la taberna principal y las oficinas de los maestres carpinteros, están construidos literalmente dentro de las cajas torácicas y cráneos blanqueados de monstruos marinos colosales varados hace siglos."
-      },
-      {
-        "title": "Datos curiosos · Fuego de Abismo",
-        "text": "El aceite que extraen de las bestias de aguas profundas arde con una llama verdosa que no se apaga con el agua de mar, siendo el recurso más codiciado para las catapultas y flechas incendiarias del archipiélago."
-      },
-      {
-        "title": "Datos curiosos · El Silencio del Cráter",
-        "text": "Los marineros locales rezan a Syran (dios de la locura) antes de salir a cazar en las fosas marinas, y tienen la estricta superstición de no silbar jamás dentro de la caldera para no despertar a las criaturas que duermen en el fondo del volcán inundado."
-      }
-    ]
+    "aspects": [],
+    "curiosities": []
   }
 ]
