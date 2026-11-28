@@ -778,8 +778,8 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const aspects=current&&place.aspects?.length?`<h3>Costumbres, poder y particularidades</h3><div class="ae-atlas__lore-aspects">${place.aspects.map(a=>`<section><h4>${esc(a.title)}</h4><p>${esc(a.text)}</p></section>`).join('')}</div>`:'';
       const tension=current&&place.tension?`<h3>Conflicto característico</h3><p>${esc(place.tension)}</p>`:'';
       const curiosities=current&&place.curiosities?.length?`<h3>Datos, curiosidades y conflictos</h3>${place.curiosities.map(x=>`<p>${esc(x)}</p>`).join('')}`:'';
-      const scheme=place.faction==='nordic'?'':(current&&place.sourceScheme?`<details class="ae-atlas__source-note"><summary>Ficha del esquema vigente</summary><p>${esc(place.sourceScheme)}</p></details>`:'');
-      return `${firstImage}<div class="ae-atlas__prose">${prose}${aspects}${tension}${curiosities}${scheme}</div>${!current&&place.faction!=='nordic'?'<p class="ae-atlas__editor-note">Ficha parcialmente documentada. No se incluyen datos obsoletos.</p>':''}`;
+
+      return `${firstImage}<div class="ae-atlas__prose">${prose}${aspects}${tension}${curiosities}</div>`;
     }
     if(tab==='basic')return `
       <h3>Gobierno e instituciones</h3>
