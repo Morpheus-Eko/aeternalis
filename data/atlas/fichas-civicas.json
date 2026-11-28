@@ -157,7 +157,15 @@
         "image": "",
         "description": "Recinto de templos, cementerios, santuarios familiares y escuelas de estudio situadas en las laderas superiores. Los custodios mantienen genealogías, registros funerarios, bibliotecas y espacios de ceremonia. Parte de las academias instruye en filosofía y prácticas asociadas al Kushidō, la Senda del Sacrificio. Durante las festividades de invierno, procesiones con faroles recorren los caminos de piedra y las escalinatas del distrito."
       }
-    ]
+    ],
+    "demographic": {
+      "distribution": {
+        "Yūgen": 99,
+        "Otros": 1
+      },
+      "aggregateOtherRaces": true,
+      "otherRacesLabel": "El 1 % agrupa a las demás razas."
+    }
   },
   "place-317": {
     "basic": {
