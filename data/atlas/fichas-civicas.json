@@ -53,12 +53,12 @@
     },
     "strategic": {
       "resources": {
-        "intro": "Yukishima reúne mercados, depósitos y talleres que abastecen tanto a sus habitantes como a las guarniciones del norte de Amatsura.",
+        "intro": "Yukishima reúne minas de hierro, galerías de extracción, talleres, depósitos y arsenales, además de mercados y almacenes que abastecen a sus habitantes y guarniciones.",
         "items": [
-          "Los valles y asentamientos dependientes aportan cosechas estacionales, animales, madera y carbón; la mayor parte de los cereales almacenables llega mediante caravanas desde regiones de clima más templado.",
-          "Las casas mercantiles administran depósitos de alimentos, transportes, crédito y suministro de combustible. Los almacenes del dominio mantienen inventarios independientes para las fuerzas militares.",
-          "Los talleres de Kurogane reparan armaduras, armas, herramientas, ruedas, arreos y herrajes; también reciben suministros metalúrgicos procedentes de Tetsumori.",
-          "Los molinos, cisternas, canales y cuadrillas de conservación de caminos sostienen las actividades urbanas durante los meses de nieve."
+          "Las montañas del dominio Iwagiri contienen yacimientos de hierro. Minas, pozos y galerías alimentan la extracción, el acarreo de mineral y el trabajo de hornos y talleres próximos a la ciudad.",
+          "Los distritos de Kurogane reciben mineral de los enclaves mineros de Yukishima para fundirlo, trabajarlo y transformarlo en lingotes, herramientas, piezas de armadura, herrajes y material destinado a los arsenales.",
+          "Las comarcas agrícolas de Tetsumori envían cereales, legumbres, productos conservados y otros alimentos a Yukishima. Las casas mercantiles y la intendencia mantienen depósitos de provisiones, combustible y equipo de campaña.",
+          "Los valles y asentamientos próximos aportan madera, carbón, animales, cosechas de temporada y transporte; los caminos de montaña y las cuadrillas de mantenimiento sostienen el movimiento de mercancías durante el invierno."
         ]
       },
       "defenses": {
@@ -212,7 +212,7 @@
         "id": "place-316-d3",
         "name": "Kurogane — Los Patios Negros",
         "image": "",
-        "description": "Conjunto de talleres, herrerías, carpinterías, almacenes y fundiciones menores. Aquí se fabrican y reparan piezas de armaduras, herramientas, carros, cierres de puertas, herrajes y equipo de campaña. Los talleres reciben metal de Tetsumori y combustible de los territorios forestales. El movimiento de materiales comienza antes del amanecer y las chimeneas permanecen encendidas durante buena parte del invierno."
+        "description": "Distrito de talleres, herrerías, hornos, almacenes y fundiciones que recibe mineral de hierro de las montañas de Yukishima. Las caravanas mineras descargan mena, herramientas y combustible en los patios de Kurogane, desde donde se distribuyen lingotes, piezas de armaduras, útiles agrícolas, herrajes y equipamiento de campaña. Los talleres se organizan por oficios y contratos; el movimiento de materiales comienza antes del amanecer y las chimeneas permanecen encendidas durante buena parte del invierno."
       },
       {
         "id": "place-316-d4",
@@ -257,44 +257,159 @@
       "food": 56,
       "education": 74,
       "health": 63,
-      "mining": 25,
+      "mining": 94,
       "housing": 47,
       "popularity": 68
     }
   },
   "place-317": {
     "basic": {
-      "government": "Orden feudal Yūgen; autoridad local por documentar",
-      "capital": null,
+      "government": "Autoridad territorial por definir; magistraturas urbanas, administradores de graneros, agua y mercados",
+      "capital": "Gran ciudad agrícola y mercantil de Amatsura",
       "religion": "Culto a Eko",
       "language": null
     },
     "strategic": {
-      "resources": null,
-      "defenses": null,
-      "threats": null
+      "resources": {
+        "intro": "Tetsumori concentra una extensa producción agraria, almacenes y mercados desde los que se abastecen numerosas ciudades de Amatsura.",
+        "items": [
+          "Sus llanuras y comarcas interiores mantienen arrozales, campos de cereales, huertos de frutales, cultivos de verduras, legumbres y granjas de animales.",
+          "Los canales de riego, acequias, molinos y depósitos de agua sostienen la actividad agrícola de las comunidades que rodean la ciudad.",
+          "Mercados mayoristas, graneros públicos y privados, cooperativas de transportistas, casas de contratación y muelles organizan la recepción y distribución de grandes cargamentos de alimentos.",
+          "Tetsumori envía alimentos a los territorios montañosos de Yukishima y recibe hierro, herramientas y piezas fabricadas a partir de sus minas.",
+          "La disponibilidad de alimentos y otros recursos favorece la presencia frecuente de kitsune y tanuki en huertos, caminos rurales y zonas habitadas de la periferia."
+        ]
+      },
+      "defenses": {
+        "intro": "La ciudad protege sus mercados, graneros, caminos agrícolas, obras de riego y muelles mediante una guarnición permanente y cuerpos de vigilancia de mercancías.",
+        "garrison": {
+          "total": 32000,
+          "composition": [
+            {
+              "pct": 36,
+              "name": "Infantería de guarnición y defensa de puertas"
+            },
+            {
+              "pct": 22,
+              "name": "Guardias de caminos, graneros y convoyes"
+            },
+            {
+              "pct": 17,
+              "name": "Vigilancia de mercados, canales y puertos"
+            },
+            {
+              "pct": 15,
+              "name": "Arqueros y unidades de reconocimiento rural"
+            },
+            {
+              "pct": 10,
+              "name": "Zapadores, sanidad y auxiliares de transporte"
+            }
+          ],
+          "note": "Estimación inicial; no incluye levas rurales, guardias privadas ni refuerzos de otras provincias."
+        },
+        "items": [
+          "Las rutas de los campos a los graneros cuentan con puestos de vigilancia, puntos de pesaje y patrullas de escolta.",
+          "Las puertas de la ciudad controlan el ingreso de convoyes agrícolas y animales, con inspecciones de cargas y documentación comercial.",
+          "Los muelles y depósitos de mercancías disponen de guardias destinados a la protección del comercio y el orden portuario."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Crecidas y rotura de canales",
+            "description": "Las lluvias intensas pueden desbordar acequias, deteriorar caminos y afectar cosechas. Cuadrillas de regadío y administradores de aguas trabajan en la reparación de diques y compuertas."
+          },
+          {
+            "title": "Plagas y pérdidas de cosechas",
+            "description": "Los almacenistas y funcionarios agrícolas inspeccionan campos y depósitos para identificar plagas, humedad, contaminación y pérdida de grano."
+          },
+          {
+            "title": "Tránsito de grandes convoyes",
+            "description": "En época de cosecha, los caminos próximos a las puertas y muelles se congestionan con carros, arrieros y vendedores. La magistratura establece turnos de descarga y zonas de espera para mercancías perecederas."
+          }
+        ]
+      }
     },
     "npcs": [],
     "districts": [
       {
         "id": "place-317-d1",
-        "name": "Barrio de las Forjas",
-        "description": "Propuesta editorial, pendiente de canon. Artesanos que reparan instrumentos, herramientas y equipo guerrero.",
-        "image": ""
+        "name": "Shirohara — La Ciudadela de los Registros",
+        "image": "",
+        "description": "Centro de gobierno y administración territorial. Alberga residencias oficiales, magistraturas, archivos tributarios, registros de tierras, salas de contratación pública y dependencias encargadas de caminos y graneros. Sus escribanos revisan los inventarios de cosechas, los contratos de abastecimiento y las obligaciones de las comunidades rurales."
       },
       {
         "id": "place-317-d2",
-        "name": "Terrazas del Cerezo",
-        "description": "Propuesta editorial, pendiente de canon. Barrio residencial y mercados entre los caminos y los cultivos de la ladera.",
-        "image": ""
+        "name": "Inahata — Los Campos del Arroz",
+        "image": "",
+        "description": "Distrito de transición entre los barrios urbanos y la gran llanura cultivada. Sus acequias riegan arrozales y parcelas de temporada; numerosos caminos unen las casas de los agricultores con los molinos, las eras de secado y los mercados. En las cosechas, los carros y las cuadrillas de trabajadores ocupan las vías principales desde el amanecer."
       },
       {
         "id": "place-317-d3",
-        "name": "Puertas del Este",
-        "description": "Propuesta editorial, pendiente de canon. Acceso defensivo al camino desde Yukishima y a las rutas de la ribera.",
-        "image": ""
+        "name": "Hanazono — Los Huertos",
+        "image": "",
+        "description": "Amplia zona de huertos frutales, jardines productivos, campos de hortalizas y pequeñas aldeas absorbidas por la expansión urbana. Entre arboledas y graneros se encuentran posadas, puestos de venta y santuarios rurales. Kitsune y tanuki son frecuentes en los lindes de las parcelas, los caminos y las proximidades de viviendas y depósitos."
+      },
+      {
+        "id": "place-317-d4",
+        "name": "Kuranomachi — Los Grandes Graneros",
+        "image": "",
+        "description": "Distrito de silos, almacenes elevados, patios de clasificación y oficinas de pesaje. Los administradores mantienen registros de cantidades, procedencia y destino de los cargamentos. Los comerciantes alquilan espacios de depósito, mientras las autoridades conservan reservas destinadas al abastecimiento urbano y a los contratos con otras provincias."
+      },
+      {
+        "id": "place-317-d5",
+        "name": "Ōichi — El Gran Mercado",
+        "image": "",
+        "description": "Núcleo comercial donde confluyen agricultores, mayoristas, prestamistas, compradores de otras provincias y representantes de gremios. En sus calles se negocian cosechas futuras, animales, semillas, conservas, herramientas y contratos de transporte. Casas de cambio y alojamientos para mercaderes ocupan varias manzanas del distrito."
+      },
+      {
+        "id": "place-317-d6",
+        "name": "Minatogawa — Los Muelles del Estuario",
+        "image": "",
+        "description": "Sector portuario dedicado a recibir mercancías y embarcar alimentos hacia otros territorios. Comprende muelles de carga, lonjas, aduanas, almacenes, talleres de mantenimiento y alojamientos para transportistas y marineros. Las rutas terrestres conectan este distrito con los graneros y mercados interiores."
+      },
+      {
+        "id": "place-317-d7",
+        "name": "Aomizu — Los Canales de Agua",
+        "image": "",
+        "description": "Distrito de instalaciones hidráulicas, molinos, estanques y depósitos de agua. Sus administradores mantienen compuertas y acequias que alimentan tanto barrios urbanos como tierras cultivadas. Los trabajos de limpieza y reparación se organizan según el calendario agrícola y los períodos de lluvias."
+      },
+      {
+        "id": "place-317-d8",
+        "name": "Shitamachi — Los Barrios de Oficios",
+        "image": "",
+        "description": "Área residencial y artesanal densamente poblada. Reúne viviendas colectivas, cocinas, baños públicos, carpinterías, talleres de carros, herrerías de herramientas agrícolas, casas de té y pequeños establecimientos de servicios. Buena parte del personal que trabaja en mercados, muelles y almacenes reside en estas calles."
+      },
+      {
+        "id": "place-317-d9",
+        "name": "Ekōzan — La Colina de Eko",
+        "image": "",
+        "description": "Complejo de templos, escuelas, bibliotecas, cementerios y recintos ceremoniales dedicados a Eko. Sus instituciones conservan registros familiares y reciben peregrinos de los asentamientos rurales. Durante las festividades de siembra y cosecha, comunidades agrícolas y gremios comerciales realizan procesiones y ofrendas."
       }
-    ]
+    ],
+    "demographic": {
+      "distribution": {
+        "Yūgen": 98,
+        "Otros": 2
+      },
+      "aggregateOtherRaces": true,
+      "otherRacesLabel": "El 2 % agrupa a las demás razas. La presencia de kitsune y tanuki no se contabiliza en este porcentaje."
+    },
+    "indicators": {
+      "army": 72,
+      "ships": 52,
+      "walls": 72,
+      "buildings": 92,
+      "security": 76,
+      "trade": 96,
+      "food": 98,
+      "education": 75,
+      "health": 74,
+      "mining": 12,
+      "housing": 65,
+      "popularity": 82
+    }
   },
   "place-318": {
     "basic": {
