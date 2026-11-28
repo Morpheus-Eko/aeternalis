@@ -793,22 +793,23 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       </dl>`;
     if(tab==='demography') {
       const distribution=civic.demographic.distribution||{};
+      const hasRaceData=Object.keys(distribution).length>0;
       const raceGroups=civic.demographic.aggregateOtherRaces===true?CITY_RACES.filter(([name])=>name==='Yūgen'||name==='Otros'):CITY_RACES;
-      return `<h3>Población y composición racial</h3><div class="ae-atlas__civic-population">${civicFact('Población total',place.population)}${civic.demographic.enslaved!=null?civicFact('Personas esclavizadas',Number(civic.demographic.enslaved).toLocaleString('es-CL')+' · '+civic.demographic.shareSlavery+' %'):''}</div>
-      <div class="ae-atlas__races-grid">${raceGroups.map(([name,color,glyph])=>{
+      return `<h3>Población y composición racial</h3><div class="ae-atlas__civic-population">${civicFact('Población total',place.population)}${typeof civic.demographic.urban==='number'?civicFact('Población urbana',civic.demographic.urban.toLocaleString('es-CL')):''}${typeof civic.demographic.rural==='number'?civicFact('Población rural',civic.demographic.rural.toLocaleString('es-CL')):''}${civic.demographic.enslaved!=null?civicFact('Personas esclavizadas',Number(civic.demographic.enslaved).toLocaleString('es-CL')+' · '+civic.demographic.shareSlavery+' %'):''}</div>
+      ${hasRaceData?`<div class="ae-atlas__races-grid">${raceGroups.map(([name,color,glyph])=>{
         const v=distribution[name]??null;
         return `<div class="ae-atlas__race-card" style="--ae-race-color:${color}"><span>${esc(name)}</span><span aria-hidden="true">${esc(glyph)}</span>${metricValue(v)}</div>`;
-      }).join('')}</div>
+      }).join('')}</div>` : ''}
       ${civic.demographic.aggregateOtherRaces&&civic.demographic.otherRacesLabel?'<p class="ae-atlas__civic-lead">'+esc(civic.demographic.otherRacesLabel)+'</p>':''}`;
     }
 
     if(tab==='chronicle'&&civic.chronicle){
       const h=civic.heraldry||{},r=civic.chronicle;
       return '<div class="ae-atlas__chronicle">'+
-        '<div class="ae-atlas__heraldry"><div><small>ESTANDARTE DE LA LOCALIDAD</small><strong>'+esc(h.name||'Sin estandarte')+'</strong><p>'+esc(h.blazon||'')+'</p></div>'+
-        civicArt(h.image,h.name||place.name,'ae-atlas__heraldry-art')+'</div>'+
-        '<div class="ae-atlas__chronicle__folio"><small>ANALES DE BERGHEIM · '+esc(place.name)+'</small><h3>'+esc(r.title||place.name)+'</h3><div class="ae-atlas__prose">'+civicParagraphs(r.text)+'</div></div>'+
-        (r.byline?.name?'<footer class="ae-atlas__chronicle__signature"><span>De la pluma de</span><strong>'+esc(r.byline.name)+'</strong><em>'+esc(r.byline.role||'Cronista montaraz')+'</em></footer>':'')+'</div>';
+        (civic.heraldry?'<div class="ae-atlas__heraldry"><div><small>ESTANDARTE DE LA LOCALIDAD</small><strong>'+esc(h.name||'Sin estandarte')+'</strong><p>'+esc(h.blazon||'')+'</p></div>'+
+        civicArt(h.image,h.name||place.name,'ae-atlas__heraldry-art')+'</div>':'')+
+        '<div class="ae-atlas__chronicle__folio"><small>'+(place.faction==='yugen'?'ANALES DE AMATSURA':'ANALES DE BERGHEIM')+' · '+esc(place.name)+'</small><h3>'+esc(r.title||place.name)+'</h3><div class="ae-atlas__prose">'+civicParagraphs(r.text)+'</div></div>'+
+        (r.byline?.name?'<footer class="ae-atlas__chronicle__signature"><span>De la pluma de</span><strong>'+esc(r.byline.name)+'</strong><em>'+esc(r.byline.role||(place.faction==='yugen'?'Cronista de Amatsura':'Cronista montaraz'))+'</em></footer>':'')+'</div>';
     }
     if(tab==='faeandir'&&place.id==='place-010'&&civic.circle){
       const c=civic.circle,blocks=(c.sections||[]).map(s=>
