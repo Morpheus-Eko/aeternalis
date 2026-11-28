@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-tetsumori-3000000-levas-campesinas-v10",
+  "revision": "2026-11-28-tetsumori-descripcion-general-extensa-v11",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -281,12 +281,13 @@
         "tanuki"
       ],
       "tradeLink": "Alimentos hacia Yukishima; herramientas e hierro desde Yukishima",
-      "loreStatus": "propuesta editorial sujeta a revisión",
+      "loreStatus": "descripción general incorporada; desarrollo de distritos y personajes en curso",
       "demography": "Por definir; la presencia de kitsune y tanuki se documenta sin inferir composición racial",
       "ruralPopulationEstimated": 1500000,
       "totalPopulationEstimated": 3000000,
       "peasantLevyEstimated": 90000,
-      "permanentGarrisonEstimated": 32000
+      "permanentGarrisonEstimated": 32000,
+      "generalDescriptionParagraphs": 9
     }
   }
 }
