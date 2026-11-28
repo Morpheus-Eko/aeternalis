@@ -680,7 +680,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     basic:{capital:null,government:null,religion:null,language:null},
     demographic:{distribution:{},enslaved:null,shareSlavery:null},
     strategic:{resources:null,defenses:null,threats:null},
-    chronicle:null,heraldry:null,circle:null,goldPending:false,
+    swordHouses:null,chronicle:null,heraldry:null,circle:null,goldPending:false,
     indicators:{gold:null,army:null,ships:null,walls:null,buildings:null,security:null,trade:null,food:null,education:null,health:null,mining:null,housing:null,popularity:null},
     npcs:[], districts:[]
   });
@@ -693,6 +693,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       indicators:{...base.indicators,...(patch.indicators||{})},
       npcs:Array.isArray(patch.npcs)?patch.npcs:[],
       districts:Array.isArray(patch.districts)?patch.districts:[],
+    swordHouses:patch.swordHouses||null,
       chronicle:patch.chronicle||null,
       heraldry:patch.heraldry||null,
       circle:place.id==='place-010'?(patch.circle||null):null,
@@ -721,6 +722,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['demography','Demografía'],['strategic','Entorno estratégico'],
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
+    if(civic.swordHouses?.houses?.length)entries.push(['sword-houses','Casas de la Espada']);
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
     if(civic.districts.length||place.hasDistricts)entries.push(['districts','Distritos']);
     if(place.id==='place-010'&&civic.circle?.sections?.length)entries.push(['faeandir','Círculo de Faëandir']);
@@ -831,6 +833,34 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>
       ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="Retrato de ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente"><span aria-hidden="true">♜</span><small>RETRATO PENDIENTE</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
+    }
+    if(tab==='sword-houses'&&civic.swordHouses?.houses?.length){
+      const sh=civic.swordHouses;
+      const council=sh.council||{};
+      const houses=sh.houses.map((h,i)=>
+        '<article class="ae-atlas__district-card"><div class="ae-atlas__district-info">'+
+        '<span class="ae-atlas__district-number">CASA '+String(i+1).padStart(2,'0')+'</span>'+
+        '<h4>'+esc(h.name)+'</h4>'+
+        '<p><strong>Maestro:</strong> '+esc(h.master)+'</p>'+
+        '<p><strong>Escuela:</strong> '+esc(h.school)+'</p>'+
+        '<p><strong>Especialidad:</strong> '+esc(h.specialty)+'</p>'+
+        '<p><strong>Enseña en:</strong> '+esc(h.seat)+'</p>'+
+        '<p><strong>Emblema:</strong> '+esc(h.emblem)+'</p>'+
+        '<div class="ae-atlas__prose"><p>'+esc(h.history)+'</p>'+
+        '<p><strong>Ingreso y vasallaje.</strong> '+esc(h.recruitment)+'</p>'+
+        '<p><strong>Entrenamiento.</strong> '+esc(h.training)+'</p>'+
+        '<p><strong>Servicio militar.</strong> '+esc(h.service)+'</p>'+
+        '<p><strong>Relaciones con otras casas.</strong> '+esc(h.ties)+'</p>'+
+        '<h4>Técnicas de la escuela</h4>'+
+        '<ul>'+h.techniques.map(t=>'<li><strong>'+esc(t.name)+':</strong> '+esc(t.description)+'</li>').join('')+'</ul></div></div></article>'
+      ).join('');
+      const ties=(sh.relations||[]).map(item=>'<li><strong>'+esc(item.title)+'.</strong> '+esc(item.description)+'</li>').join('');
+      return '<h3>'+esc(sh.title)+'</h3><p class="ae-atlas__civic-lead">'+esc(sh.intro)+'</p>'+
+        '<div class="ae-atlas__strategic-table"><section class="ae-atlas__strategic-row"><h4>'+esc(council.name||'Consejo de las casas')+'</h4>'+
+        '<div class="ae-atlas__prose"><p>'+esc(council.description||'')+'</p><p>'+esc(council.custom||'')+'</p></div></section></div>'+
+        '<div class="ae-atlas__district-grid">'+houses+'</div>'+
+        '<div class="ae-atlas__strategic-table"><section class="ae-atlas__strategic-row"><h4>Servicios, certámenes y rivalidades</h4>'+
+        '<div class="ae-atlas__prose"><ul>'+ties+'</ul><p>'+esc(sh.tradition||'')+'</p></div></section></div>';
     }
     if(tab==='routes'){
       const connected=edges.filter(e=>e.from===place.id||e.to===place.id);
