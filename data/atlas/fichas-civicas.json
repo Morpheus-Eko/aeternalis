@@ -1319,9 +1319,50 @@
       "shareSlavery": 7.2
     },
     "strategic": {
-      "resources": "Templos, formación sacerdotal, custodias de reliquias y oficios funerarios",
-      "defenses": "Eidvard, guardianes religiosos y recintos de piedra negra",
-      "threats": "Disputa con Ulfvik por reliquias y tensiones con Mossgard"
+      "resources": {
+        "items": [
+          "Los peregrinos y los vecinos cultivan huertas de ladera, pero los templos dependen de ofrendas en especie y alimentos enviados por otras ciudades.",
+          "El agua se obtiene de fuentes consagradas y aljibes de piedra dentro de los recintos religiosos.",
+          "Peregrinaciones, copias de registros, ceremonias, custodia de reliquias y objetos votivos mantienen a sacerdotes y artesanos.",
+          "Las armas y vestimentas de los Eidvard son mantenidas por talleres que emplean materiales llegados de Fjjord y Rabbenjorg."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 250,
+          "composition": [
+            {
+              "pct": 48,
+              "name": "Guarda de templos y puertas"
+            },
+            {
+              "pct": 32,
+              "name": "Eidvard, sacerdotes guerreros veteranos"
+            },
+            {
+              "pct": 20,
+              "name": "Milicias de santuarios y residentes"
+            }
+          ],
+          "note": "Fuerza local estimada de guardianes, combatientes y reservas."
+        },
+        "items": [
+          "Las escalinatas elevadas permiten defender los templos con pocos hombres y las reliquias están vigiladas día y noche.",
+          "Los Eidvard conservan habilidades guerreras y ritos de los muertos, aunque no constituyen un ejército de campaña numeroso."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Las reliquias reclamadas",
+            "description": "Familias de Ulfvik exigen devolver los restos de héroes cuyos nombres honra toda Bergheim. Los Goðar de Haldra sostienen que esa gloria colectiva exige custodia común, mientras las casas de origen recuerdan que ninguna veneración pública sustituye el consentimiento de la familia. Las procesiones empiezan a dividirse por la procedencia de los devotos."
+          },
+          {
+            "title": "La bendición del próximo Hedda",
+            "description": "Varios sacerdotes consideran que un futuro Hedda necesitaría la bendición solemne de Haldra. En Mossgard se recuerda que el héroe debe surgir de una necesidad común, no de la preferencia de un templo. El silencio del anciano Vidar alimenta disputas que nadie se atreve todavía a trasladar a los altares."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1353,7 +1394,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Arvid Kolsen",
+        "role": "Höfðingi de Haldra",
+        "description": "Gobernante prudente que convive con sacerdotes cuya palabra pesa tanto como la de los linajes.",
+        "feats": "Evitó que una disputa entre peregrinos de ciudades rivales acabara en violencia frente al templo.",
+        "conflict": "Defiende la autoridad civil ante la creciente influencia de los Goðar.",
+        "image": null
+      },
+      {
+        "name": "Vidar de las Cenizas",
+        "role": "Goði de los santuarios mayores",
+        "description": "Anciano de manos temblorosas que recuerda los nombres funerarios de centenares de guerreros y habla con gran cautela sobre los Ecos.",
+        "feats": "Recuperó los nombres de una compañía desaparecida mediante registros de diversas ciudades.",
+        "conflict": "Su posición sobre las reliquias de Ulfvik y la bendición del próximo Hedda sigue siendo desconocida.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-100": {
@@ -1503,9 +1561,50 @@
       "shareSlavery": 8.9
     },
     "strategic": {
-      "resources": "Nox, minerales, galerías y ritos de extracción",
-      "defenses": "Cámaras fortificadas, sellos rúnicos y guardianes subterráneos",
-      "threats": "Peligro de excavar galerías clausuradas y relatos sobre Náheimr"
+      "resources": {
+        "items": [
+          "La población depende del alimento exterior y de depósitos de carne conservada; ciertas cámaras interiores permiten cultivar hongos comestibles.",
+          "Las filtraciones de roca abastecen depósitos, aunque los mineros deben desviar las aguas para evitar inundaciones de galerías.",
+          "Nox y minerales profundos constituyen las principales riquezas; las forjas reclaman remesas imposibles de aumentar sin abrir nuevos pozos.",
+          "Los cautivos trabajan en los niveles accesibles, pero los pozos sellados y laboratorios rituales permanecen bajo guardianes iniciados."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 120,
+          "composition": [
+            {
+              "pct": 40,
+              "name": "Guardias de galerías"
+            },
+            {
+              "pct": 15,
+              "name": "Exploradores de túneles"
+            },
+            {
+              "pct": 45,
+              "name": "Mineros armados y custodios rituales"
+            }
+          ],
+          "note": "Fuerza local estimada de guardianes, combatientes y reservas."
+        },
+        "items": [
+          "Entradas estrechas, portones de piedra y marcas protectoras dificultan un asalto a las galerías conocidas.",
+          "Los habitantes conocen rutas subterráneas que una fuerza exterior no podría encontrar fácilmente, pero dependen del abastecimiento de superficie."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La puerta que respira",
+            "description": "Una pared clausurada produce golpes que los mineros atribuyen a tensiones de la piedra; los custodios afirman que no existe registro de cámaras al otro lado. Las runas de protección se han agrietado. Dagr quiere excavar y Svarn reclama clausurar el corredor antes de descubrir qué permanece despierto bajo la montaña."
+          },
+          {
+            "title": "El hambre de Nox",
+            "description": "Fjjord y los talleres rúnicos piden más mineral del que Varnok puede producir sin riesgo. Algunos maestros consideran abrir galerías antiguas con mano de obra cautiva. Las historias sobre Náheimr resurgen cada vez que desaparece una cuadrilla; en el Concilio, entretanto, las exigencias de producción no dejan de aumentar."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1537,7 +1636,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Dagr el Silente",
+        "role": "Maestro de las galerías de Varnok",
+        "description": "Minero veterano que reconoce una veta por su color y la vibración de la roca, desprecia las órdenes pronunciadas por quienes nunca han descendido.",
+        "feats": "Dirigió el rescate de trabajadores atrapados tras el hundimiento de una bóveda de Nox.",
+        "conflict": "Desea abrir pozos que los custodios consideran peligrosamente antiguos.",
+        "image": null
+      },
+      {
+        "name": "Svarn de las Plumas Negras",
+        "role": "Custodio de sellos y ritos subterráneos",
+        "description": "Sacerdote que inspecciona las marcas de protección antes de permitir cualquier excavación profunda.",
+        "feats": "Reconoció un sello quebrado y evacuó una cámara antes de que una fisura la dejara inaccesible.",
+        "conflict": "Teme que la ambición del Nox despierte aquello que los antepasados dejaron enterrado.",
+        "image": null
+      }
+    ],
     "districts": []
   }
 }
