@@ -50,8 +50,8 @@
     "x": 956.1,
     "y": 930.8,
     "faction": "yugen",
-    "description": "Tetsumori se extiende por la costa sudoriental de la isla principal de Amatsura, junto a una vasta región de tierras cultivadas, huertos, canales de riego y poblaciones agrícolas. Sus caminos comunican la franja litoral con las comarcas del interior y con la ruta terrestre hacia Yukishima. La ciudad se ha desarrollado alrededor de sus grandes mercados, centros de almacenamiento y muelles comerciales.\n\nCon una población urbana estimada en 1.200.000 habitantes, Tetsumori es una de las mayores concentraciones de mercaderes, agricultores, transportistas, artesanos y empleados de las administraciones de Amatsura. Las calles comerciales reúnen lonjas, casas de contratación, posadas, depósitos de grano y mercados de alimentos. A su alrededor se extiende una red de aldeas, granjas, arrozales, huertos, molinos y comunidades de regadío que suministran buena parte de las provisiones consumidas en otras regiones del territorio.\n\nEl movimiento de mercancías determina buena parte de su actividad cotidiana. Desde las puertas interiores llegan carros cargados de cereales, frutas, verduras, legumbres y animales; en los muelles se embarcan alimentos, aceites, conservas y otros productos agrícolas. A cambio, Tetsumori recibe herramientas, hierro trabajado y diversos bienes provenientes de las provincias montañosas, especialmente de Yukishima.\n\nLa abundancia de alimentos, reservas y recursos favorece la presencia frecuente de kitsune y tanuki en los huertos, barrios periféricos, caminos rurales y mercados. Los relatos y registros locales los mencionan tanto en las proximidades de los cultivos como en los espacios habitados. Tetsumori conserva templos dedicados a Eko, barrios residenciales de gran densidad y distritos destinados al comercio, el almacenamiento y los servicios urbanos.",
-    "population": "1.200.000 habitantes (estimación urbana)",
+    "description": "Tetsumori se extiende por la costa sudoriental de la isla principal de Amatsura, junto a una vasta región de tierras cultivadas, huertos, canales de riego y poblaciones agrícolas. Sus caminos comunican la franja litoral con las comarcas del interior y con la ruta terrestre hacia Yukishima. La ciudad se ha desarrollado alrededor de sus grandes mercados, centros de almacenamiento y muelles comerciales.\n\nCon una población urbana estimada en 1.500.000 habitantes, a la que se suman aproximadamente 1.500.000 habitantes de las comarcas agrícolas bajo su administración, Tetsumori es una de las mayores concentraciones de mercaderes, agricultores, transportistas, artesanos y empleados de las administraciones de Amatsura. Las calles comerciales reúnen lonjas, casas de contratación, posadas, depósitos de grano y mercados de alimentos. A su alrededor se extiende una extensa red de aldeas, granjas, arrozales, huertos, molinos y comunidades de regadío que suministran buena parte de las provisiones consumidas en otras regiones del territorio. Las comunidades campesinas figuran en padrones de tierras y hogares utilizados para distribuir tributos, mantener obras de riego y organizar las levas cuando las autoridades convocan contingentes extraordinarios.\n\nEl movimiento de mercancías determina buena parte de su actividad cotidiana. Desde las puertas interiores llegan carros cargados de cereales, frutas, verduras, legumbres y animales; en los muelles se embarcan alimentos, aceites, conservas y otros productos agrícolas. A cambio, Tetsumori recibe herramientas, hierro trabajado y diversos bienes provenientes de las provincias montañosas, especialmente de Yukishima.\n\nLa abundancia de alimentos, reservas y recursos favorece la presencia frecuente de kitsune y tanuki en los huertos, barrios periféricos, caminos rurales y mercados. Los relatos y registros locales los mencionan tanto en las proximidades de los cultivos como en los espacios habitados. Tetsumori conserva templos dedicados a Eko, barrios residenciales de gran densidad y distritos destinados al comercio, el almacenamiento y los servicios urbanos.",
+    "population": "3.000.000 habitantes (ciudad y comarcas agrícolas)",
     "climate": "Costa templada y húmeda; estaciones agrícolas y lluvias regulares (provisional)",
     "biome": "Litoral y llanuras agrícolas con canales, arrozales y huertos",
     "race": "Yūgen",
@@ -67,8 +67,20 @@
         "Amatsura · costa sudoriental de la isla principal"
       ],
       [
+        "Población territorial",
+        "3.000.000 habitantes (estimación)"
+      ],
+      [
         "Población urbana",
-        "1.200.000 habitantes (estimación)"
+        "1.500.000 habitantes (estimación)"
+      ],
+      [
+        "Población rural",
+        "1.500.000 habitantes (estimación)"
+      ],
+      [
+        "Leva campesina",
+        "Hasta 90.000 movilizables (estimación, no permanentes)"
       ],
       [
         "Economía predominante",
