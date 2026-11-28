@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-yukishima-demografia-99-1-sin-aviso-v4",
+  "revision": "2026-11-28-yukishima-indicadores-completos-v5",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -256,7 +256,9 @@
       "garrisonEstimated": 22000,
       "districts": 7,
       "status": "ficha descriptiva ampliada",
-      "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones"
+      "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones",
+      "indicatorScale": "0–100 (valoración editorial para el Atlas)",
+      "indicatorSet": 12
     },
     "religion": "Eko; culto compartido por toda Amatsura, incluyendo El Tridente"
   }
