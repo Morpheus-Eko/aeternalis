@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-kazehara-cinco-grandes-casas-espada-v15",
+  "revision": "2026-11-28-kazehara-presentacion-descripcion-visible-v16",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -337,7 +337,10 @@
       "swordHousesDetailed": 5,
       "swordTechniques": 15,
       "swordCouncil": "Consejo de las Cinco Hojas",
-      "swordRelations": 4
+      "swordRelations": 4,
+      "generalDescriptionParagraphs": 7,
+      "generalDescriptionSource": "localidades/yugen.json y respaldo en fichas-civicas.json",
+      "generalDescriptionTab": "Presentación"
     }
   }
 }
