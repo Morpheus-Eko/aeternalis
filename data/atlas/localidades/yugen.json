@@ -111,12 +111,12 @@
     "x": 848.9,
     "y": 960.8,
     "faction": "yugen",
-    "description": "Ciudad portuaria Yūgen en la costa del Tridente, al sur de Amatsura. Cuenta con puerto y acceso al mar. La organización y los nombres de sus distritos todavía no han sido documentados.",
-    "population": "",
-    "climate": "Marítimo (referencial)",
-    "biome": "Isla costera",
+    "description": "Kazehara se levanta sobre las costas escarpadas del Tridente, entre ensenadas profundas, fiordos estrechos y acantilados cubiertos de vegetación. El dominio del clan Shiranui comprende puertos pesqueros, villas de navegantes, caminos de montaña y un vasto bosque antiguo conocido como Kirimori. Los grandes árboles, las nieblas persistentes y las quebradas del bosque se prolongan hacia el interior de la región, donde los poblados son escasos y numerosos senderos dejan de estar señalados.\n\nEl territorio reúne aproximadamente 600.000 habitantes, de los cuales unos 420.000 residen en la ciudad y cerca de 180.000 se distribuyen entre sus pueblos costeros, aldeas y asentamientos dependientes. Kazehara es menos poblada que Yukishima y Tetsumori. Sus calles se escalonan entre peñascos, muelles, fortificaciones y patios de armas, mientras las casas de los pescadores y trabajadores portuarios se extienden bajo los recintos de las familias guerreras.\n\nLa ciudad es célebre en Amatsura por sus samuráis y por las Grandes Casas de la Espada, linajes que mantienen escuelas marciales, archivos de combate y compañías de guerreros. Los aprendices se forman en patios de duelo, escalinatas de piedra y terrenos costeros expuestos al viento. Los Shiranui mantienen una fuerza militar menor que los grandes ejércitos de otros dominios, pero sus combatientes son conocidos por la disciplina del entrenamiento, la dureza de sus campañas y su ferocidad en los enfrentamientos cercanos.\n\nKirimori alberga una diversidad excepcional de criaturas, incluidas algunas de las más extrañas y feroces registradas en la isla. Los cazadores y vigías han consignado rastros de grandes depredadores, animales que frecuentan los árboles centenarios y seres que raramente se aproximan a los caminos. El bestiario de Amatsura describe en estos ambientes especies como nue, okuri-inu, jorōgumo, jubokko y raijū de tormenta, mientras los tengu de acantilado frecuentan los barrancos que comunican el bosque con la costa. Las expediciones se organizan con guías, relevos y puestos de aviso; no todos los senderos pueden mantenerse abiertos durante el año.\n\nEntre los fiordos y acantilados se encuentra el Templo de Kuro, un complejo de custodia, observación y enseñanza vinculado al empleo de la bendición concedida por Eko. Kuro permite materializar una sustancia negra a partir de la propia esencia vital del Yūgen bendecido; su uso exige una pérdida irreversible que incrementa la Corrupción. El templo conserva registros de manifestaciones, instruye en las consecuencias de su empleo y recibe a personas que presentan secuelas de la Corrupción. No constituye el culto a una divinidad diferente: como el resto de Amatsura, Kazehara venera a Eko.\n\nKazehara posee además el único Distrito de los Descarriados reconocido en Amatsura. Allí residen o permanecen bajo vigilancia personas cuya Corrupción ha provocado temblores, insomnio, desorientación, alteraciones de memoria u otros signos de deterioro. El distrito comprende viviendas, dependencias de custodia, establecimientos de atención y espacios para familiares y antiguos combatientes. Los registros de ingreso y los traslados al Templo de Kuro se conservan bajo autoridad Shiranui.\n\nLos muelles y las pesquerías sostienen buena parte del trabajo cotidiano. Barcos de pesca, embarcaciones mercantes y naves de patrulla comparten ensenadas protegidas por murallas costeras. Las mercancías importadas, el pescado salado, la madera autorizada y los productos de talleres locales circulan por calles estrechas que se comunican mediante rampas y escalinatas. Los habitantes de las aldeas forestales y los puertos menores dependen de caminos y travesías que las tormentas pueden cerrar durante varios días.",
+    "population": "600.000 habitantes (ciudad y territorios de Kazehara)",
+    "climate": "Marítimo templado y húmedo; brumas costeras, temporales y lluvias abundantes",
+    "biome": "Fiordos, acantilados, ensenadas, islotes y un gran bosque antiguo",
     "race": "Yūgen",
-    "loreStatus": "parcial",
+    "loreStatus": "actualizado",
     "regionId": "yugen-tridente",
     "kind": "Ciudad portuaria",
     "symbolType": "ciudad",
@@ -125,15 +125,43 @@
     "extraFacts": [
       [
         "Territorio",
-        "El Tridente"
+        "Amatsura · El Tridente · dominio del clan Shiranui"
       ],
       [
-        "Acceso",
-        "Puerto marítimo"
+        "Población territorial",
+        "600.000 habitantes (estimación)"
       ],
       [
-        "Distritos",
-        "Existentes; por documentar"
+        "Población urbana",
+        "420.000 habitantes (estimación)"
+      ],
+      [
+        "Población rural y costera",
+        "180.000 habitantes (estimación)"
+      ],
+      [
+        "Guarnición permanente",
+        "28.000 efectivos (estimación)"
+      ],
+      [
+        "Actividad principal",
+        "Casas de la espada, pesca, navegación y comercio"
+      ],
+      [
+        "Entorno singular",
+        "Gran bosque de Kirimori: criaturas raras y feroces"
+      ],
+      [
+        "Recinto especial",
+        "Templo de Kuro, entre fiordos y acantilados"
+      ],
+      [
+        "Distrito singular",
+        "Los Descarriados, único de Amatsura"
+      ],
+      [
+        "Organización urbana",
+        "9 grandes distritos"
       ]
     ],
     "curiosities": []
