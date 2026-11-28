@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-amatsura-yukishima-pnj-v6",
+  "revision": "2026-11-28-bergheim-2700000-yukishima-900000-v7",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -156,8 +156,8 @@
   },
   "bergheim": {
     "settlements": 17,
-    "population": 44730,
-    "enslaved": 7890,
+    "population": 2700000,
+    "enslaved": 233180,
     "gold": "0 provisional hasta diseñar economía",
     "excludedFromCivic": [
       "place-011",
@@ -212,7 +212,13 @@
       "format": "WebP transparente",
       "scope": "sólo ciudades de Bergheim con heraldry.image",
       "margin": "Margen derecho 28–44 px escritorio, 22 px tabletas, 10 px móviles"
-    }
+    },
+    "urbanPopulation": 1336000,
+    "ruralPopulation": 1364000,
+    "enslavedPopulationScope": "Estimación para las 17 localidades principales; población rural no censada en esta categoría.",
+    "militaryLocalTotal": 77300,
+    "militaryScope": "Suma de guarniciones y reservas movilizables urbanas; las levas rurales y contingentes extraordinarios no están incluidos.",
+    "demographicRevision": "Reescala territorial para representar ciudades, aldeas y población no cartografiada"
   },
   "kargastVorhelRoads": {
     "correction": "Colina Vorhel (place-006), nombre verificado en data/atlas/localidades/kargast.json",
@@ -252,8 +258,8 @@
   "yugen": {
     "yukishima": {
       "placeId": "place-316",
-      "urbanPopulationEstimated": 320000,
-      "garrisonEstimated": 22000,
+      "urbanPopulationEstimated": 900000,
+      "garrisonEstimated": 48000,
       "districts": 7,
       "status": "ficha descriptiva ampliada",
       "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones",
