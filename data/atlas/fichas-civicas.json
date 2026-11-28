@@ -648,9 +648,50 @@
       "shareSlavery": 18
     },
     "strategic": {
-      "resources": "Arsenales militares, tributos defensivos, hornos y máquinas de asedio",
-      "defenses": "Gran fortaleza del paso, compañías pesadas y murallas escalonadas",
-      "threats": "Derecho del Yunque, requisiciones y rivalidades con el Concilio"
+      "resources": {
+        "items": [
+          "Los graneros y convoyes de Mossgard suministran la mayor parte de los alimentos; las huertas de la fortaleza son insuficientes.",
+          "Aljibes excavados en piedra y manantiales defendidos proporcionan agua incluso durante un asedio.",
+          "La cantera, el mantenimiento de armas y los talleres de máquinas defensivas ocupan a soldados y trabajadores.",
+          "Las labores pesadas de carga y piedra recaen en parte sobre cautivos; el mando de la defensa permanece en manos de los Hersir."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 860,
+          "composition": [
+            {
+              "pct": 83,
+              "name": "Infantería veterana de murallas"
+            },
+            {
+              "pct": 7,
+              "name": "Exploradores y mensajeros"
+            },
+            {
+              "pct": 10,
+              "name": "Auxiliares y reservas"
+            }
+          ],
+          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim."
+        },
+        "items": [
+          "Los muros escalonados cierran el desfiladero, dominado por torres de arqueros y puestos de tiro.",
+          "Las señales comunican con Jorundathr y los efectivos reciben relevos de otras Montañas en situaciones de amenaza."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "El Derecho del Yunque",
+            "description": "Gunnar Rompefilas movilizó hombres, animales y reservas por noticias de una invasión que nunca llegó. Los guardianes consideran que su demostración de fuerza evitó el ataque; las aldeas recuerdan a quienes padecieron hambre a causa de las requisas. El Concilio reclama límites, pero los defensores se niegan a perder facultades que consideran esenciales."
+          },
+          {
+            "title": "La ladera quebrada",
+            "description": "El deshielo ha abierto grietas sobre una de las rondas y ya cayó un desprendimiento menor. Los ingenieros piden cerrar el paso y reforzar los cimientos, mientras los mercaderes recuerdan que una fortaleza inaccesible paraliza el comercio."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -682,7 +723,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Ulfrik Dientegris",
+        "role": "Höfðingi de Fortaleza Fjellgard",
+        "description": "Caudillo veterano, más acostumbrado a inspeccionar las murallas que a presidir banquetes.",
+        "feats": "Mantuvo abiertas las defensas orientales cuando el hielo dañó las conducciones de agua.",
+        "conflict": "Busca calmar al Concilio sin humillar a sus oficiales.",
+        "image": null
+      },
+      {
+        "name": "Gunnar Rompefilas",
+        "role": "Hersir de las compañías veteranas",
+        "description": "Guerrero austero que cree más peligrosa una fortaleza desabastecida que cualquier ejército a la vista.",
+        "feats": "Dirigió la movilización preventiva que cerró la garganta durante el último invierno de alarma.",
+        "conflict": "Defiende las requisas del Derecho del Yunque frente a las reclamaciones de los demás jarls.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-015": {
@@ -1141,9 +1199,50 @@
       "shareSlavery": 16
     },
     "strategic": {
-      "resources": "Hierro, carbón, armas, armaduras y hornos de guerra",
-      "defenses": "Murallas de montaña, infantería pesada y fortificaciones industriales",
-      "threats": "Escándalo de las armas vendidas a quienes atacaron Bergheim"
+      "resources": {
+        "items": [
+          "Los rebaños y las huertas aportan parte del alimento, pero el cereal y la carne conservada llegan en convoyes.",
+          "Manantiales y conducciones de piedra abastecen hogares y fraguas; las heladas dañan los canales exteriores.",
+          "La extracción de hierro, carbón y la manufactura de armas, herramientas y armaduras constituyen la principal producción.",
+          "Los cautivos trabajan en pozos y transporte de mineral, mientras los secretos de aleación pertenecen a linajes libres de maestros."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 470,
+          "composition": [
+            {
+              "pct": 64,
+              "name": "Guardias de forjas y murallas"
+            },
+            {
+              "pct": 9,
+              "name": "Escoltas montadas"
+            },
+            {
+              "pct": 27,
+              "name": "Milicias de mineros y artesanos"
+            }
+          ],
+          "note": "Fuerza de guarnición y reservas movilizables estimada, no tropas de toda Bergheim."
+        },
+        "items": [
+          "Los pozos de extracción y hornos más valiosos están protegidos por puertas y muros de piedra.",
+          "La ciudad puede producir armas con rapidez, pero sufre especialmente cuando se cortan los caminos de comida y carbón."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Las espadas de los enemigos",
+            "description": "Hojas marcadas con el sello de Fjjord aparecieron entre enemigos abatidos. Los familiares de los muertos exigen saber quién vendió las armas; los comerciantes recuerdan los inviernos en que Bergheim entregó acero para conseguir grano. El Hetjuþing discute si un herrero es responsable del destino de la espada mucho después de recibir su pago."
+          },
+          {
+            "title": "La galería caliente",
+            "description": "Un derrumbe cerró un pozo y el aire ardiente comenzó a entrar en salas de trabajo. Ciertos mineros hablan de golpes procedentes de una pared que nadie recuerda haber excavado. Los maestros quieren reabrirla para cumplir los pedidos militares, mientras otros se niegan a descender sin una nueva consagración."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1175,7 +1274,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Ormund Hierrofrío",
+        "role": "Höfðingi de Fjjord",
+        "description": "Gobernante que mide el poder por el hierro que entrega y el pan que puede distribuir entre sus trabajadores.",
+        "feats": "Negoció un gran suministro de armas al Concilio a cambio de provisiones para las familias mineras.",
+        "conflict": "Investiga los contratos que llevaron espadas de Fjjord a manos enemigas.",
+        "image": null
+      },
+      {
+        "name": "Einar Manonegra",
+        "role": "Maestro Mayor del Yunque",
+        "description": "Herrero severo que reconoce muchas de sus hojas por su sonido y conoce las marcas de los viejos maestros.",
+        "feats": "Forjó las espadas de varias compañías de guardianes que regresaron de campañas difíciles.",
+        "conflict": "Se niega a entregar sus registros mercantiles sin un mandato del Hetjuþing.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-023": {
