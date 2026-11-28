@@ -8692,5 +8692,115 @@
       "verified": "comprobacion_de_color_en_raster",
       "status": "propuesta_por_validar_en_vista_del_foro"
     }
+  },
+  {
+    "id": "atlas-reddas-colina-vorhel",
+    "from": "place-012",
+    "to": "place-006",
+    "kind": "trail",
+    "terrain": "mountain",
+    "climate": "normal",
+    "status": "propuesta",
+    "priority": "alta",
+    "via": [
+      {
+        "x": 658,
+        "y": 428
+      },
+      {
+        "x": 658,
+        "y": 396
+      },
+      {
+        "x": 686,
+        "y": 380
+      },
+      {
+        "x": 686,
+        "y": 348
+      },
+      {
+        "x": 672,
+        "y": 323
+      },
+      {
+        "x": 644,
+        "y": 307
+      },
+      {
+        "x": 644,
+        "y": 275
+      }
+    ],
+    "origin": "solicitud_autor_colina_vorhel_2026_11_28",
+    "reason": "Conexión terrestre Reddas–Colina Vorhel declarada por el autor; asciende por los senderos ocres de la ladera oriental y se une a la colina sin crear un segmento recto.",
+    "cartographicEvidence": {
+      "source": "data/atlas/caminos-evidencia.json",
+      "raster": "Mapa original de Aeternalis · puntos ocres",
+      "method": "Ajuste a centros de hexágonos con evidencia de caminos ocres; simplificado con puntos de inflexión",
+      "existence": "conexión confirmada por el autor",
+      "geometry": "aproximación pendiente de inspección visual sobre el raster actualizado",
+      "waterIntersection": "no evaluado visualmente",
+      "status": "ruta_registrada_geometria_provisional"
+    }
+  },
+  {
+    "id": "atlas-rinnos-colina-vorhel",
+    "from": "place-305",
+    "to": "place-006",
+    "kind": "trail",
+    "terrain": "mountain",
+    "climate": "normal",
+    "status": "propuesta",
+    "priority": "alta",
+    "via": [
+      {
+        "x": 420,
+        "y": 356
+      },
+      {
+        "x": 448,
+        "y": 339
+      },
+      {
+        "x": 476,
+        "y": 339
+      },
+      {
+        "x": 504,
+        "y": 339
+      },
+      {
+        "x": 532,
+        "y": 323
+      },
+      {
+        "x": 560,
+        "y": 323
+      },
+      {
+        "x": 588,
+        "y": 307
+      },
+      {
+        "x": 616,
+        "y": 291
+      },
+      {
+        "x": 644,
+        "y": 275
+      }
+    ],
+    "origin": "solicitud_autor_colina_vorhel_2026_11_28",
+    "reason": "Conexión terrestre Rinnos–Colina Vorhel declarada por el autor; sigue la cadena de puntos ocres a través del valle y asciende por los caminos de montaña sin pasar por Reddas.",
+    "cartographicEvidence": {
+      "source": "data/atlas/caminos-evidencia.json",
+      "raster": "Mapa original de Aeternalis · puntos ocres",
+      "method": "Ajuste a centros de hexágonos con evidencia de caminos ocres; simplificado con puntos de inflexión",
+      "existence": "conexión confirmada por el autor",
+      "geometry": "aproximación pendiente de inspección visual sobre el raster actualizado",
+      "waterIntersection": "no evaluado visualmente",
+      "status": "ruta_registrada_geometria_provisional"
+    }
   }
 ]

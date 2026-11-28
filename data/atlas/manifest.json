@@ -1,10 +1,10 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-17-cronicas-faeandir-v2",
+  "revision": "2026-11-28-kargast-colina-vorhel-dos-senderos-v1",
   "counts": {
     "places": 122,
     "regions": 26,
-    "roads": 173,
+    "roads": 175,
     "navalCells": 4851,
     "marineZones": 6,
     "nauticalCorridors": null,
@@ -40,7 +40,8 @@
     "fluvialBasinsConfirmed": 4,
     "fluvialSites": 12,
     "verifiedFluvialSegments": 2,
-    "verifiedRiverMouths": 1
+    "verifiedRiverMouths": 1,
+    "kargastVorhelConnectionsAdded": 2
   },
   "files": {
     "catalog": "data/atlas/catalogo.json",
@@ -83,7 +84,7 @@
     "roadMagentaComplement": "data/atlas/caminos-magenta-complementarios-2026-11-27.json"
   },
   "core": "js/supermapa-core.js",
-  "note": "122 localidades, 172 conexiones terrestres. Los corredores náuticos del sector oriental se trazan sobre la máscara 3.3 y solo aceptan acceso litoral de <=25 píxeles; se excluyen conexiones fluviales sin continuidad. Corrección de integridad: cinco conexiones terrestres fueron normalizadas de pares [x,y] a objetos {x,y}, y endpoints() tolera borradores antiguos sin interrumpir todo el Atlas. Incorporado camino Kale–Ifnolir por bosque y montaña.",
+  "note": "122 localidades, 175 conexiones terrestres registradas. Los corredores náuticos del sector oriental se trazan sobre la máscara 3.3 y solo aceptan acceso litoral de <=25 píxeles; se excluyen conexiones fluviales sin continuidad. Corrección de integridad: cinco conexiones terrestres fueron normalizadas de pares [x,y] a objetos {x,y}, y endpoints() tolera borradores antiguos sin interrumpir todo el Atlas. Incorporado camino Kale–Ifnolir por bosque y montaña.",
   "navalReview": {
     "sourceRaster": "Mapa_Nelson_1.1.png: todo el rojo representa agua",
     "pendingRaster": null,
@@ -163,5 +164,26 @@
     ],
     "faeandir": "Sede del Salón Lunar en place-010",
     "chronicles": 17
+  },
+  "kargastVorhelRoads": {
+    "correction": "Colina Vorhel (place-006), nombre verificado en data/atlas/localidades/kargast.json",
+    "connections": [
+      {
+        "id": "atlas-reddas-colina-vorhel",
+        "from": "place-012",
+        "to": "place-006",
+        "waypoints": 7,
+        "status": "ruta_registrada_geometria_provisional"
+      },
+      {
+        "id": "atlas-rinnos-colina-vorhel",
+        "from": "place-305",
+        "to": "place-006",
+        "waypoints": 9,
+        "status": "ruta_registrada_geometria_provisional"
+      }
+    ],
+    "source": "Solicitud del autor del 28 de noviembre de 2026",
+    "note": "Las rutas existen según el autor; la polilínea se ajustó con evidencia de puntos ocres del mapa y queda pendiente de revisión visual para obtener el calco definitivo."
   }
 }
