@@ -355,9 +355,50 @@
       "shareSlavery": 12
     },
     "strategic": {
-      "resources": "Academias, instrucción de guerreros, oficiales y oficios militares",
-      "defenses": "Falanges, compañías disciplinadas, hacheros y ballesteros de huargo",
-      "threats": "Lealtad de las compañías frente a la autoridad de los clanes"
+      "resources": {
+        "items": [
+          "Los rebaños, la caza y los huertos de temporada aportan carne; el cereal para las academias procede principalmente de convoyes exteriores.",
+          "El agua se recoge de manantiales protegidos y pozos dentro de los patios de instrucción.",
+          "La formación de soldados, lanceros, hacheros y ballesteros sobre huargos es su mayor aportación a Bergheim.",
+          "Las armerías necesitan hierro de Fjjord, cuero de otras Montañas y huargos seleccionados por los criadores de Valgard."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 650,
+          "composition": [
+            {
+              "pct": 58,
+              "name": "Infantería y maestros de armas"
+            },
+            {
+              "pct": 17,
+              "name": "Jinetes y ballesteros de huargo"
+            },
+            {
+              "pct": 25,
+              "name": "Aprendices y milicias"
+            }
+          ],
+          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados."
+        },
+        "items": [
+          "Los patios fortificados y arsenales mantienen una guardia permanente y rutas vigiladas hacia Fjellgard.",
+          "Fjoll confía en la disciplina y las formaciones, sin reproducir los trances propios de los Pieljurados de Valstath."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La Línea que no quiso romperse",
+            "description": "Una compañía de jóvenes procedentes de clanes rivales se negó a disolverse después de superar la Prueba de la Línea Rota. Los padres reclaman el regreso de sus hijos, mientras Ragnvald Hachatorcida sostiene que quienes aprenden a morir juntos también deben poder confiar unos en otros fuera del patio. El Hetjuþing teme perder autoridad sobre sus propios reclutas."
+          },
+          {
+            "title": "El hambre de los huargos",
+            "description": "Las últimas nieves cerraron los caminos por los que debía llegar el forraje. Algunos aprendices salieron a cazar sin permiso en terrenos ajenos, despertando viejas disputas entre clanes. Bjorn Halvarsen debe decidir si castiga a sus mejores alumnos o desafía a las familias cuyas tierras han atravesado."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -389,7 +430,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Bjorn Halvarsen",
+        "role": "Höfðingi de Fjoll",
+        "description": "Caudillo conciliador, obligado a gobernar entre maestros y linajes que miden su honor de maneras distintas.",
+        "feats": "Logró que escuelas enemistadas aceptaran una misma prueba militar después de años de duelos.",
+        "conflict": "Teme que la lealtad aprendida en las compañías supere la autoridad de los padres.",
+        "image": null
+      },
+      {
+        "name": "Ragnvald Hachatorcida",
+        "role": "Hersir y maestro de las escuelas",
+        "description": "Guerrero veterano de manos mutiladas, exige a sus discípulos proteger al compañero antes que perseguir la gloria.",
+        "feats": "Recompuso una formación deshecha bajo una emboscada y consiguió evacuar a los heridos.",
+        "conflict": "Se niega a romper las hermandades surgidas entre los reclutas.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-010": {
@@ -418,9 +476,50 @@
       "shareSlavery": 13.1
     },
     "strategic": {
-      "resources": "Cartografía, convoyes y estaciones de relevo; investigaciones y expediciones del Círculo de Faëandir",
-      "defenses": "Almenaras, pasos fortificados, exploradores y guardia de caminos; hermandad autónoma ante amenazas extraordinarias",
-      "threats": "Avalanchas, disputas por rutas y aparición de criaturas desconocidas"
+      "resources": {
+        "items": [
+          "Huertos de ladera, rebaños y carne conservada alimentan a las familias y los refugios de viajeros.",
+          "Manantiales de deshielo y cisternas de las estaciones de relevo permiten sobrevivir durante las nieves.",
+          "Los guías, cartógrafos, transportistas y jinetes de huargo mantienen los pasos abiertos y las caravanas abastecidas.",
+          "El Salón Lunar del Círculo de Faëandir recibe exploradores, magos, Escribas y alquimistas, pero conserva su autonomía frente al Höfðingi."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 340,
+          "composition": [
+            {
+              "pct": 47,
+              "name": "Guardia de caminos y refugios"
+            },
+            {
+              "pct": 36,
+              "name": "Exploradores y jinetes de huargo"
+            },
+            {
+              "pct": 17,
+              "name": "Milicias de aldeas y convoyes"
+            }
+          ],
+          "note": "Estimación de combatientes propios y movilizables; no incluye refuerzos aliados."
+        },
+        "items": [
+          "Las Tres Almenaras comunican los peligros mediante fuego, y los vigías protegen los pasos.",
+          "Las Capas Negras de Faëandir no forman parte del ejército local: actúan en partidas especializadas bajo el Gran Custodio."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La Cuenta de los Fuegos",
+            "description": "Un convoy destinado a Fjellgard recibió prioridad sobre las provisiones que esperaban las aldeas. Los soldados dicen que la fortaleza protege a todos; las familias responden que la amenaza del hambre es más inmediata. Torald Vientonieve conoce caminos alternativos, pero algunos se cierran con la nieve antes de llegar a destino."
+          },
+          {
+            "title": "Huellas desconocidas",
+            "description": "Una partida de Faëandir regresó con señales de una criatura que el Gran Bestiario no consigue identificar. Los comerciantes exigen que los caminos permanezcan abiertos, mientras Bjorn Lothgran prepara a las Capas Negras para investigar el corredor antes de que desaparezcan más viajeros."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -489,7 +588,40 @@
       ],
       "source": "Propuesta - El Círculo de Faëandir - Rework.docx"
     },
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Stenvar el Tuerto",
+        "role": "Höfðingi de Jorundathr",
+        "description": "Antiguo explorador que perdió un ojo en los desfiladeros y aprendió a escuchar el paso de sus hombres.",
+        "feats": "Condujo una caravana extraviada hacia un refugio cuando una avalancha apagó los fuegos de guía.",
+        "conflict": "Debe responder por rutas que el invierno vuelve imposibles.",
+        "image": null
+      },
+      {
+        "name": "Torald Vientonieve",
+        "role": "Maestro Mayor de Ruta",
+        "description": "Cartógrafo que custodia pasos secretos y organiza la Cuenta de los Fuegos.",
+        "feats": "Restableció una cadena de almenaras tras un derrumbe y evacuó tres refugios.",
+        "conflict": "Las órdenes de Fjellgard chocan con las necesidades de aldeas remotas.",
+        "image": null
+      },
+      {
+        "name": "Bjorn Lothgran",
+        "role": "Capitán de las Capas Negras de Faëandir",
+        "description": "Cazador especializado en criaturas mayores y comandante de pequeñas partidas del Salón Lunar.",
+        "feats": "Regresó de una expedición con observaciones incorporadas al Gran Bestiario.",
+        "conflict": "Rechaza utilizar la hermandad como ejército ordinario del Höfðingi.",
+        "image": null
+      },
+      {
+        "name": "Jottun Vagnar",
+        "role": "Explorador y cronista",
+        "description": "Recorre rutas de montaña y conserva diarios de viaje para los Escribas del Círculo.",
+        "feats": "Reconstruyó un antiguo sendero entre dos almenaras después del deshielo.",
+        "conflict": "Desconfía de divulgar mapas de lugares peligrosos.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-013": {
