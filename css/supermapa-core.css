@@ -1038,3 +1038,33 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__faeandir__section h3{border-bottom:1px solid #a68a654d;padding-bottom:10px}
 #aeternalis-atlas .ae-atlas__faeandir__founders{border-top:1px solid #a48b6266;padding:17px 7px;color:#c8b395;font:italic 14px/1.6 Georgia,serif}
 @media(max-width:650px){#aeternalis-atlas .ae-atlas__heraldry{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__faeandir__header{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__faeandir-art__placeholder{min-height:190px}}
+
+
+/* Bergheim · fichas estratégicas extendidas y biografías de PNJ */
+#aeternalis-atlas .ae-atlas__strategic-row .ae-atlas__prose{min-width:0}
+#aeternalis-atlas .ae-atlas__strategic-row .ae-atlas__strategic-intro{margin:0 0 12px;color:#e1d7c9;font:italic 15px/1.8 Georgia,serif}
+#aeternalis-atlas .ae-atlas__strategic-list{padding-left:20px;margin:0 0 5px;list-style:disc}
+#aeternalis-atlas .ae-atlas__strategic-list li{padding-left:3px;margin:0 0 11px;color:#e0d4c7;font:14px/1.85 Georgia,serif}
+#aeternalis-atlas .ae-atlas__strategic-list li::marker{color:#c8a478}
+#aeternalis-atlas .ae-atlas__force-roster{padding:13px 16px;margin:0 0 14px;border-left:2px solid #bc9865;background:linear-gradient(90deg,#4f3b2b70,#29242830)}
+#aeternalis-atlas .ae-atlas__force-roster small,#aeternalis-atlas .ae-atlas__npc-feats small,#aeternalis-atlas .ae-atlas__npc-conflict small{display:block;margin:0 0 5px;color:#c8ad84;font:700 10px/1.5 system-ui,sans-serif;letter-spacing:.13em}
+#aeternalis-atlas .ae-atlas__force-roster strong{display:block;color:#f3dfb9;font:normal 26px/1.4 Georgia,serif}
+#aeternalis-atlas .ae-atlas__force-roster span{display:block;color:#d1c2af;font:italic 12px/1.7 Georgia,serif}
+#aeternalis-atlas .ae-atlas__force-composition{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:9px;margin:0 0 19px;padding:0;list-style:none}
+#aeternalis-atlas .ae-atlas__force-composition li{display:block;padding:10px 12px;border:1px solid #8f744d68;color:#d7c9b8;font:12px/1.5 Georgia,serif;background:#231f20}
+#aeternalis-atlas .ae-atlas__force-composition strong{display:block;color:#dfbd8d;font:normal 21px/1.2 Georgia,serif}
+#aeternalis-atlas .ae-atlas__threats{display:grid;gap:17px}
+#aeternalis-atlas .ae-atlas__threat{padding:16px 18px 17px;border:1px solid #92745252;border-left:2px solid #b58f67;background:linear-gradient(110deg,#352a29bb,#242124 65%)}
+#aeternalis-atlas .ae-atlas__threat h5{display:flex;gap:10px;align-items:baseline;margin:0 0 9px;color:#e8d0a7;font:normal 20px/1.4 Georgia,serif}
+#aeternalis-atlas .ae-atlas__threat h5 span{font-size:14px;color:#b49b77}
+#aeternalis-atlas .ae-atlas__strategic-row .ae-atlas__threat p{font:14px/1.9 Georgia,serif;text-align:justify;margin:0}
+#aeternalis-atlas .ae-atlas__strategic-footnote{margin:15px 0 0!important;color:#bcae9b!important;font:italic 12px/1.65 Georgia,serif!important}
+#aeternalis-atlas .ae-atlas__npc-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:38px}
+#aeternalis-atlas .ae-atlas__npc-fallback small{color:#98836a;font:9px/1.4 Georgia,serif;letter-spacing:.07em;text-align:center}
+#aeternalis-atlas .ae-atlas__npc-record{min-width:0}
+#aeternalis-atlas .ae-atlas__npc-card .ae-atlas__npc-epithet{margin:7px 0 4px;color:#d9c5a5;font:italic 13px/1.5 Georgia,serif}
+#aeternalis-atlas .ae-atlas__npc-feats{padding:12px 0 0;margin-top:13px;border-top:1px solid #a5875b4f}
+#aeternalis-atlas .ae-atlas__npc-conflict{padding:11px 0 0;margin-top:11px;border-top:1px solid #77695735}
+#aeternalis-atlas .ae-atlas__npc-feats p,#aeternalis-atlas .ae-atlas__npc-conflict p{margin:4px 0 0!important;color:#d0c2b0;font:14px/1.75 Georgia,serif}
+@media(max-width:650px){#aeternalis-atlas .ae-atlas__strategic-row{grid-template-columns:1fr}#aeternalis-atlas .ae-atlas__force-composition{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){#aeternalis-atlas .ae-atlas__force-composition{grid-template-columns:1fr}}

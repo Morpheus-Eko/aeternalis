@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.2.0',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.0',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -733,6 +733,33 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     if(src&&/^https?:\/\//i.test(src))return '<img class="'+cls+'__image" src="'+esc(src)+'" alt="'+esc(title)+'" loading="lazy">';
     return '<div class="'+cls+'__placeholder" role="img" aria-label="Imagen pendiente: '+esc(title)+'"><span aria-hidden="true">✧</span><small>ILUSTRACIÓN PENDIENTE</small></div>';
   }
+
+  function renderStrategicBlock(val,label){
+    if(!val||typeof val!=='object'||Array.isArray(val))return '<p>'+htmlText(val)+'</p>';
+    let html='';
+    if(val.intro)html+='<p class="ae-atlas__strategic-intro">'+esc(val.intro)+'</p>';
+    if(val.garrison&&typeof val.garrison==='object'){
+      const g=val.garrison;
+      html+='<div class="ae-atlas__force-roster"><div><small>FUERZA ESTIMADA EN MOVILIZACIÓN</small><strong>'+
+        Number(g.total||0).toLocaleString('es-CL')+' combatientes</strong>'+
+        (g.note?'<span>'+esc(g.note)+'</span>':'')+'</div></div>';
+      if(Array.isArray(g.composition)&&g.composition.length){
+        html+='<ul class="ae-atlas__force-composition">'+g.composition.map(c=>
+          '<li><strong>'+esc(String(c.pct))+' %</strong> '+esc(c.name)+'</li>').join('')+'</ul>';
+      }
+    }
+    if(Array.isArray(val.items)&&val.items.length){
+      html+='<ul class="ae-atlas__strategic-list">'+val.items.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>';
+    }
+    if(Array.isArray(val.entries)&&val.entries.length){
+      html+='<div class="ae-atlas__threats">'+val.entries.map((e,i)=>
+        '<article class="ae-atlas__threat"><h5><span aria-hidden="true">✧</span>'+esc(e.title||'Amenaza')+'</h5>'+
+        '<p>'+esc(e.description||'')+'</p></article>').join('')+'</div>';
+    }
+    if(val.footnote)html+='<p class="ae-atlas__strategic-footnote">'+esc(val.footnote)+'</p>';
+    return html||'<p>Pendiente de desarrollo.</p>';
+  }
+
   function renderCityPanel(place,civic,tab) {
     const firstImage=place.image
       ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="Panorámica de ${esc(place.name)}" loading="lazy">` : '';
@@ -794,14 +821,14 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     }
     if(tab==='strategic')return `<h3>Entorno estratégico</h3><div class="ae-atlas__strategic-table">${[
       ['Recursos',civic.strategic.resources],['Defensas',civic.strategic.defenses],['Amenazas',civic.strategic.threats]
-    ].map(([label,val])=>`<section class="ae-atlas__strategic-row"><h4>${esc(label)}</h4><div class="ae-atlas__prose"><p>${htmlText(val)}</p></div></section>`).join('')}</div>`;
+    ].map(([label,val])=>`<section class="ae-atlas__strategic-row"><h4>${esc(label)}</h4><div class="ae-atlas__prose">${renderStrategicBlock(val,label)}</div></section>`).join('')}</div>`;
     if(tab==='metrics')return `<h3>Indicadores de la localidad</h3><div class="ae-atlas__gold-tile"><div><span>Oro del distrito</span><strong>${metricValue(civic.indicators.gold,'')}</strong></div><span class="ae-atlas__gold-icon" aria-hidden="true">◈</span></div>
       <div class="ae-atlas__metrics-grid">${CITY_STATS.map(([key,label,icon])=>metricCard(key,label,icon,civic.indicators[key])).join('')}</div>
       <p class="ae-atlas__civic-disclaimer">${civic.goldPending?'Oro = 0 provisional hasta implementar el sistema económico. No significa ausencia de riqueza.':'Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.'}</p>`;
     if(tab==='npcs') {
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>
-      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="Retrato de ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente">♜</div>`}<div><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong><p>${esc(optional(n.description))}</p></div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
+      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="Retrato de ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente"><span aria-hidden="true">♜</span><small>RETRATO PENDIENTE</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
     }
     if(tab==='routes'){
       const connected=edges.filter(e=>e.from===place.id||e.to===place.id);
