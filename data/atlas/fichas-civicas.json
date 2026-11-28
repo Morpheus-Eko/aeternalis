@@ -888,9 +888,50 @@
       "shareSlavery": 32.1
     },
     "strategic": {
-      "resources": "Pesca, navegación, botines, marinería y comercio costero",
-      "defenses": "Flotillas guerreras, fortalezas portuarias y capitanes de abordaje",
-      "threats": "Exclusión sucesoria de marineros elfos de ascendencia mixta y tensiones de linaje"
+      "resources": {
+        "items": [
+          "Pesca, secado de pescado y recolección de sal sostienen a las familias; el cereal llega por comercio y parte del botín.",
+          "Los manantiales costeros, cisternas y depósitos privados abastecen los barcos, aunque el agua escasea durante las grandes partidas.",
+          "Navegación, transporte marítimo, botines y ventas de cautivos ocupan las embarcaciones y almacenes de los linajes.",
+          "El hierro, la madera de grandes quillas y los velámenes requieren contratos con otras ciudades de Bergheim."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 530,
+          "composition": [
+            {
+              "pct": 22,
+              "name": "Guardia terrestre y defensores de muelles"
+            },
+            {
+              "pct": 68,
+              "name": "Guerreros de nave y abordadores"
+            },
+            {
+              "pct": 10,
+              "name": "Milicias de pescadores y talleres"
+            }
+          ],
+          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso."
+        },
+        "items": [
+          "Las torres y fondeaderos protegidos permiten alertar a las flotillas de un ataque, y las grandes familias mantienen barcos armados.",
+          "El mando de las tripulaciones sigue dividido entre capitanes, dificultando la unidad cuando los linajes se enemistan."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Los hijos de las proas",
+            "description": "Los jóvenes elfos nacidos de concubinas cautivas y de capitanes montaraces han servido a las naves de sus padres durante las tormentas. Algunos salvaron vidas en la Tormenta de las Proas Rotas, pero las familias legítimas les niegan los derechos de sucesión. La aparición de una bandera con las olas encima de las proas ha despertado temores de una protesta organizada."
+          },
+          {
+            "title": "Las amarras del temporal",
+            "description": "Una marejada rompió defensas y amarres, dañando barcos cargados y varios depósitos de grano. Los carpinteros exigen hierro para reparar los muelles; los grandes linajes prefieren reservarlo para sus naves de guerra. La próxima tormenta podría sorprender a la ciudad todavía dividida."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -922,7 +963,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Asgeir Valdsen",
+        "role": "Jarl de Vatnar",
+        "description": "Descendiente de capitanes que considera la sucesión de las naves tan sagrada como la de los juramentos de familia.",
+        "feats": "Reunió a los linajes y reorganizó las patrullas después de la Tormenta de las Proas Rotas.",
+        "conflict": "Teme que reconocer derechos a los descendientes elfos transforme las costumbres del puerto.",
+        "image": null
+      },
+      {
+        "name": "Eydar Mano de Sal",
+        "role": "Stýrimaðr y navegante principal",
+        "description": "Marinero que conoce los arrecifes y reconoce más fácilmente el valor de un timonel que el origen de su sangre.",
+        "feats": "Condujo barcos hasta refugios seguros durante la gran tormenta con ayuda de marineros elfos jóvenes.",
+        "conflict": "Su gratitud hacia aquellos hombres lo enfrenta con los capitanes de familias legítimas.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-017": {
@@ -950,9 +1008,50 @@
       "shareSlavery": 25
     },
     "strategic": {
-      "resources": "Construcción de naves de guerra, diques, carpintería y talleres de velamen",
-      "defenses": "Astillero insular amurallado con torres y guarniciones navales",
-      "threats": "Falta de madera y competencia por entregas entre puertos"
+      "resources": {
+        "items": [
+          "La pesca y el grano llegado por mar alimentan a los trabajadores, pues la isla conserva pocos huertos.",
+          "Los pozos y aljibes interiores se vigilan durante las estaciones secas y los buques de aprovisionamiento aportan agua adicional.",
+          "La construcción de naves de guerra, reparación de quillas, velámenes y herramientas marinas constituye la principal riqueza.",
+          "Depende de madera de Rabbenjorg, metal de Fjjord y suministros traídos por Torvask; sin ellos los astilleros quedarían inmóviles."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 320,
+          "composition": [
+            {
+              "pct": 39,
+              "name": "Guarnición de baluartes"
+            },
+            {
+              "pct": 52,
+              "name": "Marineros de guerra y defensores de diques"
+            },
+            {
+              "pct": 9,
+              "name": "Milicias de carpinteros y herreros"
+            }
+          ],
+          "note": "Fuerza residente estimada, sin tripulaciones mercantes de paso."
+        },
+        "items": [
+          "Murallas insulares, torres y cadenas portuarias protegen las gradas de construcción contra ataques de sorpresa.",
+          "La defensa prioriza preservar las quillas incompletas, pues cada barco perdido representa años de trabajo y recursos."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La madera que no llega",
+            "description": "Rabbenjorg ha retrasado los troncos necesarios para completar una quilla prometida a Vatnar. Los capitanes reclaman el cumplimiento de sus contratos y los mercaderes de Torvask ofrecen mejores condiciones a cambio de adelantar sus escoltas. Hrolf Quillalarga se niega a sustituir las maderas por otras más débiles, pero cada semana de demora alimenta nuevos enemigos."
+          },
+          {
+            "title": "La grada disputada",
+            "description": "Dos señores de la costa reclaman la misma grada y han enviado guardias particulares a vigilar las herramientas. Los trabajadores prefieren regresar a sus hogares antes del ocaso. Sigvald teme que una reyerta entre clientes pueda incendiar un casco que todavía pertenece a la ciudad y cuya pérdida ninguna fortuna bastaría para reparar."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -984,7 +1083,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Sigvald de las Tres Mareas",
+        "role": "Höfðingi de Grimskar",
+        "description": "Gobernante de una isla cuyo poder depende más de las quillas que de la cantidad de guerreros disponibles.",
+        "feats": "Mantuvo abiertos los astilleros durante una escasez mediante acuerdos de suministros entre clanes rivales.",
+        "conflict": "No puede satisfacer al mismo tiempo las demandas de Alhem, Vatnar y Torvask.",
+        "image": null
+      },
+      {
+        "name": "Hrolf Quillalarga",
+        "role": "Maestro mayor de astilleros",
+        "description": "Carpintero de manos endurecidas y paciencia inflexible; sostiene que el mar descubre todas las mentiras de una mala construcción.",
+        "feats": "Diseñó una quilla de guerra capaz de soportar temporales que habían destruido embarcaciones semejantes.",
+        "conflict": "Rechaza acelerar la construcción a costa de la seguridad de los tripulantes.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-018": {
