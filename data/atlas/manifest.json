@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-perfiles-estrategicos-pnj-panteon-v2",
+  "revision": "2026-11-28-bergheim-cultos-locales-uno-dos-dioses-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -165,7 +165,7 @@
     ],
     "faeandir": "Sede del Salón Lunar en place-010",
     "chronicles": 17,
-    "religion": "Cultos locales a Aonen y Aehnir; Lífsátt y juramentos no se consignan como religiones",
+    "religion": "Cada asentamiento montáraz profesa principalmente culto a uno o dos Aonen/Aehnir (no a todo el panteón). Otros dioses pueden ser conocidos, ignorados o despreciados según sus costumbres. El Lífsátt es una doctrina social y jurídica, no un dios.",
     "strategicProfile": {
       "cities": 17,
       "resourceSections": 17,
@@ -180,7 +180,12 @@
       ],
       "chronicleSignatures": 17
     },
-    "pantheon": "Aonen: Anue, Nyeru, Rhoroe, Istak. Cada localidad destaca algunos cultos a los Aonen y sus Aehnir; la lista completa consta en Génesis."
+    "pantheon": "Aonen: Anue, Nyeru, Rhoroe, Istak. Cada localidad destaca algunos cultos a los Aonen y sus Aehnir; la lista completa consta en Génesis.",
+    "worshipModel": {
+      "cityPatronsPerSettlement": "1-2",
+      "mandatoryPanTheonWorship": false,
+      "culturalRule": "El conocimiento de un dios no implica su culto; no presupone respeto por todos los dioses."
+    }
   },
   "kargastVorhelRoads": {
     "correction": "Colina Vorhel (place-006), nombre verificado en data/atlas/localidades/kargast.json",
