@@ -698,6 +698,8 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       chronicle:patch.chronicle||null,
       heraldry:patch.heraldry||null,
       circle:place.id==='place-010'?(patch.circle||null):null,
+      customs:Array.isArray(patch.customs)?patch.customs:[],
+      metricsNote:typeof patch.metricsNote==='string'?patch.metricsNote:null,
       goldPending:patch.goldPending===true
     };
   }
@@ -723,6 +725,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['demography','Demografía'],['strategic','Entorno estratégico'],
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
+    if(civic.customs?.length)entries.push(['customs','Costumbres y curiosidades']);
     if(civic.swordHouses?.houses?.length)entries.push(['sword-houses','Casas de la Espada']);
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
     if(civic.districts.length||place.hasDistricts)entries.push(['districts','Distritos']);
@@ -803,7 +806,8 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         const v=distribution[name]??null;
         return `<div class="ae-atlas__race-card" style="--ae-race-color:${color}"><span>${esc(name)}</span><span aria-hidden="true">${esc(glyph)}</span>${metricValue(v)}</div>`;
       }).join('')}</div>` : ''}
-      ${civic.demographic.aggregateOtherRaces&&civic.demographic.otherRacesLabel?'<p class="ae-atlas__civic-lead">'+esc(civic.demographic.otherRacesLabel)+'</p>':''}`;
+      ${civic.demographic.aggregateOtherRaces&&civic.demographic.otherRacesLabel?'<p class="ae-atlas__civic-lead">'+esc(civic.demographic.otherRacesLabel)+'</p>':''}
+      ${civic.demographic.note?'<p class="ae-atlas__civic-lead">'+esc(civic.demographic.note)+'</p>':''}`;
     }
 
     if(tab==='chronicle'&&civic.chronicle){
@@ -824,12 +828,17 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         (Array.isArray(c.founders)?'<footer class="ae-atlas__faeandir__founders">Fundadores · '+esc(c.founders.join(' · '))+'</footer>':'')+
         '</div>';
     }
+    if(tab==='customs'&&civic.customs?.length){
+      return '<h3>Costumbres y curiosidades</h3><div class="ae-atlas__strategic-table">'+
+        civic.customs.map(item=>'<section class="ae-atlas__strategic-row"><h4>'+esc(item.title||'Tradición')+'</h4><div class="ae-atlas__prose"><p>'+esc(item.description||'')+'</p></div></section>').join('')+'</div>';
+    }
     if(tab==='strategic')return `<h3>Entorno estratégico</h3><div class="ae-atlas__strategic-table">${[
       ['Recursos',civic.strategic.resources],['Defensas',civic.strategic.defenses],['Amenazas',civic.strategic.threats]
     ].map(([label,val])=>`<section class="ae-atlas__strategic-row"><h4>${esc(label)}</h4><div class="ae-atlas__prose">${renderStrategicBlock(val,label)}</div></section>`).join('')}</div>`;
     if(tab==='metrics')return `<h3>Indicadores de la localidad</h3><div class="ae-atlas__gold-tile"><div><span>Oro del distrito</span><strong>${metricValue(civic.indicators.gold,'')}</strong></div><span class="ae-atlas__gold-icon" aria-hidden="true">◈</span></div>
       <div class="ae-atlas__metrics-grid">${CITY_STATS.map(([key,label,icon])=>metricCard(key,label,icon,civic.indicators[key])).join('')}</div>
-      ${CITY_STATS.every(([key])=>typeof civic.indicators[key]==='number')&&!civic.goldPending?'':`<p class="ae-atlas__civic-disclaimer">${civic.goldPending?'Oro = 0 provisional hasta implementar el sistema económico. No significa ausencia de riqueza.':'Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.'}</p>`}`;
+      ${CITY_STATS.every(([key])=>typeof civic.indicators[key]==='number')&&!civic.goldPending?'':`<p class="ae-atlas__civic-disclaimer">${civic.goldPending?'Oro = 0 provisional hasta implementar el sistema económico. No significa ausencia de riqueza.':'Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.'}</p>`}
+      ${civic.metricsNote?'<p class="ae-atlas__civic-disclaimer">'+esc(civic.metricsNote)+'</p>':''}`;
     if(tab==='npcs') {
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>
