@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-bergheim-escudos-margen-derecho-v2",
+  "revision": "2026-11-28-amatsura-yukishima-codice-v1",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -248,5 +248,15 @@
     "source": "Corrección cartográfica del autor (28-11-2026)",
     "verification": "Centros de hexágonos y pigmento negro cotejados con máscara de agua 3.21, sin inspección visual del raster 3.3",
     "warning": "La exactitud fina respecto a las letras y accidentes de costa del nuevo raster debe confirmarse visualmente"
+  },
+  "yugen": {
+    "yukishima": {
+      "placeId": "place-316",
+      "urbanPopulationEstimated": 320000,
+      "garrisonEstimated": 22000,
+      "districts": 7,
+      "status": "ficha descriptiva ampliada",
+      "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones"
+    }
   }
 }
