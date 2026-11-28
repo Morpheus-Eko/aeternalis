@@ -694,6 +694,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       npcs:Array.isArray(patch.npcs)?patch.npcs:[],
       districts:Array.isArray(patch.districts)?patch.districts:[],
     swordHouses:patch.swordHouses||null,
+      generalDescription:typeof patch.generalDescription==='string'?patch.generalDescription:null,
       chronicle:patch.chronicle||null,
       heraldry:patch.heraldry||null,
       circle:place.id==='place-010'?(patch.circle||null):null,
@@ -766,7 +767,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     const firstImage=place.image
       ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="Panorámica de ${esc(place.name)}" loading="lazy">` : '';
     if(tab==='general') {
-      let description=place.description||'';
+      let description=(place.id==='place-318'&&civic.generalDescription)?civic.generalDescription:(place.description||'');
       // Solo Eirae: el texto original sigue intacto dentro de ATLAS_DATA.
       // El contenido de los cinco distritos aparece completo en la pestaña Distritos.
       if(place.id==='place-059'&&civic.districts.length){
@@ -781,7 +782,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const tension=current&&place.tension?`<h3>Conflicto característico</h3><p>${esc(place.tension)}</p>`:'';
       const curiosities=current&&place.curiosities?.length?`<h3>Datos, curiosidades y conflictos</h3>${place.curiosities.map(x=>`<p>${esc(x)}</p>`).join('')}`:'';
 
-      return `${firstImage}<div class="ae-atlas__prose">${prose}${aspects}${tension}${curiosities}</div>`;
+      return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}</div>`;
     }
     if(tab==='basic')return `
       <h3>Gobierno e instituciones</h3>
