@@ -1305,9 +1305,50 @@
       "shareSlavery": 7.1
     },
     "strategic": {
-      "resources": "Caza, curtidos, carne preservada y recolección",
-      "defenses": "Rastreadores, cercados y guerreros de montaña",
-      "threats": "Controversia ancestral sobre la matanza de bestias sagradas"
+      "resources": {
+        "items": [
+          "La caza, el ahumado de carne y el aprovechamiento de pieles y huesos sostienen a muchas familias; los huertos son escasos.",
+          "Los arroyos de montaña y el deshielo proporcionan agua a las viviendas y refugios de caza.",
+          "Los intercambios de pieles, carne conservada, huesos trabajados y conocimientos sobre rutas de bestias sostienen los talleres.",
+          "Los mejores cazadores comparten presas con familias necesitadas y cumplen los pactos de ofrenda a Rhoroe y Gea."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 280,
+          "composition": [
+            {
+              "pct": 36,
+              "name": "Combatientes de clanes"
+            },
+            {
+              "pct": 49,
+              "name": "Rastreadores y cazadores armados"
+            },
+            {
+              "pct": 15,
+              "name": "Milicias y guardias de santuarios"
+            }
+          ],
+          "note": "Fuerza local movilizable estimada, sin ejércitos aliados."
+        },
+        "items": [
+          "Los desfiladeros y trampas de aviso favorecen a pequeñas partidas de cazadores que conocen el territorio.",
+          "La defensa carece de grandes murallas y depende de refugios ocultos y de la rapidez para reunir a los clanes."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "La caza prohibida",
+            "description": "Durante una hambruna antigua se abatieron bestias veneradas por Rhoroe para alimentar a los niños. Los descendientes del caudillo que dio la orden reclaman su lugar entre los héroes; algunos Goðar recuerdan que ningún hambre vuelve inexistente un juramento. La próxima Gran Cacería amenaza con enfrentar a quienes conmemoran al salvador y a quienes deploran la profanación."
+          },
+          {
+            "title": "El valle sin presas",
+            "description": "Los rastreadores han regresado de varios valles sin encontrar los rebaños que suelen atravesarlos. Una bestia desconocida deja árboles partidos y huellas que no corresponden a ninguno de los grandes depredadores del bestiario local. Kjell Nieveprofunda propone seguirlas, pero otros temen que una persecución desesperada termine penetrando en territorios sagrados."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1339,7 +1380,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Harald Einarson",
+        "role": "Höfðingi de Skaldal",
+        "description": "Caudillo que escucha a jefes de caza y Goðar, consciente de que la comida puede importar más que la gloria guerrera.",
+        "feats": "Consiguió distribuir las presas de una temporada corta entre aldeas que estaban al borde del hambre.",
+        "conflict": "Teme que el juicio sobre una antigua matanza de bestias divida a los vivos.",
+        "image": null
+      },
+      {
+        "name": "Kjell Nieveprofunda",
+        "role": "Jefe de caza de Skaldal",
+        "description": "Rastreador que conoce senderos donde la nieve borra hasta las huellas de los alces.",
+        "feats": "Condujo un convoy de cazadores hasta presas de invierno y evitó que varias familias perdieran sus reservas.",
+        "conflict": "Desconfía de quienes desean entrar en valles sagrados antes de agotar otras rutas.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-020": {
@@ -1847,9 +1905,50 @@
       "shareSlavery": 5.9
     },
     "strategic": {
-      "resources": "Archivos de memoria, reliquias, saber ritual y nigromancia",
-      "defenses": "Gargantas vigiladas, custodios de reliquias y ritos protectores",
-      "threats": "Disputa con Haldra por la custodia de los antepasados"
+      "resources": {
+        "items": [
+          "La caza, los rebaños pequeños y las hierbas recogidas sostienen a las familias; el grano llega por intercambios con otras ciudades.",
+          "Las fuentes de roca y el hielo derretido se guardan en depósitos protegidos bajo las casas y santuarios.",
+          "Los custodios de nombres, talladores de madera petrificada y escribas preservan la memoria de los muertos; también se intercambian pieles y hierbas.",
+          "Las prácticas nigrománticas buscan comprender Ecos y recuerdos, no sustituir con muertos a los trabajadores ni a los guardianes vivos."
+        ]
+      },
+      "defenses": {
+        "garrison": {
+          "total": 200,
+          "composition": [
+            {
+              "pct": 53,
+              "name": "Guardias de salones y pasos"
+            },
+            {
+              "pct": 22,
+              "name": "Exploradores de riscos"
+            },
+            {
+              "pct": 25,
+              "name": "Milicias y custodios rituales"
+            }
+          ],
+          "note": "Fuerza local movilizable estimada, sin ejércitos aliados."
+        },
+        "items": [
+          "Las gargantas estrechas y los pasos funerarios son vigilados por familias que conocen cada risco.",
+          "Los ritos de protección complementan las armas de los guardianes, pero no convierten la ciudad en una fortaleza inexpugnable."
+        ]
+      },
+      "threats": {
+        "entries": [
+          {
+            "title": "Los muertos que reclaman",
+            "description": "Los clanes de Ulfvik exigen recuperar reliquias que Haldra custodia como memoria común de Bergheim. Los sacerdotes de esta última ciudad sostienen que un héroe venerado por todos no pertenece solamente a una familia. Los jóvenes de Ulfvik hablan de partir armados a por los restos; los Goðar advierten que un agravio contra los muertos no se corrige fácilmente con otro."
+          },
+          {
+            "title": "La Vigilia sin voces",
+            "description": "Durante la última Vigilia de la Marea, los oficiantes aseguran haber encontrado Ecos incompletos o silenciosos. Algunos atribuyen el fenómeno a errores rituales; otros temen que algo haya perturbado los caminos por donde los recuerdos de los muertos alcanzan a los vivos. Svarr Cabezalobo se niega a ofrecer una respuesta que no posee, y su prudencia alimenta todavía más los rumores."
+          }
+        ]
+      }
     },
     "indicators": {
       "gold": 0,
@@ -1881,7 +1980,24 @@
       }
     },
     "circle": null,
-    "npcs": [],
+    "npcs": [
+      {
+        "name": "Einar Sombraelmo",
+        "role": "Höfðingi de Ulfvik",
+        "description": "Gobernante silencioso, atento al consejo de custodios y ancianos antes de pronunciar una orden.",
+        "feats": "Evitó que un duelo por reliquias se convirtiera en una disputa abierta entre tres familias.",
+        "conflict": "Debe impedir que el conflicto con Haldra se convierta en expedición armada.",
+        "image": null
+      },
+      {
+        "name": "Svarr Cabezalobo",
+        "role": "Goði y custodio de los nombres",
+        "description": "Sacerdote que viste un tocado de lobo y recuerda que un Eco no recupera la totalidad de la persona muerta.",
+        "feats": "Restauró los nombres perdidos de un grupo de cazadores gracias a cantos funerarios antiguos.",
+        "conflict": "Teme que los clanes busquen en los difuntos respuestas que los vivos no desean asumir.",
+        "image": null
+      }
+    ],
     "districts": []
   },
   "place-102": {
