@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-kazehara-shiranui-kirimori-casas-espada-v14",
+  "revision": "2026-11-28-kazehara-cinco-grandes-casas-espada-v15",
   "counts": {
     "places": 122,
     "regions": 26,
@@ -315,11 +315,11 @@
         "mapGeometry": "Pendiente; no se atribuyen polígonos sin coordenadas"
       },
       "swordHouses": [
-        "Arakida",
-        "Kiryū",
-        "Hoshikawa",
-        "Tsukishiro",
-        "Kagetsu"
+        "Casa Arakida",
+        "Casa Kiryū",
+        "Casa Hoshikawa",
+        "Casa Tsukishiro",
+        "Casa Kagetsu"
       ],
       "kuroTemple": "Entre fiordos y acantilados; estudio y custodia de la bendición de Eko",
       "onlyDistrictOfDescarriadosInAmatsura": true,
@@ -333,7 +333,11 @@
         "Estandarte e ilustraciones",
         "Cartografía interior del bosque",
         "Confirmación final de cifras y nombres editoriales"
-      ]
+      ],
+      "swordHousesDetailed": 5,
+      "swordTechniques": 15,
+      "swordCouncil": "Consejo de las Cinco Hojas",
+      "swordRelations": 4
     }
   }
 }
