@@ -1,10 +1,10 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-28-piratas-pestanas-recursos-costumbres-indicadores-v18",
+  "revision": "2026-11-29-bastion-faelnir-mapa331-cuatro-conexiones-v19",
   "counts": {
-    "places": 122,
+    "places": 123,
     "regions": 26,
-    "roads": 176,
+    "roads": 180,
     "navalCells": 4851,
     "marineZones": 6,
     "nauticalCorridors": null,
@@ -415,5 +415,35 @@
         "provisional": true
       }
     }
+  },
+  "faelnir": {
+    "placeId": "place-320",
+    "name": "Bastión Fael’nir",
+    "coordinates": {
+      "x": 530,
+      "y": 1096
+    },
+    "source": "Mapa_3.31.png",
+    "roads": [
+      {
+        "targetId": "place-085",
+        "target": "Rhori’len"
+      },
+      {
+        "targetId": "place-083",
+        "target": "Essëa"
+      },
+      {
+        "targetId": "place-319",
+        "target": "Ouriler"
+      },
+      {
+        "targetId": "place-315",
+        "target": "Er’yelia"
+      }
+    ],
+    "newRoads": 4,
+    "cartographicStatus": "cuatro conexiones confirmadas, polilíneas trazadas sobre puntos rojos",
+    "rasterStatus": "Mapa_3.31.png aún no publicado como recurso binario del Atlas"
   }
 }
