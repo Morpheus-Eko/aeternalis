@@ -244,6 +244,15 @@ function start(root){
  const defaultState={hex:{radius:CONFIG.HEX_RADIUS,phaseX:0,phaseY:0},cities:{},edges:[]};
  function readDraft(){try{const d=JSON.parse(localStorage.getItem(CONFIG.STORAGE_KEY)||'null');return d&&typeof d==='object'?d:null}catch{return null}}
  const saved=readDraft();
+ let reconciledYellowRoads=false;
+ // El mapa amarillo del autor reemplaza rutas automáticas antiguas.
+ // Conservar el borrador original antes de reemplazar SOLO su red de caminos.
+ if(saved&&Array.isArray(saved.edges)&&(saved.networkVersion||0)<23){
+   try{const key=CONFIG.STORAGE_KEY+'_RESPALDO_CAMINOS_ANTES_MAPA_AMARILLO_V23';
+     if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify(saved));
+   }catch(err){console.warn('[Atlas] Respaldo de caminos no disponible',err)}
+   saved.edges=cloneBase();saved.networkVersion=23;reconciledYellowRoads=true;
+ }
  if(saved){if(saved.regions){for(const [id,pointStr] of Object.entries(saved.regions)){
   const region=regionById.get(id);if(region&&typeof pointStr==='string'&&pointStr.split(' ').length>=3){region.points=pointStr;const coords=readPoints(region).map(p=>XY(p[0],p[1]));regionRefs.get(id)?.setLatLngs(coords)}
  }}
@@ -291,7 +300,8 @@ function start(root){
  }
   if(saved.cities&&typeof saved.cities==='object'){for(const [id,pos] of Object.entries(saved.cities)){const p=cityById.get(id);if(p&&Number.isFinite(pos.x)&&Number.isFinite(pos.y)&&!isStaleMapPin(id,pos)){p.x=clamp(pos.x,0,D.map.width);p.y=clamp(pos.y,0,D.map.height);pinRefs.get(id)?.setLatLng(XY(p.x,p.y))}}}
  }
- function saveDraft(){try{const cities={};for(const p of D.places)cities[p.id]={x:p.x,y:p.y};localStorage.setItem(CONFIG.STORAGE_KEY,JSON.stringify({version:1,networkVersion:22,hex,cities,regions:Object.fromEntries(D.regions.map(r=>[r.id,r.points])),edges,source:'Atlas v1.5: posiciones publicas consolidadas desde exportacion JSON del autor'}));}catch(e){console.warn('Borrador local no disponible',e)}}
+ function saveDraft(){try{const cities={};for(const p of D.places)cities[p.id]={x:p.x,y:p.y};localStorage.setItem(CONFIG.STORAGE_KEY,JSON.stringify({version:1,networkVersion:23,hex,cities,regions:Object.fromEntries(D.regions.map(r=>[r.id,r.points])),edges,source:'Atlas v1.5: posiciones publicas consolidadas desde exportacion JSON del autor'}));}catch(e){console.warn('Borrador local no disponible',e)}}
+ if(reconciledYellowRoads)saveDraft();
  let pendingKaleRoadSave=false;
  // Agregar nueva conexión a borradores locales anteriores sin restablecer eliminaciones en v20+.
  if(saved&&Array.isArray(saved.edges)&&(saved.networkVersion||0)<20){
