@@ -191,3 +191,7 @@
 @media(max-width:690px){#aeb-bestiary .aeb-record-page:before{inset:14px 12px 10px}#aeb-bestiary .aeb-page-content:before{inset:14px 12px 10px}}
 
 /* AEB_BESTIARY_CSS_END */
+
+
+/* Enlace al suplemento documental (no altera los ocho tomos regionales) */
+.aeb-host .aeb-supplement-portal{text-align:center;margin:24px 0 12px}.aeb-host .aeb-supplement-portal a{display:inline-block;padding:12px 20px;border:1px solid #b69c68;border-radius:6px;color:#f1d8ae;background:#493037;text-decoration:none}.aeb-host .aeb-supplement-portal a:hover{background:#6b4242}
