@@ -1,0 +1,790 @@
+/* Gran Biblioteca de Aeternalis — controlador independiente (sin CSS inyectado).
+   Integra portada, buscador, tomos, referencias, itinerarios y anotaciones locales.
+   Para Foroactivo, cargar contenido.js y después biblioteca.js al final del módulo. */
+(() => {
+  'use strict';
+  const root=document.getElementById('aet-biblioteca');
+  const data=window.AET_CODEX_DATA;
+  if(!root || !data || !Array.isArray(data.tomes)) return;
+  const $=(s)=>root.querySelector(s);
+  const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;};
+  const tomeById=new Map(data.tomes.map(t=>[t.id,t]));
+  const allItems=data.tomes.flatMap(t=>t.entries.map(e=>({tome:t,entry:e,kind:'entry',searchable:[...(e.paragraphs||[]),e.region||'',e.volume||''].join(' ')})));
+  const dossiers=data.dossiers||{};
+  for(const [raceId,dossier] of Object.entries(dossiers)){
+    const raceEntry=tomeById.get('razas')?.entries.find(e=>e.id===raceId);
+    if(!raceEntry || !Array.isArray(dossier.sections))continue;
+    for(const section of dossier.sections){
+      allItems.push({kind:'dossier',tome:tomeById.get('razas'),entry:raceEntry,section,
+        searchable:[section.title,section.lead,...(section.paragraphs||[]),...(section.notes||[]),...(section.keywords||[]),...(section.records||[]).map(r=>r.title+' '+(r.detail||''))].join(' ')});
+    }
+  }
+  const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’´]/g,"'");
+  const readerLayer=$('#aet-reader-layer');
+  const searchBox=$('#aet-search-input');
+  const resultsPanel=$('#aet-search-results');
+  const searchTome=$('#aet-search-tome');
+  const concordances=data.concordances||{};
+  let currentTome=null;
+  let currentIndex=-1;
+  let activeDossierSection='resumen';
+  let bestiaryRegion='todos',bestiaryVolume='todos',bestiaryQuery='';
+  let catalogCategory='todos',catalogQuery='';
+  let atlasRealm='todos',atlasKind='todos',atlasQuery='';
+  let economyRealm='todos',economySector='todos',economyQuery='';
+  let selectedSearchTome='todos';
+  let readerTab='indice';
+  const storageKey='aeternalis:biblioteca:lector:v1';
+  const emptyJournal=()=>({bookmarks:[],recent:[],seen:[],resume:{},notes:{}});
+  function loadJournal(){
+    try{
+      const saved=JSON.parse(localStorage.getItem(storageKey)||'null');
+      if(!saved || typeof saved!=='object')return emptyJournal();
+      return {
+        bookmarks:Array.isArray(saved.bookmarks)?saved.bookmarks.filter(x=>typeof x==='string').slice(0,60):[],
+        recent:Array.isArray(saved.recent)?saved.recent.filter(x=>typeof x==='string').slice(0,30):[],
+        seen:Array.isArray(saved.seen)?saved.seen.filter(x=>typeof x==='string').slice(0,400):[],
+        resume:saved.resume&&typeof saved.resume==='object'&&!Array.isArray(saved.resume)?saved.resume:{},
+        notes:saved.notes&&typeof saved.notes==='object'&&!Array.isArray(saved.notes)?Object.fromEntries(Object.entries(saved.notes).filter(([key,val])=>typeof key==='string'&&key.length<201&&typeof val==='string').slice(0,120).map(([key,val])=>[key,val.slice(0,3000)])):{ }
+      };
+    }catch(_error){return emptyJournal();}
+  }
+  let journal=loadJournal();
+  let journalPersistent=true;
+  let lastReadingKey=null;
+  let suppressReadingTrail=false;
+  const readingTrail=[];
+  function persistJournal(){
+    try{localStorage.setItem(storageKey,JSON.stringify(journal));journalPersistent=true;}
+    catch(_error){journalPersistent=false;}
+  }
+  function validReading(key){
+    if(typeof key!=='string'||key.length>200)return null;
+    const slash=key.indexOf('/');
+    const entryRef=slash>=0?key.slice(0,slash):key;
+    const section=slash>=0?key.slice(slash+1):null;
+    const hit=findEntryLink(entryRef);
+    if(!hit)return null;
+    const dossier=getDossier(hit.tome,hit.entry);
+    if(section && (!dossier || !dossier.sections.some(s=>s.id===section)))return null;
+    return {...hit,section:section||null,key};
+  }
+  function currentReading(){
+    const e=currentTome?.entries[currentIndex];
+    if(!e)return null;
+    const dossier=getDossier(currentTome,e);
+    return `${currentTome.id}:${e.id}${dossier?'/'+activeDossierSection:''}`;
+  }
+  function trackReading(){
+    const key=currentReading();
+    if(!key || key===lastReadingKey)return;
+    if(lastReadingKey && !suppressReadingTrail && validReading(lastReadingKey)){
+      readingTrail.push(lastReadingKey);
+      if(readingTrail.length>70)readingTrail.shift();
+    }
+    lastReadingKey=key;
+    const hit=validReading(key);
+    journal.recent=[key,...journal.recent.filter(x=>x!==key)].slice(0,30);
+    const base=`${hit.tome.id}:${hit.entry.id}`;
+    if(!journal.seen.includes(base))journal.seen.push(base);
+    journal.resume[hit.tome.id]=key;
+    persistJournal();
+  }
+  function showReading(key){
+    const hit=validReading(key);if(!hit)return;
+    readerTab='indice';
+    openTome(hit.tome.id,hit.entry.id,hit.section||undefined);
+  }
+  function goBackReading(){
+    let target;
+    do{target=readingTrail.pop();}while(target && !validReading(target));
+    if(!target)return;
+    suppressReadingTrail=true;
+    try{showReading(target);}finally{suppressReadingTrail=false;}
+  }
+
+  let previousFocus=null;
+  let previousBodyOverflow="";
+  const imageUrl=(type,id)=>`assets/${type}/${id}.webp`;
+
+  const positions=[
+    [28.2,29.1],[41.8,29.1],[56.1,29.1],[70.9,29.1],
+    [27.7,50.1],[41.9,50.1],[56.3,50.1],[74.0,50.1]
+  ];
+  function coverButton(tome,i){
+    const button=el('button','aet-book');
+    const [x,y]=positions[i];
+    button.style.left=x+'%';button.style.top=y+'%';
+    button.setAttribute('aria-label',`Abrir ${tome.name}`);
+    button.type='button';
+    const img=el('img');img.src=imageUrl('books',tome.cover);img.alt='';img.loading='eager';img.decoding='async';
+    const tooltip=el('span','aet-book__tooltip',tome.name);
+    button.append(img,tooltip);
+    button.addEventListener('click',()=>openTome(tome.id));
+    return button;
+  }
+  function shelfButton(tome){
+    const b=el('button','aet-shelf-item');b.type='button';
+    const img=el('img','aet-shelf-item__mark');img.src=imageUrl('books',tome.cover);img.alt='';img.loading='lazy';
+    const wrapper=el('span');
+    wrapper.append(el('strong','aet-shelf-item__title',tome.name),el('span','aet-shelf-item__sub',tome.subtitle));
+    b.append(img,wrapper);b.addEventListener('click',()=>openTome(tome.id));
+    return b;
+  }
+  for(let i=0;i<data.tomes.length;i++){
+    $('#aet-scene-books').append(coverButton(data.tomes[i],i));
+    $('#aet-shelf').append(shelfButton(data.tomes[i]));
+  }
+
+  function findEntryLink(ref){
+    const [tomeId,entryId]=String(ref).split(':');
+    const tome=tomeById.get(tomeId);
+    const i=tome?.entries.findIndex(e=>e.id===entryId)??-1;
+    return i>=0 ? {tome,i,entry:tome.entries[i]} : null;
+  }
+  // La red solamente contiene enlaces documentados en las fichas y expedientes.
+  // No se crean conexiones a partir de coincidencias nominales.
+  const graphOut=new Map(),graphIn=new Map();
+  function addCitedEdge(from,to){
+    if(from===to || !findEntryLink(from) || !findEntryLink(to))return;
+    if(!graphOut.has(from))graphOut.set(from,new Set());
+    if(!graphIn.has(to))graphIn.set(to,new Set());
+    graphOut.get(from).add(to);graphIn.get(to).add(from);
+  }
+  for(const tome of data.tomes)for(const entry of tome.entries){
+    const from=`${tome.id}:${entry.id}`;
+    for(const target of entry.links||[])addCitedEdge(from,target);
+  }
+  for(const [race,dossier] of Object.entries(dossiers))for(const section of dossier.sections||[]){
+    const from=`razas:${race}`;
+    for(const target of section.links||[])addCitedEdge(from,target);
+    for(const record of section.records||[])if(record.ref)addCitedEdge(from,record.ref);
+  }
+  function nextCitations(key){return [...new Set([...(graphOut.get(key)||[]),...(graphIn.get(key)||[])])];}
+  function shortestDocumentedRoute(start,targetTome,maxSteps=4){
+    if(!start || !findEntryLink(start))return null;
+    const queue=[[start]],seen=new Set([start]);
+    for(let i=0;i<queue.length;i++){
+      const path=queue[i],last=path[path.length-1];
+      if(path.length>1 && last.startsWith(targetTome+':'))return path;
+      if(path.length>maxSteps)continue;
+      for(const next of nextCitations(last)){
+        if(seen.has(next))continue;
+        seen.add(next);queue.push([...path,next]);
+      }
+    }
+    return null;
+  }
+  function linkedEntryButton(ref,label){
+    const hit=findEntryLink(ref);if(!hit)return null;
+    const b=el('button','aet-knowledge__link');b.type='button';
+    b.append(el('span','',label||hit.entry.title),el('small','',hit.tome.short));
+    b.title=`Leer ${hit.entry.title} (${hit.tome.name})`;
+    b.addEventListener('click',()=>openTome(hit.tome.id,hit.entry.id));
+    return b;
+  }
+  function renderKnowledge(){
+    const panel=$('#aet-reader-connections');panel.hidden=readerTab!=='conexiones';
+    if(panel.hidden)return;
+    const graph=$('#aet-knowledge-graph'),route=$('#aet-knowledge-route');
+    graph.replaceChildren();route.replaceChildren();
+    const entry=currentTome?.entries[currentIndex];
+    const chooser=$('#aet-knowledge-target');
+    chooser.disabled=!entry;
+    if(!entry){graph.append(el('p','aet-knowledge__empty','Selecciona una ficha desde el índice para consultar sus referencias.'));return;}
+    const key=`${currentTome.id}:${entry.id}`;
+    const output=[...(graphOut.get(key)||[])],input=[...(graphIn.get(key)||[])];
+    for(const [title,refs] of [['Esta ficha remite a',output],['Otras fichas que la citan',input]]){
+      const group=el('div','aet-knowledge__group');
+      group.append(el('h4','',`${title} · ${refs.length}`));
+      const grid=el('div','aet-knowledge__links');
+      if(refs.length){
+        let limit=Math.min(8,refs.length);
+        const fill=()=>{grid.replaceChildren();for(const ref of refs.slice(0,limit)){const btn=linkedEntryButton(ref);if(btn)grid.append(btn);}};
+        fill();
+        if(refs.length>8){
+          const more=el('button','aet-knowledge__more',`Mostrar ${refs.length-8} referencias adicionales`);
+          more.type='button';more.addEventListener('click',()=>{limit=refs.length;fill();more.remove();});
+          group.append(grid,more);
+        }else group.append(grid);
+      }else group.append(el('p','aet-knowledge__empty','No hay referencias expresas en esta dirección.'));
+      graph.append(group);
+    }
+    if(!output.length&&!input.length)graph.append(el('p','aet-knowledge__empty','Esta ficha aún no tiene vínculos documentales con otras fichas.'));
+    const target=chooser.value;
+    if(!target || target===currentTome.id){
+      route.append(el('p','aet-knowledge__empty','Selecciona otro tomo para buscar un itinerario.'));return;
+    }
+    const path=shortestDocumentedRoute(key,target);
+    if(!path){
+      route.append(el('p','aet-knowledge__empty','No existe un recorrido de hasta cuatro referencias documentadas hacia este tomo.'));return;
+    }
+    route.append(el('p','aet-knowledge__hint',`${path.length-1} enlace${path.length===2?'':'s'} documental${path.length===2?'':'es'} · pulsa cualquier ficha para abrirla.`));
+    for(const [i,ref] of path.entries()){
+      const node=linkedEntryButton(ref);if(!node)continue;
+      node.classList.add('aet-knowledge__route-step');
+      node.prepend(el('b','',String(i+1).padStart(2,'0')));
+      if(i===0)node.setAttribute('aria-current','step');
+      route.append(node);
+      if(i<path.length-1)route.append(el('div','aet-knowledge__route-arrow','↓ referencia explícita'));
+    }
+  }
+  function renderNotes(){
+    const panel=$('#aet-reader-notes');panel.hidden=readerTab!=='notas';
+    if(panel.hidden)return;
+    const key=currentReading(),field=$('#aet-notes-text'),clear=$('#aet-notes-clear');
+    field.disabled=!key;clear.disabled=!key;
+    field.value=key?(journal.notes[key]||''):'';
+    $('#aet-notes-status').textContent=key
+      ? (journalPersistent?'Edición privada · guardado automático en este dispositivo.':'El navegador no permite persistir; las notas quedan disponibles esta sesión.')
+      :'Selecciona un capítulo o apartado para escribir una nota.';
+  }
+  function cleanupImportedJournal(raw){
+    const source=raw?.journal;
+    if(raw?.schema!=='aeternalis-lector-v1' || !source || typeof source!=='object' || Array.isArray(source))throw Error('Formato de respaldo no reconocido.');
+    const list=(items,limit)=>Array.isArray(items)?[...new Set(items.filter(x=>typeof x==='string'&&validReading(x)))].slice(0,limit):[];
+    const resume={};
+    if(source.resume && typeof source.resume==='object')for(const tome of data.tomes){
+      const value=source.resume[tome.id];if(validReading(value)?.tome.id===tome.id)resume[tome.id]=value;
+    }
+    const notes={};
+    if(source.notes && typeof source.notes==='object'&&!Array.isArray(source.notes))for(const [key,value] of Object.entries(source.notes)){
+      if(Object.keys(notes).length>=120)break;
+      if(validReading(key)&&typeof value==='string'&&value.trim())notes[key]=value.slice(0,3000);
+    }
+    return {bookmarks:list(source.bookmarks,60),recent:list(source.recent,30),seen:list(source.seen,400).map(x=>x.split('/')[0]),resume,notes};
+  }
+  function openTome(id,entryId,sectionId){
+    const tome=tomeById.get(id);
+    if(!tome) return;
+    if(readerLayer.hidden){previousFocus=document.activeElement;previousBodyOverflow=document.body.style.overflow;}
+    const changingTome=currentTome?.id!==id;
+    readerTab='indice';
+    currentTome=tome;
+    if($('#aet-knowledge-target').value===id){
+      const alternate=data.tomes.find(other=>other.id!==id);
+      if(alternate)$('#aet-knowledge-target').value=alternate.id;
+    }
+    if(id==='atlas' && changingTome){atlasRealm='todos';atlasKind='todos';atlasQuery='';$('#aet-atlas-realm').value='todos';$('#aet-atlas-kind').value='todos';$('#aet-atlas-query').value='';}
+    if(id==='economia' && changingTome){economyRealm='todos';economySector='todos';economyQuery='';$('#aet-economy-realm').value='todos';$('#aet-economy-sector').value='todos';$('#aet-economy-query').value='';}
+    if(id==='bestiario'){bestiaryRegion='todos';bestiaryVolume='todos';bestiaryQuery='';$('#aet-bestiary-query').value='';$('#aet-bestiary-volume').value='todos';}
+    if(id==='mitologia'||id==='personajes'){catalogCategory='todos';catalogQuery='';$('#aet-catalog-query').value='';}
+    const pos=tome.entries.findIndex(e=>e.id===entryId);
+    currentIndex=pos>=0?pos:-1;
+    const entry=tome.entries[currentIndex];
+    const d=getDossier(tome,entry);
+    activeDossierSection=(d && d.sections.some(s=>s.id===sectionId))?sectionId:(d?.sections[0]?.id||'resumen');
+    readerLayer.hidden=false;
+    document.body.style.overflow='hidden';
+    trackReading();
+    renderReader();
+    showMobile(currentIndex===-1?'index':'reading');
+    $('.aet-reader').focus();
+    const hash=`#codex/${id}${entry?'/'+entry.id:''}${entry&&d&&activeDossierSection!=='resumen'?'/'+activeDossierSection:''}`;
+    if(location.hash!==hash){try{history.replaceState(null,'',hash)}catch(_err){/* vista aislada sin URL navegable */}}
+  }
+  function closeReader(){
+    if(readerLayer.hidden)return;
+    readerLayer.hidden=true;
+    document.body.style.overflow=previousBodyOverflow;
+    currentTome=null;currentIndex=-1;
+    if(location.hash.startsWith('#codex/')){try{history.replaceState(null,'',location.pathname+location.search)}catch(_err){}}
+    previousFocus?.focus?.();
+  }
+  function showMobile(view){
+    const reader=$('.aet-reader');
+    reader.dataset.mobileView=view;
+    $('#aet-reader-mobile-toggle').textContent=view==='index'?'Ver lectura':'Ver índice';
+    $('#aet-reader-mobile-toggle').setAttribute('aria-label',view==='index'?'Cambiar a la página de lectura':'Cambiar al índice de capítulos');
+  }
+  function moveReader(delta){
+    if(!currentTome)return;
+    const e=currentTome.entries[currentIndex];
+    const dossier=getDossier(currentTome,e);
+    if(dossier){
+      const ix=dossier.sections.findIndex(s=>s.id===activeDossierSection);
+      const next=dossier.sections[ix+delta];
+      if(next){
+        activeDossierSection=next.id;
+        trackReading();renderReader();showMobile('reading');
+        try{history.replaceState(null,'',`#codex/${currentTome.id}/${e.id}/${next.id}`)}catch(_err){}
+        return;
+      }
+    }
+    setArticle(currentIndex+delta,delta<0);
+  }
+  function setArticle(index,landOnLastDossier=false){
+    if(!currentTome)return;
+    currentIndex=Math.min(Math.max(index,-1),currentTome.entries.length-1);
+    const e=currentTome.entries[currentIndex];
+    const dossier=getDossier(currentTome,e);
+    activeDossierSection=landOnLastDossier && dossier?dossier.sections.at(-1).id:(dossier?.sections[0]?.id||'resumen');
+    readerTab='indice';
+    trackReading();
+    renderReader();
+    showMobile(currentIndex===-1?'index':'reading');
+    const suffix=dossier&&activeDossierSection!=='resumen'?'/'+activeDossierSection:'';
+    try{history.replaceState(null,'',`#codex/${currentTome.id}${e?'/'+e.id+suffix:''}`)}catch(_err){}
+  }
+  const dossierStatusLabels={'documentado':'Fuente documentada','cartografiado':'Ubicación cartografiada','parcial':'Desarrollo parcial','pendiente':'Por documentar','fuentes-distintas':'Fuentes divergentes'};
+  function getDossier(t,e){return t?.id==='razas' && e ? dossiers[e.id]||null : null;}
+  function isDossierEntry(t,e){return Boolean(getDossier(t,e));}
+  function renderDossier(section,dossier){
+    const hero=$('#aet-dossier-hero'),content=$('#aet-dossier-content');
+    hero.hidden=false;content.hidden=false;
+    const img=$('#aet-dossier-portrait');
+    img.src=dossier.images[section.id] || dossier.images.primary || dossier.images.surkei || dossier.images.avari || '';
+    img.alt='Ilustración conceptual del expediente racial: '+dossier.race;
+    $('#aet-dossier-section-title').textContent=section.title;
+    $('#aet-dossier-hero-eyebrow').textContent='EXPEDIENTE RACIAL · '+(dossier.kingdom||'AETERNALIS').toUpperCase();
+    $('#aet-dossier-hero-subtitle').textContent=dossier.subtitle||dossier.race;
+    $('#aet-dossier-sections').setAttribute('aria-label','Apartados de '+dossier.race);
+    $('#aet-dossier-status').textContent=dossierStatusLabels[section.status]||section.status;
+    $('#aet-dossier-status').dataset.status=section.status;
+    $('#aet-dossier-lead').textContent=section.lead;
+    const paragraphs=$('#aet-dossier-paragraphs');paragraphs.replaceChildren();
+    for(const p of section.paragraphs){paragraphs.append(el('p','',p));}
+    const records=$('#aet-dossier-records');records.replaceChildren();records.hidden=!section.records.length;
+    for(const record of section.records){
+      const b=el('button','aet-dossier__record');b.type='button';
+      const copy=el('span');copy.append(el('strong','',record.title),el('small','',record.detail||''));
+      b.append(copy,el('span','aet-dossier__record-arrow','↗'));
+      const target=findEntryLink(record.ref);
+      b.disabled=!target;
+      if(target)b.addEventListener('click',()=>openTome(target.tome.id,target.entry.id));
+      records.append(b);
+    }
+    const notes=$('#aet-dossier-notes');notes.replaceChildren();notes.hidden=!section.notes.length;
+    for(const n of section.notes){notes.append(el('p','',`Nota editorial: ${n}`));}
+    const sources=$('#aet-dossier-sources');sources.replaceChildren();
+    if(section.sources?.length){
+      sources.append(el('span','',`Fuentes: `));
+      for(const [i,url] of section.sources.entries()){
+        const a=el('a','',`Documento ${i+1}`);a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.title=url;
+        sources.append(a);
+      }
+    }
+    const sectionButtons=$('#aet-dossier-sections');sectionButtons.replaceChildren();sectionButtons.hidden=false;
+    for(const s of dossier.sections){
+      const btn=el('button','aet-dossier__section-button');btn.type='button';
+      const sym=el('span','aet-dossier__section-symbol',s.icon);
+      const txt=el('span','',s.title);
+      btn.append(sym,txt);btn.setAttribute('aria-pressed',String(s.id===section.id));
+      btn.title=s.lead;
+      btn.addEventListener('click',()=>{activeDossierSection=s.id;trackReading();renderReader();showMobile('reading');
+        try{history.replaceState(null,'',`#codex/razas/${dossier.id}/${s.id}`)}catch(_err){}
+      });
+      sectionButtons.append(btn);
+    }
+  }
+  function renderReadingNotebook(){
+    const panel=$('#aet-reader-notebook');panel.replaceChildren();
+    panel.hidden=!['guardados','recientes'].includes(readerTab);
+    if(panel.hidden)return;
+    const all=readerTab==='guardados'?journal.bookmarks:journal.recent;
+    const valid=all.map(validReading).filter(Boolean);
+    const intro=el('p','aet-notebook__intro',readerTab==='guardados'
+      ?'Páginas conservadas en tu cuaderno de lectura.'
+      :'Últimas fichas consultadas, de cualquier tomo.');
+    panel.append(intro);
+    if(!journalPersistent)panel.append(el('p','aet-notebook__warning','La conservación permanente no está disponible en este navegador; las marcas funcionarán solo durante esta sesión.'));
+    if(!valid.length){
+      panel.append(el('div','aet-notebook__empty',readerTab==='guardados'
+        ?'Tu cuaderno está vacío. Abre una ficha y utiliza «Guardar página».'
+        :'Aún no has consultado fichas.'));
+      return;
+    }
+    for(const hit of valid){
+      const line=el('div','aet-notebook__line');
+      const b=el('button','aet-notebook__jump');b.type='button';
+      const section=hit.section ? getDossier(hit.tome,hit.entry)?.sections.find(s=>s.id===hit.section) : null;
+      b.append(el('strong','',hit.entry.title),el('small','',`${hit.tome.short}${section?' · '+section.title:''}`));
+      b.addEventListener('click',()=>showReading(hit.key));
+      line.append(b);
+      if(readerTab==='guardados'){
+        const remove=el('button','aet-notebook__remove','×');remove.type='button';
+        remove.setAttribute('aria-label',`Eliminar marca: ${hit.entry.title}`);
+        remove.title='Quitar del cuaderno';
+        remove.addEventListener('click',()=>{
+          journal.bookmarks=journal.bookmarks.filter(key=>key!==hit.key);
+          persistJournal();renderReadingNotebook();updateReadingButtons();
+        });
+        line.append(remove);
+      }
+      panel.append(line);
+    }
+  }
+  function updateReadingButtons(){
+    const key=currentReading();
+    const mark=$('#aet-reader-mark');
+    mark.disabled=!key;
+    const saved=key&&journal.bookmarks.includes(key);
+    mark.setAttribute('aria-pressed',String(Boolean(saved)));
+    mark.innerHTML=saved?'★ <span>Guardada</span>':'☆ <span>Guardar página</span>';
+    const back=$('#aet-reader-back');
+    back.disabled=!readingTrail.length;
+    back.title=back.disabled?'Sin páginas anteriores':'Volver a la ficha visitada antes';
+    const resume=$('#aet-reader-resume');
+    const last=journal.resume[currentTome.id];
+    const resumeHit=validReading(last);
+    resume.hidden=Boolean(currentReading())||!resumeHit;
+    if(resumeHit)resume.textContent=`↪ Continuar lectura: ${resumeHit.entry.title}`;
+    for(const button of root.querySelectorAll('[data-reading-tab]')){
+      const active=button.dataset.readingTab===readerTab;
+      button.setAttribute('aria-pressed',String(active));
+      if(button.dataset.readingTab==='guardados')button.textContent=`Marcas (${journal.bookmarks.length})`;
+      if(button.dataset.readingTab==='recientes')button.textContent=`Recientes (${journal.recent.length})`;
+      if(button.dataset.readingTab==='notas')button.textContent=journal.notes[currentReading()]?'Notas ✎':'Notas';
+    }
+    const visited=journal.seen.filter(x=>x.startsWith(currentTome.id+':')).length;
+    $('#aet-reader-progress').textContent=`${visited} de ${currentTome.entries.length} fichas consultadas`;
+  }
+  function renderReader(){
+    const t=currentTome,e=t.entries[currentIndex];
+    $('#aet-reader-running').textContent=t.name;
+    const realmName=e&&t.id==='atlas'?(data.atlasRealms||[]).find(r=>r.id===e.atlasRealm)?.name:null;
+    $('#aet-breadcrumb').textContent=e?`Biblioteca / ${t.short}${realmName?' / '+realmName:''} / ${e.title}`:`Biblioteca / ${t.short}`;
+    $('#aet-reader-chapter').textContent=currentIndex===-1?'APERTURA DEL TOMO':`CAPÍTULO ${String(currentIndex+1).padStart(2,'0')}`;
+    $('#aet-reader-title').textContent=e?e.title:t.name;
+    $('#aet-reader-summary').textContent=e?e.description:t.subtitle+'. Este tomo reúne entradas relacionadas y sus vínculos con las demás disciplinas de Aeternalis.';
+    const dossier=getDossier(t,e);
+    const dossierOpen=Boolean(dossier);
+    $('#aet-reader-description').textContent=e?
+      (e.paragraphs?e.paragraphs.join('\n\n'):(e.status==='indice'?'Entrada de índice en desarrollo. El texto completo se incorporará desde las fuentes canónicas del proyecto.':'Ficha introductoria vinculada al universo. El artículo completo se incorporará desde la fuente de referencia.')):
+      'Selecciona un capítulo en la página derecha o utiliza las flechas para recorrer el contenido. Los conceptos relacionados permiten cruzar entre tomos.';
+    $('#aet-reader-description').hidden=dossierOpen;
+    updateReadingButtons();
+    $('#aet-dossier-hero').hidden=!dossierOpen;
+    $('#aet-dossier-content').hidden=!dossierOpen;
+    $('#aet-dossier-sections').hidden=!dossierOpen;
+    if(dossierOpen){renderDossier(dossier.sections.find(s=>s.id===activeDossierSection)||dossier.sections[0],dossier);}
+
+    const metadata=$('#aet-reader-meta');metadata.replaceChildren();metadata.hidden=!(e && !dossierOpen && e.meta?.length);
+    if(e && !dossierOpen && Array.isArray(e.meta)){
+      for(const pair of e.meta){const item=el('div','aet-entry-meta__item');item.append(el('span','',pair[0]),el('strong','',pair[1]));metadata.append(item);}
+    }
+    const links=$('#aet-reader-links');links.replaceChildren();
+    if(e){
+      const dossierLinks=dossierOpen?dossier.sections.find(s=>s.id===activeDossierSection)?.links||[]:[];
+      for(const key of [...new Set([...(dossierOpen?dossierLinks:e.links),...(dossierOpen&&activeDossierSection==='resumen'?e.links:[])])]){
+        const hit=findEntryLink(key);if(!hit)continue;
+        const b=el('button','aet-reader__related',`↗ ${hit.entry.title}`);
+        b.addEventListener('click',()=>openTome(hit.tome.id,hit.entry.id));links.append(b);
+      }
+    }
+    if(e && !dossierOpen && Array.isArray(e.sources)){
+      const sourceBox=el('div','aet-reader__sources');
+      sourceBox.append(el('span','',`Fuentes documentales: `));
+      for(const [i,url] of e.sources.entries()){
+        if(!/^https:\/\/(github\.com|morpheus-eko\.github\.io)\//.test(url))continue;
+        const a=el('a','',`Fuente ${i+1}`);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+        sourceBox.append(a);
+      }
+      links.append(sourceBox);
+    }
+    // Concordancias inversas: solo los vínculos expresos presentes en datos.
+    const concordance=$('#aet-reader-concordance');
+    concordance.replaceChildren();
+    const incoming=e ? (concordances[`${t.id}:${e.id}`]||[]) : [];
+    concordance.hidden=!incoming.length;
+    if(incoming.length){
+      const details=el('details','aet-concordance__details');
+      const summary=el('summary','aet-concordance__summary',`Otras fichas que remiten aquí (${incoming.length})`);
+      const description=el('p','aet-concordance__intro','Referencias explícitas registradas en otros tomos y apartados del Códice.');
+      const list=el('div','aet-concordance__list');
+      let visible=incoming.length>12?12:incoming.length;
+      function populate(){
+        list.replaceChildren();
+        incoming.slice(0,visible).forEach(ref=>{
+          const target=findEntryLink(`${ref.tome}:${ref.entry}`);
+          if(!target)return;
+          const b=el('button','aet-concordance__jump');b.type='button';
+          b.append(el('span','',ref.title),el('small','',target.tome.short));
+          b.addEventListener('click',()=>openTome(ref.tome,ref.entry,ref.section));
+          list.append(b);
+        });
+      }
+      populate();
+      details.append(summary,description,list);
+      if(visible<incoming.length){
+        const more=el('button','aet-concordance__more',`Ver las ${incoming.length-visible} referencias restantes`);
+        more.type='button';
+        more.addEventListener('click',()=>{visible=incoming.length;populate();more.remove();});
+        details.append(more);
+      }
+      concordance.append(details);
+    }
+    if(e && t.id==='atlas'){
+      const a=el('a','aet-atlas__map-link','Consultar el Supermapa ↗');
+      a.href='https://morpheus-eko.github.io/aeternalis/supermapa-rutas-preview.html';
+      a.target='_blank';a.rel='noopener noreferrer';a.title='Abre el Atlas general, sin centrar automáticamente esta localidad';
+      links.append(a);
+    }
+    $('#aet-reader-index-heading').textContent=dossierOpen?'Glosario '+dossier.race:'Índice del tomo';
+    $('#aet-reader-entry-count').textContent=dossierOpen?dossier.sections.length+' apartados':t.entries.length+' entradas';
+    const filterBar=$('#aet-bestiar-filter');filterBar.hidden=t.id!=='bestiario';
+    const atlasBar=$('#aet-atlas-filter');atlasBar.hidden=t.id!=='atlas';
+    const economyBar=$('#aet-economy-filter');economyBar.hidden=t.id!=='economia';
+    const catalogBar=$('#aet-catalog-filter');catalogBar.hidden=!(t.id==='mitologia'||t.id==='personajes');
+    if(!catalogBar.hidden){
+      $('#aet-catalog-heading').textContent=t.id==='mitologia'?'Clasificar divinidades':'Clasificar personajes';
+      for(const b of catalogBar.querySelectorAll('[data-catalog-category]')){
+        b.hidden=!(b.dataset.catalogTome===t.id);b.setAttribute('aria-pressed',String(b.dataset.catalogCategory===catalogCategory));
+      }
+    }
+    const chapters=$('#aet-reader-chapters');chapters.replaceChildren();chapters.hidden=dossierOpen;
+    let shown=0,previousGroup=null;
+    for(const [i,entry] of t.entries.entries()){
+      if(t.id==='bestiario'){
+        if(bestiaryRegion!=='todos' && entry.region!==bestiaryRegion)continue;
+        if(bestiaryVolume!=='todos' && String(entry.volume)!==bestiaryVolume)continue;
+        if(bestiaryQuery && !normalize(entry.title+' '+entry.description).includes(normalize(bestiaryQuery)))continue;
+      }
+      if(t.id==='atlas'){
+        if(atlasRealm!=='todos' && entry.atlasRealm!==atlasRealm)continue;
+        if(atlasKind!=='todos' && (atlasKind==='navegacion'?!entry.accessRole:entry.atlasType!==atlasKind))continue;
+        if(atlasQuery && !normalize([entry.title,entry.description,entry.atlasRegion,entry.atlasLabel,entry.group].join(' ')).includes(normalize(atlasQuery)))continue;
+        const group=entry.atlasRealm==='todos'?'Índices temáticos':(data.atlasRealms||[]).find(r=>r.id===entry.atlasRealm)?.name||'Otros lugares';
+        if(previousGroup!==group){chapters.append(el('div','aet-catalog__group',group));previousGroup=group;}
+      }
+      if(t.id==='economia'){
+        if(economyRealm!=='todos' && entry.economyRealm!==economyRealm)continue;
+        if(economySector!=='todos' && entry.sector!==economySector)continue;
+        if(economyQuery && !normalize([entry.title,entry.description,entry.keywords,(entry.paragraphs||[]).join(' ')].join(' ')).includes(normalize(economyQuery)))continue;
+        const group=entry.group||'Otras materias';
+        if(previousGroup!==group){chapters.append(el('div','aet-catalog__group',group));previousGroup=group;}
+      }
+      if(t.id==='mitologia'||t.id==='personajes'){
+        if(catalogCategory!=='todos' && entry.category!==catalogCategory)continue;
+        if(catalogQuery && !normalize([entry.title,entry.description,entry.group,entry.family||'',entry.domain||''].join(' ')).includes(normalize(catalogQuery)))continue;
+        if(entry.group && previousGroup!==entry.group){
+          const heading=el('div','aet-catalog__group',entry.group);chapters.append(heading);previousGroup=entry.group;
+        }
+      }
+      shown++;
+      const btn=el('button','aet-reader__chapter-link');btn.type='button';
+      if(i===currentIndex)btn.setAttribute('aria-current','true');
+      btn.append(el('span','',entry.title),el('small','',String(i+1).padStart(2,'0')));
+      btn.addEventListener('click',()=>setArticle(i));chapters.append(btn);
+    }
+    if(t.id==='economia'){
+      $('#aet-economy-shown').textContent=shown+' artículos visibles';
+      if(!shown)chapters.append(el('p','aet-bestiar__empty','No hay artículos con estos filtros.'));
+    }
+    if(t.id==='atlas'){
+      $('#aet-atlas-shown').textContent=shown+' registros visibles';
+      if(!shown)chapters.append(el('p','aet-bestiar__empty','No hay localidades o regiones que coincidan con los filtros.'));
+    }
+    if(t.id==='bestiario'){
+      $('#aet-bestiary-shown').textContent=shown+' registros visibles';
+      for(const b of filterBar.querySelectorAll('button[data-bestiary-region]')){
+        b.setAttribute('aria-pressed',String(b.dataset.bestiaryRegion===bestiaryRegion));
+      }
+      if(!shown) chapters.append(el('p','aet-bestiar__empty','No hay especies con estos filtros.'));
+    }
+    if(!catalogBar.hidden){
+      $('#aet-catalog-shown').textContent=shown+' fichas visibles';
+      if(!shown)chapters.append(el('p','aet-bestiar__empty','No hay fichas con estos filtros.'));
+    }
+    $('#aet-page-left').textContent=String(Math.max(1,currentIndex+2)*2-1);
+    $('#aet-page-right').textContent=String(Math.max(1,currentIndex+2)*2);
+    const dossierPos=dossierOpen?dossier.sections.findIndex(s=>s.id===activeDossierSection):-1;
+    $('#aet-prev').disabled=currentIndex===-1;
+    $('#aet-next').disabled=currentIndex===t.entries.length-1 && (!dossierOpen||dossierPos===dossier.sections.length-1);
+    $('#aet-reader-position').textContent=dossierOpen?`${dossier.race} · ${dossier.sections.findIndex(s=>s.id===activeDossierSection)+1} de ${dossier.sections.length}`:`${t.name} · ${currentIndex===-1?'Apertura':`${currentIndex+1} de ${t.entries.length}`}`;
+    const journalMode=readerTab!=='indice';
+    $('#aet-reader-chapters').hidden=journalMode||dossierOpen;
+    $('#aet-dossier-sections').hidden=journalMode||!dossierOpen;
+    $('#aet-reader-index-heading').textContent=journalMode?({guardados:'Mi cuaderno',recientes:'Lecturas recientes',conexiones:'Cartografía documental',notas:'Notas del lector'}[readerTab]):(dossierOpen?'Glosario '+dossier.race:'Índice del tomo');
+    $('#aet-reader-entry-count').hidden=journalMode;
+    filterBar.hidden=journalMode||t.id!=='bestiario';
+    atlasBar.hidden=journalMode||t.id!=='atlas';
+    economyBar.hidden=journalMode||t.id!=='economia';
+    catalogBar.hidden=journalMode||!(t.id==='mitologia'||t.id==='personajes');
+    renderReadingNotebook();
+    renderKnowledge();
+    renderNotes();
+    const pages=root.querySelectorAll('.aet-reader__page');for(const pg of pages)pg.scrollTop=0;
+    $('#aet-reader-book').animate?.([{opacity:.8,transform:'scale(.997)'},{opacity:1,transform:'scale(1)'}],{duration:150,easing:'ease-out'});
+  }
+  function runSearch(){
+    const phrase=normalize(searchBox.value.trim()).replace(/\s+/g,' ');
+    const tokens=phrase.split(' ').filter(Boolean);
+    resultsPanel.hidden=phrase.length<2;
+    if(resultsPanel.hidden)return;
+    const ranked=[];
+    for(const hit of allItems){
+      if(selectedSearchTome!=='todos' && hit.tome.id!==selectedSearchTome)continue;
+      const title=normalize(hit.kind==='dossier'?hit.section.title:hit.entry.title);
+      const description=normalize(hit.kind==='dossier'?hit.section.lead:hit.entry.description);
+      const key=normalize(hit.entry.keywords);
+      const body=normalize(hit.searchable);
+      const haystack=normalize([hit.tome.name,hit.tome.short,title,description,key,body].join(' '));
+      if(!tokens.every(token=>haystack.includes(token)))continue;
+      let score=0;
+      if(title===phrase)score+=180;
+      else if(title.startsWith(phrase))score+=100;
+      else if(title.includes(phrase))score+=65;
+      score+=tokens.filter(token=>title.includes(token)).length*32;
+      if(key.includes(phrase))score+=24;
+      if(description.includes(phrase))score+=16;
+      if(body.includes(phrase))score+=5;
+      if(hit.kind==='dossier')score+=3;
+      ranked.push({hit,score});
+    }
+    ranked.sort((a,b)=>b.score-a.score||String(a.hit.kind==='dossier'?a.hit.section.title:a.hit.entry.title).localeCompare(String(b.hit.kind==='dossier'?b.hit.section.title:b.hit.entry.title),'es'));
+    const shown=ranked.slice(0,45);
+    $('#aet-result-count').textContent=ranked.length?`${ranked.length} coincidencia${ranked.length!==1?'s':''}`:'Sin coincidencias';
+    const list=$('#aet-results-list');list.replaceChildren();
+    for(const {hit} of shown){
+      const b=el('button','aet-result');b.type='button';
+      b.append(el('span','aet-result__type',hit.kind==='dossier'?`${hit.tome.short} · ${hit.entry.title}`:hit.tome.short));
+      const r=el('span');r.append(el('strong','',hit.kind==='dossier'?hit.section.title:hit.entry.title),el('small','',hit.kind==='dossier'?hit.section.lead:hit.entry.description));
+      b.append(r);
+      b.addEventListener('click',()=>{resultsPanel.hidden=true;searchBox.blur();openTome(hit.tome.id,hit.entry.id,hit.kind==='dossier'?hit.section.id:undefined)});
+      list.append(b);
+    }
+    if(ranked.length>shown.length)list.append(el('p','aet-results__more',`Se muestran las primeras ${shown.length} coincidencias. Añade otra palabra o filtra por tomo.`));
+    if(!ranked.length)list.append(el('p','',`No hay entradas que coincidan con «${searchBox.value.trim()}» en este tomo.`));
+  }
+  for(const tome of data.tomes){
+    const opt=el('option','',tome.short);opt.value=tome.id;searchTome.append(opt);
+  }
+  searchTome.addEventListener('change',ev=>{selectedSearchTome=ev.target.value;runSearch();});
+  for(const realm of data.atlasRealms||[]){
+    const opt=document.createElement('option');opt.value=realm.id;opt.textContent=realm.name;
+    $('#aet-economy-realm').append(opt);
+  }
+  $('#aet-economy-realm').addEventListener('change',ev=>{economyRealm=ev.target.value;if(currentTome?.id==='economia')renderReader();});
+  $('#aet-economy-sector').addEventListener('change',ev=>{economySector=ev.target.value;if(currentTome?.id==='economia')renderReader();});
+  $('#aet-economy-query').addEventListener('input',ev=>{economyQuery=ev.target.value;if(currentTome?.id==='economia')renderReader();});
+  for(const realm of data.atlasRealms||[]){const opt=document.createElement('option');opt.value=realm.id;opt.textContent=realm.name;$('#aet-atlas-realm').append(opt)}
+  $('#aet-atlas-realm').addEventListener('change',e=>{atlasRealm=e.target.value;if(currentTome?.id==='atlas')renderReader();});
+  $('#aet-atlas-kind').addEventListener('change',e=>{atlasKind=e.target.value;if(currentTome?.id==='atlas')renderReader();});
+  $('#aet-atlas-query').addEventListener('input',e=>{atlasQuery=e.target.value;if(currentTome?.id==='atlas')renderReader();});
+  for(const b of root.querySelectorAll('[data-bestiary-region]'))b.addEventListener('click',()=>{
+    bestiaryRegion=b.dataset.bestiaryRegion;
+    if(currentTome?.id==='bestiario')renderReader();
+  });
+  $('#aet-bestiary-volume').addEventListener('change',e=>{
+    bestiaryVolume=e.target.value;if(currentTome?.id==='bestiario')renderReader();
+  });
+  $('#aet-bestiary-query').addEventListener('input',e=>{
+    bestiaryQuery=e.target.value;if(currentTome?.id==='bestiario')renderReader();
+  });
+  for(const b of root.querySelectorAll('[data-catalog-category]'))b.addEventListener('click',()=>{
+    catalogCategory=b.dataset.catalogCategory; if(currentTome?.id===b.dataset.catalogTome)renderReader();
+  });
+  $('#aet-catalog-query').addEventListener('input',e=>{
+    catalogQuery=e.target.value; if(currentTome?.id==='mitologia'||currentTome?.id==='personajes')renderReader();
+  });
+  searchBox.addEventListener('input',runSearch);
+  $('#aet-search-close').addEventListener('click',()=>{resultsPanel.hidden=true;searchBox.value='';searchBox.focus()});
+  $('#aet-index-open').addEventListener('click',()=>{
+    const shelf=$('#aet-shelf');
+    shelf.scrollIntoView({behavior:'smooth',block:'center'});
+    shelf.querySelector('button')?.focus({preventScroll:true});
+  });
+  $('#aet-reader-copy').addEventListener('click',async()=>{
+    if(!currentTome)return;
+    const entry=currentTome.entries[currentIndex];
+    const section=entry&&getDossier(currentTome,entry)?activeDossierSection:null;
+    const hash=`#codex/${currentTome.id}${entry?'/'+entry.id:''}${section&&section!=='resumen'?'/'+section:''}`;
+    const reference=(location.protocol==='http:'||location.protocol==='https:')?
+      location.href.split('#')[0]+hash : `Aeternalis · ${currentTome.name}${entry?' / '+entry.title:''} · ${hash}`;
+    const button=$('#aet-reader-copy');
+    const original=button.innerHTML;
+    try{
+      if(!navigator.clipboard?.writeText)throw new Error('Portapapeles no disponible');
+      await navigator.clipboard.writeText(reference);
+      button.textContent='Referencia copiada ✓';
+    }catch(_err){
+      const input=el('textarea','aet-copy-staging');input.value=reference;
+      root.append(input);input.select();
+      const success=document.execCommand?.('copy');
+      input.remove();
+      button.textContent=success?'Referencia copiada ✓':'No se pudo copiar';
+    }
+    setTimeout(()=>{button.innerHTML=original;},1800);
+  });
+  $('#aet-reader-index').addEventListener('click',()=>{readerTab='indice';setArticle(-1);});
+  $('#aet-reader-back').addEventListener('click',goBackReading);
+  $('#aet-reader-mark').addEventListener('click',()=>{
+    const key=currentReading();if(!key)return;
+    if(journal.bookmarks.includes(key))journal.bookmarks=journal.bookmarks.filter(x=>x!==key);
+    else journal.bookmarks=[key,...journal.bookmarks].slice(0,60);
+    persistJournal();updateReadingButtons();
+    if(readerTab!=='indice')renderReadingNotebook();
+  });
+  $('#aet-reader-resume').addEventListener('click',()=>showReading(journal.resume[currentTome.id]));
+  for(const btn of root.querySelectorAll('[data-reading-tab]')){
+    btn.addEventListener('click',()=>{
+      readerTab=btn.dataset.readingTab;
+      renderReader();
+      showMobile('index');
+    });
+  }
+  for(const tome of data.tomes){const o=el('option','',tome.short);o.value=tome.id;$('#aet-knowledge-target').append(o);}
+  $('#aet-knowledge-target').addEventListener('change',renderKnowledge);
+  $('#aet-notes-text').addEventListener('input',ev=>{
+    const key=currentReading();if(!key)return;
+    const note=ev.target.value.slice(0,3000);
+    if(note.trim()){
+      if(Object.keys(journal.notes).length>=120 && !Object.prototype.hasOwnProperty.call(journal.notes,key)){
+        $('#aet-notes-status').textContent='Límite de 120 notas: elimina alguna antes de crear otra.';return;
+      }
+      journal.notes[key]=note;
+    }else delete journal.notes[key];
+    persistJournal();
+    $('#aet-notes-status').textContent=journalPersistent?'Nota guardada en este navegador.':'Nota conservada solo durante la sesión.';
+  });
+  $('#aet-notes-clear').addEventListener('click',()=>{
+    const key=currentReading();if(!key)return;
+    delete journal.notes[key];persistJournal();renderNotes();
+  });
+  $('#aet-notes-export').addEventListener('click',()=>{
+    const backup={schema:'aeternalis-lector-v1',exportedAt:new Date().toISOString(),journal};
+    const blob=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='aeternalis-cuaderno-lector.json';root.append(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    $('#aet-notes-import-status').textContent='Respaldo exportado. Consérvalo en un lugar seguro.';
+  });
+  $('#aet-notes-import').addEventListener('change',async ev=>{
+    const input=ev.target,file=input.files?.[0];if(!file)return;
+    try{
+      if(file.size>2_000_000)throw Error('El archivo supera el límite permitido de 2 MB.');
+      const imported=cleanupImportedJournal(JSON.parse(await file.text()));
+      const total=imported.bookmarks.length+Object.keys(imported.notes).length;
+      if(!window.confirm(`¿Reemplazar tu cuaderno actual por este respaldo (${total} notas y marcas en total)?`)){
+        $('#aet-notes-import-status').textContent='Importación cancelada.';return;
+      }
+      journal=imported;persistJournal();updateReadingButtons();renderNotes();
+      $('#aet-notes-import-status').textContent='Respaldo recuperado y validado.';
+    }catch(error){$('#aet-notes-import-status').textContent='No se importó: '+error.message;}
+    finally{input.value='';}
+  });
+  $('#aet-reader-mobile-toggle').addEventListener('click',()=>showMobile($('.aet-reader').dataset.mobileView==='index'?'reading':'index'));
+  $('#aet-reader-close').addEventListener('click',closeReader);
+  $('#aet-prev').addEventListener('click',()=>moveReader(-1));
+  $('#aet-next').addEventListener('click',()=>moveReader(1));
+  readerLayer.addEventListener('click',e=>{if(e.target.dataset.action==='close')closeReader()});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){if(!readerLayer.hidden)closeReader();else if(!resultsPanel.hidden)resultsPanel.hidden=true;return;}
+    if((e.key==='/'||e.key==='¿') && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName||'') && readerLayer.hidden){e.preventDefault();searchBox.focus();return;}
+    if(!readerLayer.hidden && !['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)){
+      if(e.key==='ArrowRight' && !$('#aet-next').disabled)moveReader(1);
+      if(e.key==='ArrowLeft' && !$('#aet-prev').disabled)moveReader(-1);
+      if(e.key==='Tab'){
+        const focusables=[...readerLayer.querySelectorAll('button:not([disabled])')];
+        const first=focusables[0],last=focusables[focusables.length-1];
+        if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+        if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+      }
+    }
+  });
+  // Permite enlaces externos como #codex/razas o #codex/atlas/tetsumori.
+  const match=location.hash.match(/^#codex\/([\w-]+)(?:\/([\w-]+))?(?:\/([\w-]+))?$/);
+  if(match)openTome(match[1],match[2],match[3]);
+  root.dataset.ready='true';
+})();

@@ -1,0 +1,344 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "norin",
+  "race": "Nórin",
+  "kingdom": "Ennor",
+  "subtitle": "Aldeas de Ennor, agricultura y diplomacia",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/norin.webp"
+  },
+  "territories": [
+    {
+      "id": "ennor",
+      "name": "Reino de Ennor"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-059",
+      "title": "Eirae",
+      "detail": "Reino de Ennor",
+      "ref": "atlas:ennor-place-059",
+      "regionId": "ennor"
+    },
+    {
+      "id": "place-060",
+      "title": "Comarca Esmeralda",
+      "detail": "Reino de Ennor",
+      "ref": "atlas:ennor-place-060",
+      "regionId": "ennor"
+    },
+    {
+      "id": "place-097",
+      "title": "Molino Blanco",
+      "detail": "Reino de Ennor",
+      "ref": "atlas:ennor-place-097",
+      "regionId": "ennor"
+    },
+    {
+      "id": "place-306",
+      "title": "Dulcesidra",
+      "detail": "Reino de Ennor",
+      "ref": "atlas:ennor-place-306",
+      "regionId": "ennor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Nórin · Ennor",
+      "paragraphs": [
+        "Los Nórin forman comunidades agrícolas de Ennor, vinculadas con la Confederación de las Tres Hojas.",
+        "Su ficha racial destaca la vida aldeana, el comercio y la negociación entre pueblos vecinos."
+      ],
+      "links": [
+        "atlas:ennor",
+        "medicina:anatomia-norin",
+        "economia:eirae-mercados"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "Ennor es uno de los tres reinos de la Confederación de las Tres Hojas, en la zona del gran bosque Veridia.",
+      "paragraphs": [
+        "Ennor es uno de los tres reinos de la Confederación de las Tres Hojas, en la zona del gran bosque Veridia."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La ficha racial consigna una estatura aproximada de 90–120 cm, pies habitualmente descalzos con vello dorsal y longevidad cercana a 150 años.",
+      "paragraphs": [
+        "La ficha racial consigna una estatura aproximada de 90–120 cm, pies habitualmente descalzos con vello dorsal y longevidad cercana a 150 años.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-norin"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Ennor a 1 regiones.",
+      "paragraphs": [
+        "Los Nórin forman comunidades agrícolas de Ennor, vinculadas con la Confederación de las Tres Hojas.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:ennor"
+      ],
+      "records": [
+        {
+          "title": "Reino de Ennor",
+          "detail": "Ennor",
+          "ref": "atlas:ennor"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "4 puntos de interés cartografiados en Ennor.",
+      "paragraphs": [
+        "El Atlas contiene 4 localidades o lugares especiales asociados a Nórin.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:ennor"
+      ],
+      "records": [
+        {
+          "id": "place-059",
+          "title": "Eirae",
+          "detail": "Reino de Ennor",
+          "ref": "atlas:ennor-place-059",
+          "regionId": "ennor"
+        },
+        {
+          "id": "place-060",
+          "title": "Comarca Esmeralda",
+          "detail": "Reino de Ennor",
+          "ref": "atlas:ennor-place-060",
+          "regionId": "ennor"
+        },
+        {
+          "id": "place-097",
+          "title": "Molino Blanco",
+          "detail": "Reino de Ennor",
+          "ref": "atlas:ennor-place-097",
+          "regionId": "ennor"
+        },
+        {
+          "id": "place-306",
+          "title": "Dulcesidra",
+          "detail": "Reino de Ennor",
+          "ref": "atlas:ennor-place-306",
+          "regionId": "ennor"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años.",
+      "paragraphs": [
+        "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "La agricultura, la recolección, los pequeños poblados y los lazos vecinales constituyen parte central de su vida.",
+      "paragraphs": [
+        "La agricultura, la recolección, los pequeños poblados y los lazos vecinales constituyen parte central de su vida."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "Producción agrícola, recolección, comercio y diplomacia; Eirae y Comarca Esmeralda aparecen en el Atlas de Ennor.",
+      "paragraphs": [
+        "Producción agrícola, recolección, comercio y diplomacia; Eirae y Comarca Esmeralda aparecen en el Atlas de Ennor.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:eirae-mercados"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "La ficha caracteriza a Ennor como una sociedad agrícola y diplomática. No se documenta una doctrina militar única para los Nórin.",
+      "paragraphs": [
+        "La ficha caracteriza a Ennor como una sociedad agrícola y diplomática. No se documenta una doctrina militar única para los Nórin."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "Rhoroe es la principal figura de culto; Nyeru ocupa también un lugar importante en las tradiciones nórin.",
+      "paragraphs": [
+        "Rhoroe es la principal figura de culto; Nyeru ocupa también un lugar importante en las tradiciones nórin."
+      ],
+      "links": [
+        "mitologia:rhoroe",
+        "mitologia:nyeru"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "El Bestiario de Ennor todavía no dispone de volumen propio.",
+      "paragraphs": [
+        "El Bestiario de Ennor todavía no dispone de volumen propio.",
+        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "pendiente",
+      "lead": "Índice de personajes propios pendiente.",
+      "paragraphs": [
+        "El archivo aún no permite identificar personajes individuales con información suficiente. El espacio queda reservado."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "La ficha racial reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos.",
+      "paragraphs": [
+        "La ficha racial reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos."
+      ],
+      "links": [
+        "razas:amarant",
+        "razas:humanos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

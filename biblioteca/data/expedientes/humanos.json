@@ -1,0 +1,815 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "humanos",
+  "race": "Humanos",
+  "kingdom": "Ávalon",
+  "subtitle": "Ávalon, los ducados y la Cuarta Era",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/humanos.webp"
+  },
+  "territories": [
+    {
+      "id": "avalon-reeve",
+      "name": "Ducado de Reeve"
+    },
+    {
+      "id": "avalon-llanuras",
+      "name": "Ducado de las Llanuras"
+    },
+    {
+      "id": "avalon-bosqueniebla",
+      "name": "Bosqueniebla"
+    },
+    {
+      "id": "avalon-isla-negra",
+      "name": "Isla Negra"
+    },
+    {
+      "id": "avalon-isla-reina",
+      "name": "Isla de la Reina"
+    },
+    {
+      "id": "avalon-zafiro-norte",
+      "name": "Isla Zafiro — Norte"
+    },
+    {
+      "id": "avalon-zafiro-sur",
+      "name": "Isla Zafiro — Sur"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-026",
+      "title": "Colinabruma",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-026",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-027",
+      "title": "Engerfrost",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-027",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-028",
+      "title": "Engerlass",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-028",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-029",
+      "title": "Atanner",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-029",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-030",
+      "title": "Riwer",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-030",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-031",
+      "title": "Nyde",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-031",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-032",
+      "title": "Liff",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-032",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-033",
+      "title": "Alto Reeve",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-033",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-034",
+      "title": "Villalago",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-034",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-035",
+      "title": "Bajo Reeve",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-035",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-036",
+      "title": "Fuerte Hydell",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-036",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-037",
+      "title": "Archlond",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-037",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-039",
+      "title": "Puerto Volker",
+      "detail": "Isla de la Reina",
+      "ref": "atlas:avalon-place-039",
+      "regionId": "avalon-isla-reina"
+    },
+    {
+      "id": "place-040",
+      "title": "Puerto Elizabeth",
+      "detail": "Isla de la Reina",
+      "ref": "atlas:avalon-place-040",
+      "regionId": "avalon-isla-reina"
+    },
+    {
+      "id": "place-041",
+      "title": "Lothom",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-041",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-042",
+      "title": "Faro Crepuscular",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-042",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-043",
+      "title": "Puerto del Ahogado",
+      "detail": "Bosqueniebla",
+      "ref": "atlas:avalon-place-043",
+      "regionId": "avalon-bosqueniebla"
+    },
+    {
+      "id": "place-044",
+      "title": "Fuerte Elyssfor",
+      "detail": "Isla Negra",
+      "ref": "atlas:avalon-place-044",
+      "regionId": "avalon-isla-negra"
+    },
+    {
+      "id": "place-045",
+      "title": "Monasterio Celendyr",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-045",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-046",
+      "title": "Kyder",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-046",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-047",
+      "title": "Cyder",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-047",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-048",
+      "title": "Atalaya del Búho",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-048",
+      "regionId": "avalon-reeve"
+    },
+    {
+      "id": "place-049",
+      "title": "Fortaleza del Alba",
+      "detail": "Ducado de las Llanuras",
+      "ref": "atlas:avalon-place-049",
+      "regionId": "avalon-llanuras"
+    },
+    {
+      "id": "place-050",
+      "title": "Fuerte Nurtac",
+      "detail": "Isla Zafiro — Norte",
+      "ref": "atlas:avalon-place-050",
+      "regionId": "avalon-zafiro-norte"
+    },
+    {
+      "id": "place-051",
+      "title": "Puerto del Sol",
+      "detail": "Isla Zafiro — Norte",
+      "ref": "atlas:avalon-place-051",
+      "regionId": "avalon-zafiro-norte"
+    },
+    {
+      "id": "place-052",
+      "title": "Bahía Coral",
+      "detail": "Isla Zafiro — Norte",
+      "ref": "atlas:avalon-place-052",
+      "regionId": "avalon-zafiro-norte"
+    },
+    {
+      "id": "place-053",
+      "title": "Decamino",
+      "detail": "Isla Zafiro — Norte",
+      "ref": "atlas:avalon-place-053",
+      "regionId": "avalon-zafiro-norte"
+    },
+    {
+      "id": "place-054",
+      "title": "Puerto de la Luna",
+      "detail": "Isla Zafiro — Sur",
+      "ref": "atlas:avalon-place-054",
+      "regionId": "avalon-zafiro-sur"
+    },
+    {
+      "id": "place-055",
+      "title": "Marina",
+      "detail": "Isla Zafiro — Sur",
+      "ref": "atlas:avalon-place-055",
+      "regionId": "avalon-zafiro-sur"
+    },
+    {
+      "id": "place-056",
+      "title": "Bosquemiel",
+      "detail": "Isla Zafiro — Sur",
+      "ref": "atlas:avalon-place-056",
+      "regionId": "avalon-zafiro-sur"
+    },
+    {
+      "id": "place-057",
+      "title": "Guardiavieja",
+      "detail": "Isla Zafiro — Sur",
+      "ref": "atlas:avalon-place-057",
+      "regionId": "avalon-zafiro-sur"
+    },
+    {
+      "id": "place-058",
+      "title": "Torres Viejas",
+      "detail": "Isla de la Reina",
+      "ref": "atlas:avalon-place-058",
+      "regionId": "avalon-isla-reina"
+    },
+    {
+      "id": "place-103",
+      "title": "Belluart",
+      "detail": "Ducado de Reeve",
+      "ref": "atlas:avalon-place-103",
+      "regionId": "avalon-reeve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Humanos · Ávalon",
+      "paragraphs": [
+        "Los humanos se expandieron por ciudades, valles, costas, ducados y fortalezas de Ávalon desde los primeros años de la Cuarta Era.",
+        "La Iglesia de las Cuatro Luces tiene una posición política y religiosa destacada en la ficha histórica de los humanos."
+      ],
+      "links": [
+        "atlas:avalon",
+        "medicina:anatomia-humanos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "La crónica sitúa el nacimiento de los humanos en el año cero de la Cuarta Era y la fundación de Fortaleza del Alba en el año 2.",
+      "paragraphs": [
+        "La crónica sitúa el nacimiento de los humanos en el año cero de la Cuarta Era y la fundación de Fortaleza del Alba en el año 2."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La ficha histórica describe una gran diversidad física y longevidad de hasta unos 70 años; el compendio médico evita fijar una cifra universal de edad máxima.",
+      "paragraphs": [
+        "La ficha histórica describe una gran diversidad física y longevidad de hasta unos 70 años; el compendio médico evita fijar una cifra universal de edad máxima.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-humanos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Ávalon a 7 regiones.",
+      "paragraphs": [
+        "Los humanos se expandieron por ciudades, valles, costas, ducados y fortalezas de Ávalon desde los primeros años de la Cuarta Era.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon-llanuras",
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon-isla-negra",
+        "atlas:avalon-isla-reina",
+        "atlas:avalon-zafiro-norte",
+        "atlas:avalon-zafiro-sur"
+      ],
+      "records": [
+        {
+          "title": "Ducado de Reeve",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-reeve"
+        },
+        {
+          "title": "Ducado de las Llanuras",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-llanuras"
+        },
+        {
+          "title": "Bosqueniebla",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-bosqueniebla"
+        },
+        {
+          "title": "Isla Negra",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-isla-negra"
+        },
+        {
+          "title": "Isla de la Reina",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-isla-reina"
+        },
+        {
+          "title": "Isla Zafiro — Norte",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-zafiro-norte"
+        },
+        {
+          "title": "Isla Zafiro — Sur",
+          "detail": "Ávalon",
+          "ref": "atlas:avalon-zafiro-sur"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "33 puntos de interés cartografiados en Ávalon.",
+      "paragraphs": [
+        "El Atlas contiene 33 localidades o lugares especiales asociados a Humanos.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:avalon"
+      ],
+      "records": [
+        {
+          "id": "place-026",
+          "title": "Colinabruma",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-026",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-027",
+          "title": "Engerfrost",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-027",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-028",
+          "title": "Engerlass",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-028",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-029",
+          "title": "Atanner",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-029",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-030",
+          "title": "Riwer",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-030",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-031",
+          "title": "Nyde",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-031",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-032",
+          "title": "Liff",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-032",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-033",
+          "title": "Alto Reeve",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-033",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-034",
+          "title": "Villalago",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-034",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-035",
+          "title": "Bajo Reeve",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-035",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-036",
+          "title": "Fuerte Hydell",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-036",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-037",
+          "title": "Archlond",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-037",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-039",
+          "title": "Puerto Volker",
+          "detail": "Isla de la Reina",
+          "ref": "atlas:avalon-place-039",
+          "regionId": "avalon-isla-reina"
+        },
+        {
+          "id": "place-040",
+          "title": "Puerto Elizabeth",
+          "detail": "Isla de la Reina",
+          "ref": "atlas:avalon-place-040",
+          "regionId": "avalon-isla-reina"
+        },
+        {
+          "id": "place-041",
+          "title": "Lothom",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-041",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-042",
+          "title": "Faro Crepuscular",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-042",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-043",
+          "title": "Puerto del Ahogado",
+          "detail": "Bosqueniebla",
+          "ref": "atlas:avalon-place-043",
+          "regionId": "avalon-bosqueniebla"
+        },
+        {
+          "id": "place-044",
+          "title": "Fuerte Elyssfor",
+          "detail": "Isla Negra",
+          "ref": "atlas:avalon-place-044",
+          "regionId": "avalon-isla-negra"
+        },
+        {
+          "id": "place-045",
+          "title": "Monasterio Celendyr",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-045",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-046",
+          "title": "Kyder",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-046",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-047",
+          "title": "Cyder",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-047",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-048",
+          "title": "Atalaya del Búho",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-048",
+          "regionId": "avalon-reeve"
+        },
+        {
+          "id": "place-049",
+          "title": "Fortaleza del Alba",
+          "detail": "Ducado de las Llanuras",
+          "ref": "atlas:avalon-place-049",
+          "regionId": "avalon-llanuras"
+        },
+        {
+          "id": "place-050",
+          "title": "Fuerte Nurtac",
+          "detail": "Isla Zafiro — Norte",
+          "ref": "atlas:avalon-place-050",
+          "regionId": "avalon-zafiro-norte"
+        },
+        {
+          "id": "place-051",
+          "title": "Puerto del Sol",
+          "detail": "Isla Zafiro — Norte",
+          "ref": "atlas:avalon-place-051",
+          "regionId": "avalon-zafiro-norte"
+        },
+        {
+          "id": "place-052",
+          "title": "Bahía Coral",
+          "detail": "Isla Zafiro — Norte",
+          "ref": "atlas:avalon-place-052",
+          "regionId": "avalon-zafiro-norte"
+        },
+        {
+          "id": "place-053",
+          "title": "Decamino",
+          "detail": "Isla Zafiro — Norte",
+          "ref": "atlas:avalon-place-053",
+          "regionId": "avalon-zafiro-norte"
+        },
+        {
+          "id": "place-054",
+          "title": "Puerto de la Luna",
+          "detail": "Isla Zafiro — Sur",
+          "ref": "atlas:avalon-place-054",
+          "regionId": "avalon-zafiro-sur"
+        },
+        {
+          "id": "place-055",
+          "title": "Marina",
+          "detail": "Isla Zafiro — Sur",
+          "ref": "atlas:avalon-place-055",
+          "regionId": "avalon-zafiro-sur"
+        },
+        {
+          "id": "place-056",
+          "title": "Bosquemiel",
+          "detail": "Isla Zafiro — Sur",
+          "ref": "atlas:avalon-place-056",
+          "regionId": "avalon-zafiro-sur"
+        },
+        {
+          "id": "place-057",
+          "title": "Guardiavieja",
+          "detail": "Isla Zafiro — Sur",
+          "ref": "atlas:avalon-place-057",
+          "regionId": "avalon-zafiro-sur"
+        },
+        {
+          "id": "place-058",
+          "title": "Torres Viejas",
+          "detail": "Isla de la Reina",
+          "ref": "atlas:avalon-place-058",
+          "regionId": "avalon-isla-reina"
+        },
+        {
+          "id": "place-103",
+          "title": "Belluart",
+          "detail": "Ducado de Reeve",
+          "ref": "atlas:avalon-place-103",
+          "regionId": "avalon-reeve"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "La ficha histórica describe el poder de la Iglesia de las Cuatro Luces y la estructura ducal de Ávalon; la Cuarta Era sitúa a la humanidad al frente del Sacro Imperio de Arcadia tras 935.",
+      "paragraphs": [
+        "La ficha histórica describe el poder de la Iglesia de las Cuatro Luces y la estructura ducal de Ávalon; la Cuarta Era sitúa a la humanidad al frente del Sacro Imperio de Arcadia tras 935."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "Cada condado conserva tradiciones propias. Los cultos, la nobleza, la actividad marítima y las compañías comerciales intervienen en la vida política.",
+      "paragraphs": [
+        "Cada condado conserva tradiciones propias. Los cultos, la nobleza, la actividad marítima y las compañías comerciales intervienen en la vida política."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "La agricultura de las Llanuras, los puertos de Zafiro y las compañías mercantes son centros de producción y navegación conocidos.",
+      "paragraphs": [
+        "La agricultura de las Llanuras, los puertos de Zafiro y las compañías mercantes son centros de producción y navegación conocidos.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:umbra-engerlass"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "Ávalon consolidó una armada con la Compañía Solaria y la Compañía Reina-Turquesa; participó en la Guerra de Northia.",
+      "paragraphs": [
+        "Ávalon consolidó una armada con la Compañía Solaria y la Compañía Reina-Turquesa; participó en la Guerra de Northia."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "La Iglesia de las Cuatro Luces venera a cuatro divinidades primordiales. La nomenclatura religiosa de la ficha histórica difiere de los nombres Aonen de la versión actual del Génesis.",
+      "paragraphs": [
+        "La Iglesia de las Cuatro Luces venera a cuatro divinidades primordiales. La nomenclatura religiosa de la ficha histórica difiere de los nombres Aonen de la versión actual del Génesis."
+      ],
+      "links": [
+        "mitologia:anue",
+        "mitologia:nyeru",
+        "mitologia:rhoroe",
+        "mitologia:istak"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "El bestiario específico de los dominios humanos no está incorporado a esta versión.",
+      "paragraphs": [
+        "El bestiario específico de los dominios humanos no está incorporado a esta versión.",
+        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "parcial",
+      "lead": "Figuras relacionadas con Humanos",
+      "paragraphs": [
+        "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
+      ],
+      "links": [
+        "personajes:fendrell-lorrell",
+        "personajes:fedross-lorrell-iv",
+        "personajes:alrick-lorrell-ii",
+        "personajes:idalia-lorrell"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "Ávalon se unió a Bergheim y Kargast para formar Arcadia en 935; también mantiene relaciones navales con los puertos y el comercio de la Cuarta Era.",
+      "paragraphs": [
+        "Ávalon se unió a Bergheim y Kargast para formar Arcadia en 935; también mantiene relaciones navales con los puertos y el comercio de la Cuarta Era."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/humanos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

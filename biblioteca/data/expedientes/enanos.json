@@ -1,0 +1,518 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "enanos",
+  "race": "Enanos",
+  "kingdom": "Kargast",
+  "subtitle": "Montañas, ingeniería y comercio de Kargast",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/enanos.webp"
+  },
+  "territories": [
+    {
+      "id": "kargast-sierras",
+      "name": "Montañas de Neithem"
+    },
+    {
+      "id": "kargast-rocas",
+      "name": "Las Rocas"
+    },
+    {
+      "id": "kargast-valle",
+      "name": "Valle de Reddas"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-001",
+      "title": "Neithem",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-001",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-002",
+      "title": "Vruhm",
+      "detail": "Las Rocas",
+      "ref": "atlas:kargast-place-002",
+      "regionId": "kargast-rocas"
+    },
+    {
+      "id": "place-003",
+      "title": "Dhalgrim",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-003",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-004",
+      "title": "La Torre Blanca",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-004",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-006",
+      "title": "Colina Vorhel",
+      "detail": "Las Rocas",
+      "ref": "atlas:kargast-place-006",
+      "regionId": "kargast-rocas"
+    },
+    {
+      "id": "place-012",
+      "title": "Reddas",
+      "detail": "Valle de Reddas",
+      "ref": "atlas:kargast-place-012",
+      "regionId": "kargast-valle"
+    },
+    {
+      "id": "place-014",
+      "title": "Faro Durgath",
+      "detail": "Valle de Reddas",
+      "ref": "atlas:kargast-place-014",
+      "regionId": "kargast-valle"
+    },
+    {
+      "id": "place-038",
+      "title": "Fortaleza Vorhel",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-038",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-299",
+      "title": "Ventia",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-299",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-300",
+      "title": "Minas de Rhoslekk",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-300",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-301",
+      "title": "Minas de Dürnag",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-301",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-302",
+      "title": "Viejo Gündhor",
+      "detail": "Las Rocas",
+      "ref": "atlas:kargast-place-302",
+      "regionId": "kargast-rocas"
+    },
+    {
+      "id": "place-303",
+      "title": "Vallepiedra",
+      "detail": "Las Rocas",
+      "ref": "atlas:kargast-place-303",
+      "regionId": "kargast-rocas"
+    },
+    {
+      "id": "place-304",
+      "title": "Kinnor",
+      "detail": "Montañas de Neithem",
+      "ref": "atlas:kargast-place-304",
+      "regionId": "kargast-sierras"
+    },
+    {
+      "id": "place-305",
+      "title": "Rinnos",
+      "detail": "Valle de Reddas",
+      "ref": "atlas:kargast-place-305",
+      "regionId": "kargast-valle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Enanos · Kargast",
+      "paragraphs": [
+        "El pueblo enano habita salones montañosos, desarrolla minería, ingeniería y herrería y mantiene rutas comerciales con otras comunidades.",
+        "Kargast es su reino principal en el Atlas, organizado en las Sierras, Las Rocas y el Valle de Reddas."
+      ],
+      "links": [
+        "atlas:kargast",
+        "medicina:anatomia-enanos",
+        "economia:mineria-enana"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "Los reinos bajo la montaña conservan tradiciones de linaje, asentamientos y arquitectura de gran antigüedad.",
+      "paragraphs": [
+        "Los reinos bajo la montaña conservan tradiciones de linaje, asentamientos y arquitectura de gran antigüedad."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La ficha racial consigna una estatura de 120–150 cm y esperanza de vida de 150–200 años.",
+      "paragraphs": [
+        "La ficha racial consigna una estatura de 120–150 cm y esperanza de vida de 150–200 años.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-enanos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Kargast a 3 regiones.",
+      "paragraphs": [
+        "El pueblo enano habita salones montañosos, desarrolla minería, ingeniería y herrería y mantiene rutas comerciales con otras comunidades.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast-rocas",
+        "atlas:kargast-valle"
+      ],
+      "records": [
+        {
+          "title": "Montañas de Neithem",
+          "detail": "Kargast",
+          "ref": "atlas:kargast-sierras"
+        },
+        {
+          "title": "Las Rocas",
+          "detail": "Kargast",
+          "ref": "atlas:kargast-rocas"
+        },
+        {
+          "title": "Valle de Reddas",
+          "detail": "Kargast",
+          "ref": "atlas:kargast-valle"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "15 puntos de interés cartografiados en Kargast.",
+      "paragraphs": [
+        "El Atlas contiene 15 localidades o lugares especiales asociados a Enanos.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:kargast"
+      ],
+      "records": [
+        {
+          "id": "place-001",
+          "title": "Neithem",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-001",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-002",
+          "title": "Vruhm",
+          "detail": "Las Rocas",
+          "ref": "atlas:kargast-place-002",
+          "regionId": "kargast-rocas"
+        },
+        {
+          "id": "place-003",
+          "title": "Dhalgrim",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-003",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-004",
+          "title": "La Torre Blanca",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-004",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-006",
+          "title": "Colina Vorhel",
+          "detail": "Las Rocas",
+          "ref": "atlas:kargast-place-006",
+          "regionId": "kargast-rocas"
+        },
+        {
+          "id": "place-012",
+          "title": "Reddas",
+          "detail": "Valle de Reddas",
+          "ref": "atlas:kargast-place-012",
+          "regionId": "kargast-valle"
+        },
+        {
+          "id": "place-014",
+          "title": "Faro Durgath",
+          "detail": "Valle de Reddas",
+          "ref": "atlas:kargast-place-014",
+          "regionId": "kargast-valle"
+        },
+        {
+          "id": "place-038",
+          "title": "Fortaleza Vorhel",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-038",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-299",
+          "title": "Ventia",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-299",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-300",
+          "title": "Minas de Rhoslekk",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-300",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-301",
+          "title": "Minas de Dürnag",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-301",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-302",
+          "title": "Viejo Gündhor",
+          "detail": "Las Rocas",
+          "ref": "atlas:kargast-place-302",
+          "regionId": "kargast-rocas"
+        },
+        {
+          "id": "place-303",
+          "title": "Vallepiedra",
+          "detail": "Las Rocas",
+          "ref": "atlas:kargast-place-303",
+          "regionId": "kargast-rocas"
+        },
+        {
+          "id": "place-304",
+          "title": "Kinnor",
+          "detail": "Montañas de Neithem",
+          "ref": "atlas:kargast-place-304",
+          "regionId": "kargast-sierras"
+        },
+        {
+          "id": "place-305",
+          "title": "Rinnos",
+          "detail": "Valle de Reddas",
+          "ref": "atlas:kargast-place-305",
+          "regionId": "kargast-valle"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "Un rey hereditario gobierna Kargast con apoyo del Consejo de Piedra; los Grandes Martillos administran territorios montañosos.",
+      "paragraphs": [
+        "Un rey hereditario gobierna Kargast con apoyo del Consejo de Piedra; los Grandes Martillos administran territorios montañosos."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "La ingeniería, la experimentación, la metalurgia, la cocina y los gremios figuran entre las actividades reconocidas.",
+      "paragraphs": [
+        "La ingeniería, la experimentación, la metalurgia, la cocina y los gremios figuran entre las actividades reconocidas."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "La minería, la forja y el comercio aparecen documentados. El Atlas identifica, entre otros lugares, las Minas de Rhoslekk y las Minas de Dürnag.",
+      "paragraphs": [
+        "La minería, la forja y el comercio aparecen documentados. El Atlas identifica, entre otros lugares, las Minas de Rhoslekk y las Minas de Dürnag.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:mineria-enana"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "La tradición enana destaca armaduras, herramientas de forja y las defensas de salones y fortalezas. No se agregan armas específicas que la fuente no enumera.",
+      "paragraphs": [
+        "La tradición enana destaca armaduras, herramientas de forja y las defensas de salones y fortalezas. No se agregan armas específicas que la fuente no enumera."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "Los ritos concretos no están especificados en la ficha racial consultada; el capítulo queda abierto para documentar cultos sin atribuciones inventadas.",
+      "paragraphs": [
+        "Los ritos concretos no están especificados en la ficha racial consultada; el capítulo queda abierto para documentar cultos sin atribuciones inventadas."
+      ],
+      "links": [
+        "mitologia:panteones"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "Todavía no hay un tomo regional de bestias de Kargast en el catálogo de esta biblioteca.",
+      "paragraphs": [
+        "Todavía no hay un tomo regional de bestias de Kargast en el catálogo de esta biblioteca.",
+        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "parcial",
+      "lead": "Figuras relacionadas con Enanos",
+      "paragraphs": [
+        "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
+      ],
+      "links": [
+        "personajes:olme-v"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "Kargast participó con Bergheim y Ávalon en la formación de Arcadia en 935. Los enanos han buscado alianzas para acceder a rutas marítimas.",
+      "paragraphs": [
+        "Kargast participó con Bergheim y Ávalon en la formación de Arcadia en 935. Los enanos han buscado alianzas para acceder a rutas marítimas."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

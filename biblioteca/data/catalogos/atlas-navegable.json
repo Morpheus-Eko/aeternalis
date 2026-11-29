@@ -1,0 +1,5820 @@
+{
+  "schema": "aeternalis-atlas-navegable-v1",
+  "version": "0.6.0",
+  "source": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+  ],
+  "note": "Claves de conexión del Atlas, no sustituyen las fichas cívicas; el rol costa/ribera no acredita puerto; textos heredados de plantilla excluidos.",
+  "realms": [
+    {
+      "id": "bergheim",
+      "name": "Bergheim",
+      "race": "montaraces"
+    },
+    {
+      "id": "amatsura",
+      "name": "Amatsura",
+      "race": "yugen"
+    },
+    {
+      "id": "isilme",
+      "name": "Isilme",
+      "race": "elfos"
+    },
+    {
+      "id": "kargast",
+      "name": "Kargast",
+      "race": "enanos"
+    },
+    {
+      "id": "avalon",
+      "name": "Ávalon",
+      "race": "humanos"
+    },
+    {
+      "id": "ennor",
+      "name": "Ennor",
+      "race": "norin"
+    },
+    {
+      "id": "seriasak",
+      "name": "Seri’asak",
+      "race": "sinhair"
+    },
+    {
+      "id": "elenya",
+      "name": "Elenya",
+      "race": "amarant"
+    }
+  ],
+  "entries": [
+    {
+      "id": "bergheim",
+      "atlasType": "reino",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "amatsura",
+      "atlasType": "reino",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tetsumori",
+      "atlasType": "localidad",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "yugen-amatsura",
+      "placeId": "place-317",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ],
+        [
+          "Región",
+          "Amatsura · Isla principal"
+        ],
+        [
+          "Tipo de lugar",
+          "Ciudad"
+        ],
+        [
+          "Población del territorio",
+          "3.000.000, estimación"
+        ],
+        [
+          "Núcleo urbano",
+          "1.500.000, estimación"
+        ],
+        [
+          "Comarcas agrícolas",
+          "1.500.000, estimación"
+        ],
+        [
+          "Actividad",
+          "Agricultura y distribución de alimentos"
+        ]
+      ],
+      "links": [
+        "atlas:yugen-amatsura",
+        "atlas:amatsura",
+        "razas:yugen",
+        "bestiario:yugen-01",
+        "bestiario:yugen-03"
+      ],
+      "paragraphs": [
+        "Tetsumori reúne un núcleo urbano y numerosas aldeas de cultivo bajo la autoridad Hanamori. Los arrozales, las huertas y los graneros abastecen grandes rutas comerciales.",
+        "Los registros de la ciudad describen kitsune y tanuki en campos y caminos de la comarca; esas especies tienen fichas propias en el Bestiario Yūgen."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "yukishima",
+      "atlasType": "localidad",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "yugen-amatsura",
+      "placeId": "place-316",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ],
+        [
+          "Región",
+          "Amatsura · Isla principal"
+        ],
+        [
+          "Tipo de lugar",
+          "Ciudad"
+        ],
+        [
+          "Población urbana",
+          "900.000, estimación del Atlas"
+        ],
+        [
+          "Guarnición",
+          "48.000, estimación del Atlas"
+        ],
+        [
+          "Distritos",
+          "7"
+        ],
+        [
+          "Actividad",
+          "Hierro, forja, suministros"
+        ]
+      ],
+      "links": [
+        "atlas:yugen-amatsura",
+        "atlas:amatsura",
+        "razas:yugen",
+        "atlas:tetsumori"
+      ],
+      "paragraphs": [
+        "Yukishima se dispone en terrazas de un valle glaciar y concentra la vigilancia de los pasos del dominio Iwagiri.",
+        "Sus minas de hierro, forjas y almacenes sostienen actividades militares y de abastecimiento."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "kazehara",
+      "atlasType": "localidad",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "yugen-tridente",
+      "placeId": "place-318",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ],
+        [
+          "Región",
+          "Amatsura · El Tridente"
+        ],
+        [
+          "Tipo de lugar",
+          "Ciudad portuaria"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ],
+        [
+          "Población territorial",
+          "600.000, estimación"
+        ],
+        [
+          "Población urbana",
+          "420.000, estimación"
+        ],
+        [
+          "Guarnición",
+          "28.000, estimación"
+        ],
+        [
+          "Entorno",
+          "Bosque de Kirimori y litoral"
+        ]
+      ],
+      "links": [
+        "atlas:yugen-tridente",
+        "atlas:amatsura",
+        "razas:yugen",
+        "atlas:escalas-de-agua",
+        "mitologia:eko"
+      ],
+      "paragraphs": [
+        "Kazehara pertenece al dominio Shiranui en El Tridente, con ensenadas de pesca, fortificaciones costeras y el bosque de Kirimori.",
+        "Mantiene escuelas de espada y el Templo de Kuro, además del distrito de los Descarriados. La corrupción de Kuro y sus consecuencias forman parte de las crónicas Yūgen."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "torvask",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-mar",
+      "placeId": "place-018",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas del Mar"
+        ],
+        [
+          "Tipo de lugar",
+          "Puerto comercial"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ],
+        [
+          "Población",
+          "195.000, registro del Atlas"
+        ],
+        [
+          "Actividad",
+          "Comercio, mercenarios, navegación"
+        ],
+        [
+          "Tradición",
+          "Juramento del Ancla"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-mar",
+        "atlas:bergheim",
+        "razas:montaraces",
+        "atlas:escalas-de-agua",
+        "economia:rutas"
+      ],
+      "paragraphs": [
+        "Torvask ocupa una bahía comercial neutral, utilizada por comerciantes, capitanes extranjeros y compañías mercenarias.",
+        "El Juramento del Ancla regula la paz dentro de sus aguas; la ciudad enlaza los materiales y servicios de las Cuatro Montañas con mercados exteriores."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "elenya",
+      "atlasType": "reino",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-surkei",
+      "atlasType": "region",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Región",
+      "atlasRegion": "elenya-surkei",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ]
+      ],
+      "links": [
+        "atlas:elenya",
+        "razas:amarant"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-avari",
+      "atlasType": "region",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Región",
+      "atlasRegion": "elenya-avari",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ]
+      ],
+      "links": [
+        "atlas:elenya",
+        "razas:amarant"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-064",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Ruinas / lugar histórico",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-064",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Ruinas / lugar histórico"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-065",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-065",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-066",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Ruinas / lugar histórico",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-066",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Ruinas / lugar histórico"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Punta Veneno · Dominios Surkei.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-067",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-067",
+      "accessRole": "costa",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-068",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-068",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-069",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-069",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-070",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-surkei",
+      "placeId": "place-070",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Punta Veneno · Dominios Surkei"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-surkei",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-071",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-avari",
+      "placeId": "place-071",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Infierno Verde · Dominios Avari"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-avari",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-072",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-avari",
+      "placeId": "place-072",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Infierno Verde · Dominios Avari"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-avari",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-073",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-avari",
+      "placeId": "place-073",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Infierno Verde · Dominios Avari"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-avari",
+        "atlas:elenya",
+        "razas:amarant",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-place-078",
+      "atlasType": "localidad",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad o enclave",
+      "atlasRegion": "elenya-avari",
+      "placeId": "place-078",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Elenya"
+        ],
+        [
+          "Región",
+          "Infierno Verde · Dominios Avari"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad o enclave"
+        ]
+      ],
+      "links": [
+        "atlas:elenya-avari",
+        "atlas:elenya",
+        "razas:amarant"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Infierno Verde · Dominios Avari.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-ventisca",
+      "atlasType": "region",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Región",
+      "atlasRegion": "bergheim-ventisca",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-guardianas",
+      "atlasType": "region",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Región",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-bestias",
+      "atlasType": "region",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Región",
+      "atlasRegion": "bergheim-bestias",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-mar",
+      "atlasType": "region",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Región",
+      "atlasRegion": "bergheim-mar",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-007",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-ventisca",
+      "placeId": "place-007",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de la Ventisca"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-ventisca",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de la Ventisca.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-008",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-008",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-009",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-009",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-010",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-010",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Ciudad / enclave"
+        ],
+        [
+          "Población",
+          "75.000, registro del Atlas"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Especialidad",
+          "Cartografía y logística"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "Jorundathr organiza exploradores, estaciones de relevo, convoyes y rutas entre las Cuatro Montañas.",
+        "La Cuenta de los Fuegos registra hogares, reservas y caravanas aún no llegadas a sus destinos. Su infraestructura conecta los recursos dispersos del reino."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bergheim-place-011",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-011",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-013",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-013",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-015",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-mar",
+      "placeId": "place-015",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas del Mar"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-mar",
+        "atlas:bergheim",
+        "razas:montaraces",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-016",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-mar",
+      "placeId": "place-016",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas del Mar"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-mar",
+        "atlas:bergheim",
+        "razas:montaraces",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-017",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-mar",
+      "placeId": "place-017",
+      "accessRole": "astillero",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas del Mar"
+        ],
+        [
+          "Tipo de lugar",
+          "Astillero fortificado"
+        ],
+        [
+          "Acceso al agua",
+          "Astillero"
+        ],
+        [
+          "Población",
+          "62.000, registro del Atlas"
+        ],
+        [
+          "Especialidad",
+          "Construcción de la Gran Flota"
+        ],
+        [
+          "Dependencias",
+          "Madera, herrajes y rutas de suministro"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-mar",
+        "atlas:bergheim",
+        "razas:montaraces",
+        "atlas:escalas-de-agua",
+        "atlas:torvask",
+        "economia:rutas"
+      ],
+      "paragraphs": [
+        "Grimskar se levanta en una isla frente a Vatnar, con diques y talleres navales defendidos por murallas.",
+        "Construye naves de guerra costosas y de larga elaboración; depende de madera de Rabbenjorg, forjas interiores y materiales obtenidos a través de Torvask."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bergheim-place-019",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-bestias",
+      "placeId": "place-019",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de las Bestias"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-bestias",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de las Bestias.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-020",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-bestias",
+      "placeId": "place-020",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de las Bestias"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-bestias",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de las Bestias.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-021",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-bestias",
+      "placeId": "place-021",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de las Bestias"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-bestias",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de las Bestias.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-022",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-022",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-023",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-023",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Centro religioso"
+        ],
+        [
+          "Población",
+          "34.000, registro del Atlas"
+        ],
+        [
+          "Tradición",
+          "Último Juramento"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces",
+        "mitologia:luell"
+      ],
+      "paragraphs": [
+        "Haldra custodia templos de montaña, osarios y escuelas de sacerdotes guerreros, cerca de los accesos a Varnok.",
+        "Los Eidvard, veteranos del Último Juramento, combinan disciplina militar y oficios religiosos."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bergheim-place-024",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-bestias",
+      "placeId": "place-024",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de las Bestias"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-bestias",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de las Bestias.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-100",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-ventisca",
+      "placeId": "place-100",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de la Ventisca"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-ventisca",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de la Ventisca.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-101",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-ventisca",
+      "placeId": "place-101",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas de la Ventisca"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-ventisca",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de la Ventisca.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bergheim-place-102",
+      "atlasType": "localidad",
+      "atlasRealm": "bergheim",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "bergheim-guardianas",
+      "placeId": "place-102",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Bergheim"
+        ],
+        [
+          "Región",
+          "Montañas Guardianas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim",
+        "razas:montaraces"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas Guardianas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "yugen-amatsura",
+      "atlasType": "region",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Región",
+      "atlasRegion": "yugen-amatsura",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ]
+      ],
+      "links": [
+        "atlas:amatsura",
+        "razas:yugen"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "yugen-tridente",
+      "atlasType": "region",
+      "atlasRealm": "amatsura",
+      "atlasLabel": "Región",
+      "atlasRegion": "yugen-tridente",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Amatsura"
+        ]
+      ],
+      "links": [
+        "atlas:amatsura",
+        "razas:yugen"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme",
+      "atlasType": "reino",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-fallenor",
+      "atlasType": "region",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Región",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ]
+      ],
+      "links": [
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-galanor",
+      "atlasType": "region",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Región",
+      "atlasRegion": "isilme-galanor",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ]
+      ],
+      "links": [
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-ithariamil",
+      "atlasType": "region",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Región",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ]
+      ],
+      "links": [
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-025",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-025",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-079",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-079",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-080",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-080",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Praderas de Galanor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-081",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-081",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-083",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-083",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Praderas de Galanor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-084",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-084",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-085",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-085",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-087",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-087",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-088",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-088",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-089",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-089",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-092",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-092",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-093",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-093",
+      "accessRole": "bahia",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Bahía registrada"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «bahía registrada». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-094",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-094",
+      "accessRole": "bahia",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Bahía registrada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «bahía registrada». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-307",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-307",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-308",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-308",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-309",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-309",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Valle de Ithar’iamil.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-310",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-310",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-311",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-311",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-312",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-312",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-313",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-fallenor",
+      "placeId": "place-313",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Meseta de Fallenor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Meseta de Fallenor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-314",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-314",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-315",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-315",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-319",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-ithariamil",
+      "placeId": "place-319",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Valle de Ithar’iamil"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-ithariamil",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Valle de Ithar’iamil.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "isilme-place-320",
+      "atlasType": "localidad",
+      "atlasRealm": "isilme",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "isilme-galanor",
+      "placeId": "place-320",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Isilme"
+        ],
+        [
+          "Región",
+          "Praderas de Galanor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:isilme-galanor",
+        "atlas:isilme",
+        "razas:elfos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Praderas de Galanor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast",
+      "atlasType": "reino",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-sierras",
+      "atlasType": "region",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Región",
+      "atlasRegion": "kargast-sierras",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ]
+      ],
+      "links": [
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-rocas",
+      "atlasType": "region",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Región",
+      "atlasRegion": "kargast-rocas",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ]
+      ],
+      "links": [
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-valle",
+      "atlasType": "region",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Región",
+      "atlasRegion": "kargast-valle",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ]
+      ],
+      "links": [
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-001",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-001",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-002",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-rocas",
+      "placeId": "place-002",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Las Rocas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-rocas",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Las Rocas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-003",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-003",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-004",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-004",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-006",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-rocas",
+      "placeId": "place-006",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Las Rocas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-rocas",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Las Rocas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-012",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-valle",
+      "placeId": "place-012",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Valle de Reddas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-valle",
+        "atlas:kargast",
+        "razas:enanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-014",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-valle",
+      "placeId": "place-014",
+      "accessRole": "faro_y_ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Valle de Reddas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Faro y escala ribereña"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-valle",
+        "atlas:kargast",
+        "razas:enanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «faro y escala ribereña». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-038",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-038",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-299",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-299",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-300",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-300",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-301",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-301",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-302",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-rocas",
+      "placeId": "place-302",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Las Rocas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-rocas",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Las Rocas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-303",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-rocas",
+      "placeId": "place-303",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Las Rocas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-rocas",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Las Rocas.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-304",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-sierras",
+      "placeId": "place-304",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Montañas de Neithem"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-sierras",
+        "atlas:kargast",
+        "razas:enanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Montañas de Neithem.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kargast-place-305",
+      "atlasType": "localidad",
+      "atlasRealm": "kargast",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "kargast-valle",
+      "placeId": "place-305",
+      "accessRole": "ribera",
+      "fluvialDeclared": true,
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Región",
+          "Valle de Reddas"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Conexión fluvial",
+          "Declarada en la carta náutica; geometría en revisión"
+        ]
+      ],
+      "links": [
+        "atlas:kargast-valle",
+        "atlas:kargast",
+        "razas:enanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon",
+      "atlasType": "reino",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-reeve",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-reeve",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-llanuras",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-bosqueniebla",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-isla-negra",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-isla-negra",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-isla-reina",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-isla-reina",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-zafiro-norte",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-zafiro-norte",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-zafiro-sur",
+      "atlasType": "region",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Región",
+      "atlasRegion": "avalon-zafiro-sur",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ]
+      ],
+      "links": [
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-026",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-026",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Bosqueniebla.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-027",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-027",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Bosqueniebla.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-028",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-028",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Bosqueniebla.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-029",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-029",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de las Llanuras.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-030",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-030",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de las Llanuras.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-031",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-031",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de Reeve.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-032",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-032",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de Reeve.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-033",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-033",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de Reeve.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-034",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-034",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de Reeve.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-035",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-035",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-036",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-036",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-037",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-037",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de las Llanuras.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-039",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-isla-reina",
+      "placeId": "place-039",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla de la Reina"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-isla-reina",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-040",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-isla-reina",
+      "placeId": "place-040",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla de la Reina"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-isla-reina",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-041",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-041",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Bosqueniebla.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-042",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-042",
+      "accessRole": "faro",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Faro / referencia de navegación"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «faro / referencia de navegación». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-043",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-bosqueniebla",
+      "placeId": "place-043",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Bosqueniebla"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-bosqueniebla",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-044",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-isla-negra",
+      "placeId": "place-044",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Negra"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-isla-negra",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-045",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-045",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-046",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-046",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de las Llanuras.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-047",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-047",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-048",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-048",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Ducado de Reeve.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-049",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-llanuras",
+      "placeId": "place-049",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de las Llanuras"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-llanuras",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-050",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-norte",
+      "placeId": "place-050",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Norte"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-norte",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-051",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-norte",
+      "placeId": "place-051",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Norte"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-norte",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-052",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-norte",
+      "placeId": "place-052",
+      "accessRole": "bahia",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Norte"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Bahía registrada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-norte",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «bahía registrada». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-053",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-norte",
+      "placeId": "place-053",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Norte"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-norte",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Isla Zafiro — Norte.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-054",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-sur",
+      "placeId": "place-054",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Sur"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-sur",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-055",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-sur",
+      "placeId": "place-055",
+      "accessRole": "puerto",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Sur"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Puerto registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-sur",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «puerto registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-056",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-sur",
+      "placeId": "place-056",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Sur"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-sur",
+        "atlas:avalon",
+        "razas:humanos"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Isla Zafiro — Sur.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-057",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-zafiro-sur",
+      "placeId": "place-057",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla Zafiro — Sur"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-zafiro-sur",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-058",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-isla-reina",
+      "placeId": "place-058",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Isla de la Reina"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso costero registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-isla-reina",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "avalon-place-103",
+      "atlasType": "localidad",
+      "atlasRealm": "avalon",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "avalon-reeve",
+      "placeId": "place-103",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ávalon"
+        ],
+        [
+          "Región",
+          "Ducado de Reeve"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:avalon-reeve",
+        "atlas:avalon",
+        "razas:humanos",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ennor",
+      "atlasType": "region",
+      "atlasRealm": "ennor",
+      "atlasLabel": "Región",
+      "atlasRegion": "ennor",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ennor"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ennor-place-059",
+      "atlasType": "localidad",
+      "atlasRealm": "ennor",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "ennor",
+      "placeId": "place-059",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ennor"
+        ],
+        [
+          "Región",
+          "Reino de Ennor"
+        ],
+        [
+          "Tipo de lugar",
+          "Ciudad comercial"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ],
+        [
+          "Reino",
+          "Ennor"
+        ],
+        [
+          "Distritos",
+          "5"
+        ],
+        [
+          "Actividad",
+          "Comercio, transporte e instituciones"
+        ]
+      ],
+      "links": [
+        "atlas:ennor",
+        "razas:norin",
+        "atlas:escalas-de-agua",
+        "economia:rutas"
+      ],
+      "paragraphs": [
+        "Eirae es una puerta comercial de Verdanteyl y mantiene intercambios con Isla Zafiro. Su vida urbana combina mercados, instituciones de los Nórin y presencia de pueblos vecinos.",
+        "Sus cinco distritos abarcan los muelles, los negocios, el gobierno, la defensa y las zonas residenciales."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ennor-place-060",
+      "atlasType": "localidad",
+      "atlasRealm": "ennor",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "ennor",
+      "placeId": "place-060",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ennor"
+        ],
+        [
+          "Región",
+          "Reino de Ennor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:ennor",
+        "razas:norin",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ennor-place-097",
+      "atlasType": "localidad",
+      "atlasRealm": "ennor",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "ennor",
+      "placeId": "place-097",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ennor"
+        ],
+        [
+          "Región",
+          "Reino de Ennor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:ennor",
+        "razas:norin"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Reino de Ennor.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ennor-place-306",
+      "atlasType": "localidad",
+      "atlasRealm": "ennor",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "ennor",
+      "placeId": "place-306",
+      "accessRole": "ribera",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Ennor"
+        ],
+        [
+          "Región",
+          "Reino de Ennor"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ],
+        [
+          "Acceso al agua",
+          "Acceso ribereño registrado"
+        ]
+      ],
+      "links": [
+        "atlas:ennor",
+        "razas:norin",
+        "atlas:escalas-de-agua"
+      ],
+      "paragraphs": [
+        "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
+        "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak",
+      "atlasType": "reino",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Reino / territorio",
+      "atlasRegion": "",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ]
+      ],
+      "links": [],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-vahirak",
+      "atlasType": "region",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Región",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-vahamay",
+      "atlasType": "region",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Región",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-074",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": "place-074",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’Irak"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-075",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": "place-075",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’amay"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahamay",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-076",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": "place-076",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’Irak"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-077",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": "place-077",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’amay"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahamay",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-104",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": "place-104",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’Irak"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-105",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": "place-105",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’Irak"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-place-106",
+      "atlasType": "localidad",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": "place-106",
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Seri’asak"
+        ],
+        [
+          "Región",
+          "Territorios del clan Vah’amay"
+        ],
+        [
+          "Tipo de lugar",
+          "Localidad cartografiada"
+        ]
+      ],
+      "links": [
+        "atlas:seriasak-vahamay",
+        "atlas:seriasak",
+        "razas:sinhair"
+      ],
+      "paragraphs": [
+        "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
+        "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "featured": false
+    }
+  ],
+  "waterMarkers": [
+    {
+      "placeId": "place-017",
+      "role": "astillero",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-018",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-039",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-040",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-042",
+      "role": "faro",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-043",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-051",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-052",
+      "role": "bahia",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-054",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-055",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-061",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-062",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-063",
+      "role": "bahia",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-014",
+      "role": "faro_y_ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-081",
+      "role": "puerto",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-093",
+      "role": "bahia",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-094",
+      "role": "bahia",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-310",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-089",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-308",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-307",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-315",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-085",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-084",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-314",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-016",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-015",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-012",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-305",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-103",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-049",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-047",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-035",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-036",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-045",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-044",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-058",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-064",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-065",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-067",
+      "role": "costa",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-070",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-068",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-069",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-072",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-071",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-073",
+      "role": "ribera",
+      "fluvialDeclared": true
+    },
+    {
+      "placeId": "place-092",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-057",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-050",
+      "role": "costa",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-059",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-306",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-060",
+      "role": "ribera",
+      "fluvialDeclared": false
+    },
+    {
+      "placeId": "place-318",
+      "role": "puerto",
+      "fluvialDeclared": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "edition": "Sala de consulta: cartografía documental y notas locales",
+  "entryCount": 335,
+  "tomeCount": 8,
+  "dossiers": 8,
+  "economyEntries": 28,
+  "referenceEdges": 1230,
+  "referencedEntries": 249,
+  "source": "v0.9 Cuaderno del lector",
+  "generation": "python data/generate_content.py",
+  "canonPolicy": "Bestiario de Elenya/Amarant reservado y vacío; relaciones inferidas no son rutas verificadas",
+  "publishedToGitHub": false,
+  "installedOnForoactivo": false,
+  "readerFeatures": [
+    "marcadores locales",
+    "últimas lecturas",
+    "continuar por tomo",
+    "navegación anterior",
+    "lectura continua de expedientes",
+    "progreso por fichas consultadas",
+    "mapa de referencias expresas entrantes y salientes",
+    "recorridos documentales entre tomos",
+    "anotaciones privadas por ficha o sección",
+    "exportación e importación validada de cuaderno"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "sinhair",
+  "race": "Sin’hair",
+  "kingdom": "Seri’asak",
+  "subtitle": "Vah’Irak, Vah’Amay y los pueblos del bosque",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/sinhair.webp"
+  },
+  "territories": [
+    {
+      "id": "seriasak-vahirak",
+      "name": "Territorios del clan Vah’Irak"
+    },
+    {
+      "id": "seriasak-vahamay",
+      "name": "Territorios del clan Vah’amay"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-074",
+      "title": "Fedethrill",
+      "detail": "Territorios del clan Vah’Irak",
+      "ref": "atlas:seriasak-place-074",
+      "regionId": "seriasak-vahirak"
+    },
+    {
+      "id": "place-075",
+      "title": "Driadem",
+      "detail": "Territorios del clan Vah’amay",
+      "ref": "atlas:seriasak-place-075",
+      "regionId": "seriasak-vahamay"
+    },
+    {
+      "id": "place-076",
+      "title": "Ianelya",
+      "detail": "Territorios del clan Vah’Irak",
+      "ref": "atlas:seriasak-place-076",
+      "regionId": "seriasak-vahirak"
+    },
+    {
+      "id": "place-077",
+      "title": "Coriel",
+      "detail": "Territorios del clan Vah’amay",
+      "ref": "atlas:seriasak-place-077",
+      "regionId": "seriasak-vahamay"
+    },
+    {
+      "id": "place-104",
+      "title": "Thyriel",
+      "detail": "Territorios del clan Vah’Irak",
+      "ref": "atlas:seriasak-place-104",
+      "regionId": "seriasak-vahirak"
+    },
+    {
+      "id": "place-105",
+      "title": "Dael’enor",
+      "detail": "Territorios del clan Vah’Irak",
+      "ref": "atlas:seriasak-place-105",
+      "regionId": "seriasak-vahirak"
+    },
+    {
+      "id": "place-106",
+      "title": "Lothien",
+      "detail": "Territorios del clan Vah’amay",
+      "ref": "atlas:seriasak-place-106",
+      "regionId": "seriasak-vahamay"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Sin’hair · Seri’asak",
+      "paragraphs": [
+        "Los Sin’hair descienden de una rama élfica asentada en el gran bosque y se organizan en dos clanes: Vah’Irak y Vah’Amay.",
+        "Los Vah’Irak mantienen intercambios frecuentes con otros pueblos; los Vah’Amay conservan comunidades más reservadas."
+      ],
+      "links": [
+        "atlas:seriasak",
+        "medicina:anatomia-sinhair"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "La ficha racial los presenta como una rama separada de los Altos Elfos, transformada por generaciones de vida en el bosque.",
+      "paragraphs": [
+        "La ficha racial los presenta como una rama separada de los Altos Elfos, transformada por generaciones de vida en el bosque."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "Los Vah’Irak suelen medir 150–165 cm. La ficha describe variedades entre familias y clanes, además de orejas élficas alargadas.",
+      "paragraphs": [
+        "Los Vah’Irak suelen medir 150–165 cm. La ficha describe variedades entre familias y clanes, además de orejas élficas alargadas.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-sinhair"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Seri’asak a 2 regiones.",
+      "paragraphs": [
+        "Los Sin’hair descienden de una rama élfica asentada en el gran bosque y se organizan en dos clanes: Vah’Irak y Vah’Amay.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak-vahamay"
+      ],
+      "records": [
+        {
+          "title": "Territorios del clan Vah’Irak",
+          "detail": "Seri’asak",
+          "ref": "atlas:seriasak-vahirak"
+        },
+        {
+          "title": "Territorios del clan Vah’amay",
+          "detail": "Seri’asak",
+          "ref": "atlas:seriasak-vahamay"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "7 puntos de interés cartografiados en Seri’asak.",
+      "paragraphs": [
+        "El Atlas contiene 7 localidades o lugares especiales asociados a Sin’hair.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:seriasak"
+      ],
+      "records": [
+        {
+          "id": "place-074",
+          "title": "Fedethrill",
+          "detail": "Territorios del clan Vah’Irak",
+          "ref": "atlas:seriasak-place-074",
+          "regionId": "seriasak-vahirak"
+        },
+        {
+          "id": "place-075",
+          "title": "Driadem",
+          "detail": "Territorios del clan Vah’amay",
+          "ref": "atlas:seriasak-place-075",
+          "regionId": "seriasak-vahamay"
+        },
+        {
+          "id": "place-076",
+          "title": "Ianelya",
+          "detail": "Territorios del clan Vah’Irak",
+          "ref": "atlas:seriasak-place-076",
+          "regionId": "seriasak-vahirak"
+        },
+        {
+          "id": "place-077",
+          "title": "Coriel",
+          "detail": "Territorios del clan Vah’amay",
+          "ref": "atlas:seriasak-place-077",
+          "regionId": "seriasak-vahamay"
+        },
+        {
+          "id": "place-104",
+          "title": "Thyriel",
+          "detail": "Territorios del clan Vah’Irak",
+          "ref": "atlas:seriasak-place-104",
+          "regionId": "seriasak-vahirak"
+        },
+        {
+          "id": "place-105",
+          "title": "Dael’enor",
+          "detail": "Territorios del clan Vah’Irak",
+          "ref": "atlas:seriasak-place-105",
+          "regionId": "seriasak-vahirak"
+        },
+        {
+          "id": "place-106",
+          "title": "Lothien",
+          "detail": "Territorios del clan Vah’amay",
+          "ref": "atlas:seriasak-place-106",
+          "regionId": "seriasak-vahamay"
+        }
+      ],
+      "notes": [
+        "Las descripciones heredadas de Seri’asak contienen plantillas de otras razas; no se presentan como canon."
+      ],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "Cada clan gobierna sus asuntos internos. El Bara’Ak de Vah’Irak es elegido por una gran cacería; la Bara’Ay de Vah’Amay por consenso de druidas y magos prominentes.",
+      "paragraphs": [
+        "Cada clan gobierna sus asuntos internos. El Bara’Ak de Vah’Irak es elegido por una gran cacería; la Bara’Ay de Vah’Amay por consenso de druidas y magos prominentes."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "clanes",
+      "title": "Los dos clanes",
+      "icon": "❀",
+      "status": "documentado",
+      "lead": "Vah’Irak y Vah’Amay",
+      "paragraphs": [
+        "Vah’Irak se organiza alrededor de la cacería, el Bara’Ak y la apertura a viajeros y otras comunidades.",
+        "Vah’Amay elige a la Bara’Ay mediante consenso entre druidas y magos y mantiene comunidades de trato más reservado."
+      ],
+      "links": [
+        "atlas:seriasak-vahirak",
+        "atlas:seriasak-vahamay"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "Vah’Irak concede gran importancia a la caza y sus ritos; Vah’Amay centra sus prácticas en la relación con la naturaleza y la vida de sus comunidades.",
+      "paragraphs": [
+        "Vah’Irak concede gran importancia a la caza y sus ritos; Vah’Amay centra sus prácticas en la relación con la naturaleza y la vida de sus comunidades."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "El Atlas identifica territorios, ciudades y rutas en Seri’asak, aunque la información económica detallada de sus localidades está pendiente de depuración.",
+      "paragraphs": [
+        "El Atlas identifica territorios, ciudades y rutas en Seri’asak, aunque la información económica detallada de sus localidades está pendiente de depuración.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:sinhair-caza"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "Las fuentes destacan las destrezas de caza de Vah’Irak y las prácticas de druidas y magos Vah’Amay, sin definir una doctrina militar general.",
+      "paragraphs": [
+        "Las fuentes destacan las destrezas de caza de Vah’Irak y las prácticas de druidas y magos Vah’Amay, sin definir una doctrina militar general."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "Vah’Irak honra especialmente a Rhoroe e Istak; Vah’Amay atribuye relevancia a Nyeru y Rhoroe.",
+      "paragraphs": [
+        "Vah’Irak honra especialmente a Rhoroe e Istak; Vah’Amay atribuye relevancia a Nyeru y Rhoroe."
+      ],
+      "links": [
+        "mitologia:rhoroe",
+        "mitologia:istak",
+        "mitologia:nyeru"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "El bestiario regional de Seri’asak no se ha desarrollado en el catálogo actual.",
+      "paragraphs": [
+        "El bestiario regional de Seri’asak no se ha desarrollado en el catálogo actual.",
+        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "pendiente",
+      "lead": "Índice de personajes propios pendiente.",
+      "paragraphs": [
+        "El archivo aún no permite identificar personajes individuales con información suficiente. El espacio queda reservado."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "Los pueblos Sin’hair integran la Confederación de las Tres Hojas con Nórin y Amarant.",
+      "paragraphs": [
+        "Los pueblos Sin’hair integran la Confederación de las Tres Hojas con Nórin y Amarant."
+      ],
+      "links": [
+        "razas:norin",
+        "razas:amarant"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

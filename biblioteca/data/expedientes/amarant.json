@@ -1,0 +1,600 @@
+{
+  "schema": "aeternalis-racial-dossier-v0.3",
+  "id": "amarant",
+  "race": "Amarant",
+  "kingdom": "Elenya",
+  "canonPolicy": "La definición reciente aportada por el autor prevalece sobre el género de la ficha histórica; original preservado sin modificaciones. Datos cívicos de plantilla en el Atlas no se tratan como hechos.",
+  "sources": {
+    "race": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+    "regions": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "places": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+    "ports": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+    "medicine": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  },
+  "images": {
+    "surkei": "assets/dossiers/amarant-surkei.webp",
+    "avari": "assets/dossiers/amarant-avari.webp"
+  },
+  "territories": [
+    {
+      "name": "Punta Veneno · Dominios Surkei",
+      "id": "elenya-surkei",
+      "type": "Territorio",
+      "description": "Región de Elenya identificada por el Atlas como dominio Surkei."
+    },
+    {
+      "name": "Infierno Verde · Dominios Avari",
+      "id": "elenya-avari",
+      "type": "Territorio",
+      "description": "Región de Elenya identificada por el Atlas como dominio Avari."
+    }
+  ],
+  "places": [
+    {
+      "id": "place-064",
+      "name": "Ruinas de Latherion",
+      "regionId": "elenya-surkei",
+      "kind": "Ruinas / lugar histórico",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-064"
+    },
+    {
+      "id": "place-065",
+      "name": "Fuerte Azgereth",
+      "regionId": "elenya-surkei",
+      "kind": "Localidad o enclave",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-065"
+    },
+    {
+      "id": "place-066",
+      "name": "Ruinas de las Lágrimas",
+      "regionId": "elenya-surkei",
+      "kind": "Ruinas / lugar histórico",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-066"
+    },
+    {
+      "id": "place-067",
+      "name": "Bastión Heidrun",
+      "regionId": "elenya-surkei",
+      "kind": "Localidad o enclave",
+      "riverAccess": true,
+      "atlasRef": "atlas:elenya-place-067"
+    },
+    {
+      "id": "place-068",
+      "name": "Guardia Zytheria",
+      "regionId": "elenya-surkei",
+      "kind": "Localidad o enclave",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-068",
+      "coastalAccess": true
+    },
+    {
+      "id": "place-069",
+      "name": "Fohn’Veridan",
+      "regionId": "elenya-surkei",
+      "kind": "Localidad o enclave",
+      "riverAccess": true,
+      "atlasRef": "atlas:elenya-place-069"
+    },
+    {
+      "id": "place-070",
+      "name": "Torreón Ásdris",
+      "regionId": "elenya-surkei",
+      "kind": "Localidad o enclave",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-070"
+    },
+    {
+      "id": "place-071",
+      "name": "Loth’Veridan",
+      "regionId": "elenya-avari",
+      "kind": "Localidad o enclave",
+      "riverAccess": true,
+      "atlasRef": "atlas:elenya-place-071"
+    },
+    {
+      "id": "place-072",
+      "name": "Alandra",
+      "regionId": "elenya-avari",
+      "kind": "Localidad o enclave",
+      "riverAccess": true,
+      "atlasRef": "atlas:elenya-place-072"
+    },
+    {
+      "id": "place-073",
+      "name": "Ris’Veridan",
+      "regionId": "elenya-avari",
+      "kind": "Localidad o enclave",
+      "riverAccess": true,
+      "atlasRef": "atlas:elenya-place-073"
+    },
+    {
+      "id": "place-078",
+      "name": "Atalaya Éyniri",
+      "regionId": "elenya-avari",
+      "kind": "Localidad o enclave",
+      "riverAccess": false,
+      "atlasRef": "atlas:elenya-place-078"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Las Amarant forman una sociedad guerrera, con tradiciones compartidas y dos grandes vertientes, Surkei y Avari.",
+      "paragraphs": [
+        "La ficha racial antigua presenta el origen de este pueblo entre mestizos de altos elfos y montaraces que buscaron refugio en el gran bosque, bajo la protección inicial de los Sin’hair. Con los siglos desarrollaron una identidad propia.",
+        "Las Surkei viven para el combate y la disciplina corporal; las Avari organizan su vida alrededor de la convivencia, el adiestramiento y los contratos con bestias.",
+        "La versión editorial vigente del Códice presenta a las Amarant como una raza exclusivamente femenina. La fuente racial conservada en GitHub es anterior y menciona varones escasos; se mantiene la discrepancia anotada sin reescribir su archivo original."
+      ],
+      "notes": [
+        "Fuente histórica con discrepancia de género frente al canon revisado."
+      ],
+      "records": [],
+      "links": [
+        "medicina:anatomia-amarant",
+        "atlas:elenya"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ],
+      "keywords": [
+        "mujeres",
+        "amazonas",
+        "surkei",
+        "avari",
+        "confederación"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen y mestizaje",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "De la expulsión de los mestizos al nacimiento de una sociedad independiente.",
+      "paragraphs": [
+        "La tradición recogida en la ficha racial remonta sus raíces a descendientes de altos elfos y montaraces que fueron perseguidos por su ascendencia mixta. Encontraron amparo en el bosque y convivieron inicialmente con los Sin’hair.",
+        "Con el tiempo surgieron costumbres, instituciones y formas de vida independientes. La diversidad de rasgos físicos se convirtió en una parte relevante de su identidad colectiva."
+      ],
+      "notes": [],
+      "records": [],
+      "links": [
+        "razas:elfos",
+        "razas:montaraces",
+        "razas:sinhair"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "surkei",
+      "title": "El camino de las Surkei",
+      "icon": "⚔",
+      "status": "documentado",
+      "lead": "La disciplina militar y las artes marciales como eje de una sociedad guerrera.",
+      "paragraphs": [
+        "Según la ficha racial, todas las miembros de este pueblo tienen formación de combate, como soldados activos o reservas. La preparación física, la fuerza, la velocidad y la destreza en combate sin armas son ideales centrales de la cultura Surkei.",
+        "Valoran el cuidado del cuerpo, la austeridad y el equilibrio entre carne y espíritu. Miran con desconfianza los excesos y muestran respeto por las habilidades que se prueban directamente en combate."
+      ],
+      "notes": [
+        "Territorio asociado por el Atlas: Punta Veneno."
+      ],
+      "records": [],
+      "links": [
+        "atlas:elenya-surkei"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "avari",
+      "title": "El camino de las Avari",
+      "icon": "♞",
+      "status": "documentado",
+      "lead": "La convivencia con criaturas y la autodisciplina orientan su vida cotidiana.",
+      "paragraphs": [
+        "La ficha racial describe hogares y costumbres adaptados a mantener al menos una bestia compañera, y una tradición de vínculos o contratos entre la guerrera y el animal.",
+        "Las Avari son menos estrictas que las Surkei en su alimentación y sociabilidad; sin embargo, consideran que quien no es capaz de gobernarse a sí misma tampoco merece gobernar a una bestia."
+      ],
+      "notes": [
+        "La ficha racial llama a esta rama «Avari»; un pasaje anterior emplea «Avaran». Usamos Avari por coherencia con el Atlas."
+      ],
+      "records": [],
+      "links": [
+        "atlas:elenya-avari"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno y organización",
+      "icon": "♛",
+      "status": "documentado",
+      "lead": "El liderazgo tribal recae en la Akari, la guerrera suprema.",
+      "paragraphs": [
+        "La ficha racial describe una Akari para cada tribu. El liderazgo exige capacidad de combate y criterio, además de comprensión y control de bestias en el caso de las Avari.",
+        "La sucesión puede producirse por desafío, aunque el respeto por la figura de la Akari hace que estos duelos sean infrecuentes; el documento describe torneos cuando una sucesión no está resuelta.",
+        "El mismo texto sitúa a las Amarant, junto con Nórin y Sin’hair, dentro de la Confederación de las Tres Hojas, donde ejercen funciones vinculadas al ejército y la seguridad pública."
+      ],
+      "notes": [
+        "La relación institucional se conserva como la describe la ficha racial histórica."
+      ],
+      "records": [],
+      "links": [
+        "historia:alianzas",
+        "razas:sinhair",
+        "razas:norin"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "♡",
+      "status": "fuentes-distintas",
+      "lead": "Rasgos corporales, estudios clínicos y diferencias entre testimonios históricos.",
+      "paragraphs": [
+        "Las fuentes consultadas describen gran estatura, entre 185 y 210 cm, y orejas puntiagudas más cortas que las de los altos elfos. La diversidad de complexiones, rasgos y pigmentaciones es característica del pueblo.",
+        "El registro histórico racial propone una esperanza de vida aproximada de 350 a 400 años, mientras que la ficha médica actual indica expresamente que los registros de la selva no establecen una edad máxima común. No se deben fusionar estas afirmaciones en una cifra clínica única.",
+        "El Códice Médico conserva un estudio anatómico femenino y notas sobre heridas de expedición, humedad, insectos, vegetación densa y cuidado de vendajes."
+      ],
+      "notes": [
+        "La anatomía femenina es el modelo vigente del Códice. La discrepancia sobre longevidad se mantiene visible."
+      ],
+      "records": [],
+      "links": [
+        "medicina:anatomia-amarant"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ],
+      "keywords": [
+        "fisiología",
+        "salud",
+        "anatomía",
+        "vida",
+        "mestizaje"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Territorios y pertenencia",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "Elenya se organiza en dos regiones cartográficas vinculadas a las Surkei y las Avari.",
+      "paragraphs": [
+        "El Atlas identifica Punta Veneno como Dominio Surkei e Infierno Verde como Dominio Avari. Ambas regiones figuran asociadas al reino de Elenya, en la zona de bosque y selva tropical.",
+        "La cartografía dispone de geometrías y nombres regionales; sus descripciones políticas y geográficas extensas todavía están incompletas."
+      ],
+      "notes": [],
+      "records": [
+        {
+          "title": "Punta Veneno · Dominios Surkei",
+          "detail": "Región de Elenya identificada por el Atlas como dominio Surkei.",
+          "ref": "atlas:elenya-surkei"
+        },
+        {
+          "title": "Infierno Verde · Dominios Avari",
+          "detail": "Región de Elenya identificada por el Atlas como dominio Avari.",
+          "ref": "atlas:elenya-avari"
+        }
+      ],
+      "links": [
+        "atlas:elenya",
+        "atlas:elenya-surkei",
+        "atlas:elenya-avari"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y ruinas",
+      "icon": "⌂",
+      "status": "cartografiado",
+      "lead": "Once localidades registradas en el territorio Amarant, incluidas dos ruinas.",
+      "paragraphs": [
+        "Las localidades provienen del listado territorial del Atlas y se presentan según su región y tipo. No se trasladan sus descripciones cívicas provisionales, porque contienen plantillas genéricas incongruentes con la identidad Amarant.",
+        "Para cada localidad se ha habilitado una ficha del Atlas. Sus habitantes, autoridades individuales, economía concreta y otras características se completarán cuando exista una fuente validada."
+      ],
+      "notes": [],
+      "records": [
+        {
+          "title": "Ruinas de Latherion",
+          "detail": "Punta Veneno · Surkei · Ruinas / lugar histórico",
+          "ref": "atlas:elenya-place-064"
+        },
+        {
+          "title": "Fuerte Azgereth",
+          "detail": "Punta Veneno · Surkei · Localidad o enclave",
+          "ref": "atlas:elenya-place-065"
+        },
+        {
+          "title": "Ruinas de las Lágrimas",
+          "detail": "Punta Veneno · Surkei · Ruinas / lugar histórico",
+          "ref": "atlas:elenya-place-066"
+        },
+        {
+          "title": "Bastión Heidrun",
+          "detail": "Punta Veneno · Surkei · Localidad o enclave",
+          "ref": "atlas:elenya-place-067"
+        },
+        {
+          "title": "Guardia Zytheria",
+          "detail": "Punta Veneno · Surkei · Localidad o enclave",
+          "ref": "atlas:elenya-place-068"
+        },
+        {
+          "title": "Fohn’Veridan",
+          "detail": "Punta Veneno · Surkei · Localidad o enclave",
+          "ref": "atlas:elenya-place-069"
+        },
+        {
+          "title": "Torreón Ásdris",
+          "detail": "Punta Veneno · Surkei · Localidad o enclave",
+          "ref": "atlas:elenya-place-070"
+        },
+        {
+          "title": "Loth’Veridan",
+          "detail": "Infierno Verde · Avari · Localidad o enclave",
+          "ref": "atlas:elenya-place-071"
+        },
+        {
+          "title": "Alandra",
+          "detail": "Infierno Verde · Avari · Localidad o enclave",
+          "ref": "atlas:elenya-place-072"
+        },
+        {
+          "title": "Ris’Veridan",
+          "detail": "Infierno Verde · Avari · Localidad o enclave",
+          "ref": "atlas:elenya-place-073"
+        },
+        {
+          "title": "Atalaya Éyniri",
+          "detail": "Infierno Verde · Avari · Localidad o enclave",
+          "ref": "atlas:elenya-place-078"
+        }
+      ],
+      "links": [
+        "atlas:elenya"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "navegacion",
+      "title": "Accesos fluviales y litorales",
+      "icon": "⚓",
+      "status": "parcial",
+      "lead": "La Carta Náutica documenta escalas ribereñas y costeras, no necesariamente puertos construidos.",
+      "paragraphs": [
+        "Bastión Heidrun, Fohn’Veridan, Loth’Veridan, Alandra y Ris’Veridan figuran como escalas vinculadas a cauces fluviales reconocidos por el autor. Guardia Zytheria cuenta con acceso litoral o fluvial identificado.",
+        "Esos registros no prueban la existencia de muelles, astilleros ni capacidad para grandes navíos. Los trazados concretos de los ríos siguen sujetos a comprobación cartográfica."
+      ],
+      "notes": [],
+      "records": [
+        {
+          "title": "Bastión Heidrun",
+          "detail": "Escala ribereña o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-067"
+        },
+        {
+          "title": "Guardia Zytheria",
+          "detail": "Acceso litoral o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-068"
+        },
+        {
+          "title": "Fohn’Veridan",
+          "detail": "Escala ribereña o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-069"
+        },
+        {
+          "title": "Loth’Veridan",
+          "detail": "Escala ribereña o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-071"
+        },
+        {
+          "title": "Alandra",
+          "detail": "Escala ribereña o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-072"
+        },
+        {
+          "title": "Ris’Veridan",
+          "detail": "Escala ribereña o fluvial · No confirma infraestructura portuaria",
+          "ref": "atlas:elenya-place-073"
+        }
+      ],
+      "links": [
+        "economia:rutas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "fauna",
+      "title": "Bestiario de Elenya",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "Apartado reservado para el futuro Bestiario de las Amarant.",
+      "paragraphs": [
+        "Este espacio incorporará las criaturas de Punta Veneno e Infierno Verde cuando se desarrolle el Bestiario regional de Elenya."
+      ],
+      "notes": [
+        "Sin especies asignadas ni vínculos a otros bestiarios hasta que se cree el volumen correspondiente."
+      ],
+      "records": [],
+      "links": [],
+      "sources": [],
+      "keywords": [
+        "Elenya",
+        "Amarant",
+        "Bestiario de Elenya",
+        "pendiente"
+      ]
+    },
+    {
+      "id": "monturas",
+      "title": "Monturas y domesticación",
+      "icon": "♞",
+      "status": "parcial",
+      "lead": "La domesticación es una tradición propia de las Avari.",
+      "paragraphs": [
+        "El vínculo con una o varias bestias compañeras está descrito en la ficha histórica como una pieza central de la organización doméstica y del prestigio personal Avari.",
+        "No hay suficiente evidencia en las fuentes revisadas para declarar que una especie concreta sea montura habitual u oficial de todas las Amarant. El catálogo de monturas se incorporará al validar cada especie."
+      ],
+      "notes": [
+        "Las especies de montura del pueblo Amarant aún no están definidas y se incorporarán cuando se redacte su bestiario."
+      ],
+      "records": [],
+      "links": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "armamento",
+      "title": "Armas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "Las Surkei destacan particularmente por el combate sin armas.",
+      "paragraphs": [
+        "La descripción racial subraya el dominio del combate cuerpo a cuerpo, la formación militar general y la importancia de fuerza, velocidad y disciplina.",
+        "La iconografía del Códice contiene armas asociadas artísticamente a las Amarant, pero los diseños visuales no prueban una lista de armas reglamentarias ni de unidades militares canónicas."
+      ],
+      "notes": [],
+      "records": [],
+      "links": [
+        "historia:alianzas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "economia",
+      "title": "Recursos, minería y comercio",
+      "icon": "◈",
+      "status": "pendiente",
+      "lead": "Recursos territoriales cartografiados; producción específica por verificar.",
+      "paragraphs": [
+        "El Atlas identifica bosques, costa y selva tropical en las regiones de Elenya, pero los campos económicos de sus localidades utilizan todavía descripciones provisionales heredadas de otras regiones.",
+        "No es posible afirmar por ahora qué minerales extraen las Amarant, cuáles exportan, sus rutas mercantiles concretas o cuáles son sus principales socios comerciales. Estas preguntas quedan abiertas para el desarrollo del Códice."
+      ],
+      "notes": [],
+      "records": [],
+      "links": [
+        "economia:elenya-recursos",
+        "economia:rutas",
+        "economia:oficios",
+        "economia:elenya-recursos-documentados"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "alianzas",
+      "title": "Relaciones y alianzas",
+      "icon": "⚖",
+      "status": "parcial",
+      "lead": "La Confederación de las Tres Hojas es la relación política expresamente documentada.",
+      "paragraphs": [
+        "La ficha racial registra un gobierno compartido con Sin’hair y Nórin y asigna a las Amarant una responsabilidad particular en defensa y orden público.",
+        "Los tratados bilaterales, alianzas militares formales, mercados preferentes, enemigos actuales y pactos comerciales todavía necesitan documentos independientes y fechas."
+      ],
+      "notes": [],
+      "records": [],
+      "links": [
+        "historia:alianzas",
+        "razas:sinhair",
+        "razas:norin"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "religion",
+      "title": "Creencias y tradiciones",
+      "icon": "☼",
+      "status": "pendiente",
+      "lead": "La cultura y los ritos cotidianos están descritos parcialmente.",
+      "paragraphs": [
+        "La ficha histórica enfatiza el respeto por el combate, la disciplina corporal y las tradiciones tribales, pero no ofrece un panteón específico o ritos religiosos suficientemente desarrollados.",
+        "La biblioteca mostrará aquí los dioses, templos, festividades y rituales tan pronto existan fichas canónicas relacionadas con Elenya."
+      ],
+      "notes": [],
+      "records": [],
+      "links": [
+        "mitologia:panteones"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "personajes",
+      "title": "Akari y personajes relevantes",
+      "icon": "♛",
+      "status": "parcial",
+      "lead": "Los cargos de liderazgo están documentados; los nombres propios todavía deben incorporarse.",
+      "paragraphs": [
+        "Cada una de las dos tribus posee la figura de una Akari, a quien se exige liderazgo y grandes capacidades marciales. La ficha histórica describe su autoridad y su modo de sucesión.",
+        "No se han identificado nombres de Akari vigentes, comerciantes, curanderas, exploradoras o figuras célebres Amarant en las fuentes consultadas. Evitaremos inventar personajes para llenar el índice."
+      ],
+      "notes": [
+        "Ozma menciona a las Amarant en su relato, pero eso no lo convierte en habitante ni dirigente de Elenya."
+      ],
+      "records": [
+        {
+          "title": "Akari · Liderazgo Surkei y Avari",
+          "detail": "Institución documentada; titulares sin nombre publicado",
+          "ref": "personajes:akari-amarant"
+        }
+      ],
+      "links": [
+        "personajes:akari-amarant",
+        "personajes:notables",
+        "personajes:ozma"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/prologo-ozma/relato.json"
+      ],
+      "keywords": []
+    }
+  ]
+}
