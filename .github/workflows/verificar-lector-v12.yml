@@ -1,0 +1,48 @@
+name: Verificar lector Biblioteca v1.2
+on:
+  push:
+    branches:
+      - biblioteca-v12-lectura-ampliada
+    paths:
+      - '.github/workflows/verificar-lector-v12.yml'
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar sintaxis y catálogo
+        run: |
+          node --check biblioteca/js/biblioteca.js
+          node --check biblioteca/loader-foroactivo.js
+          node --check js/aeternalis-maestro.js
+          python biblioteca/tests/validar_codex.py
+      - name: Comprobar integridad de diseño y conservación del contenido
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('biblioteca')
+          css=(root/'css/biblioteca.css').read_text()
+          js=(root/'js/biblioteca.js').read_text()
+          html=(root/'index.html').read_text()
+          manifest=json.loads((root/'MANIFIESTO.json').read_text())
+          assert manifest['entryCount']==339
+          assert manifest['interfaceVersion']=='1.2.0'
+          assert 'portal.append(readerLayer)' in js
+          assert "readerLayer.querySelectorAll('.aet-reader__page')" in js
+          assert "readerLayer.querySelectorAll('[data-reading-tab]')" in js
+          assert "const $=(s)=>root.querySelector(s) || document.getElementById" in js
+          assert 'data-reading-tab="notas"' in html
+          assert 'aeternalis:biblioteca:lector:v1' in js
+          assert 'v1.2 · Pergamino envejecido' in css
+          assert "aet-reader__chapter-list" in css
+          assert "pergamino-envejecido.webp" in css
+          img=(root/'assets/ui/pergamino-envejecido.webp').read_bytes()
+          assert len(img)>100_000 and img[:4]==b'RIFF' and img[8:12]==b'WEBP'
+          assert 'v=1.2.0' in html
+          regional=json.loads(Path('data/bestiario/manifest.json').read_text())
+          assert regional['totalCreatures']==80 and regional['supplement']['creatures']==4
+          print('OK: 339 entradas, 80+4 bestiario, CSS/JS y notas preservados')
+          PY
