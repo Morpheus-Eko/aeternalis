@@ -713,5 +713,43 @@
       "y": 1195,
       "reason": "El marcador Leaflet estaba desplazado del círculo dorado original"
     }
+  },
+  {
+    "id": "place-320",
+    "name": "Bastión Fael’nir",
+    "x": 530,
+    "y": 1096,
+    "faction": "elf",
+    "description": "Bastión Fael’nir es una fortificación situada en las Praderas de Galanor, al este de las Cumbres de Thalindor y junto a los caminos que descienden hacia Ouriler y Er’yelia. El mapa 3.31 muestra su ubicación y los trazados terrestres que permiten alcanzar Rhori’len, Essëa, Ouriler y Er’yelia. Sus antecedentes históricos, habitantes y funciones militares específicas quedan pendientes de desarrollo.",
+    "population": "",
+    "climate": "",
+    "biome": "Praderas de Galanor · piedemonte de las Cumbres de Thalindor",
+    "race": "Altos elfos",
+    "loreStatus": "parcial",
+    "regionId": "isilme-galanor",
+    "kind": "Bastión fortificado",
+    "oldName": "Bastión Fael’nir",
+    "coordinateStatus": "localizado_en_mapa_3_31",
+    "extraFacts": [
+      [
+        "Territorio",
+        "Praderas de Galanor · Isilme"
+      ],
+      [
+        "Conexiones terrestres",
+        "Rhori’len, Essëa, Ouriler y Er’yelia"
+      ],
+      [
+        "Cartografía",
+        "Mapa 3.31 · posición confirmada por el autor"
+      ]
+    ],
+    "sourceScheme": "Mapa_3.31.png, aportado por el autor",
+    "sourceX": 530,
+    "sourceY": 1096,
+    "symbolType": "fortaleza",
+    "symbolNote": "Glifo de bastión situado en la posición 530,1096, confirmación de nombre por el autor",
+    "cartographyReview": "localizado_mapa_3_31_caminos_puntos_rojos",
+    "revisionDelta": 0
   }
 ]
