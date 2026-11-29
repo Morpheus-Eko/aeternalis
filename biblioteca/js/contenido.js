@@ -8947,10 +8947,12 @@ window.AET_CODEX_DATA = {
           "status": "documentado",
           "paragraphs": [
             "El relato del Génesis identifica cuatro Aonen primordiales —Istak, Anue, Nyeru y Rhoroe— y una descendencia de cinco Aehnir principales asociada a cada uno.",
-            "Las fichas presentan únicamente los nombres, ámbitos y episodios consignados en las crónicas. Los cultos particulares, templos y rituales se incorporarán cuando existan fuentes adicionales."
+            "Las fichas presentan únicamente los nombres, ámbitos y episodios consignados en las crónicas. Los cultos particulares, templos y rituales se incorporarán cuando existan fuentes adicionales.",
+            "En las anotaciones atribuidas a Istak, los pueblos del Reino Natural nombran a los primordiales Anue, Nyeru, Istak y Rhoroe. La misma tradición registra en la Teocracia las denominaciones Ignea, Aqua, Ventus y Terrax. Se incorporan como correspondencias de una fuente histórica, no como una sustitución de las denominaciones del relato de Génesis."
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/genesis.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/genesis.md",
+            "Documento facilitado: Anotaciones de Istak.docx"
           ],
           "category": "indice",
           "group": "Índices"
