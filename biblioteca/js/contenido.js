@@ -612,12 +612,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Ruinas de Latherion aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -659,12 +659,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Fuerte Azgereth aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -700,11 +700,11 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Punta Veneno · Dominios Surkei.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Ruinas de las Lágrimas aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -751,12 +751,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Bastión Heidrun aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -798,12 +798,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Guardia Zytheria aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -850,12 +850,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Fohn’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -897,12 +897,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso costero registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Torreón Ásdris aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -949,12 +949,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Loth’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -1001,12 +1001,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Alandra aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas. Su acceso a la red fluvial de Verdanteyl está documentado en las cartas de navegación del Atlas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -1053,12 +1053,12 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Ris'Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -1094,11 +1094,11 @@ window.AET_CODEX_DATA = {
             ]
           ],
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Infierno Verde · Dominios Avari.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Atalaya Éyniri aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas."
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+            "Documento facilitado: Resumen de los Amarant (Amazonas).docx"
           ]
         },
         {
@@ -5686,8 +5686,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en ennor (Ennor).",
           "keywords": "Eirae norin Ennor Eirae",
           "paragraphs": [
-            "Eirae es una puerta comercial de Verdanteyl y mantiene intercambios con Isla Zafiro. Su vida urbana combina mercados, instituciones de los Nórin y presencia de pueblos vecinos.",
-            "Sus cinco distritos abarcan los muelles, los negocios, el gobierno, la defensa y las zonas residenciales."
+            "La joya más brillante de la República y la puerta principal de entrada al Verdanteyl. Su posicionamiento geográfico privilegiado y cercanía comercial con Isla Zafiro lo ha convertido en el puerto más importante del continente, así como en una ciudad tremendamente rica, bulliciosa y multicultural. A pesar de ser territorio Nórin, y que sean ellos quienes llevan las riendas del gobierno, la realidad es que hay fuerte presencia de otras razas, tanto de forma civil como en instituciones públicas, siendo las Amarant y los Sin’Hair los más vistos, seguidos por los humanos.\n\nLa ciudad está dividida en cinco distritos bien diferenciados:\n\nDistrito del Mar: Al norte de la ciudad se encuentran los muelles y el distrito adyacente; es el punto más caótico de la ciudad. En sus aguas se pueden ver tanto naves mercantes y civiles como navíos del Mando Noroeste de la Compañía Obsidiana. Los muelles nunca descansan: grúas de madera y metal levantan fardos, barriles y cajas mientras los cargadores  se mueven entre ellos con la precisión de quien conoce cada rincón del laberinto. Más allá de la línea de agua se extiende un entramado denso de almacenes de piedra y ladrillo, el aire está impregnado del olor a sal, a alquitrán y a mercancía almacenada. Entre los almacenes y cerca de los muelles se concentra la mayor cantidad de posadas económicas y tabernas de la ciudad. Son establecimientos ruidosos, de techos bajos y mesas gastadas, donde marineros de todas las razas beben, negocian y a veces se pelean.\n\nDistrito de Plata: El verdadero corazón económico de la ciudad. Situado al este de la ciudad, aquí el dinero no descansa: bancos, casas de cambio, prestamistas y comercios de toda clase se apiñan en calles estrechas y bien pavimentadas donde el ruido de monedas, negociaciones y pasos apenas cesa al anochecer. El aire huele a tinta de contratos, a metal recién contado y a las especias que se venden en los puestos más cercanos al bazar. Aunque algunos banqueros, prestamistas y comerciantes prósperos viven encima de sus propios negocios o a pocas calles de distancia; la mayor parte del distrito está dedicada exclusivamente a la actividad económica.\n\nDistrito de Piedra: El sector más antiguo y el centro político de Eirae. Sus calles, más anchas y mejor trazadas que las de otros barrios, están flanqueadas por edificios de piedra clara y tejados de teja rojiza que conservan la sobriedad característica de los Nórin. Aquí no se oye el bullicio del puerto ni el tintineo constante del bazar; el ritmo es más pausado, marcado por el paso de funcionarios, mensajeros y la ocasional escolta. En el centro del distrito se alza la sede de los Altos Consejeros y la Sala del Consejo de los Diez, un edificio sobrio pero imponente. A su alrededor se agrupan las principales instituciones gubernamentales. También se encuentra en este distrito el sanatorio “Gracia de los Prósperos” y la Academia de Aurelia, así como algunas residencias personales de los miembros del gobierno.\n\nDistrito del acero: Este distrito amurallado se alza en el flanco occidental de Eirae como un pequeño fuerte militar incrustado en la ciudad. Sus calles son más amplias y rectas que las del resto de la capital, pensadas para el paso de tropas y carros, y el sonido de las armas de entrenamiento y de los martillos de herrería se escucha desde varios bloques de distancia. Aquí viven, se entrenan y trabajan principalmente Amarant y Sin’Hair, las dos razas que conforman el grueso de las fuerzas de defensa de la República. El ambiente es disciplinario y práctico: las calles se mantienen limpias, los horarios son estrictos y la presencia de civiles ajenos al servicio es limitada.\n\nDistrito de Madera: El más reciente de Eirae y también el más apacible. Aún en constante expansión, se extiende hacia el interior del continente como el principal barrio residencial de la capital. Por ley, todo nuevo edificio debe respetar un equilibrio cuidadoso con la naturaleza: está prohibido levantar construcciones demasiado altas u ostentosas, de modo que a simple vista la diferencia entre los más acomodados y los menos afortunados, no se encuentra en la altura o el lujo de las fachadas, sino en el tamaño del terreno que rodea cada casa. Las viviendas, grandes o modestas, suelen estar rodeadas de jardines bien cuidados. Entre las calles se intercalan parques y plazas comunitarias, así como sanatorios de bajo costo y santuarios dedicados a los dioses mayores y menores.\n\nDatos extra:\n\nLa seguridad en tierra de la ciudad está bajo la jurisdicción de la Guardia Esmeralda, quienes patrullan las calles de los distritos y mantienen el orden. Sin embargo, en el Distrito de Plata suele haber presencia de guardias privadas o mercenarios que fungen como guardaespaldas de los comerciantes o banqueros más acaudalados.\n\nLa seguridad en el mar es llevada por el Mando Noroeste de la Compañía Obsidiana; su barco insignia, “El Escudo de los Inocentes”, se encuentra normalmente anclado o patrullando las aguas circundantes de la ciudad. Este coloso negro, hecho en su totalidad por corteza oscura, es único en su especie. Lento y falto de maniobrabilidad, su tamaño, resistencia y sobre todo armamento es suficiente para destruir cualquier barco que se le ponga enfrente; su sola presencia es disuasoria. Es llamado “El Muro Negro” de forma coloquial.\n\nLa ciudad mantiene una fuerte alianza naval y comercial con Isla Zafiro, sobre todo con Marina y Puerto de la Luna. Aparte de los tratados comerciales y de la defensa conjunta del estrecho xxxxxxxxx, es normal que haya presencia civil y diplomática entre ambos territorios, así como un programa de entrenamiento y capacitación en conjunto tanto de las fuerzas terrestres como navales.\n\nLa alta multiculturalidad ha supuesto un reto para las fuerzas del orden, ya que las diferencias culturales y religiosas son la pólvora perfecta para el conflicto. Si bien las leyes son claras en cuanto a la protección de la cultura local y el resto a las creencias extranjeras, cada vez son más los descontentos locales ante las culturas ajenas que han ido echando raíces en la capital.\n\nSi bien el gobierno mantiene un sistema de salud y educación pública gracias a los impuestos, estos sistemas están al borde de verse sobrepasados por la demanda. Así mismo, las instituciones privadas monopolizan a los mejores especialistas y maestros, así como los insumos de mejor calidad.\n\nLa Academia de Aurelia es la institución educativa no mágica de mayor prestigio de la República; sin embargo, hay quienes se muestran preocupados por su reciente auge en el poder político de la ciudad, así como en su creciente orgullo y elitismo.\n\n("
           ],
           "links": [
             "atlas:ennor",
@@ -5697,7 +5696,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: República Democrática de Ennor.docx"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5736,6 +5736,42 @@ window.AET_CODEX_DATA = {
             [
               "Actividad",
               "Comercio, transporte e instituciones"
+            ],
+            [
+              "Gobierno local",
+              "Cabildo de los Cinco Distritos, encabezado por el Consejero de Eirae"
+            ],
+            [
+              "Instituciones republicanas",
+              "Altos Consejeros (mandato de cinco años) y Consejo de los Diez (mandato de diez años)"
+            ],
+            [
+              "Población",
+              "Aproximadamente 1.200.000 residentes y unos 18.000 transeúntes por temporada"
+            ],
+            [
+              "Demografía documentada",
+              "Nórin 60%; Amarant 16%; Sin’Hair 14%; Humanos 8%; otras minorías"
+            ],
+            [
+              "Lenguas",
+              "Lengua común, nórico, elenyano y vah’lin"
+            ],
+            [
+              "Clima y medio",
+              "Llanura costera oceánica, templada y lluviosa"
+            ],
+            [
+              "Culto predominante",
+              "La Senda Antigua; culto principal a Rhoroe, con presencia de Nyeru e Istak"
+            ],
+            [
+              "Seguridad terrestre",
+              "Guardia Esmeralda de la Orden de Veridia"
+            ],
+            [
+              "Seguridad marítima",
+              "Mando Noroeste de la Compañía Obsidiana"
             ]
           ]
         },
@@ -5745,8 +5781,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en ennor (Ennor).",
           "keywords": "Comarca Esmeralda norin Ennor Comarca Esmeralda",
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            "Comarca Esmeralda es una de las localidades reconocidas del territorio de Ennor. La República reserva un asiento del Consejo de los Diez a su representación civil, junto al asiento correspondiente a Eirae. Su descripción urbanística, población y estructura administrativa local siguen pendientes de una crónica propia."
           ],
           "links": [
             "atlas:ennor",
@@ -5755,7 +5790,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "Documento facilitado: República Democrática de Ennor.docx"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5782,6 +5818,10 @@ window.AET_CODEX_DATA = {
             [
               "Acceso al agua",
               "Acceso ribereño registrado"
+            ],
+            [
+              "Representación política",
+              "Asiento civil en el Consejo de los Diez"
             ]
           ]
         },
@@ -5791,8 +5831,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en ennor (Ennor).",
           "keywords": "Molino Blanco norin Ennor Molino Blanco",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Reino de Ennor.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            ""
           ],
           "links": [
             "atlas:ennor",
@@ -5830,8 +5869,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en ennor (Ennor).",
           "keywords": "Dulcesidra norin Ennor Dulcesidra",
           "paragraphs": [
-            "El Atlas sitúa esta localidad o paraje en su territorio cartografiado.",
-            "La carta náutica registra un acceso al agua de tipo «acceso ribereño registrado». Esta clasificación no prueba la existencia de muelles ni la navegabilidad para barcos grandes."
+            ""
           ],
           "links": [
             "atlas:ennor",
@@ -5962,8 +6000,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahirak (Seri’asak).",
           "keywords": "Fedethrill sinhair Seri’asak Fedethrill",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Fedethrill figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -5971,7 +6008,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahirak",
@@ -6002,8 +6040,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahamay (Seri’asak).",
           "keywords": "Driadem sinhair Seri’asak Driadem",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Driadem figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -6011,7 +6048,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahamay",
@@ -6042,8 +6080,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahirak (Seri’asak).",
           "keywords": "Ianelya sinhair Seri’asak Ianelya",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Ianelya figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -6051,7 +6088,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahirak",
@@ -6082,8 +6120,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahamay (Seri’asak).",
           "keywords": "Coriel sinhair Seri’asak Coriel",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Coriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -6091,7 +6128,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahamay",
@@ -6122,8 +6160,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahirak (Seri’asak).",
           "keywords": "Thyriel sinhair Seri’asak Thyriel",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Thyriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -6131,7 +6168,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahirak",
@@ -6162,8 +6200,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahirak (Seri’asak).",
           "keywords": "Dael’enor sinhair Seri’asak Dael’enor",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’Irak.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Dael’enor figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -6171,7 +6208,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahirak",
@@ -6202,8 +6240,7 @@ window.AET_CODEX_DATA = {
           "description": "Localidad registrada en seriasak vahamay (Seri’asak).",
           "keywords": "Lothien sinhair Seri’asak Lothien",
           "paragraphs": [
-            "La localidad está registrada en el Atlas de Aeternalis, dentro de Territorios del clan Vah’amay.",
-            "Su ubicación y nombre son consultables. Cuando la ficha cívica aún contiene plantillas, cifras incompletas o textos de otras razas, no se presentan aquí como información confirmada."
+            "Lothien figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante. La crónica urbana permanece pendiente."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -6211,7 +6248,8 @@ window.AET_CODEX_DATA = {
             "atlas:seriasak"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "status": "cartografiado",
           "regionId": "seriasak-vahamay",
@@ -7786,6 +7824,290 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-4.json"
           ],
           "status": "fuente-indexada"
+        },
+        {
+          "id": "general-dragon-buho-nieves",
+          "title": "Dragón Búho de las Nieves",
+          "region": "general",
+          "volume": 0,
+          "description": "Registro suplementario del Bestiario general. Bestia dracónida alada. Hábitat: Cordilleras heladas, laderas nevadas y desfiladeros de Northia; sin ciudad o reino específico atribuido.",
+          "keywords": "Dragón Búho de las Nieves · Strigodraco Nivalis · Bestia dracónida alada · bestiario general · criatura",
+          "paragraphs": [
+            "Descripción física. Cuadrúpedo de gran tamaño, plumaje blanco moteado, cabeza semejante a un búho real y ojos ámbar. Sus alas combinan plumas dorsales con membranas en el reverso, y posee una cola muscular.",
+            "Comportamiento. Depredador solitario y territorial. Prefiere emboscadas desde rocas elevadas y vuelos cortos o planeos, con ataques sorpresivos contra la presa.",
+            "Propiedades. Sus plumas tienen capacidades aislantes excepcionales según el registro. Los relatos atribuyen a sus ojos frescos una visión nocturna temporal, sin verificación concluyente.",
+            "Testimonios. «No grazna ni ruge. El silencio es su mayor arma». Los relatos de los cazadores describen descensos repentinos desde riscos y dificultades para prever el ataque.",
+            "El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada."
+          ],
+          "meta": [
+            [
+              "Taxonomía",
+              "Strigodraco Nivalis"
+            ],
+            [
+              "Clasificación",
+              "Bestia dracónida alada"
+            ],
+            [
+              "Hábitat registrado",
+              "Cordilleras heladas, laderas nevadas y desfiladeros de Northia; sin ciudad o reino específico atribuido."
+            ],
+            [
+              "Tamaño",
+              "2,1–2,8 m de longitud"
+            ],
+            [
+              "Desplazamiento",
+              "12 m de carrera; 8 m para trepar"
+            ],
+            [
+              "Peligrosidad",
+              "Alto"
+            ],
+            [
+              "FUE",
+              "20"
+            ],
+            [
+              "DES",
+              "19"
+            ],
+            [
+              "CON",
+              "18"
+            ],
+            [
+              "INT",
+              "3"
+            ],
+            [
+              "SAB",
+              "12"
+            ],
+            [
+              "CAR",
+              "6"
+            ]
+          ],
+          "image": "https://morpheus-eko.github.io/aeternalis/assets/bestiario/suplemento/dragon-buho-nieves.webp",
+          "links": [],
+          "sources": [
+            "Documento facilitado: Bestiario.docx"
+          ],
+          "status": "fuente-documental"
+        },
+        {
+          "id": "general-felison-crin-anillada",
+          "title": "Felisón de Crin Anillada",
+          "region": "general",
+          "volume": 0,
+          "description": "Registro suplementario del Bestiario general. Mamífero depredador de gran tamaño. Hábitat: Gran Bosque de Veridia; no se atribuye a una localidad concreta.",
+          "keywords": "Felisón de Crin Anillada · Felis magna annulis · Mamífero depredador de gran tamaño · bestiario general · criatura",
+          "paragraphs": [
+            "Descripción física. Gran felino robusto, de pelaje gris plateado y extremidades oscuras; la cola muestra franjas anilladas. Posee hocico corto, ojos pálidos y garras retráctiles.",
+            "Comportamiento. Se oculta durante gran parte del día entre maleza y afluentes; caza mediante emboscadas, saltos cortos y mordiscos, y puede utilizar su cola para golpear y desestabilizar.",
+            "Propiedades. Cazadores afirman que puede desplazarse sin ruido sobre hojarasca. Se atribuyen capacidades de ocultación a capas confeccionadas con su piel, sin pruebas documentadas.",
+            "Testimonios. Un testigo recuerda el golpe de la cola antes de recibir el ataque. El texto advierte contra encuentros directos por sus sentidos agudos.",
+            "El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada."
+          ],
+          "meta": [
+            [
+              "Taxonomía",
+              "Felis magna annulis"
+            ],
+            [
+              "Clasificación",
+              "Mamífero depredador de gran tamaño"
+            ],
+            [
+              "Hábitat registrado",
+              "Gran Bosque de Veridia; no se atribuye a una localidad concreta."
+            ],
+            [
+              "Tamaño",
+              "2,4–3,2 m de altura erguido"
+            ],
+            [
+              "Desplazamiento",
+              "14 m de carrera; 10 m de salto o trepa corta"
+            ],
+            [
+              "Peligrosidad",
+              "Alto"
+            ],
+            [
+              "FUE",
+              "24"
+            ],
+            [
+              "DES",
+              "17"
+            ],
+            [
+              "CON",
+              "19"
+            ],
+            [
+              "INT",
+              "5"
+            ],
+            [
+              "SAB",
+              "14"
+            ],
+            [
+              "CAR",
+              "7"
+            ]
+          ],
+          "image": "https://morpheus-eko.github.io/aeternalis/assets/bestiario/suplemento/felison-crin-anillada.webp",
+          "links": [],
+          "sources": [
+            "Documento facilitado: Bestiario.docx"
+          ],
+          "status": "fuente-documental"
+        },
+        {
+          "id": "general-aracnida-colosal",
+          "title": "Arácnida Colosal",
+          "region": "general",
+          "volume": 0,
+          "description": "Registro suplementario del Bestiario general. Arácnido gigante depredador. Hábitat: Bosques neblinosos y selvas densas de árboles altos; no se asigna a un reino concreto.",
+          "keywords": "Arácnida Colosal · Araneae titanis · Arácnido gigante depredador · bestiario general · criatura",
+          "paragraphs": [
+            "Descripción física. Arácnido de patas largas rematadas en garras curvas; cefalotórax quitinoso pardo rojizo, múltiples ojos oscuros y abdomen con glándulas de seda extraordinariamente resistente.",
+            "Comportamiento. Cazadora paciente que teje redes inmensas entre árboles, paraliza con veneno y envuelve vivas a las presas antes de alimentarse.",
+            "Propiedades. La seda ha servido para cuerdas de gran resistencia. Se investigan usos del veneno como base de narcóticos o toxinas rituales; las atribuciones proféticas a sus colmillos son relatos de chamanes.",
+            "Testimonios. El explorador Edrin Valt dejó testimonio de su descenso desde los árboles. Un guardabosques desaparecido dejó anotaciones sobre una presencia que lo acechaba en la hojarasca.",
+            "El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada."
+          ],
+          "meta": [
+            [
+              "Taxonomía",
+              "Araneae titanis"
+            ],
+            [
+              "Clasificación",
+              "Arácnido gigante depredador"
+            ],
+            [
+              "Hábitat registrado",
+              "Bosques neblinosos y selvas densas de árboles altos; no se asigna a un reino concreto."
+            ],
+            [
+              "Tamaño",
+              "1,8–2,5 m de longitud según la ficha; testimonios la describen considerablemente más alta por sus patas"
+            ],
+            [
+              "Desplazamiento",
+              "18 m de carrera; 14 m para trepar"
+            ],
+            [
+              "Peligrosidad",
+              "Extremo"
+            ],
+            [
+              "FUE",
+              "18"
+            ],
+            [
+              "DES",
+              "20"
+            ],
+            [
+              "CON",
+              "17"
+            ],
+            [
+              "INT",
+              "4"
+            ],
+            [
+              "SAB",
+              "13"
+            ],
+            [
+              "CAR",
+              "5"
+            ]
+          ],
+          "image": "https://morpheus-eko.github.io/aeternalis/assets/bestiario/suplemento/aracnida-colosal.webp",
+          "links": [],
+          "sources": [
+            "Documento facilitado: Bestiario.docx"
+          ],
+          "status": "fuente-documental"
+        },
+        {
+          "id": "general-serpalea-silvana",
+          "title": "Serpalea Silvana",
+          "region": "general",
+          "volume": 0,
+          "description": "Registro suplementario del Bestiario general. Bestia feérica reptiloide con alimentación descrita como herbívora. Hábitat: Bosques; localización regional todavía en desarrollo.",
+          "keywords": "Serpalea Silvana · Serpalea foliumminor · Bestia feérica reptiloide con alimentación descrita como herbívora · bestiario general · criatura",
+          "paragraphs": [
+            "Descripción física. Pequeña criatura serpentiforme de escamas semejantes a hojas; ojos grandes, cabeza casi felina y formaciones foliares móviles a modo de orejas.",
+            "Comportamiento. Se muestra dócil, pero es territorial y puede morder o secretar compuestos que provocan parálisis, mareos y alteraciones emocionales. La ficha la considera no domesticable y advierte de riesgos severos del cautiverio.",
+            "Propiedades. Saliva y secreciones contienen sustancias aprovechables en laboratorios arcanos para somnolencia y visiones; su manipulación directa no se considera segura en la fuente.",
+            "Testimonios. Una erudita del Círculo Verde advierte de no trasladarla ni mantenerla como mascota. El relato de un herbolario describe deterioro físico y mental de quienes intentaron criarla.",
+            "El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada."
+          ],
+          "meta": [
+            [
+              "Taxonomía",
+              "Serpalea foliumminor"
+            ],
+            [
+              "Clasificación",
+              "Bestia feérica reptiloide con alimentación descrita como herbívora"
+            ],
+            [
+              "Hábitat registrado",
+              "Bosques; localización regional todavía en desarrollo."
+            ],
+            [
+              "Tamaño",
+              "0,25–0,40 m de longitud"
+            ],
+            [
+              "Desplazamiento",
+              "6 m de deslizamiento; 4 m al trepar raíces"
+            ],
+            [
+              "Peligrosidad",
+              "Moderado–alto"
+            ],
+            [
+              "FUE",
+              "4"
+            ],
+            [
+              "DES",
+              "15"
+            ],
+            [
+              "CON",
+              "10"
+            ],
+            [
+              "INT",
+              "6"
+            ],
+            [
+              "SAB",
+              "13"
+            ],
+            [
+              "CAR",
+              "14"
+            ]
+          ],
+          "image": "https://morpheus-eko.github.io/aeternalis/assets/bestiario/suplemento/serpalea-silvana.webp",
+          "links": [],
+          "sources": [
+            "Documento facilitado: Bestiario.docx"
+          ],
+          "status": "fuente-documental"
         }
       ]
     },
@@ -9680,7 +10002,9 @@ window.AET_CODEX_DATA = {
           "description": "Acuerdo de gobierno entre Ennor, Elenya y Seri’asak, con instituciones territoriales propias.",
           "paragraphs": [
             "La Confederación de las Tres Hojas reúne los reinos de Ennor (Nórin), Elenya (Amarant) y Seri’asak (Sin’hair). Los documentos raciales atribuyen funciones militares a las Amarant, participación comercial y diplomática destacada a los Nórin y autonomía interna a los distintos territorios.",
-            "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes."
+            "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes.",
+            "La formulación institucional más reciente llama a sus miembros República Democrática de Ennor, Estratocracia de Elenya y Unión Vah de los Pueblos Sin’Hair. Cada autoridad conserva competencias en su propio territorio; la Confederación coordina defensa exterior, comercio y relaciones con otras potencias.",
+            "La Compañía Obsidiana constituye su fuerza naval conjunta; la Orden de Veridia cumple funciones terrestres. Dentro de Ennor, la Guardia Esmeralda patrulla caminos y ciudades y el Mando Noroeste de Obsidiana protege la costa septentrional y occidental."
           ],
           "links": [
             "razas:amarant",
@@ -9693,7 +10017,8 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+            "Documento facilitado: República Democrática de Ennor.docx"
           ],
           "meta": [
             [
@@ -10428,7 +10753,8 @@ window.AET_CODEX_DATA = {
           "description": "Centro multicultural con muelles, casas de cambio, bancos y mercado mayorista.",
           "paragraphs": [
             "Eirae es un nodo mercantil de Ennor. El Distrito del Mar concentra muelles y almacenes; el Distrito de Plata reúne bancos, prestamistas, casas de cambio y mercados.",
-            "La ficha cívica describe una fuerte alianza comercial y naval con Isla Zafiro, especialmente con Marina y Puerto de la Luna. Esa relación no implica aquí nuevas rutas no trazadas sobre el mapa."
+            "La ficha cívica describe una fuerte alianza comercial y naval con Isla Zafiro, especialmente con Marina y Puerto de la Luna. Esa relación no implica aquí nuevas rutas no trazadas sobre el mapa.",
+            "La crónica reciente menciona corteza negra, maderas nobles y cosechas de la llanura entre los productos que pasan por la bahía de Eirae; su prosperidad también depende de la banca, los mercados y las instituciones diplomáticas."
           ],
           "links": [
             "atlas:ennor-place-059",
@@ -10438,7 +10764,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+            "Documento facilitado: República Democrática de Ennor.docx"
           ],
           "meta": [
             [
@@ -10466,7 +10793,8 @@ window.AET_CODEX_DATA = {
           "description": "Agricultura y recolección Nórin, además de comercio y diplomacia.",
           "paragraphs": [
             "El documento racial atribuye a las comunidades Nórin agricultura, recolección y comercio, y describe a sus habitantes como mediadores habituales entre otros pueblos.",
-            "Eirae integra una economía portuaria y de servicios financieros; la existencia de otras pequeñas aldeas no permite asignarles productos específicos sin nueva documentación."
+            "Eirae integra una economía portuaria y de servicios financieros; la existencia de otras pequeñas aldeas no permite asignarles productos específicos sin nueva documentación.",
+            "Además del cultivo y la recolección, los Nórin son especialistas en semillas, plantas útiles y herbolaria de aplicación agrícola y médica, y participan como intermediarios en intercambios con las otras razas del continente."
           ],
           "links": [
             "razas:norin",
@@ -10475,7 +10803,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+            "Documento facilitado: Resumen de los Nórin (Medianos).docx"
           ],
           "meta": [],
           "status": "documentado",
@@ -10551,7 +10880,8 @@ window.AET_CODEX_DATA = {
           "description": "Prácticas de caza, conocimiento forestal y organización de los clanes Vah’Irak y Vah’Amay.",
           "paragraphs": [
             "Los Sin’hair mantienen costumbres relacionadas con la caza, los bosques y la herbolaria de sus comunidades. Los clanes Vah’Irak y Vah’Amay difieren en su relación con los viajeros y los recursos naturales.",
-            "No se asignan exportaciones forestales cuantificadas a localidades cuyas fichas solo contienen plantillas de otros territorios."
+            "No se asignan exportaciones forestales cuantificadas a localidades cuyas fichas solo contienen plantillas de otros territorios.",
+            "Los artesanos Sin’Hair dominan el trabajo del Sur’Narai o corteza negra, material de alta resistencia y afinidad rúnica; la crónica atribuye su comercio exterior principalmente a los contactos del clan Vah’Irak."
           ],
           "links": [
             "razas:sinhair",
@@ -10559,7 +10889,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
+            "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx"
           ],
           "meta": [],
           "status": "parcial",
@@ -11191,7 +11522,8 @@ window.AET_CODEX_DATA = {
           "lead": "La disciplina militar y las artes marciales como eje de una sociedad guerrera.",
           "paragraphs": [
             "Según la ficha racial, todas las miembros de este pueblo tienen formación de combate, como soldados activos o reservas. La preparación física, la fuerza, la velocidad y la destreza en combate sin armas son ideales centrales de la cultura Surkei.",
-            "Valoran el cuidado del cuerpo, la austeridad y el equilibrio entre carne y espíritu. Miran con desconfianza los excesos y muestran respeto por las habilidades que se prueban directamente en combate."
+            "Valoran el cuidado del cuerpo, la austeridad y el equilibrio entre carne y espíritu. Miran con desconfianza los excesos y muestran respeto por las habilidades que se prueban directamente en combate.",
+            "La fuente histórica describe para las Surkei una alimentación disciplinada, entrenamiento corporal y combate sin armas. El brindis ceremonial al final del año constituye una excepción festiva a la desaprobación habitual del alcohol."
           ],
           "notes": [
             "Territorio asociado por el Atlas: Punta Veneno."
@@ -11540,7 +11872,8 @@ window.AET_CODEX_DATA = {
           "lead": "La Confederación de las Tres Hojas es la relación política expresamente documentada.",
           "paragraphs": [
             "La ficha racial registra un gobierno compartido con Sin’hair y Nórin y asigna a las Amarant una responsabilidad particular en defensa y orden público.",
-            "Los tratados bilaterales, alianzas militares formales, mercados preferentes, enemigos actuales y pactos comerciales todavía necesitan documentos independientes y fechas."
+            "Los tratados bilaterales, alianzas militares formales, mercados preferentes, enemigos actuales y pactos comerciales todavía necesitan documentos independientes y fechas.",
+            "El expediente de la Confederación de las Tres Hojas identifica a la Estratocracia de Elenya como gobierno asociado a Ennor y a la Unión Vah. La coordinación militar incluye la Orden de Veridia y la Compañía Obsidiana; esa estructura no sustituye las autoridades internas de las Amarant."
           ],
           "notes": [],
           "records": [],
@@ -11605,6 +11938,10 @@ window.AET_CODEX_DATA = {
           ],
           "keywords": []
         }
+      ],
+      "sourceDocuments": [
+        "Resumen de los Amarant (Amazonas).docx",
+        "República Democrática de Ennor.docx"
       ]
     },
     "montaraces": {
@@ -14650,7 +14987,8 @@ window.AET_CODEX_DATA = {
           "status": "documentado",
           "lead": "Ennor es uno de los tres reinos de la Confederación de las Tres Hojas, en la zona del gran bosque Veridia.",
           "paragraphs": [
-            "Ennor es uno de los tres reinos de la Confederación de las Tres Hojas, en la zona del gran bosque Veridia."
+            "Ennor es uno de los tres reinos de la Confederación de las Tres Hojas, en la zona del gran bosque Veridia.",
+            "El Libro de la Naturaleza reúne versiones distintas sobre el origen de los Nórin y relata episodios históricos como la ruina de Latheryon y la enfermedad que afectó a Farathia. Se conservan como tradiciones de un cronista; la causa de la calamidad de Farathia aparece disputada y no se da por establecida."
           ],
           "links": [
             "historia:cronologia"
@@ -14766,7 +15104,8 @@ window.AET_CODEX_DATA = {
           "status": "documentado",
           "lead": "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años.",
           "paragraphs": [
-            "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años."
+            "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años.",
+            "Los Altos Consejeros son elegidos cada cinco años y pueden reelegirse. El Consejo de los Diez representa al Consorcio de la Balanza, Alianza de la Llanura, Cónclave del Sello, Cofradía del Mortero, Unión de los Oficios, Academia de Aurelia, fuerzas de defensa y delegados civiles de Eirae y Comarca Esmeralda. Su aprobación por unanimidad puede detener propuestas de los Altos Consejeros."
           ],
           "links": [],
           "records": [],
@@ -14783,7 +15122,8 @@ window.AET_CODEX_DATA = {
           "status": "documentado",
           "lead": "La agricultura, la recolección, los pequeños poblados y los lazos vecinales constituyen parte central de su vida.",
           "paragraphs": [
-            "La agricultura, la recolección, los pequeños poblados y los lazos vecinales constituyen parte central de su vida."
+            "La agricultura, la recolección, los pequeños poblados y los lazos vecinales constituyen parte central de su vida.",
+            "Las fuentes raciales describen a los Nórin como vecinos de comunidades estrechas, con agricultores, recolectores, diplomáticos y comerciantes. Sus conocimientos de semillas, herbolaria y topografía sirven a la agricultura, la medicina y la navegación por los senderos locales."
           ],
           "links": [],
           "records": [],
@@ -14896,7 +15236,8 @@ window.AET_CODEX_DATA = {
           "status": "parcial",
           "lead": "La ficha racial reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos.",
           "paragraphs": [
-            "La ficha racial reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos."
+            "La ficha racial reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos.",
+            "La Confederación de las Tres Hojas coordina a Ennor, Elenya y Seri’asak. Su flota conjunta es la Compañía Obsidiana y la fuerza terrestre compartida es la Orden de Veridia, de la que forma parte la Guardia Esmeralda."
           ],
           "links": [
             "razas:amarant",
@@ -14910,6 +15251,11 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
           ]
         }
+      ],
+      "sourceDocuments": [
+        "Resumen de los Nórin (Medianos).docx",
+        "República Democrática de Ennor.docx",
+        "Lore_ Verdenteyl.docx"
       ]
     },
     "sinhair": {
@@ -15181,7 +15527,8 @@ window.AET_CODEX_DATA = {
           "lead": "Vah’Irak y Vah’Amay",
           "paragraphs": [
             "Vah’Irak se organiza alrededor de la cacería, el Bara’Ak y la apertura a viajeros y otras comunidades.",
-            "Vah’Amay elige a la Bara’Ay mediante consenso entre druidas y magos y mantiene comunidades de trato más reservado."
+            "Vah’Amay elige a la Bara’Ay mediante consenso entre druidas y magos y mantiene comunidades de trato más reservado.",
+            "Los Vah’Irak se muestran más abiertos a visitantes y al intercambio de costumbres. Sus exploradores y cazadores viajan fuera del bosque como guías, bardos y estudiosos sin abandonar la pertenencia a su comunidad."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -15201,7 +15548,8 @@ window.AET_CODEX_DATA = {
           "status": "documentado",
           "lead": "Vah’Irak concede gran importancia a la caza y sus ritos; Vah’Amay centra sus prácticas en la relación con la naturaleza y la vida de sus comunidades.",
           "paragraphs": [
-            "Vah’Irak concede gran importancia a la caza y sus ritos; Vah’Amay centra sus prácticas en la relación con la naturaleza y la vida de sus comunidades."
+            "Vah’Irak concede gran importancia a la caza y sus ritos; Vah’Amay centra sus prácticas en la relación con la naturaleza y la vida de sus comunidades.",
+            "La crónica del clan Vah’Irak destaca a cazadores y arqueros ágiles, portadores de tatuajes que narran logros. Parte de sus practicantes de magia feral aprende a adoptar rasgos animales y, en niveles avanzados, otras formas."
           ],
           "links": [],
           "records": [],
@@ -15219,7 +15567,8 @@ window.AET_CODEX_DATA = {
           "lead": "El Atlas identifica territorios, ciudades y rutas en Seri’asak, aunque la información económica detallada de sus localidades está pendiente de depuración.",
           "paragraphs": [
             "El Atlas identifica territorios, ciudades y rutas en Seri’asak, aunque la información económica detallada de sus localidades está pendiente de depuración.",
-            "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+            "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes.",
+            "El Sur’Narai, conocido como corteza negra, es ligero, duro y capaz de almacenar magia o potenciar runas. Los relatos describen su comercio a través de Vah’Irak y la necesidad frecuente de contratar artesanos Sin’Hair para aprovecharlo plenamente."
           ],
           "links": [
             "economia:oficios",
@@ -15315,7 +15664,8 @@ window.AET_CODEX_DATA = {
           "status": "parcial",
           "lead": "Los pueblos Sin’hair integran la Confederación de las Tres Hojas con Nórin y Amarant.",
           "paragraphs": [
-            "Los pueblos Sin’hair integran la Confederación de las Tres Hojas con Nórin y Amarant."
+            "Los pueblos Sin’hair integran la Confederación de las Tres Hojas con Nórin y Amarant.",
+            "Los documentos raciales registran intercambios continuos con los pueblos Nórin y Amarant, junto con la pertenencia política de Seri’asak a la Confederación de las Tres Hojas."
           ],
           "links": [
             "razas:norin",
@@ -15329,6 +15679,10 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
           ]
         }
+      ],
+      "sourceDocuments": [
+        "Resumen de los Sinhair (Elfos del bosque).docx",
+        "República Democrática de Ennor.docx"
       ]
     }
   },
