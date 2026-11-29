@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "edition": "Sala de consulta: cartografía documental y notas locales",
   "entryCount": 335,
   "tomeCount": 8,
@@ -10,7 +10,7 @@
   "source": "v0.9 Cuaderno del lector",
   "generation": "python data/generate_content.py",
   "canonPolicy": "Bestiario de Elenya/Amarant reservado y vacío; relaciones inferidas no son rutas verificadas",
-  "publishedToGitHub": false,
+  "publishedToGitHub": true,
   "installedOnForoactivo": false,
   "readerFeatures": [
     "marcadores locales",
@@ -23,5 +23,6 @@
     "recorridos documentales entre tomos",
     "anotaciones privadas por ficha o sección",
     "exportación e importación validada de cuaderno"
-  ]
+  ],
+  "integration": "Foroactivo mediante contenedor #ae-biblioteca-app y maestro condicional"
 }

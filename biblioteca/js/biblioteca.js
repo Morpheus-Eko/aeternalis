@@ -105,7 +105,10 @@
 
   let previousFocus=null;
   let previousBodyOverflow="";
-  const imageUrl=(type,id)=>`assets/${type}/${id}.webp`;
+  // Foroactivo usa el dominio del foro; resolver assets contra el CDN del Códice.
+  const assetBase=root.dataset.aetAssetsBase ? String(root.dataset.aetAssetsBase).replace(/\/?$/, '/') : '';
+  const resolveAsset=(path)=>!path?'':/^(?:https?:|data:|blob:|\/\/)/i.test(path)?path:assetBase+String(path).replace(/^\.?\//,'');
+  const imageUrl=(type,id)=>resolveAsset(`assets/${type}/${id}.webp`);
 
   const positions=[
     [28.2,29.1],[41.8,29.1],[56.1,29.1],[70.9,29.1],
@@ -333,7 +336,7 @@
     const hero=$('#aet-dossier-hero'),content=$('#aet-dossier-content');
     hero.hidden=false;content.hidden=false;
     const img=$('#aet-dossier-portrait');
-    img.src=dossier.images[section.id] || dossier.images.primary || dossier.images.surkei || dossier.images.avari || '';
+    img.src=resolveAsset(dossier.images[section.id] || dossier.images.primary || dossier.images.surkei || dossier.images.avari || '');
     img.alt='Ilustración conceptual del expediente racial: '+dossier.race;
     $('#aet-dossier-section-title').textContent=section.title;
     $('#aet-dossier-hero-eyebrow').textContent='EXPEDIENTE RACIAL · '+(dossier.kingdom||'AETERNALIS').toUpperCase();

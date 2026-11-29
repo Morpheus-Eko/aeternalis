@@ -89,6 +89,29 @@
     guard:function(){var r=doc.getElementById('ae-prologo-ozma');return !!window.AeternalisPrologoOzma||!!(r&&r.dataset.aoBoot==='ready');},
     start:function(){return withStyles('css/prologo-ozma.css','ae-prologo-ozma-css-v10','js/prologo-ozma/visor.js','ae-prologo-ozma-js-v10','1.0.0');}
   };
+  // Gran Biblioteca: solo se carga en la página con #ae-biblioteca-app.
+  // CSS, contenido canónico y controlador están aislados del resto de sistemas.
+  modules.biblioteca={
+    root:'#ae-biblioteca-app',
+    guard:function(){var r=doc.getElementById('ae-biblioteca-app');return !!(r && r.dataset.aetBibliotecaBoot);},
+    start:function(){
+      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v101',
+        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v101','1.0.1')
+        .then(function(){
+          return new Promise(function(resolve,reject){
+            var started=Date.now();
+            (function poll(){
+              var r=doc.getElementById('ae-biblioteca-app');
+              var state=r&&r.dataset.aetBibliotecaBoot;
+              if(state==='ready'){resolve();return;}
+              if(state==='error'){reject(new Error('El cargador de la Biblioteca informó un error.'));return;}
+              if(Date.now()-started>20000){reject(new Error('Tiempo de carga agotado para la Biblioteca.'));return;}
+              setTimeout(poll,200);
+            })();
+          });
+        });
+    }
+  };
   // Tomo de Medicina: atlas anatómico, herbario, pestilencias integradas y calculadoras, solo con #ae-codice-salud.
   // No modifica el viejo módulo de pestilencias ni carga assets en otras páginas.
   modules.salud={
