@@ -1,10 +1,10 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-carta-nautica-velocidad-mixta-rio-mar-v24",
+  "revision": "2026-11-29-caminos-terrestres-solo-amarillo-y-faelnir-v25",
   "counts": {
     "places": 123,
     "regions": 26,
-    "roads": 180,
+    "roads": 123,
     "navalCells": 4851,
     "marineZones": 6,
     "nauticalCorridors": null,
@@ -43,7 +43,11 @@
     "verifiedRiverMouths": 1,
     "kargastVorhelConnectionsAdded": 2,
     "elfCoastalConnectionsAdded": 1,
-    "cyanTracedEdges": 91
+    "cyanTracedEdges": 91,
+    "yellowLandConnectionsVerified": 123,
+    "yellowRoadsArchived": 26,
+    "oldSeaEdgesMovedToNaval": 31,
+    "faelnirLandConnections": 4
   },
   "files": {
     "catalog": "data/atlas/catalogo.json",
@@ -462,5 +466,18 @@
     "cartographicStatus": "cuatro conexiones confirmadas, polilíneas trazadas sobre puntos rojos",
     "rasterStatus": "Mapa_3.31.png aún no publicado como recurso binario del Atlas",
     "marker": "fortaleza confirmada, sin etiqueta de icono provisional"
+  },
+  "landRoadAudit": {
+    "source": "Mapa_Nelson.jpg",
+    "yellowGeometry": "data/atlas/terrestre/caminos-amarillos-nelson-v01.json",
+    "archivedRoads": "data/atlas/terrestre/respaldo-caminos-descartados-nelson-v01.json",
+    "method": "Superposición: al menos 50% del recorrido a 20 px o menos de camino amarillo; cuatro caminos de Fael’nir como excepción",
+    "originalLandRoutes": 149,
+    "retainedRoutes": 123,
+    "removedRoutes": 26,
+    "removedLegacySeaEdges": 31,
+    "faelnirPreserved": 4,
+    "localDraftNetworkVersion": 23,
+    "note": "Las rutas no presentes en la cartografía amarilla se excluyen de la navegación terrestre automática. Se conservan respaldos editables."
   }
 }
