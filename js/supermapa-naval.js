@@ -578,14 +578,14 @@
          L.polyline(waterCoordinates,{color:'#eec389',weight:4.5,opacity:.95,
            className:'ae-naval-route-selected'}).addTo(routeLayer);
          var seaHexes=seaPart.length-1,
-             estimatedSeaHours=seaHexes*[24,18,12,8][state.sails-1],
-             riverHexes=Math.round(riverLengthPixels(viaMouth.waypoints)/(Math.sqrt(3)*R));
+             riverHexes=Math.round(riverLengthPixels(viaMouth.waypoints)/(Math.sqrt(3)*R)),
+             estimatedTotalHours=(seaHexes+riverHexes)*[24,18,12,8][state.sails-1];
          result.innerHTML='<strong>'+html(placeLabel(first))+' → '+html(placeLabel(last))+'</strong>'+
            '<span>'+riverHexes+' hexágonos equivalentes por río + '+seaHexes+' hexágonos por mar</span>'+
-           '<span>Tiempo únicamente marítimo: '+estimatedSeaHours+' h</span>'+
-           '<p class="ae-naval-fluvial-note">Travesía mixta a través de Faro Durgath y su desembocadura. La duración fluvial queda por determinar; no se aplica automáticamente la velocidad oceánica al río.</p>';
+           '<span>Tiempo mar y río: '+estimatedTotalHours+' h</span>'+
+           '<p class="ae-naval-fluvial-note">Travesía mixta a través de Faro Durgath y su desembocadura; ambos tramos utilizan la misma velocidad.</p>';
          state.route={from:first,to:last,kind:'mixed-river-sea',status:'trazado_rojo_verificado',
-           riverHexesApprox:riverHexes,seaHexes:seaHexes,seaHours:estimatedSeaHours};
+           riverHexesApprox:riverHexes,seaHexes:seaHexes,hours:estimatedTotalHours};
          if(!state.active){state.active=true;setVisible();}
          map.fitBounds(L.latLngBounds(riverCoordinates.concat(mouthCoords,waterCoordinates)).pad(.18),
            {maxZoom:.65,padding:[36,36]});
