@@ -40,6 +40,7 @@
      var source=docs[0],routes=docs[1],zones=docs[2],nav=docs[3],fluvial=docs[4],localPolicy=docs[5],riverRaster=docs[6],traceDoc=docs[7];
      if(traceDoc.schema!=='aeternalis-corredores-manuales-cian-v1'||traceDoc.encoding!=='deflate-base64')throw Error('Trazado cian del autor incompatible');
      var traceGraph=JSON.parse(new TextDecoder().decode(await decodeRedWater(traceDoc.packed)));
+     if(traceDoc.extensions){Array.prototype.push.apply(traceGraph.nodes,traceDoc.extensions.nodes||[]);Array.prototype.push.apply(traceGraph.edges,traceDoc.extensions.edges||[]);}
      if(!Array.isArray(traceGraph.nodes)||!Array.isArray(traceGraph.edges)||traceGraph.edges.length!==traceDoc.stats.edges)throw Error('Grafo cian incompleto');
      if(source.schema!=='aeternalis-agua-roja-nelson-v1'||routes.schema!=='aeternalis-rutas-agua-v1'||zones.schema!=='aeternalis-zonas-maritimas-v1'||nav.schema!=='aeternalis-puertos-atlas-v1'||fluvial.schema!=='aeternalis-red-fluvial-declarada-v1'||localPolicy.schema!=='aeternalis-politica-corredores-cercanos-v1'||riverRaster.schema!=='aeternalis-cauces-verificados-v1')throw Error('Datos náuticos Nelson incompatibles');
      var c=source.grid,R=c.radius,H=Math.sqrt(3)*R,steps=source.encoding.navBitOrder;
@@ -388,7 +389,7 @@
        });
        var out='<p>Escalas cercanas a '+html(placeLabel(id))+':</p>';
        if(!networkRequested)out+='<p>Abre la Carta Náutica para verificar los corredores marítimos.</p>';
-       else if(!near.length&&!riverNeighbors.size)out+='<p>No hay una conexión próxima verificada desde esta escala.</p>';
+       else if(!near.length&&!riverNeighbors.size&&!traceAnchors.has(id))out+='<p>No hay una conexión próxima verificada desde esta escala.</p>';
        if(traceAnchors.has(id)){
          var traces=Array.from(traceAnchors.keys()).filter(function(x){return x!==id;})
            .map(function(x){var a=lookup(id),b=lookup(x);return {id:x,straight:a&&b?Math.hypot(a.x-b.x,a.y-b.y):Infinity};})
@@ -512,7 +513,7 @@
            water.cells.length.toLocaleString('es-CL')+' hexágonos marinos · '+
            surfaceWater.length.toLocaleString('es-CL')+' de otras aguas · '+
            ports.length+' escalas registradas · '+maritimePorts.length+' con acceso marítimo · '+
-           selected.length+' corredores cercanos ('+rejected+' propuestas sin paso corto verificado).';
+           selected.length+' corredores cercanos + '+traceEdges.length+' tramos trazados en cian por el autor ('+rejected+' propuestas automáticas rechazadas).';
          console.info('[Aeternalis/Naval v3.8]',{
            maritimePorts:maritimePorts.length,fluvialSites:fluvial.sites.length,
            candidatePairs:candidates.length,localRoutes:selected.length,rejected:rejected
