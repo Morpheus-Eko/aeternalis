@@ -28,3 +28,11 @@ Abrir `index.html` en un navegador para revisar el prototipo. Para probar enlace
 ## Pruebas
 
 `python tests/validar_codex.py` y `python tests/test_ui_playwright.py`.
+
+## Integración con Foroactivo · v1.0.1
+
+La biblioteca está disponible en `/biblioteca/index.html` dentro de GitHub Pages. Para Foroactivo, el maestro `js/aeternalis-maestro.js` detecta el contenedor `#ae-biblioteca-app` y carga únicamente los recursos de este módulo. **No es necesario pegar HTML extenso ni agregar estilos a la skin.**
+
+El HTML mínimo está en [`foroactivo/HTML_BIBLIOTECA_PEGAR.txt`](../foroactivo/HTML_BIBLIOTECA_PEGAR.txt) y las instrucciones completas en [`docs/INSTALAR_BIBLIOTECA_FOROACTIVO.md`](../docs/INSTALAR_BIBLIOTECA_FOROACTIVO.md). El CSS permanece en `biblioteca/css/biblioteca.css`, el cargador en `biblioteca/loader-foroactivo.js` y los datos y el motor en `biblioteca/js/`.
+
+Se conserva tanto el fondo WebP optimizado utilizado en la interfaz como el PNG de respaldo reconstruido a partir de él en GitHub. El PNG original sin recomprimir permanece en el ZIP local. La instalación dentro de Foroactivo es un paso administrativo separado y no ha sido realizada.
