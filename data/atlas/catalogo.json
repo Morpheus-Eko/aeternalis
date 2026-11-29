@@ -5,14 +5,11 @@
     "height": 1571,
     "rasterDisplay": "Mapa 3.3: coordenadas lógicas 2048 × 1571; imagen de visualización optimizada a 4096 × 3142 (mantener escala Leaflet).",
     "newRasterPending": {
-      "filename": "Mapa_3.3.png",
-      "variants": [
-        "Mapa_3.3_HEX_BLACK.png",
-        "Mapa_3.3_HEX_WHITE.png"
-      ],
+      "filename": "Mapa_3.31.png",
       "logicalWidth": 2048,
       "logicalHeight": 1571,
-      "status": "pendiente_de_publicacion_en_github"
+      "status": "pendiente_de_subida_binaria_a_github",
+      "note": "Bastión Fael’nir y cuatro caminos registrados en datos vectoriales. Imagen de fondo sigue mostrando la versión anterior mientras no se publique el nuevo raster."
     },
     "fallback": "https://2img.net/i.imgur.com/sS5W8pV.jpeg"
   },
@@ -37,7 +34,7 @@
     "archivedLoreExcluded": true,
     "geo": "Mapa 3.3: Yūgen reintroducidos; raster adjunto y aún no alojado públicamente.",
     "counts": {
-      "pins": 120,
+      "pins": 123,
       "canonCities": 75
     },
     "v3": true,
@@ -158,6 +155,7 @@
     "place-083",
     "place-084",
     "place-085",
+    "place-320",
     "place-087",
     "place-088",
     "place-089",
