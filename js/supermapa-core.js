@@ -216,7 +216,7 @@ function start(root){
   function pinIcon(p){
     const type=markerIconCategory(p);
     const glyph=markerArt[type]||markerArt.special;
-    const isProvisional=!['capital','ciudad','pueblo','especial'].includes(p.symbolType);
+    const isProvisional=!['capital','ciudad','pueblo','especial','fortaleza'].includes(p.symbolType);
     const a11y=esc((isProvisional?'Iconografía provisional':'Lugar cartográfico')+' · '+p.name);
     const icon=`<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="miter" stroke-linecap="square">${glyph}</svg>`;
     return L.divIcon({className:'ae-leaf-pin ae-map-marker ae-marker--'+type+' ae-leaf-pin--'+(p.faction||'independent')+(isProvisional?' ae-marker--provisional':''),html:`<span class="ae-leaf-pin-wrap"><span class="ae-leaf-pin-dot ae-marker-medallion" role="img" aria-label="${a11y}">${icon}</span><span class="ae-leaf-pin-label">${esc(p.name)}</span></span>`,iconSize:[1,1],iconAnchor:[0,0]});
