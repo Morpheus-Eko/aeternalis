@@ -5,12 +5,12 @@
     "x": 1748.7,
     "y": 669.6,
     "faction": "pirate",
-    "description": "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.\n\nEs una ciudad laberíntica, húmeda y seductora, levantada sobre pilotes de madera, canales estrechos y cascos de barcos viejos reconvertidos en salones de fiesta. A diferencia de la oscuridad de Bahía Kraken o la brutalidad de Costa Sangrienta, Puerto Ramera brilla toda la noche bajo miles de faroles de papel y cristal en tonos púrpuras y carmesíes, haciendo honor a su emblema: una vela roja y llama luminosa en la oscuridad sobre fondo morado oscuro.",
+    "description": "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.\n\nEs una ciudad laberíntica, húmeda y seductora, levantada sobre pilotes de madera, canales estrechos y cascos de barcos viejos reconvertidos en salones de fiesta. A diferencia de la oscuridad de Bahía Kraken o la brutalidad de Costa Sangrienta, Puerto Ramera brilla toda la noche bajo miles de faroles de papel y cristal en tonos púrpuras y carmesíes, haciendo honor a su emblema: una vela roja y llama luminosa en la oscuridad sobre fondo morado oscuro.\n\nAbastecimiento y actividad económica\n\nSus manantiales de las colinas interiores alimentan fuentes y casas de baños. El contrabando abastece de vinos, especias, fruta y barriles para destilados; la ciudad produce ron especiado y licores.\n\nEl mercado negro sostiene negocios de información, casas de juego, alquimia clandestina y el comercio de reliquias, mientras sus canales y muelles reciben cargamentos difíciles de declarar.",
     "population": "100.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Litoral de canales estrechos, pilotes de madera, viejos cascos navales y colinas de manantiales",
     "race": "Mixta",
-    "loreStatus": "actualizado",
+    "loreStatus": "fuente-documental-ampliada",
     "regionId": "piratas",
     "kind": "Ciudad portuaria",
     "oldName": "Puerto Ramera",
@@ -56,7 +56,14 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "aspects": [],
-    "curiosities": []
+    "curiosities": [
+      "El Santuario de los Magos Fugitivos protege clandestinamente a humanos con afinidad mágica perseguidos por Ávalon, que sobreviven en sótanos y callejones a riesgo de ser delatados.",
+      "La Ley del Terciopelo prohíbe desenvainar acero dentro de burdeles, casinos y salones de subasta; los enfrentamientos se trasladan a palabras, apuestas o venenos.",
+      "Las Monedas de Cera son sellos rojos concedidos a quienes compran la protección de los dirigentes del puerto; el signo obliga a los cazadores de recompensas locales a respetar la tregua."
+    ],
+    "sourceDocuments": [
+      "ARCHIPIÉLAGO DE LOS ESCLAVOS.docx"
+    ]
   },
   {
     "id": "place-062",
@@ -64,12 +71,12 @@
     "x": 1743.7,
     "y": 637.8,
     "faction": "pirate",
-    "description": "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.\n\nLa ciudad se alza sobre acantilados de roca rojiza rodeados por un laberinto de arrecifes afilados. Los cascos destrozados de docenas de galeones encallados forman una muralla artificial alrededor de la bahía, conectados entre sí por puentes colgantes, pasarelas de madera húmeda y torres de vigilancia artilladas. El aire huele permanentemente a salitre, óxido, sangre y humo de forja.",
+    "description": "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.\n\nLa ciudad se alza sobre acantilados de roca rojiza rodeados por un laberinto de arrecifes afilados. Los cascos destrozados de docenas de galeones encallados forman una muralla artificial alrededor de la bahía, conectados entre sí por puentes colgantes, pasarelas de madera húmeda y torres de vigilancia artilladas. El aire huele permanentemente a salitre, óxido, sangre y humo de forja.\n\nAbastecimiento y actividad económica\n\nEl abastecimiento combina pesca de altura, caza de tiburones y granos saqueados. El agua dulce de cisternas y cascadas subterráneas se raciona especialmente para las travesías.\n\nSus fundiciones producen garfios, cadenas y espolones de abordaje; el puerto mantiene un mercado de personas cautivas.",
     "population": "75.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Acantilados de roca rojiza, bahía rodeada de arrecifes y cascos de galeones encallados",
     "race": "Mixta",
-    "loreStatus": "actualizado",
+    "loreStatus": "fuente-documental-ampliada",
     "regionId": "piratas",
     "kind": "Ciudad fortaleza",
     "oldName": "Costa Sangrienta",
@@ -111,7 +118,14 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "aspects": [],
-    "curiosities": []
+    "curiosities": [
+      "Las Arenas de Salmuera son fosos enrejados en las playas bajas en los que se obliga a combatir a prisioneros durante la bajamar.",
+      "En el Bautizo de Escualo, un aspirante a capitán debe lanzarse a las aguas con una cuerda y cazar con arpón un tiburón del invierno.",
+      "La Campana de los Ahogados procede del primer barco desertor de la Compañía Solaria y anuncia la salida de una flota o un desafío de liderazgo."
+    ],
+    "sourceDocuments": [
+      "ARCHIPIÉLAGO DE LOS ESCLAVOS.docx"
+    ]
   },
   {
     "id": "place-063",
@@ -119,12 +133,12 @@
     "x": 1781.9,
     "y": 646.3,
     "faction": "pirate",
-    "description": "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.\n\nLa localidad está construida de forma vertical dentro del cráter inundado de un volcán extinto rodeado de selva espesa. Sus aguas interiores son tan profundas que lucen casi negras, reflejando los colores de su estandarte: un Kraken de plata sobre fondo azul oscuro casi negro. La única entrada es un estrecho canal de piedra flanqueado por grúas colosales, poleas, cadenas oxidadas y muelles suspendidos donde cuelgan los cadáveres de bestias abisales recién cazadas.",
+    "description": "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.\n\nLa localidad está construida de forma vertical dentro del cráter inundado de un volcán extinto rodeado de selva espesa. Sus aguas interiores son tan profundas que lucen casi negras, reflejando los colores de su estandarte: un Kraken de plata sobre fondo azul oscuro casi negro. La única entrada es un estrecho canal de piedra flanqueado por grúas colosales, poleas, cadenas oxidadas y muelles suspendidos donde cuelgan los cadáveres de bestias abisales recién cazadas.\n\nAbastecimiento y actividad económica\n\nEl lago alto del cráter proporciona agua dulce mediante cascadas que bajan hasta los muelles. Sus habitantes consumen pesca, carne ahumada de criaturas marinas, jabalíes y frutas de la jungla.\n\nLos astilleros construyen y modifican cascos reforzados; el despiece de grandes criaturas permite obtener aceites combustibles, cuero escamado y osamentas para usos artesanales y navales.",
     "population": "50.000 habitantes (estimación editorial)",
     "climate": "",
     "biome": "Cráter de volcán extinto inundado, selva espesa y lago de cráter en la cima",
     "race": "Mixta",
-    "loreStatus": "actualizado",
+    "loreStatus": "fuente-documental-ampliada",
     "regionId": "piratas",
     "kind": "Puerto astillero",
     "oldName": "Bahía Kraken",
@@ -170,6 +184,13 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "aspects": [],
-    "curiosities": []
+    "curiosities": [
+      "La llamada Arquitectura de Leviatán aprovecha cráneos y cajas torácicas de monstruos marinos varados como estructura de tabernas y talleres.",
+      "El Fuego de Abismo es un aceite de criaturas abisales utilizado en proyectiles incendiarios; según los cronistas, su llama verdosa no se apaga con agua marina.",
+      "Los marineros invocan a Syran antes de internarse en las fosas y evitan silbar dentro del cráter inundado."
+    ],
+    "sourceDocuments": [
+      "ARCHIPIÉLAGO DE LOS ESCLAVOS.docx"
+    ]
   }
 ]

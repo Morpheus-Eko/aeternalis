@@ -5,12 +5,12 @@
     "x": 1583.2,
     "y": 812.5,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Ruinas de Latherion aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Ruinas / lugar histórico",
     "oldName": "Latherion",
@@ -26,10 +26,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1557,
@@ -37,7 +33,10 @@
     "symbolType": "especial",
     "symbolNote": "Ruinas",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-065",
@@ -45,12 +44,12 @@
     "x": 1593,
     "y": 886,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Fuerte Azgereth aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Localidad o enclave",
     "oldName": "Fuerte Azgereth",
@@ -66,10 +65,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1583,
@@ -77,7 +72,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo elf_verdante: 7×7 píxeles, área=42, relleno=0.86",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 29.7
+    "revisionDelta": 29.7,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-066",
@@ -85,12 +83,12 @@
     "x": 1853,
     "y": 900,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Ruinas de las Lágrimas aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Ruinas / lugar histórico",
     "oldName": "Farathia",
@@ -106,10 +104,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1854,
@@ -117,7 +111,10 @@
     "symbolType": "especial",
     "symbolNote": "Ruinas",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 3.2
+    "revisionDelta": 3.2,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-067",
@@ -125,12 +122,12 @@
     "x": 1888,
     "y": 945,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Bastión Heidrun aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Localidad o enclave",
     "oldName": "Bastión Hiedrum",
@@ -146,10 +143,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1887,
@@ -157,7 +150,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo elf_verdante: 8×8 píxeles, área=48, relleno=0.75",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 3.2
+    "revisionDelta": 3.2,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-068",
@@ -165,12 +161,12 @@
     "x": 1295,
     "y": 956,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Guardia Zytheria aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Localidad o enclave",
     "oldName": "Guardia Zytheria",
@@ -186,10 +182,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1287,
@@ -197,7 +189,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo elf_verdante: 7×7 píxeles, área=43, relleno=0.88",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 8.5
+    "revisionDelta": 8.5,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-069",
@@ -205,12 +200,12 @@
     "x": 1470,
     "y": 1080,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Fohn’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Localidad o enclave",
     "oldName": "Fohn'Veridan",
@@ -226,10 +221,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1470,
@@ -237,7 +228,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo elf_verdante: 9×10 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-070",
@@ -245,12 +239,12 @@
     "x": 1726,
     "y": 1056,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Torreón Ásdris aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-surkei",
     "kind": "Localidad o enclave",
     "oldName": "Torreón Adria",
@@ -266,10 +260,6 @@
       [
         "Territorio",
         "Punta Veneno · Dominios Surkei"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1726,
@@ -277,7 +267,10 @@
     "symbolType": "especial",
     "symbolNote": "Torreón",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-071",
@@ -285,12 +278,12 @@
     "x": 1328,
     "y": 1189,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Loth’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-avari",
     "kind": "Localidad o enclave",
     "oldName": "Loht'Veridan",
@@ -306,10 +299,6 @@
       [
         "Territorio",
         "Infierno Verde · Dominios Avari"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1328,
@@ -317,7 +306,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo elf_verdante: 7×7 píxeles, área=42, relleno=0.86",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-072",
@@ -325,12 +317,12 @@
     "x": 1586,
     "y": 1206,
     "faction": "elf",
-    "description": "Gobierno: Monarquía Ritual. Su líder es el Hedda, elegido por batalla ritual entre los antiguos clanes.\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 10% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: Se adora principalmente\n\nIdioma: Común.\n\nDefensas: 5\n\nAmenazas:\n\nBárbaros: Si\n\nOtros datos o rasgos:\n\nS\n\nPNJs Importantes:",
+    "description": "Alandra aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas. Su acceso a la red fluvial de Verdanteyl está documentado en las cartas de navegación del Atlas.",
     "population": "",
     "climate": "",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-avari",
     "kind": "Localidad o enclave",
     "oldName": "Alandra",
@@ -346,10 +338,6 @@
       [
         "Territorio",
         "Infierno Verde · Dominios Avari"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1584,
@@ -357,7 +345,10 @@
     "symbolType": "capital",
     "symbolNote": "Estrella identificada visualmente sobre el mapa",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2.8
+    "revisionDelta": 2.8,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-073",
@@ -365,12 +356,12 @@
     "x": 1461,
     "y": 1341,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Ris'Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-avari",
     "kind": "Localidad o enclave",
     "oldName": "Ris'Veridan",
@@ -386,10 +377,6 @@
       [
         "Territorio",
         "Infierno Verde · Dominios Avari"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1462,
@@ -397,7 +384,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo elf_verdante: 10×9 píxeles, área=85, relleno=0.94",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   },
   {
     "id": "place-078",
@@ -405,12 +395,12 @@
     "x": 1517,
     "y": 1480,
     "faction": "elf",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n90% Montaraces, 5% humanos, 5% otros.\n\nRecursos:\n\nObtienen sus alimentos principalmente de la caza.\n\nEl agua la obtienen del hielo y de riachuelos cercanos.\n\nSu actividad económica principal es la herrería.\n\nReligión: S\n\nIdioma: Común.\n\nDefensas: 99% Montaraces, 1% otros.\n\nAmenazas:\n\nC\n\nOtros datos o rasgos:\n\nPNJs Importantes:",
+    "description": "Atalaya Éyniri aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su denominación y emplazamiento están registrados, pero los documentos raciales no identifican sus autoridades locales, cifras de habitantes ni una producción exclusiva. No se trasladan aquí datos genéricos de otras razas.",
     "population": "",
     "climate": "",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "actualizado",
+    "loreStatus": "referencia-territorial-sin-crónica-local",
     "regionId": "elenya-avari",
     "kind": "Localidad o enclave",
     "oldName": "Atalaya Eynir",
@@ -426,10 +416,6 @@
       [
         "Territorio",
         "Infierno Verde · Dominios Avari"
-      ],
-      [
-        "Actividades mencionadas",
-        "Herrería"
       ]
     ],
     "sourceX": 1506,
@@ -437,6 +423,9 @@
     "symbolType": "especial",
     "symbolNote": "Atalaya",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 21.1
+    "revisionDelta": 21.1,
+    "sourceDocuments": [
+      "Resumen de los Amarant (Amazonas).docx"
+    ]
   }
 ]
