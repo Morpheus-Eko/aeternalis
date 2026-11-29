@@ -30,3 +30,7 @@ La versión independiente está en `https://morpheus-eko.github.io/aeternalis/bi
 CSS separado en `biblioteca/css`. No se altera el CSS base, h4 ni h5. Sin contenedor, el maestro no carga esta biblioteca. Para revertir, retirar el contenedor del tema o establecer `"biblioteca": false` en `data/sistemas/maestro.json`. No es necesario tocar otros módulos.
 
 **Importante:** el repositorio de GitHub no concede acceso al Panel de Administración de Foroactivo. La publicación del fragmento en una página del foro es el último paso, separado del despliegue a GitHub Pages.
+
+## Apariencia v1.1
+
+Con el maestro actualizado se cargan los nuevos iconos ornamentales, el botón Inicio y el fondo de pergamino; Notas permanece activo y conserva la misma clave de almacenamiento en navegador.

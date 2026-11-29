@@ -36,3 +36,7 @@ La biblioteca está disponible en `/biblioteca/index.html` dentro de GitHub Page
 El HTML mínimo está en [`foroactivo/HTML_BIBLIOTECA_PEGAR.txt`](../foroactivo/HTML_BIBLIOTECA_PEGAR.txt) y las instrucciones completas en [`docs/INSTALAR_BIBLIOTECA_FOROACTIVO.md`](../docs/INSTALAR_BIBLIOTECA_FOROACTIVO.md). El CSS permanece en `biblioteca/css/biblioteca.css`, el cargador en `biblioteca/loader-foroactivo.js` y los datos y el motor en `biblioteca/js/`.
 
 Se conserva tanto el fondo WebP optimizado utilizado en la interfaz como el PNG de respaldo reconstruido a partir de él en GitHub. El PNG original sin recomprimir permanece en el ZIP local. La instalación dentro de Foroactivo es un paso administrativo separado y no ha sido realizada.
+
+## Apariencia v1.1 · Índice ilustrado
+
+Se han añadido seis botones heráldicos con iconos SVG en `biblioteca/assets/ui/`: Índice, Marcas, Recientes, Conexiones, Notas e Inicio. El botón Inicio devuelve al salón sin recarga. El pergamino, las orlas y las filas del índice tienen nueva estética, toda encapsulada en `biblioteca/css/biblioteca.css`. Se mantienen intactos los datos canónicos, las notas, la clave `localStorage` y su exportación e importación.

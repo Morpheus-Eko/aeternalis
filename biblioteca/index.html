@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Gran Biblioteca de Aeternalis · Sala de consulta</title>
-  <link rel="stylesheet" href="css/biblioteca.css">
+  <link rel="stylesheet" href="css/biblioteca.css?v=1.1.0">
 </head>
 <body>
   <main id="aet-biblioteca" class="aet-codex" aria-label="Gran Biblioteca de Aeternalis">
@@ -39,7 +39,7 @@
 
     <footer class="aet-codex__footbar">
       <span>✦ Biblioteca del mundo conocido</span>
-      <span>Versión 1.0 · Sala de consulta</span>
+      <span>Versión 1.1 · Índice ilustrado</span>
     </footer>
 
     <div class="aet-reader-layer" id="aet-reader-layer" hidden>
@@ -88,11 +88,12 @@
             <div class="aet-reader__running-title">Índice y referencias</div>
             <div class="aet-reader__index-head"><h3 id="aet-reader-index-heading">Capítulos</h3><span id="aet-reader-entry-count">0 entradas</span></div>
             <div class="aet-reader__tabs" role="group" aria-label="Secciones del cuaderno de lectura">
-              <button type="button" data-reading-tab="indice" aria-pressed="true">Índice</button>
-              <button type="button" data-reading-tab="guardados" aria-pressed="false">Marcas (0)</button>
-              <button type="button" data-reading-tab="recientes" aria-pressed="false">Recientes (0)</button>
-              <button type="button" data-reading-tab="conexiones" aria-pressed="false">Conexiones</button>
-              <button type="button" data-reading-tab="notas" aria-pressed="false">Notas</button>
+              <button type="button" data-reading-tab="indice" aria-pressed="true"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label" data-tab-label>Índice</span></button>
+              <button type="button" data-reading-tab="guardados" aria-pressed="false"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label" data-tab-label>Marcas (0)</span></button>
+              <button type="button" data-reading-tab="recientes" aria-pressed="false"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label" data-tab-label>Recientes (0)</span></button>
+              <button type="button" data-reading-tab="conexiones" aria-pressed="false"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label" data-tab-label>Conexiones</span></button>
+              <button type="button" data-reading-tab="notas" aria-pressed="false"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label" data-tab-label>Notas</span></button>
+              <button type="button" id="aet-reader-home" class="aet-reader__tab-home" title="Volver al salón principal de la Biblioteca"><span class="aet-reader__tab-icon" aria-hidden="true"></span><span class="aet-reader__tab-label">Inicio</span></button>
             </div>
             <div class="aet-reader__reading-progress" id="aet-reader-progress" aria-label="Avance de consulta"></div>
             <div id="aet-reader-notebook" class="aet-notebook" hidden aria-live="polite"></div>
@@ -176,6 +177,6 @@
     </div>
   </main>
   <script src="js/contenido.js"></script>
-  <script src="js/biblioteca.js"></script>
+  <script src="js/biblioteca.js?v=1.1.0"></script>
 </body>
 </html>
