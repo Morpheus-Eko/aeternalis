@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-bastion-faelnir-mapa331-cuatro-conexiones-v19",
+  "revision": "2026-11-29-bastion-faelnir-marker-caminos-v20",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -444,6 +444,7 @@
     ],
     "newRoads": 4,
     "cartographicStatus": "cuatro conexiones confirmadas, polilíneas trazadas sobre puntos rojos",
-    "rasterStatus": "Mapa_3.31.png aún no publicado como recurso binario del Atlas"
+    "rasterStatus": "Mapa_3.31.png aún no publicado como recurso binario del Atlas",
+    "marker": "fortaleza confirmada, sin etiqueta de icono provisional"
   }
 }
