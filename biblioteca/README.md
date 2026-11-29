@@ -40,3 +40,7 @@ Se conserva tanto el fondo WebP optimizado utilizado en la interfaz como el PNG 
 ## Apariencia v1.1 · Índice ilustrado
 
 Se han añadido seis botones heráldicos con iconos SVG en `biblioteca/assets/ui/`: Índice, Marcas, Recientes, Conexiones, Notas e Inicio. El botón Inicio devuelve al salón sin recarga. El pergamino, las orlas y las filas del índice tienen nueva estética, toda encapsulada en `biblioteca/css/biblioteca.css`. Se mantienen intactos los datos canónicos, las notas, la clave `localStorage` y su exportación e importación.
+
+## Interfaz v1.2 · Lector ampliado
+
+El visor se traslada fuera del contenedor visual del foro para no quedar recortado. Cada hoja tiene desplazamiento completo y el índice no posee scroll interno que oculte entradas. Se amplía la anchura hasta 1680 px, se usan fuentes Cinzel Decorative, IM Fell English y Marcellus (con sustitutos locales), papel WebP envejecido, y un motivo gráfico y paleta por tomo tomados de los assets existentes. El CSS permanece completamente separado del JavaScript. Se conservan el canon, los marcadores y el almacenamiento local de notas.
