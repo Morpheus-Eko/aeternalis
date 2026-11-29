@@ -31,10 +31,10 @@
  async function boot(){
   const manifest=await file('data/atlas/manifest.json');
   if(manifest.schema!=='aeternalis-atlas-v1')throw Error('Versión de datos no compatible');
-  const F=manifest.files,paths=[F.catalog,F.regions,F.realmLore,F.roads,F.civic,...F.locations];
+  const F=manifest.files,paths=[F.catalog,F.regions,F.realmLore,F.roads,F.civic,F.yellowRoads,...F.locations];
   const release=String(manifest.revision||'datos-iniciales');
   const all=await Promise.all(paths.map(path=>file(path,release)));
-  const [catalog,regions,realmLore,edges,civic,...groups]=all;
+  const [catalog,regions,realmLore,edges,civic,yellowRoads,...groups]=all;
   const byId=new Map(groups.flat().map(p=>[p.id,p]));
   if(byId.size!==manifest.counts.places || regions.length!==manifest.counts.regions || edges.length!==manifest.counts.roads)
     throw Error('Datos incompletos: no coinciden los recuentos del Atlas');
@@ -43,6 +43,7 @@
   window.__AETERNALIS_ATLAS_DATA__={map:catalog.map,regions,places,kingdomNames:catalog.kingdomNames,realmLore,metadata:catalog.metadata,cartographyAudit:catalog.cartographyAudit};
   window.__AETERNALIS_ATLAS_EDGES__=edges;
   window.__AETERNALIS_ATLAS_CIVIC__=civic;
+  window.__AETERNALIS_ATLAS_YELLOW_ROADS__=yellowRoads;
   await new Promise((resolve,reject)=>{
     const script=document.createElement('script');script.src=BASE+manifest.core+'?v='+encodeURIComponent(release);
     script.onload=resolve;script.onerror=()=>reject(Error('No se pudo cargar el motor del Supermapa'));
