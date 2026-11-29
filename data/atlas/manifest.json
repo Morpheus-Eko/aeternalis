@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-bastion-faelnir-marker-caminos-v20",
+  "revision": "2026-11-29-carta-nautica-trazado-cian-integrado-v21",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -42,7 +42,8 @@
     "verifiedFluvialSegments": 2,
     "verifiedRiverMouths": 1,
     "kargastVorhelConnectionsAdded": 2,
-    "elfCoastalConnectionsAdded": 1
+    "elfCoastalConnectionsAdded": 1,
+    "cyanTracedEdges": 89
   },
   "files": {
     "catalog": "data/atlas/catalogo.json",
@@ -99,7 +100,16 @@
     "waterRedMask": "data/atlas/naval/agua-roja-nelson-1-1.json",
     "fluvialConfirmed": "Fohn’Veridan, Ris’Veridan, Loth’Veridan, Alandra y Bastión Heidrun; Kaly y Cyn’dorei; Bahía Calad y Er’yelia; Faro Dugarth–Reddas–Rinnos y salida al mar desde el faro.",
     "localConnections": "La cifra de corredores marítimos de cercanía se calcula en runtime al abrir la Carta Náutica; no debe copiarse el recuento 111 de las rutas históricas.",
-    "fluvialVerified": "Rinnos (place-305) ↔ Reddas (place-012) ↔ Faro Durgath (place-014): 2 tramos georreferenciados sobre río rojo de Mapa Nelson 1.1. Desde place-014 existe desembocadura cartografiada en el mar. El falso registro sin coordenadas poi-faro-dugarth fue eliminado."
+    "fluvialVerified": "Rinnos (place-305) ↔ Reddas (place-012) ↔ Faro Durgath (place-014): 2 tramos georreferenciados sobre río rojo de Mapa Nelson 1.1. Desde place-014 existe desembocadura cartografiada en el mar. El falso registro sin coordenadas poi-faro-dugarth fue eliminado.",
+    "cyanTrace": {
+      "source": "Mapa_Nelson_1.1.jpg",
+      "newPath": "data/atlas/naval/corredores-manuales-cian-nelson-1-1.json",
+      "topologicalEdges": 89,
+      "disconnectedGroups": 3,
+      "status": "capa vectorial del autor prioritaria para itinerarios; no se fuerzan uniones entre fragmentos",
+      "runtimeVersion": "3.9.0",
+      "authorTracedRoutes": true
+    }
   },
   "mapPinCalibration": {
     "source": "Mapa_3.3.png",
