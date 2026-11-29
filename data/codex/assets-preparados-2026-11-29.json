@@ -25,12 +25,27 @@
     "sources": "Aeternalis_Codex_Laminas_Originales.zip",
     "full": "Aeternalis_Codex_Assets_Recortados.zip",
     "visualIndex": "Aeternalis_Assets_Indice.jpg",
-    "detailedManifest": "Aeternalis_Codex_Catalogo_GitHub.json"
+    "detailedManifest": "Aeternalis_Codex_Catalogo_GitHub.json",
+    "latestCrops": "Aeternalis_Codex_Transparentes_Recortes.zip",
+    "recentOriginals": "Aeternalis_Codex_Laminas_Conservadas.zip"
   },
   "notes": [
     "Las imágenes se recortaron en archivos PNG individuales y se organizaron por categoría.",
     "Solo se prepararon recortes con transparencia cuando el fondo de la lámina permite distinguir las figuras sin perder detalles; los demás preservan fondo de pergamino.",
     "GitHub no contiene todavía los binarios de estas imágenes: el catálogo registra el estado de preparación y la estructura destino.",
     "No se deben generar URLs de assets/codex a partir de este catálogo hasta completar una subida binaria verificable."
-  ]
+  ],
+  "lastProcessing": "2026-11-29-bustos-botones-puertos-localidades",
+  "extraction": {
+    "originalIndividualAssets": 171,
+    "recentSourceSheets": 60,
+    "newIndividualCrops": 213,
+    "totalIndividualCrops": 384,
+    "sourceSheetsPreserved": 60,
+    "preexistingTransparent": 39,
+    "recentAlphaPreserved": 154,
+    "opaqueWithSourceBackground": 191,
+    "backgroundRemoval": "en proceso de extracción automática; originales conservados",
+    "publicationStatus": "binarios PNG no transferidos al repositorio, por limitación de lectura binaria entre herramientas"
+  }
 }
