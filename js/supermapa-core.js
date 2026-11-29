@@ -25,6 +25,11 @@ const STATS={foot:{land:48,road:24},horse:{land:24,road:12},boat:{sea:24},air:{a
 const SLEEP=Math.min;
 // RED INICIAL NO CANONICA. Solo se confirma cada conexión desde el modo Cartógrafo.
 const INITIAL_EDGES=window.__AETERNALIS_ATLAS_EDGES__;
+const YELLOW_ROADS_DOC=window.__AETERNALIS_ATLAS_YELLOW_ROADS__;
+const YELLOW_ROAD_PATHS=YELLOW_ROADS_DOC?.schema==='aeternalis-caminos-amarillos-v1'?
+ String(YELLOW_ROADS_DOC.routes||'').split('|').map(line=>
+  line.split('.').map(pair=>pair.split('_').map(v=>parseInt(v,36)))
+ ).filter(path=>path.length>=2&&path.every(p=>p.length===2&&p.every(Number.isFinite))):null;
 function afterRoot(callback){
  let complete=false;
  const apply=()=>{if(complete)return;const r=document.getElementById('aeternalis-atlas');if(!r)return;complete=true;obs.disconnect();callback(r)};
@@ -395,7 +400,19 @@ function start(root){
   const type={road:'Camino',trail:'Senda',sea:'Navegación'}[e.kind]||'Tramo';
   return `${names.join(' → ')} · ${type} · ${updateEdgeHexes(e)} hex. · ${e.status==='confirmada'?'CONFIRMADO':'PROPUESTA'} (no oficial)`;
  }
- function rerenderRoutes(){routeLayer.clearLayers();if(roadsVisible){for(const e of edges){
+ function rerenderRoutes(){routeLayer.clearLayers();if(roadsVisible){
+  // Todos los trazos amarillos, incluso las ramas sin localidad al final,
+  // son la red terrestre canónica indicada en Mapa_Nelson.jpg.
+  if(YELLOW_ROAD_PATHS)for(const path of YELLOW_ROAD_PATHS){
+   L.polyline(path.map(p=>XY(p[0],p[1])),{
+    color:'#d8ae66',weight:2.6,opacity:.88,interactive:false,
+    className:'ae-author-yellow-road'
+   }).addTo(routeLayer);
+  }
+  for(const e of edges){
+   // Fael'nir es posterior al mapa amarillo y conserva cuatro rutas.
+   // También se muestran los nuevos segmentos dibujados por cartógrafos.
+   if(YELLOW_ROAD_PATHS&&e.from!=='place-320'&&e.to!=='place-320'&&e.origin!=='cartografo_manual')continue;
   // Sólo mostrar caminos con vértices cartográficos. Las travesías están en Carta Náutica.
   if(e.kind==='sea'||!Array.isArray(e.via)||!e.via.length)continue;
   const pts=endpoints(e);if(!pts)continue;
@@ -485,7 +502,7 @@ function start(root){
       route=findNetworkRoute(a,b,mode,!!byId('ae-route-strict')?.checked);
     }
     currentRoute=route;
-    if(!route){chosenLayer.clearLayers();node.innerHTML=`<div class="ae-route-empty"><strong>No existe una ruta disponible.</strong><p>Las conexiones registradas no permiten llegar al destino con el transporte y las condiciones elegidas. Consulta la Carta Náutica para travesías por mar; los enlaces sin camino cartografiado no permiten un viaje terrestre.</p><p>No se inventan caminos para unir localidades aisladas.</p></div>`;return;}
+    if(!route){chosenLayer.clearLayers();const directHexes=hexDistance(from,to);node.innerHTML=`<div class="ae-route-empty"><strong>Localidad aislada o ruta no registrada.</strong><p>No existe un camino amarillo conectado entre estos destinos. Se requiere planificación manual fuera de la red; no se inventan carreteras ni senderos.</p><p>Referencia geométrica: ${directHexes} hexágonos en línea directa, no equivale a una distancia practicable ni asigna un tiempo de viaje.</p><p>Si corresponde navegación, consulta la Carta Náutica y las rutas cian.</p></div>`;return;}
     routeVisible=true;byId('ae-toggle-route').setAttribute('aria-pressed','true');drawRoute(route);focusCalculatedRoute();
     const proposed=route.edges.filter(e=>e.status!=='confirmada').length;
     const duration=fmtDuration(route.hours);
