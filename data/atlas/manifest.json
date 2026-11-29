@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-carta-nautica-trazado-cian-integrado-v21",
+  "revision": "2026-11-29-carta-nautica-trazado-cian-isla-reina-v22",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -43,7 +43,7 @@
     "verifiedRiverMouths": 1,
     "kargastVorhelConnectionsAdded": 2,
     "elfCoastalConnectionsAdded": 1,
-    "cyanTracedEdges": 89
+    "cyanTracedEdges": 91
   },
   "files": {
     "catalog": "data/atlas/catalogo.json",
@@ -104,11 +104,13 @@
     "cyanTrace": {
       "source": "Mapa_Nelson_1.1.jpg",
       "newPath": "data/atlas/naval/corredores-manuales-cian-nelson-1-1.json",
-      "topologicalEdges": 89,
+      "topologicalEdges": 91,
       "disconnectedGroups": 3,
-      "status": "capa vectorial del autor prioritaria para itinerarios; no se fuerzan uniones entre fragmentos",
+      "status": "trazado del autor integrado en la capa naval; ríos y accesos pendientes de comprobación de calado",
       "runtimeVersion": "3.9.0",
-      "authorTracedRoutes": true
+      "authorTracedRoutes": true,
+      "connectedPortsNearTrace": 51,
+      "loopIslaReina": "integrado como circuito completo"
     }
   },
   "mapPinCalibration": {
