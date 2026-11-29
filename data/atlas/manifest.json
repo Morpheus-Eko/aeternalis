@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-caminos-terrestres-solo-amarillo-y-faelnir-v25",
+  "revision": "2026-11-29-red-amarilla-visible-faelnir-v26",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -87,7 +87,8 @@
     "untracedRoadArchive": "data/atlas/caminos-sin-trazado.json",
     "avalonCoastalAudit": "data/atlas/caminos-costeros-avalon-2026-11-27.json",
     "roadMagentaAudit": "data/atlas/caminos-magenta-mapa-nelson-2026-11-27.json",
-    "roadMagentaComplement": "data/atlas/caminos-magenta-complementarios-2026-11-27.json"
+    "roadMagentaComplement": "data/atlas/caminos-magenta-complementarios-2026-11-27.json",
+    "yellowRoads": "data/atlas/terrestre/caminos-amarillos-nelson-v01.json"
   },
   "core": "js/supermapa-core.js",
   "note": "122 localidades, 176 conexiones terrestres registradas. Los corredores náuticos del sector oriental se trazan sobre la máscara 3.3 y solo aceptan acceso litoral de <=25 píxeles; se excluyen conexiones fluviales sin continuidad. Corrección de integridad: cinco conexiones terrestres fueron normalizadas de pares [x,y] a objetos {x,y}, y endpoints() tolera borradores antiguos sin interrumpir todo el Atlas. Incorporado camino Kale–Ifnolir por bosque y montaña.",
@@ -478,6 +479,9 @@
     "removedLegacySeaEdges": 31,
     "faelnirPreserved": 4,
     "localDraftNetworkVersion": 23,
-    "note": "Las rutas no presentes en la cartografía amarilla se excluyen de la navegación terrestre automática. Se conservan respaldos editables."
+    "note": "Las rutas no presentes en la cartografía amarilla se excluyen de la navegación terrestre automática. Se conservan respaldos editables.",
+    "visualization": "Tramos amarillos originales visibles como geometría de caminos; Fael’nir superpuesto desde Mapa 3.31",
+    "overlaySource": "data/atlas/terrestre/caminos-amarillos-nelson-v01.json",
+    "isolatedLocalityTreatment": "sin enlaces inventados; estimación manual mediante consulta de distancia geométrica"
   }
 }
