@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-carta-nautica-trazado-cian-isla-reina-v22",
+  "revision": "2026-11-29-rutas-cian-conectar-localidades-v23",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -106,11 +106,15 @@
       "newPath": "data/atlas/naval/corredores-manuales-cian-nelson-1-1.json",
       "topologicalEdges": 91,
       "disconnectedGroups": 3,
-      "status": "trazado del autor integrado en la capa naval; ríos y accesos pendientes de comprobación de calado",
-      "runtimeVersion": "3.9.0",
+      "status": "actualización de motor y sintaxis comprobada, navegador externo pendiente",
+      "runtimeVersion": "3.9.1",
       "authorTracedRoutes": true,
       "connectedPortsNearTrace": 51,
-      "loopIslaReina": "integrado como circuito completo"
+      "loopIslaReina": "integrado como circuito completo",
+      "maxRegisteredAccessOffsetPx": 150,
+      "autoAccessNearbyPx": 48,
+      "riverSpeedEqualsSea": true,
+      "noUnmarkedAutomaticSeaRoutes": true
     }
   },
   "mapPinCalibration": {
