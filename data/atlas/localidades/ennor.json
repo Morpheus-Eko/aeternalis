@@ -10,7 +10,7 @@
     "climate": "",
     "biome": "Praderas y costa",
     "race": "Norin",
-    "loreStatus": "actualizado",
+    "loreStatus": "fuente-documental-ampliada",
     "regionId": "ennor",
     "kind": "Localidad o enclave",
     "oldName": "Eirae",
@@ -19,6 +19,42 @@
       [
         "Territorio",
         "Reino de Ennor"
+      ],
+      [
+        "Gobierno local",
+        "Cabildo de los Cinco Distritos, encabezado por el Consejero de Eirae"
+      ],
+      [
+        "Instituciones republicanas",
+        "Altos Consejeros (mandato de cinco años) y Consejo de los Diez (mandato de diez años)"
+      ],
+      [
+        "Población",
+        "Aproximadamente 1.200.000 residentes y unos 18.000 transeúntes por temporada"
+      ],
+      [
+        "Demografía documentada",
+        "Nórin 60%; Amarant 16%; Sin’Hair 14%; Humanos 8%; otras minorías"
+      ],
+      [
+        "Lenguas",
+        "Lengua común, nórico, elenyano y vah’lin"
+      ],
+      [
+        "Clima y medio",
+        "Llanura costera oceánica, templada y lluviosa"
+      ],
+      [
+        "Culto predominante",
+        "La Senda Antigua; culto principal a Rhoroe, con presencia de Nyeru e Istak"
+      ],
+      [
+        "Seguridad terrestre",
+        "Guardia Esmeralda de la Orden de Veridia"
+      ],
+      [
+        "Seguridad marítima",
+        "Mando Noroeste de la Compañía Obsidiana"
       ]
     ],
     "sourceTitle": "EIRAE, CIUDAD CAPITAL",
@@ -31,7 +67,10 @@
     "symbolType": "capital",
     "symbolNote": "Estrella identificada visualmente sobre el mapa",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1.4
+    "revisionDelta": 1.4,
+    "sourceDocuments": [
+      "República Democrática de Ennor.docx"
+    ]
   },
   {
     "id": "place-060",
@@ -39,12 +78,12 @@
     "x": 1040,
     "y": 1223,
     "faction": "independent",
-    "description": "Gobierno: Feudal. Sus líderes son un Barón y una Baronesa, Familia Noble elegida por\n\nPoblación:\n\nCerca de XXX habitantes.\n\n80%\n\nRecursos:\n\nObtienen sus alimentos principalmente de\n\nEl agua la obtienen de\n\nSu actividad económica principal es\n\nReligión: Se adora principalmente\n\nIdioma: Común.\n\nDefensas: 5\n\nAmenazas:\n\nBárbaros: Si\n\nOtros datos o rasgos:\n\nS\n\nPNJs Importantes:\n\n-------------------------------------------------------",
+    "description": "Comarca Esmeralda es una de las localidades reconocidas del territorio de Ennor. La República reserva un asiento del Consejo de los Diez a su representación civil, junto al asiento correspondiente a Eirae. Su descripción urbanística, población y estructura administrativa local siguen pendientes de una crónica propia.",
     "population": "",
     "climate": "",
     "biome": "Praderas y costa",
     "race": "Norin",
-    "loreStatus": "actualizado",
+    "loreStatus": "documentado-parcial",
     "regionId": "ennor",
     "kind": "Localidad o enclave",
     "oldName": "Comarca Esmeralda",
@@ -60,6 +99,10 @@
       [
         "Territorio",
         "Reino de Ennor"
+      ],
+      [
+        "Representación política",
+        "Asiento civil en el Consejo de los Diez"
       ]
     ],
     "sourceX": 1041,
@@ -67,7 +110,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo yugen: 10×9 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "República Democrática de Ennor.docx"
+    ]
   },
   {
     "id": "place-097",

@@ -1,0 +1,114 @@
+{
+  "schema": "aeternalis-bestiario-suplemento-v1",
+  "revision": "2026-11-29-fuentes-revisadas",
+  "source": "Bestiario.docx",
+  "title": "Bestiario general — Registros recuperados",
+  "status": "documental-no-regional",
+  "note": "Cuaderno complementario al bestiario de Bergheim y Yūgen. No altera sus ochenta especies ni atribuye criaturas a Elenya/Amarant cuando el documento no lo confirma.",
+  "creatures": [
+    {
+      "id": "general-dragon-buho-nieves",
+      "name": "Dragón Búho de las Nieves",
+      "taxon": "Strigodraco Nivalis",
+      "classification": "Bestia dracónida alada",
+      "habitat": "Cordilleras heladas, laderas nevadas y desfiladeros de Northia; sin ciudad o reino específico atribuido.",
+      "size": "2,1–2,8 m de longitud",
+      "speed": "12 m de carrera; 8 m para trepar",
+      "stats": {
+        "FUE": 20,
+        "DES": 19,
+        "CON": 18,
+        "INT": 3,
+        "SAB": 12,
+        "CAR": 6
+      },
+      "appearance": "Cuadrúpedo de gran tamaño, plumaje blanco moteado, cabeza semejante a un búho real y ojos ámbar. Sus alas combinan plumas dorsales con membranas en el reverso, y posee una cola muscular.",
+      "behavior": "Depredador solitario y territorial. Prefiere emboscadas desde rocas elevadas y vuelos cortos o planeos, con ataques sorpresivos contra la presa.",
+      "properties": "Sus plumas tienen capacidades aislantes excepcionales según el registro. Los relatos atribuyen a sus ojos frescos una visión nocturna temporal, sin verificación concluyente.",
+      "danger": "Alto",
+      "testimonies": [
+        "«No grazna ni ruge. El silencio es su mayor arma».",
+        "Los relatos de los cazadores describen descensos repentinos desde riscos y dificultades para prever el ataque."
+      ],
+      "image": "assets/bestiario/suplemento/dragon-buho-nieves.webp"
+    },
+    {
+      "id": "general-felison-crin-anillada",
+      "name": "Felisón de Crin Anillada",
+      "taxon": "Felis magna annulis",
+      "classification": "Mamífero depredador de gran tamaño",
+      "habitat": "Gran Bosque de Veridia; no se atribuye a una localidad concreta.",
+      "size": "2,4–3,2 m de altura erguido",
+      "speed": "14 m de carrera; 10 m de salto o trepa corta",
+      "stats": {
+        "FUE": 24,
+        "DES": 17,
+        "CON": 19,
+        "INT": 5,
+        "SAB": 14,
+        "CAR": 7
+      },
+      "appearance": "Gran felino robusto, de pelaje gris plateado y extremidades oscuras; la cola muestra franjas anilladas. Posee hocico corto, ojos pálidos y garras retráctiles.",
+      "behavior": "Se oculta durante gran parte del día entre maleza y afluentes; caza mediante emboscadas, saltos cortos y mordiscos, y puede utilizar su cola para golpear y desestabilizar.",
+      "properties": "Cazadores afirman que puede desplazarse sin ruido sobre hojarasca. Se atribuyen capacidades de ocultación a capas confeccionadas con su piel, sin pruebas documentadas.",
+      "danger": "Alto",
+      "testimonies": [
+        "Un testigo recuerda el golpe de la cola antes de recibir el ataque.",
+        "El texto advierte contra encuentros directos por sus sentidos agudos."
+      ],
+      "image": "assets/bestiario/suplemento/felison-crin-anillada.webp"
+    },
+    {
+      "id": "general-aracnida-colosal",
+      "name": "Arácnida Colosal",
+      "taxon": "Araneae titanis",
+      "classification": "Arácnido gigante depredador",
+      "habitat": "Bosques neblinosos y selvas densas de árboles altos; no se asigna a un reino concreto.",
+      "size": "1,8–2,5 m de longitud según la ficha; testimonios la describen considerablemente más alta por sus patas",
+      "speed": "18 m de carrera; 14 m para trepar",
+      "stats": {
+        "FUE": 18,
+        "DES": 20,
+        "CON": 17,
+        "INT": 4,
+        "SAB": 13,
+        "CAR": 5
+      },
+      "appearance": "Arácnido de patas largas rematadas en garras curvas; cefalotórax quitinoso pardo rojizo, múltiples ojos oscuros y abdomen con glándulas de seda extraordinariamente resistente.",
+      "behavior": "Cazadora paciente que teje redes inmensas entre árboles, paraliza con veneno y envuelve vivas a las presas antes de alimentarse.",
+      "properties": "La seda ha servido para cuerdas de gran resistencia. Se investigan usos del veneno como base de narcóticos o toxinas rituales; las atribuciones proféticas a sus colmillos son relatos de chamanes.",
+      "danger": "Extremo",
+      "testimonies": [
+        "El explorador Edrin Valt dejó testimonio de su descenso desde los árboles.",
+        "Un guardabosques desaparecido dejó anotaciones sobre una presencia que lo acechaba en la hojarasca."
+      ],
+      "image": "assets/bestiario/suplemento/aracnida-colosal.webp"
+    },
+    {
+      "id": "general-serpalea-silvana",
+      "name": "Serpalea Silvana",
+      "taxon": "Serpalea foliumminor",
+      "classification": "Bestia feérica reptiloide con alimentación descrita como herbívora",
+      "habitat": "Bosques; localización regional todavía en desarrollo.",
+      "size": "0,25–0,40 m de longitud",
+      "speed": "6 m de deslizamiento; 4 m al trepar raíces",
+      "stats": {
+        "FUE": 4,
+        "DES": 15,
+        "CON": 10,
+        "INT": 6,
+        "SAB": 13,
+        "CAR": 14
+      },
+      "appearance": "Pequeña criatura serpentiforme de escamas semejantes a hojas; ojos grandes, cabeza casi felina y formaciones foliares móviles a modo de orejas.",
+      "behavior": "Se muestra dócil, pero es territorial y puede morder o secretar compuestos que provocan parálisis, mareos y alteraciones emocionales. La ficha la considera no domesticable y advierte de riesgos severos del cautiverio.",
+      "properties": "Saliva y secreciones contienen sustancias aprovechables en laboratorios arcanos para somnolencia y visiones; su manipulación directa no se considera segura en la fuente.",
+      "danger": "Moderado–alto",
+      "testimonies": [
+        "Una erudita del Círculo Verde advierte de no trasladarla ni mantenerla como mascota.",
+        "El relato de un herbolario describe deterioro físico y mental de quienes intentaron criarla."
+      ],
+      "image": "assets/bestiario/suplemento/serpalea-silvana.webp"
+    }
+  ]
+}

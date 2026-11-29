@@ -3419,10 +3419,12 @@
           "status": "documentado",
           "paragraphs": [
             "El relato del Génesis identifica cuatro Aonen primordiales —Istak, Anue, Nyeru y Rhoroe— y una descendencia de cinco Aehnir principales asociada a cada uno.",
-            "Las fichas presentan únicamente los nombres, ámbitos y episodios consignados en las crónicas. Los cultos particulares, templos y rituales se incorporarán cuando existan fuentes adicionales."
+            "Las fichas presentan únicamente los nombres, ámbitos y episodios consignados en las crónicas. Los cultos particulares, templos y rituales se incorporarán cuando existan fuentes adicionales.",
+            "En las anotaciones atribuidas a Istak, los pueblos del Reino Natural nombran a los primordiales Anue, Nyeru, Istak y Rhoroe. La misma tradición registra en la Teocracia las denominaciones Ignea, Aqua, Ventus y Terrax. Se incorporan como correspondencias de una fuente histórica, no como una sustitución de las denominaciones del relato de Génesis."
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/genesis.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/genesis.md",
+            "Documento facilitado: Anotaciones de Istak.docx"
           ],
           "category": "indice",
           "group": "Índices"
@@ -3474,7 +3476,9 @@
           "description": "Acuerdo de gobierno entre Ennor, Elenya y Seri’asak, con instituciones territoriales propias.",
           "paragraphs": [
             "La Confederación de las Tres Hojas reúne los reinos de Ennor (Nórin), Elenya (Amarant) y Seri’asak (Sin’hair). Los documentos raciales atribuyen funciones militares a las Amarant, participación comercial y diplomática destacada a los Nórin y autonomía interna a los distintos territorios.",
-            "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes."
+            "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes.",
+            "La formulación institucional más reciente llama a sus miembros República Democrática de Ennor, Estratocracia de Elenya y Unión Vah de los Pueblos Sin’Hair. Cada autoridad conserva competencias en su propio territorio; la Confederación coordina defensa exterior, comercio y relaciones con otras potencias.",
+            "La Compañía Obsidiana constituye su fuerza naval conjunta; la Orden de Veridia cumple funciones terrestres. Dentro de Ennor, la Guardia Esmeralda patrulla caminos y ciudades y el Mando Noroeste de Obsidiana protege la costa septentrional y occidental."
           ],
           "links": [
             "razas:amarant",
@@ -3487,7 +3491,8 @@
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+            "Documento facilitado: República Democrática de Ennor.docx"
           ],
           "meta": [
             [
@@ -4483,5 +4488,6 @@
   "mythologyCatalog": "catalogos/panteon-genesis.json",
   "peopleCatalog": "catalogos/personajes-cuarta-era.json",
   "atlasCatalog": "catalogos/atlas-navegable.json",
-  "economyCatalog": "catalogos/economia-regional.json"
+  "economyCatalog": "catalogos/economia-regional.json",
+  "bestiarySupplementCatalog": "../../data/bestiario/suplemento-general.json"
 }

@@ -1,0 +1,18 @@
+/* Suplemento visual independiente: no altera el Bestiario regional ni Foroactivo */
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#503a36 0%,#17151b 58%,#0d0e13 100%);font-family:Georgia,serif;color:#ead6b3}
+.aet-bestiario-supl{max-width:1480px;margin:0 auto;padding:28px clamp(12px,3vw,45px)}
+.ab-header{padding:25px 36px;border:1px solid #9b7651;background:linear-gradient(125deg,#2b2226,#4a3034 64%,#2d252a);box-shadow:0 12px 30px #0007;text-align:center;border-radius:10px}
+.ab-kicker{font-size:12px;letter-spacing:.25em;color:#dab47d}.ab-header h1{font-weight:normal;font-variant:small-caps;font-size:clamp(33px,5vw,63px);margin:16px 0 5px}.ab-header p{color:#e4ceae;max-width:750px;margin:0 auto;font-size:15px;line-height:1.6}
+.ab-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:24px}.ab-actions a{border:1px solid #b98e54;border-radius:5px;background:#34242a;padding:9px 16px;color:#f3dbac;text-decoration:none}.ab-actions a:hover{background:#684039}
+.ab-layout{display:grid;grid-template-columns:minmax(210px,300px) minmax(0,1fr);gap:20px;margin-top:25px;align-items:start}
+.ab-layout nav{position:sticky;top:16px;background:linear-gradient(#35282d,#221a20);border:1px solid #a3805a;border-radius:7px;padding:22px}.ab-layout nav h2{margin:0 0 20px;font-size:22px;font-variant:small-caps;font-weight:normal;color:#f4d9a6}
+#ab-menu{display:grid;gap:8px}.ab-entry-button{color:#e8d5b6;border:1px solid #806044;background:#4d3537;border-radius:4px;text-align:left;padding:11px 12px;font:inherit;font-size:14px;cursor:pointer}.ab-entry-button:hover,.ab-entry-button[aria-pressed=true]{background:#7a4639;border-color:#d1a569}
+.ab-book{background:radial-gradient(ellipse at 38% 18%,#fff2d2,#edd6a8 70%,#d9b98b 100%);border:10px solid #563426;border-radius:13px;min-height:690px;box-shadow:inset 0 0 0 2px #ad7946,0 18px 30px #0009;color:#463222;padding:clamp(22px,4vw,50px);position:relative}
+.ab-book:before{content:'';position:absolute;inset:15px;border:1px solid #ad845c80;pointer-events:none;border-radius:5px}
+.ab-book>*{position:relative}.ab-label{font-variant:small-caps;letter-spacing:.16em;color:#886244;font-size:12px}.ab-book h2{font-size:clamp(25px,3.5vw,46px);font-variant:small-caps;font-weight:normal;line-height:1.05;margin:12px 0 8px}.ab-book h3{font-size:17px;font-weight:600;color:#704a31;margin:26px 0 7px}.ab-book p{line-height:1.68;font-size:15px;margin:7px 0 12px}
+.ab-image{width:100%;max-height:500px;object-fit:contain;display:block;margin:22px auto;border:1px solid #b18c64;background:#e1c99f;box-shadow:0 7px 15px #6a493a3b}
+.ab-taxonomy{font-size:13px;color:#846141}.ab-spec{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.ab-spec div{background:#f4dfb8b5;border:1px solid #b79a72;padding:8px 10px;font-size:13px}
+.ab-stats{display:flex;flex-wrap:wrap;gap:5px;margin:18px 0}.ab-stats span{font-size:12px;padding:5px 7px;border:1px solid #aa845a;background:#e7cda1}
+.ab-source{border-top:1px solid #a98050;margin-top:25px;padding-top:12px;font-size:12px;color:#816248}.ab-book blockquote{border-left:2px solid #a27b4b;margin:11px 0;padding:3px 17px;color:#715036;font-style:italic}
+.aet-bestiario-supl footer{text-align:center;color:#bca487;font-size:12px;margin:25px}
+@media(max-width:800px){.ab-layout{grid-template-columns:1fr}.ab-layout nav{position:static}.ab-header{padding:22px 16px}.ab-book{min-height:0}.ab-spec{grid-template-columns:1fr}}

@@ -62,5 +62,11 @@
       "originalGzipSha256": "c9f83762cbe74623aa94c7e57600330c9d4d1f64d9d8ceb599343a26dfa152c0"
     }
   ],
-  "engine": "js/bestiario/motor.js"
+  "engine": "js/bestiario/motor.js",
+  "supplement": {
+    "path": "data/bestiario/suplemento-general.json",
+    "creatures": 4,
+    "status": "documental-fuera-de-volumen",
+    "viewer": "bestiario-suplemento-preview.html"
+  }
 }

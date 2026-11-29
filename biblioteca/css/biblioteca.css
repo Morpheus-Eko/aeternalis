@@ -410,3 +410,9 @@
 @media(prefers-reduced-motion:reduce){
   .aet-codex .aet-reader__tabs button,.aet-codex .aet-reader__chapter-link{transition:none}
 }
+
+/* Cuaderno suplementario · ilustraciones originales, sin alterar el resto del libro */
+.aet-codex .aet-creature__figure[hidden]{display:none!important}
+.aet-codex .aet-creature__figure{margin:18px 0 21px;padding:10px;border:1px solid #a98760;background:#ead0a165;text-align:center;border-radius:6px}
+.aet-codex .aet-creature__figure img{display:block;width:100%;max-height:360px;object-fit:contain;box-shadow:0 6px 18px #6543292e}
+.aet-codex .aet-creature__figure figcaption{color:#896849;font-size:11px;margin:7px 0 0}

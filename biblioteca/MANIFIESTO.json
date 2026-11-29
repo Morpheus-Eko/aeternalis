@@ -1,7 +1,7 @@
 {
   "version": "1.0.1",
   "edition": "Sala de consulta: cartografía documental y notas locales",
-  "entryCount": 335,
+  "entryCount": 339,
   "tomeCount": 8,
   "dossiers": 8,
   "economyEntries": 28,
@@ -26,5 +26,7 @@
   ],
   "integration": "Foroactivo mediante contenedor #ae-biblioteca-app y maestro condicional",
   "interfaceVersion": "1.1.0",
-  "readerDesign": "Índice ornamentado, seis controles iconográficos, notas conservadas y retorno al salón"
+  "readerDesign": "Índice ornamentado, seis controles iconográficos, notas conservadas y retorno al salón",
+  "regionalCreatures": 80,
+  "supplementCreatures": 4
 }
