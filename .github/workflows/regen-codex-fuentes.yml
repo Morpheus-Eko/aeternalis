@@ -58,3 +58,5 @@ jobs:
             git commit -m "build(codex): regenerar índice con nuevas fuentes y suplemento"
             git push origin HEAD:codex-fuentes-nov2026-supermapa-bestiario
           fi
+
+# Reejecución final tras incorporar las equivalencias divinas históricas.
