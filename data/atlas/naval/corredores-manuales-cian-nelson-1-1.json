@@ -11,15 +11,112 @@
   "encoding": "deflate-base64",
   "packed": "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",
   "stats": {
-    "nodes": 82,
-    "edges": 89,
+    "nodes": 83,
+    "edges": 91,
     "components": 3,
-    "polylinePoints": 535,
-    "tracePixelLengthApprox": 14021
+    "polylinePoints": 553,
+    "tracePixelLengthApprox": 14527
   },
   "notes": [
     "Cada arista sigue una línea celeste del mapa aportado por el autor; algunas líneas no se tocan y permanecen separadas.",
     "El trazo representa corredores dibujados, no confirma calado, infraestructura ni velocidad en cauces interiores.",
-    "Se mantiene la red histórica y la malla de agua roja como apoyo; este archivo almacena geometría nueva explícita."
-  ]
+    "Se mantiene la red histórica y la malla de agua roja como apoyo; este archivo almacena geometría nueva explícita.",
+    "Circuito insular de la Isla de la Reina conservado como dos semiarcos que se reúnen en una bifurcación, evitando perder su navegación circular."
+  ],
+  "extensions": {
+    "nodes": [
+      [
+        1948,
+        111
+      ]
+    ],
+    "edges": [
+      {
+        "a": 0,
+        "b": 82,
+        "p": [
+          [
+            1816,
+            213
+          ],
+          [
+            1810,
+            175
+          ],
+          [
+            1812,
+            150
+          ],
+          [
+            1830,
+            102
+          ],
+          [
+            1862,
+            90
+          ],
+          [
+            1898,
+            90
+          ],
+          [
+            1924,
+            95
+          ],
+          [
+            1948,
+            111
+          ]
+        ],
+        "length": 250
+      },
+      {
+        "a": 82,
+        "b": 0,
+        "p": [
+          [
+            1948,
+            111
+          ],
+          [
+            1958,
+            118
+          ],
+          [
+            1972,
+            148
+          ],
+          [
+            1974,
+            174
+          ],
+          [
+            1966,
+            184
+          ],
+          [
+            1928,
+            209
+          ],
+          [
+            1907,
+            216
+          ],
+          [
+            1851,
+            222
+          ],
+          [
+            1821,
+            221
+          ],
+          [
+            1816,
+            213
+          ]
+        ],
+        "length": 256
+      }
+    ]
+  }
 }
