@@ -1,0 +1,6948 @@
+{
+  "schema": "aeternalis-concordancias-v1",
+  "version": "1.0.0",
+  "type": "referencias-explicitas",
+  "incoming": {
+    "atlas:amatsura": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "escalas-de-agua",
+        "title": "Puertos, bahías y escalas fluviales"
+      },
+      {
+        "tome": "atlas",
+        "entry": "tetsumori",
+        "title": "Tetsumori"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yukishima",
+        "title": "Yukishima"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kazehara",
+        "title": "Kazehara"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yugen-amatsura",
+        "title": "Amatsura · Isla principal"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yugen-tridente",
+        "title": "Amatsura · El Tridente"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "catalogo",
+        "title": "Catálogo de especies por territorio"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-01",
+        "title": "Kitsune de Silla"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-02",
+        "title": "Kitsune de Nueve Colas"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-03",
+        "title": "Tanuki de los Arrozales"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-04",
+        "title": "Kamaitachi"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-05",
+        "title": "Okuri-inu"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-06",
+        "title": "Nekomata"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-07",
+        "title": "Baku"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-08",
+        "title": "Nue"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-09",
+        "title": "Tsuchinoko"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-10",
+        "title": "Nozuchi"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-11",
+        "title": "Ōmukade"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-12",
+        "title": "Tsuchigumo"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-13",
+        "title": "Jorōgumo"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-14",
+        "title": "Kirin"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-15",
+        "title": "Komainu"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-16",
+        "title": "Yamawaro"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-17",
+        "title": "Yamabiko"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-18",
+        "title": "Kudan"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-19",
+        "title": "Jubokko"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-20",
+        "title": "Kodama"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-21",
+        "title": "Nuppeppō"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-22",
+        "title": "Oni de Montaña"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-23",
+        "title": "Kappa"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-24",
+        "title": "Suiko"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-25",
+        "title": "Ōnamazu"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-26",
+        "title": "Kawauso"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-27",
+        "title": "Mizuchi"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-28",
+        "title": "Ushi-oni"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-29",
+        "title": "Umibōzu"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-30",
+        "title": "Shachihoko"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-31",
+        "title": "Bake-kujira"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-32",
+        "title": "Koromodako"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-33",
+        "title": "Isonade"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-34",
+        "title": "Ningyo"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-35",
+        "title": "Sazae-oni"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-36",
+        "title": "Hōnengyo"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-37",
+        "title": "Wani de Arrecife"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-38",
+        "title": "Tengu de Acantilado"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-39",
+        "title": "Basan"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "yugen-40",
+        "title": "Raijū de Tormenta"
+      },
+      {
+        "tome": "personajes",
+        "entry": "ozma",
+        "title": "Ozma el Bardo"
+      },
+      {
+        "tome": "historia",
+        "entry": "eldoria-252",
+        "title": "Eldoria y la independencia Yūgen (año 252)"
+      },
+      {
+        "tome": "historia",
+        "entry": "tratados-yugen-932",
+        "title": "Tratados militares Yūgen durante la Guerra de Northia"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-reeve",
+        "title": "Ducado de Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-llanuras",
+        "title": "Ducado de las Llanuras"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-bosqueniebla",
+        "title": "Bosqueniebla"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-isla-negra",
+        "title": "Isla Negra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-isla-reina",
+        "title": "Isla de la Reina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-zafiro-norte",
+        "title": "Isla Zafiro — Norte"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-zafiro-sur",
+        "title": "Isla Zafiro — Sur"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-026",
+        "title": "Colinabruma"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-027",
+        "title": "Engerfrost"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-028",
+        "title": "Engerlass"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-029",
+        "title": "Atanner"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-030",
+        "title": "Riwer"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-031",
+        "title": "Nyde"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-032",
+        "title": "Liff"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-033",
+        "title": "Alto Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-034",
+        "title": "Villalago"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-035",
+        "title": "Bajo Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-036",
+        "title": "Fuerte Hydell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-037",
+        "title": "Archlond"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-039",
+        "title": "Puerto Volker"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-040",
+        "title": "Puerto Elizabeth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-041",
+        "title": "Lothom"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-042",
+        "title": "Faro Crepuscular"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-043",
+        "title": "Puerto del Ahogado"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-044",
+        "title": "Fuerte Elyssfor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-045",
+        "title": "Monasterio Celendyr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-046",
+        "title": "Kyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-047",
+        "title": "Cyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-048",
+        "title": "Atalaya del Búho"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-049",
+        "title": "Fortaleza del Alba"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-050",
+        "title": "Fuerte Nurtac"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-051",
+        "title": "Puerto del Sol"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-052",
+        "title": "Bahía Coral"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-053",
+        "title": "Decamino"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-054",
+        "title": "Puerto de la Luna"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-055",
+        "title": "Marina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-056",
+        "title": "Bosquemiel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-057",
+        "title": "Guardiavieja"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-058",
+        "title": "Torres Viejas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-103",
+        "title": "Belluart"
+      },
+      {
+        "tome": "historia",
+        "entry": "ennor-defensa-225",
+        "title": "Pactos de defensa de Ennor (año 225)"
+      },
+      {
+        "tome": "historia",
+        "entry": "arcadia-935",
+        "title": "Constitución de Arcadia (año 935)"
+      },
+      {
+        "tome": "economia",
+        "entry": "avalon-navios",
+        "title": "Ávalon: armadas, comercio y puertos"
+      },
+      {
+        "tome": "economia",
+        "entry": "circuitos-arcadia",
+        "title": "Arcadia: vínculos políticos, no red automática de comercio"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-bosqueniebla": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-026",
+        "title": "Colinabruma"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-027",
+        "title": "Engerfrost"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-028",
+        "title": "Engerlass"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-041",
+        "title": "Lothom"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-042",
+        "title": "Faro Crepuscular"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-043",
+        "title": "Puerto del Ahogado"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-isla-negra": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-044",
+        "title": "Fuerte Elyssfor"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-isla-reina": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-039",
+        "title": "Puerto Volker"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-040",
+        "title": "Puerto Elizabeth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-058",
+        "title": "Torres Viejas"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-llanuras": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-029",
+        "title": "Atanner"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-030",
+        "title": "Riwer"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-036",
+        "title": "Fuerte Hydell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-037",
+        "title": "Archlond"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-045",
+        "title": "Monasterio Celendyr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-046",
+        "title": "Kyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-047",
+        "title": "Cyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-049",
+        "title": "Fortaleza del Alba"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-place-026": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-027": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-028": [
+      {
+        "tome": "historia",
+        "entry": "capilla-umbra",
+        "title": "Capilla de la Eterna Penitencia y Piedra Umbra"
+      },
+      {
+        "tome": "economia",
+        "entry": "umbra-engerlass",
+        "title": "Engerlass: Piedra Umbra"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-029": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-030": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-031": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-032": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-033": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-034": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-035": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-036": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-037": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-039": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-040": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-041": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-042": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-043": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-044": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-045": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-046": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-047": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-048": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-049": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-050": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-051": [
+      {
+        "tome": "economia",
+        "entry": "avalon-navios",
+        "title": "Ávalon: armadas, comercio y puertos"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-052": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-053": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-054": [
+      {
+        "tome": "historia",
+        "entry": "ennor-zafiro",
+        "title": "Relación naval y comercial Eirae–Isla Zafiro"
+      },
+      {
+        "tome": "economia",
+        "entry": "eirae-mercados",
+        "title": "Eirae: comercio internacional y finanzas"
+      },
+      {
+        "tome": "economia",
+        "entry": "avalon-navios",
+        "title": "Ávalon: armadas, comercio y puertos"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-055": [
+      {
+        "tome": "historia",
+        "entry": "ennor-zafiro",
+        "title": "Relación naval y comercial Eirae–Isla Zafiro"
+      },
+      {
+        "tome": "economia",
+        "entry": "eirae-mercados",
+        "title": "Eirae: comercio internacional y finanzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-056": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-057": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-058": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-place-103": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:avalon-reeve": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-031",
+        "title": "Nyde"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-032",
+        "title": "Liff"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-033",
+        "title": "Alto Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-034",
+        "title": "Villalago"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-035",
+        "title": "Bajo Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-048",
+        "title": "Atalaya del Búho"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-103",
+        "title": "Belluart"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-zafiro-norte": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-050",
+        "title": "Fuerte Nurtac"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-051",
+        "title": "Puerto del Sol"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-052",
+        "title": "Bahía Coral"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-053",
+        "title": "Decamino"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:avalon-zafiro-sur": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-054",
+        "title": "Puerto de la Luna"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-055",
+        "title": "Marina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-056",
+        "title": "Bosquemiel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-057",
+        "title": "Guardiavieja"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:bergheim": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "escalas-de-agua",
+        "title": "Puertos, bahías y escalas fluviales"
+      },
+      {
+        "tome": "atlas",
+        "entry": "torvask",
+        "title": "Torvask"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-ventisca",
+        "title": "Montañas de la Ventisca"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-guardianas",
+        "title": "Montañas Guardianas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-bestias",
+        "title": "Montañas de las Bestias"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-mar",
+        "title": "Montañas del Mar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-007",
+        "title": "Rabbenjorg"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-008",
+        "title": "Mossgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-009",
+        "title": "Fjoll"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-010",
+        "title": "Jorundathr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-011",
+        "title": "Paso de Lory’ell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-013",
+        "title": "Fortaleza Fjellgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-015",
+        "title": "Alhem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-016",
+        "title": "Vatnar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-019",
+        "title": "Skaldal"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-020",
+        "title": "Valgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-021",
+        "title": "Valstath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-022",
+        "title": "Fjjord"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-023",
+        "title": "Haldra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-024",
+        "title": "Rhunorat"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-100",
+        "title": "Vargheim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-101",
+        "title": "Ulfvik"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-102",
+        "title": "Cavernas de Varnok"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "catalogo",
+        "title": "Catálogo de especies por territorio"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-01",
+        "title": "Huargo de Valgard"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-02",
+        "title": "Amarok de las Cumbres"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-03",
+        "title": "Garm del Desfiladero"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-04",
+        "title": "Lobo de Sköll"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-05",
+        "title": "Oso Jötunn"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-06",
+        "title": "Oso Berserkr"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-07",
+        "title": "Lince de Yule"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-08",
+        "title": "Cù-Sìth Montaraz"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-09",
+        "title": "Jabalí de Gullin"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-10",
+        "title": "Verraco de Sæhrímnir"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-11",
+        "title": "Alce de Eikþyrnir"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-12",
+        "title": "Cabra de Heiðrún"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-13",
+        "title": "Uro de Auðumbla"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-14",
+        "title": "Cuervo Arpía"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-15",
+        "title": "Tatzelwurm"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-16",
+        "title": "Lindwurm de las Grietas"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-17",
+        "title": "Zmey de Tres Fauces"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-18",
+        "title": "Nidógrido de las Raíces"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-19",
+        "title": "Grendel de las Turberas"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-20",
+        "title": "Trol de Pedernal"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-21",
+        "title": "Wolpertinger Alpino"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-22",
+        "title": "Ratatosk de Corteza"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-23",
+        "title": "Krampus de los Riscos"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-24",
+        "title": "Basilisco de Caverna"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-25",
+        "title": "Fáfnir de las Vetas"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-26",
+        "title": "Nøkk de los Lagos"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-27",
+        "title": "Afanc Glacial"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-28",
+        "title": "Dobharchú"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-29",
+        "title": "Gusano de Jörmund"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-30",
+        "title": "Vodian de Turbera"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-31",
+        "title": "Kraken de los Fiordos"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-32",
+        "title": "Hafgufa"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-33",
+        "title": "Lyngbakr"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-34",
+        "title": "Iku-Turso"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-35",
+        "title": "Akhlut"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-36",
+        "title": "Selkie de Fiordo"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-37",
+        "title": "Jörmundr Abisal"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-38",
+        "title": "Valravn"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-39",
+        "title": "Águila de Hræsvelgr"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "bergheim-40",
+        "title": "Murciélago de la Mare"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hedda",
+        "title": "Hedda"
+      },
+      {
+        "tome": "personajes",
+        "entry": "rhollden",
+        "title": "Rhollden"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "lifsatt",
+        "title": "Lífsátt"
+      },
+      {
+        "tome": "historia",
+        "entry": "arcadia-935",
+        "title": "Constitución de Arcadia (año 935)"
+      },
+      {
+        "tome": "historia",
+        "entry": "cierre-fronteras-918",
+        "title": "Cierre de Isilme y embargo del metal Nox"
+      },
+      {
+        "tome": "economia",
+        "entry": "alimentos-bergheim",
+        "title": "Bergheim: abastecimiento alimentario"
+      },
+      {
+        "tome": "economia",
+        "entry": "circuitos-arcadia",
+        "title": "Arcadia: vínculos políticos, no red automática de comercio"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-bestias": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-019",
+        "title": "Skaldal"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-020",
+        "title": "Valgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-021",
+        "title": "Valstath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-024",
+        "title": "Rhunorat"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:bergheim-guardianas": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-008",
+        "title": "Mossgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-009",
+        "title": "Fjoll"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-010",
+        "title": "Jorundathr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-011",
+        "title": "Paso de Lory’ell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-013",
+        "title": "Fortaleza Fjellgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-022",
+        "title": "Fjjord"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-023",
+        "title": "Haldra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-102",
+        "title": "Cavernas de Varnok"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:bergheim-mar": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "atlas",
+        "entry": "torvask",
+        "title": "Torvask"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-015",
+        "title": "Alhem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-016",
+        "title": "Vatnar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:bergheim-place-007": [
+      {
+        "tome": "economia",
+        "entry": "rabenjjord",
+        "title": "Rabenjjord"
+      },
+      {
+        "tome": "economia",
+        "entry": "rabbenjorg-madera",
+        "title": "Rabbenjorg: bosques, madera y tránsito enano"
+      },
+      {
+        "tome": "economia",
+        "entry": "acuerdo-dos-puertas",
+        "title": "Juramento de las Dos Puertas"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-008": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-009": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-010": [
+      {
+        "tome": "economia",
+        "entry": "jorundathr-logistica",
+        "title": "Jorundathr: transporte y reservas"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-011": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-013": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-015": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-016": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-017": [
+      {
+        "tome": "economia",
+        "entry": "rutas",
+        "title": "Rutas comerciales y navegación"
+      },
+      {
+        "tome": "economia",
+        "entry": "grimskar",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "economia",
+        "entry": "grimskar-astilleros",
+        "title": "Grimskar: astilleros de guerra"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-019": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-020": [
+      {
+        "tome": "economia",
+        "entry": "valgard-cria",
+        "title": "Valgard: cría de huargos y monturas"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-021": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-022": [
+      {
+        "tome": "economia",
+        "entry": "fjjord-forja",
+        "title": "Fjjord: forjas de guerra"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-023": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-024": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-100": [
+      {
+        "tome": "economia",
+        "entry": "vargheim-arreos",
+        "title": "Vargheim: corazas y arreos de huargo"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-101": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-place-102": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:bergheim-ventisca": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-007",
+        "title": "Rabbenjorg"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-100",
+        "title": "Vargheim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-101",
+        "title": "Ulfvik"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:elenya": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "escalas-de-agua",
+        "title": "Puertos, bahías y escalas fluviales"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-surkei",
+        "title": "Punta Veneno · Dominios Surkei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-avari",
+        "title": "Infierno Verde · Dominios Avari"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-064",
+        "title": "Ruinas de Latherion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-065",
+        "title": "Fuerte Azgereth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-066",
+        "title": "Ruinas de las Lágrimas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-067",
+        "title": "Bastión Heidrun"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-068",
+        "title": "Guardia Zytheria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-069",
+        "title": "Fohn’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-070",
+        "title": "Torreón Ásdris"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-071",
+        "title": "Loth’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-072",
+        "title": "Alandra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-073",
+        "title": "Ris’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-078",
+        "title": "Atalaya Éyniri"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "catalogo",
+        "title": "Catálogo de especies por territorio"
+      },
+      {
+        "tome": "personajes",
+        "entry": "ozma",
+        "title": "Ozma el Bardo"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos",
+        "title": "Recursos y producción de Elenya"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos-documentados",
+        "title": "Elenya: actividades registradas y vacíos"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Territorios y pertenencia",
+        "section": "territorios"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-avari": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya",
+        "title": "Elenya · territorio de las Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-071",
+        "title": "Loth’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-072",
+        "title": "Alandra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-073",
+        "title": "Ris’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-078",
+        "title": "Atalaya Éyniri"
+      },
+      {
+        "tome": "personajes",
+        "entry": "akari-amarant",
+        "title": "Akari · liderazgo de las Amarant"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos-documentados",
+        "title": "Elenya: actividades registradas y vacíos"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · El camino de las Avari",
+        "section": "avari"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Territorios y pertenencia",
+        "section": "territorios"
+      }
+    ],
+    "atlas:elenya-place-064": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-place-065": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-place-066": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-place-067": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-068": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-069": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-070": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-place-071": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-072": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-073": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      }
+    ],
+    "atlas:elenya-place-078": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Ciudades, aldeas y ruinas",
+        "section": "localidades"
+      }
+    ],
+    "atlas:elenya-surkei": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya",
+        "title": "Elenya · territorio de las Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-064",
+        "title": "Ruinas de Latherion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-065",
+        "title": "Fuerte Azgereth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-066",
+        "title": "Ruinas de las Lágrimas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-067",
+        "title": "Bastión Heidrun"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-068",
+        "title": "Guardia Zytheria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-069",
+        "title": "Fohn’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-070",
+        "title": "Torreón Ásdris"
+      },
+      {
+        "tome": "personajes",
+        "entry": "akari-amarant",
+        "title": "Akari · liderazgo de las Amarant"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos-documentados",
+        "title": "Elenya: actividades registradas y vacíos"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · El camino de las Surkei",
+        "section": "surkei"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Territorios y pertenencia",
+        "section": "territorios"
+      }
+    ],
+    "atlas:ennor": [
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-059",
+        "title": "Eirae"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-060",
+        "title": "Comarca Esmeralda"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-097",
+        "title": "Molino Blanco"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-306",
+        "title": "Dulcesidra"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "historia",
+        "entry": "ennor-defensa-225",
+        "title": "Pactos de defensa de Ennor (año 225)"
+      },
+      {
+        "tome": "economia",
+        "entry": "economia-norin",
+        "title": "Ennor: agricultura, oficios y mediación"
+      },
+      {
+        "tome": "economia",
+        "entry": "gremios-ennor",
+        "title": "Ennor: consejo y representación gremial"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Regiones y territorios",
+        "section": "territorios"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:ennor-place-059": [
+      {
+        "tome": "historia",
+        "entry": "ennor-zafiro",
+        "title": "Relación naval y comercial Eirae–Isla Zafiro"
+      },
+      {
+        "tome": "economia",
+        "entry": "rutas",
+        "title": "Rutas comerciales y navegación"
+      },
+      {
+        "tome": "economia",
+        "entry": "eirae-mercados",
+        "title": "Eirae: comercio internacional y finanzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:ennor-place-060": [
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:ennor-place-097": [
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:ennor-place-306": [
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:escalas-de-agua": [
+      {
+        "tome": "atlas",
+        "entry": "kazehara",
+        "title": "Kazehara"
+      },
+      {
+        "tome": "atlas",
+        "entry": "torvask",
+        "title": "Torvask"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-064",
+        "title": "Ruinas de Latherion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-065",
+        "title": "Fuerte Azgereth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-067",
+        "title": "Bastión Heidrun"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-068",
+        "title": "Guardia Zytheria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-069",
+        "title": "Fohn’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-070",
+        "title": "Torreón Ásdris"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-071",
+        "title": "Loth’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-072",
+        "title": "Alandra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-073",
+        "title": "Ris’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-015",
+        "title": "Alhem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-016",
+        "title": "Vatnar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-081",
+        "title": "Inlyria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-084",
+        "title": "Kale"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-085",
+        "title": "Rhori’len"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-089",
+        "title": "Elv’Thilion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-092",
+        "title": "Ithar'iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-093",
+        "title": "Bahía Calad"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-094",
+        "title": "Bahía Hirion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-307",
+        "title": "Aethelas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-308",
+        "title": "Baelwyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-310",
+        "title": "Elorian"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-314",
+        "title": "Cyn’dorei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-315",
+        "title": "Er’yelia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-012",
+        "title": "Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-014",
+        "title": "Faro Durgath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-305",
+        "title": "Rinnos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-035",
+        "title": "Bajo Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-036",
+        "title": "Fuerte Hydell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-039",
+        "title": "Puerto Volker"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-040",
+        "title": "Puerto Elizabeth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-042",
+        "title": "Faro Crepuscular"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-043",
+        "title": "Puerto del Ahogado"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-044",
+        "title": "Fuerte Elyssfor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-045",
+        "title": "Monasterio Celendyr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-047",
+        "title": "Cyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-049",
+        "title": "Fortaleza del Alba"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-050",
+        "title": "Fuerte Nurtac"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-051",
+        "title": "Puerto del Sol"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-052",
+        "title": "Bahía Coral"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-054",
+        "title": "Puerto de la Luna"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-055",
+        "title": "Marina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-057",
+        "title": "Guardiavieja"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-058",
+        "title": "Torres Viejas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-103",
+        "title": "Belluart"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-059",
+        "title": "Eirae"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-060",
+        "title": "Comarca Esmeralda"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-306",
+        "title": "Dulcesidra"
+      },
+      {
+        "tome": "economia",
+        "entry": "rutas",
+        "title": "Rutas comerciales y navegación"
+      },
+      {
+        "tome": "economia",
+        "entry": "red-intercambio",
+        "title": "Circuitos económicos del mundo conocido"
+      },
+      {
+        "tome": "economia",
+        "entry": "kazehara-pesquerias",
+        "title": "Kazehara: pesca y comercio costero"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos-documentados",
+        "title": "Elenya: actividades registradas y vacíos"
+      }
+    ],
+    "atlas:isilme": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-fallenor",
+        "title": "Meseta de Fallenor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-galanor",
+        "title": "Praderas de Galanor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-ithariamil",
+        "title": "Valle de Ithar’iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-025",
+        "title": "Salones Dorados"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-079",
+        "title": "Aurelith"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-080",
+        "title": "Ifnolir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-081",
+        "title": "Inlyria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-083",
+        "title": "Essëa"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-084",
+        "title": "Kale"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-085",
+        "title": "Rhori’len"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-087",
+        "title": "Syrann"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-088",
+        "title": "Galathir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-089",
+        "title": "Elv’Thilion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-092",
+        "title": "Ithar'iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-093",
+        "title": "Bahía Calad"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-094",
+        "title": "Bahía Hirion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-307",
+        "title": "Aethelas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-308",
+        "title": "Baelwyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-309",
+        "title": "Sylvanis"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-310",
+        "title": "Elorian"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-311",
+        "title": "Khal’doril"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-312",
+        "title": "Eledhyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-313",
+        "title": "Sytenth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-314",
+        "title": "Cyn’dorei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-315",
+        "title": "Er’yelia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-319",
+        "title": "Ouriler"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-320",
+        "title": "Bastión Fael’nir"
+      },
+      {
+        "tome": "historia",
+        "entry": "eldoria-252",
+        "title": "Eldoria y la independencia Yūgen (año 252)"
+      },
+      {
+        "tome": "historia",
+        "entry": "cierre-fronteras-918",
+        "title": "Cierre de Isilme y embargo del metal Nox"
+      },
+      {
+        "tome": "historia",
+        "entry": "tratados-yugen-932",
+        "title": "Tratados militares Yūgen durante la Guerra de Northia"
+      },
+      {
+        "tome": "economia",
+        "entry": "isilme-artes",
+        "title": "Isilme: artesanía, arquería y saberes"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-fallenor": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme",
+        "title": "Isilme"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-025",
+        "title": "Salones Dorados"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-079",
+        "title": "Aurelith"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-087",
+        "title": "Syrann"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-088",
+        "title": "Galathir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-089",
+        "title": "Elv’Thilion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-310",
+        "title": "Elorian"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-311",
+        "title": "Khal’doril"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-312",
+        "title": "Eledhyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-313",
+        "title": "Sytenth"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:isilme-galanor": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme",
+        "title": "Isilme"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-080",
+        "title": "Ifnolir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-081",
+        "title": "Inlyria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-083",
+        "title": "Essëa"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-084",
+        "title": "Kale"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-085",
+        "title": "Rhori’len"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-314",
+        "title": "Cyn’dorei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-320",
+        "title": "Bastión Fael’nir"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:isilme-ithariamil": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme",
+        "title": "Isilme"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-092",
+        "title": "Ithar'iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-093",
+        "title": "Bahía Calad"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-094",
+        "title": "Bahía Hirion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-307",
+        "title": "Aethelas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-308",
+        "title": "Baelwyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-309",
+        "title": "Sylvanis"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-315",
+        "title": "Er’yelia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-319",
+        "title": "Ouriler"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:isilme-place-025": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-079": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-080": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-081": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-083": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-084": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-085": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-087": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-088": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-089": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-092": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-093": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-094": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-307": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-308": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-309": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-310": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-311": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-312": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-313": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-314": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-315": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-319": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:isilme-place-320": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-sierras",
+        "title": "Montañas de Neithem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-rocas",
+        "title": "Las Rocas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-valle",
+        "title": "Valle de Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-001",
+        "title": "Neithem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-002",
+        "title": "Vruhm"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-003",
+        "title": "Dhalgrim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-004",
+        "title": "La Torre Blanca"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-006",
+        "title": "Colina Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-012",
+        "title": "Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-014",
+        "title": "Faro Durgath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-038",
+        "title": "Fortaleza Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-299",
+        "title": "Ventia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-300",
+        "title": "Minas de Rhoslekk"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-301",
+        "title": "Minas de Dürnag"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-302",
+        "title": "Viejo Gündhor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-303",
+        "title": "Vallepiedra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-304",
+        "title": "Kinnor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-305",
+        "title": "Rinnos"
+      },
+      {
+        "tome": "historia",
+        "entry": "arcadia-935",
+        "title": "Constitución de Arcadia (año 935)"
+      },
+      {
+        "tome": "historia",
+        "entry": "cierre-fronteras-918",
+        "title": "Cierre de Isilme y embargo del metal Nox"
+      },
+      {
+        "tome": "economia",
+        "entry": "mineria-enana",
+        "title": "Kargast: minas, metal e ingeniería"
+      },
+      {
+        "tome": "economia",
+        "entry": "circuitos-arcadia",
+        "title": "Arcadia: vínculos políticos, no red automática de comercio"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-001": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-002": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-003": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-004": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-006": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-012": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-014": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-038": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-299": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-300": [
+      {
+        "tome": "economia",
+        "entry": "mineria-enana",
+        "title": "Kargast: minas, metal e ingeniería"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-301": [
+      {
+        "tome": "economia",
+        "entry": "mineria-enana",
+        "title": "Kargast: minas, metal e ingeniería"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-302": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-303": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-304": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-place-305": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:kargast-rocas": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast",
+        "title": "Kargast"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-002",
+        "title": "Vruhm"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-006",
+        "title": "Colina Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-302",
+        "title": "Viejo Gündhor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-303",
+        "title": "Vallepiedra"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:kargast-sierras": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast",
+        "title": "Kargast"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-001",
+        "title": "Neithem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-003",
+        "title": "Dhalgrim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-004",
+        "title": "La Torre Blanca"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-038",
+        "title": "Fortaleza Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-299",
+        "title": "Ventia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-300",
+        "title": "Minas de Rhoslekk"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-301",
+        "title": "Minas de Dürnag"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-304",
+        "title": "Kinnor"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:kargast-valle": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast",
+        "title": "Kargast"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-012",
+        "title": "Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-014",
+        "title": "Faro Durgath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-305",
+        "title": "Rinnos"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:kazehara": [
+      {
+        "tome": "economia",
+        "entry": "kazehara-pesquerias",
+        "title": "Kazehara: pesca y comercio costero"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair"
+      },
+      {
+        "tome": "atlas",
+        "entry": "explorar-territorios",
+        "title": "Índice geográfico de los reinos"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-vahirak",
+        "title": "Territorios del clan Vah’Irak"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-vahamay",
+        "title": "Territorios del clan Vah’amay"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-074",
+        "title": "Fedethrill"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-075",
+        "title": "Driadem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-076",
+        "title": "Ianelya"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-077",
+        "title": "Coriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-104",
+        "title": "Thyriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-105",
+        "title": "Dael’enor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-106",
+        "title": "Lothien"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "economia",
+        "entry": "sinhair-caza",
+        "title": "Seri’asak: caza y comunidades del bosque"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-074": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-075": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-076": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-077": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-104": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-105": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-place-106": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:seriasak-vahamay": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak",
+        "title": "Seri’asak"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-075",
+        "title": "Driadem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-077",
+        "title": "Coriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-106",
+        "title": "Lothien"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Regiones y territorios",
+        "section": "territorios"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Los dos clanes",
+        "section": "clanes"
+      }
+    ],
+    "atlas:seriasak-vahirak": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak",
+        "title": "Seri’asak"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-074",
+        "title": "Fedethrill"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-076",
+        "title": "Ianelya"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-104",
+        "title": "Thyriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-105",
+        "title": "Dael’enor"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Regiones y territorios",
+        "section": "territorios"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Los dos clanes",
+        "section": "clanes"
+      }
+    ],
+    "atlas:tetsumori": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yukishima",
+        "title": "Yukishima"
+      },
+      {
+        "tome": "economia",
+        "entry": "rutas",
+        "title": "Rutas comerciales y navegación"
+      },
+      {
+        "tome": "economia",
+        "entry": "tetsumori-cosechas",
+        "title": "Tetsumori: agricultura y graneros"
+      },
+      {
+        "tome": "economia",
+        "entry": "yukishima-hierro",
+        "title": "Yukishima: hierro de las montañas"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:torvask": [
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "economia",
+        "entry": "rutas",
+        "title": "Rutas comerciales y navegación"
+      },
+      {
+        "tome": "economia",
+        "entry": "grimskar-astilleros",
+        "title": "Grimskar: astilleros de guerra"
+      },
+      {
+        "tome": "economia",
+        "entry": "torvask-servicios",
+        "title": "Torvask: comercio, aranceles y compañías"
+      },
+      {
+        "tome": "economia",
+        "entry": "alimentos-bergheim",
+        "title": "Bergheim: abastecimiento alimentario"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "atlas:yugen-amatsura": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen"
+      },
+      {
+        "tome": "atlas",
+        "entry": "tetsumori",
+        "title": "Tetsumori"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yukishima",
+        "title": "Yukishima"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:yugen-tridente": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kazehara",
+        "title": "Kazehara"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Regiones y territorios",
+        "section": "territorios"
+      }
+    ],
+    "atlas:yukishima": [
+      {
+        "tome": "economia",
+        "entry": "tetsumori-cosechas",
+        "title": "Tetsumori: agricultura y graneros"
+      },
+      {
+        "tome": "economia",
+        "entry": "yukishima-hierro",
+        "title": "Yukishima: hierro de las montañas"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Ciudades, aldeas y lugares",
+        "section": "localidades"
+      }
+    ],
+    "bestiario:bergheim-01": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "bestiario:bergheim-11": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "bestiario:bergheim-31": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "bestiario:yugen-01": [
+      {
+        "tome": "atlas",
+        "entry": "tetsumori",
+        "title": "Tetsumori"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "bestiario:yugen-03": [
+      {
+        "tome": "atlas",
+        "entry": "tetsumori",
+        "title": "Tetsumori"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "bestiario:yugen-23": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Fauna y Bestiario",
+        "section": "fauna"
+      }
+    ],
+    "economia:acuerdo-dos-puertas": [
+      {
+        "tome": "economia",
+        "entry": "rabbenjorg-madera",
+        "title": "Rabbenjorg: bosques, madera y tránsito enano"
+      },
+      {
+        "tome": "economia",
+        "entry": "mineria-enana",
+        "title": "Kargast: minas, metal e ingeniería"
+      }
+    ],
+    "economia:alimentos-bergheim": [
+      {
+        "tome": "historia",
+        "entry": "cierre-fronteras-918",
+        "title": "Cierre de Isilme y embargo del metal Nox"
+      },
+      {
+        "tome": "economia",
+        "entry": "torvask-servicios",
+        "title": "Torvask: comercio, aranceles y compañías"
+      }
+    ],
+    "economia:avalon-navios": [
+      {
+        "tome": "historia",
+        "entry": "ennor-defensa-225",
+        "title": "Pactos de defensa de Ennor (año 225)"
+      }
+    ],
+    "economia:circuitos-arcadia": [
+      {
+        "tome": "historia",
+        "entry": "arcadia-935",
+        "title": "Constitución de Arcadia (año 935)"
+      }
+    ],
+    "economia:eirae-mercados": [
+      {
+        "tome": "historia",
+        "entry": "ennor-zafiro",
+        "title": "Relación naval y comercial Eirae–Isla Zafiro"
+      },
+      {
+        "tome": "economia",
+        "entry": "red-intercambio",
+        "title": "Circuitos económicos del mundo conocido"
+      },
+      {
+        "tome": "economia",
+        "entry": "economia-norin",
+        "title": "Ennor: agricultura, oficios y mediación"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:elenya-recursos": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Recursos, minería y comercio",
+        "section": "economia"
+      }
+    ],
+    "economia:elenya-recursos-documentados": [
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos",
+        "title": "Recursos y producción de Elenya"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Recursos, minería y comercio",
+        "section": "economia"
+      }
+    ],
+    "economia:fjjord-forja": [
+      {
+        "tome": "economia",
+        "entry": "vargheim-arreos",
+        "title": "Vargheim: corazas y arreos de huargo"
+      },
+      {
+        "tome": "economia",
+        "entry": "jorundathr-logistica",
+        "title": "Jorundathr: transporte y reservas"
+      }
+    ],
+    "economia:grimskar-astilleros": [
+      {
+        "tome": "economia",
+        "entry": "grimskar",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "economia",
+        "entry": "red-intercambio",
+        "title": "Circuitos económicos del mundo conocido"
+      },
+      {
+        "tome": "economia",
+        "entry": "rabbenjorg-madera",
+        "title": "Rabbenjorg: bosques, madera y tránsito enano"
+      },
+      {
+        "tome": "economia",
+        "entry": "torvask-servicios",
+        "title": "Torvask: comercio, aranceles y compañías"
+      }
+    ],
+    "economia:isilme-artes": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:jorundathr-logistica": [
+      {
+        "tome": "economia",
+        "entry": "fjjord-forja",
+        "title": "Fjjord: forjas de guerra"
+      },
+      {
+        "tome": "economia",
+        "entry": "valgard-cria",
+        "title": "Valgard: cría de huargos y monturas"
+      }
+    ],
+    "economia:mineria-enana": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:oficios": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Recursos, minería y comercio",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:rabbenjorg-madera": [
+      {
+        "tome": "economia",
+        "entry": "rabenjjord",
+        "title": "Rabenjjord"
+      },
+      {
+        "tome": "economia",
+        "entry": "red-intercambio",
+        "title": "Circuitos económicos del mundo conocido"
+      },
+      {
+        "tome": "economia",
+        "entry": "grimskar-astilleros",
+        "title": "Grimskar: astilleros de guerra"
+      },
+      {
+        "tome": "economia",
+        "entry": "vargheim-arreos",
+        "title": "Vargheim: corazas y arreos de huargo"
+      },
+      {
+        "tome": "economia",
+        "entry": "jorundathr-logistica",
+        "title": "Jorundathr: transporte y reservas"
+      },
+      {
+        "tome": "economia",
+        "entry": "acuerdo-dos-puertas",
+        "title": "Juramento de las Dos Puertas"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:rabenjjord": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      }
+    ],
+    "economia:rutas": [
+      {
+        "tome": "atlas",
+        "entry": "escalas-de-agua",
+        "title": "Puertos, bahías y escalas fluviales"
+      },
+      {
+        "tome": "atlas",
+        "entry": "torvask",
+        "title": "Torvask"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-059",
+        "title": "Eirae"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Accesos fluviales y litorales",
+        "section": "navegacion"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Recursos, minería y comercio",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Oficios, recursos y producción",
+        "section": "economia"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:sinhair-caza": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:tetsumori-cosechas": [
+      {
+        "tome": "economia",
+        "entry": "red-intercambio",
+        "title": "Circuitos económicos del mundo conocido"
+      },
+      {
+        "tome": "economia",
+        "entry": "yukishima-hierro",
+        "title": "Yukishima: hierro de las montañas"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:torvask-servicios": [
+      {
+        "tome": "economia",
+        "entry": "grimskar-astilleros",
+        "title": "Grimskar: astilleros de guerra"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:umbra-engerlass": [
+      {
+        "tome": "historia",
+        "entry": "capilla-umbra",
+        "title": "Capilla de la Eterna Penitencia y Piedra Umbra"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "economia:valgard-cria": [
+      {
+        "tome": "economia",
+        "entry": "vargheim-arreos",
+        "title": "Vargheim: corazas y arreos de huargo"
+      },
+      {
+        "tome": "economia",
+        "entry": "jorundathr-logistica",
+        "title": "Jorundathr: transporte y reservas"
+      }
+    ],
+    "economia:vargheim-arreos": [
+      {
+        "tome": "economia",
+        "entry": "fjjord-forja",
+        "title": "Fjjord: forjas de guerra"
+      },
+      {
+        "tome": "economia",
+        "entry": "valgard-cria",
+        "title": "Valgard: cría de huargos y monturas"
+      }
+    ],
+    "economia:yukishima-hierro": [
+      {
+        "tome": "economia",
+        "entry": "tetsumori-cosechas",
+        "title": "Tetsumori: agricultura y graneros"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Oficios, recursos y producción",
+        "section": "economia"
+      }
+    ],
+    "historia:alianzas": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "personajes",
+        "entry": "ozma",
+        "title": "Ozma el Bardo"
+      },
+      {
+        "tome": "personajes",
+        "entry": "alrick-lorrell-ii",
+        "title": "Alrick Lorrell II"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Gobierno y organización",
+        "section": "gobierno"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Armas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Relaciones y alianzas",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Fuerzas y tradición militar",
+        "section": "armamento"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Fuerzas y tradición militar",
+        "section": "armamento"
+      }
+    ],
+    "historia:arcadia-935": [
+      {
+        "tome": "historia",
+        "entry": "alianzas",
+        "title": "Alianzas y tratados"
+      },
+      {
+        "tome": "economia",
+        "entry": "circuitos-arcadia",
+        "title": "Arcadia: vínculos políticos, no red automática de comercio"
+      }
+    ],
+    "historia:capilla-umbra": [
+      {
+        "tome": "economia",
+        "entry": "umbra-engerlass",
+        "title": "Engerlass: Piedra Umbra"
+      }
+    ],
+    "historia:cierre-fronteras-918": [
+      {
+        "tome": "economia",
+        "entry": "alimentos-bergheim",
+        "title": "Bergheim: abastecimiento alimentario"
+      },
+      {
+        "tome": "economia",
+        "entry": "isilme-artes",
+        "title": "Isilme: artesanía, arquería y saberes"
+      }
+    ],
+    "historia:confederacion-tres-hojas": [
+      {
+        "tome": "historia",
+        "entry": "alianzas",
+        "title": "Alianzas y tratados"
+      },
+      {
+        "tome": "economia",
+        "entry": "gremios-ennor",
+        "title": "Ennor: consejo y representación gremial"
+      }
+    ],
+    "historia:cronologia": [
+      {
+        "tome": "personajes",
+        "entry": "fendrell-lorrell",
+        "title": "Fendrell de la Casa Lorrell"
+      },
+      {
+        "tome": "personajes",
+        "entry": "querendir",
+        "title": "Querëndir Nhaellya"
+      },
+      {
+        "tome": "personajes",
+        "entry": "fedross-lorrell-iv",
+        "title": "Fedross Lorrell IV"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hajime-kimura",
+        "title": "Hajime Kimura"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hiroko-bushida",
+        "title": "Hiroko Bushida"
+      },
+      {
+        "tome": "personajes",
+        "entry": "alrick-lorrell-ii",
+        "title": "Alrick Lorrell II"
+      },
+      {
+        "tome": "personajes",
+        "entry": "idalia-lorrell",
+        "title": "Idalia Lorrell"
+      },
+      {
+        "tome": "personajes",
+        "entry": "shion-hattori",
+        "title": "Shion Hattori"
+      },
+      {
+        "tome": "personajes",
+        "entry": "olme-v",
+        "title": "Olmë V"
+      },
+      {
+        "tome": "personajes",
+        "entry": "rhollden",
+        "title": "Rhollden"
+      },
+      {
+        "tome": "personajes",
+        "entry": "norren",
+        "title": "Norren"
+      },
+      {
+        "tome": "personajes",
+        "entry": "alatariel",
+        "title": "Alatariel"
+      },
+      {
+        "tome": "personajes",
+        "entry": "eirian",
+        "title": "Eirian"
+      },
+      {
+        "tome": "personajes",
+        "entry": "asha-draash",
+        "title": "Asha Draash"
+      },
+      {
+        "tome": "personajes",
+        "entry": "aeril",
+        "title": "Aeril"
+      },
+      {
+        "tome": "personajes",
+        "entry": "nyssa",
+        "title": "Nyssa"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Origen e historia",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Origen e historia",
+        "section": "origen"
+      }
+    ],
+    "historia:eldoria-252": [
+      {
+        "tome": "historia",
+        "entry": "alianzas",
+        "title": "Alianzas y tratados"
+      }
+    ],
+    "historia:ennor-defensa-225": [
+      {
+        "tome": "historia",
+        "entry": "alianzas",
+        "title": "Alianzas y tratados"
+      },
+      {
+        "tome": "economia",
+        "entry": "avalon-navios",
+        "title": "Ávalon: armadas, comercio y puertos"
+      }
+    ],
+    "historia:ennor-zafiro": [
+      {
+        "tome": "economia",
+        "entry": "eirae-mercados",
+        "title": "Eirae: comercio internacional y finanzas"
+      }
+    ],
+    "historia:tratados-yugen-932": [
+      {
+        "tome": "historia",
+        "entry": "alianzas",
+        "title": "Alianzas y tratados"
+      }
+    ],
+    "medicina:anatomia-amarant": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-elfos": [
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-enanos": [
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-humanos": [
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-montaraces": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-norin": [
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-sinhair": [
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Anatomía y longevidad",
+        "section": "anatomia"
+      }
+    ],
+    "medicina:anatomia-yugen": [
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Presentación del pueblo",
+        "section": "resumen"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Anatomía y longevidad",
+        "section": "anatomia"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Magia Kuro y corrupción",
+        "section": "kuro"
+      }
+    ],
+    "mitologia:adros": [
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "annian",
+        "title": "Annian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhylan",
+        "title": "Rhylan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ivis",
+        "title": "Ivis"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "tyrian",
+        "title": "Tyrian"
+      }
+    ],
+    "mitologia:aero": [
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "philyos",
+        "title": "Philyos"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nimue",
+        "title": "Nimue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "thea",
+        "title": "Thea"
+      }
+    ],
+    "mitologia:annian": [
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "adros",
+        "title": "Adros"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhylan",
+        "title": "Rhylan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ivis",
+        "title": "Ivis"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "tyrian",
+        "title": "Tyrian"
+      }
+    ],
+    "mitologia:anue": [
+      {
+        "tome": "mitologia",
+        "entry": "annian",
+        "title": "Annian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "adros",
+        "title": "Adros"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhylan",
+        "title": "Rhylan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ivis",
+        "title": "Ivis"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "tyrian",
+        "title": "Tyrian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ariah",
+        "title": "Ariah"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:aysu": [
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rowan",
+        "title": "Rowan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "gea",
+        "title": "Gea"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "luell",
+        "title": "Luell"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "mirhlo",
+        "title": "Mirhlo"
+      }
+    ],
+    "mitologia:eko": [
+      {
+        "tome": "atlas",
+        "entry": "kazehara",
+        "title": "Kazehara"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hiroko-bushida",
+        "title": "Hiroko Bushida"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "philyos",
+        "title": "Philyos"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nimue",
+        "title": "Nimue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aero",
+        "title": "Aero"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "thea",
+        "title": "Thea"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Magia Kuro y corrupción",
+        "section": "kuro"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:fay": [
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "june",
+        "title": "June"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhodas",
+        "title": "Rhodas"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyx",
+        "title": "Nyx"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "neoh",
+        "title": "Neoh"
+      }
+    ],
+    "mitologia:gea": [
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rowan",
+        "title": "Rowan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "luell",
+        "title": "Luell"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "mirhlo",
+        "title": "Mirhlo"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aysu",
+        "title": "Aysu"
+      }
+    ],
+    "mitologia:istak": [
+      {
+        "tome": "mitologia",
+        "entry": "philyos",
+        "title": "Philyos"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nimue",
+        "title": "Nimue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aero",
+        "title": "Aero"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "thea",
+        "title": "Thea"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:ivis": [
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "annian",
+        "title": "Annian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "adros",
+        "title": "Adros"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhylan",
+        "title": "Rhylan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "tyrian",
+        "title": "Tyrian"
+      }
+    ],
+    "mitologia:june": [
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhodas",
+        "title": "Rhodas"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyx",
+        "title": "Nyx"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "neoh",
+        "title": "Neoh"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "fay",
+        "title": "Fay"
+      }
+    ],
+    "mitologia:lifsatt": [
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Lífsátt y memoria de los clanes",
+        "section": "lifsatt"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:luell": [
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-023",
+        "title": "Haldra"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rowan",
+        "title": "Rowan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "gea",
+        "title": "Gea"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "mirhlo",
+        "title": "Mirhlo"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aysu",
+        "title": "Aysu"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:mirhlo": [
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rowan",
+        "title": "Rowan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "gea",
+        "title": "Gea"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "luell",
+        "title": "Luell"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aysu",
+        "title": "Aysu"
+      }
+    ],
+    "mitologia:neoh": [
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "june",
+        "title": "June"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhodas",
+        "title": "Rhodas"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyx",
+        "title": "Nyx"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "fay",
+        "title": "Fay"
+      }
+    ],
+    "mitologia:nimue": [
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "philyos",
+        "title": "Philyos"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aero",
+        "title": "Aero"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "thea",
+        "title": "Thea"
+      }
+    ],
+    "mitologia:nyeru": [
+      {
+        "tome": "mitologia",
+        "entry": "june",
+        "title": "June"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhodas",
+        "title": "Rhodas"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyx",
+        "title": "Nyx"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "neoh",
+        "title": "Neoh"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "fay",
+        "title": "Fay"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ariah",
+        "title": "Ariah"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:nyx": [
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "june",
+        "title": "June"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhodas",
+        "title": "Rhodas"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "neoh",
+        "title": "Neoh"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "fay",
+        "title": "Fay"
+      }
+    ],
+    "mitologia:panteones": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Creencias y tradiciones",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:philyos": [
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nimue",
+        "title": "Nimue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aero",
+        "title": "Aero"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "thea",
+        "title": "Thea"
+      }
+    ],
+    "mitologia:rhodas": [
+      {
+        "tome": "mitologia",
+        "entry": "nyeru",
+        "title": "Nyeru"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "june",
+        "title": "June"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nyx",
+        "title": "Nyx"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "neoh",
+        "title": "Neoh"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "fay",
+        "title": "Fay"
+      }
+    ],
+    "mitologia:rhoroe": [
+      {
+        "tome": "mitologia",
+        "entry": "rowan",
+        "title": "Rowan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "gea",
+        "title": "Gea"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "luell",
+        "title": "Luell"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "mirhlo",
+        "title": "Mirhlo"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aysu",
+        "title": "Aysu"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Dioses, cultos y costumbres",
+        "section": "religion"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Dioses, cultos y costumbres",
+        "section": "religion"
+      }
+    ],
+    "mitologia:rhylan": [
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "annian",
+        "title": "Annian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "adros",
+        "title": "Adros"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ivis",
+        "title": "Ivis"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "tyrian",
+        "title": "Tyrian"
+      }
+    ],
+    "mitologia:rowan": [
+      {
+        "tome": "mitologia",
+        "entry": "rhoroe",
+        "title": "Rhoroe"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "gea",
+        "title": "Gea"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "luell",
+        "title": "Luell"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "mirhlo",
+        "title": "Mirhlo"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aysu",
+        "title": "Aysu"
+      }
+    ],
+    "mitologia:thea": [
+      {
+        "tome": "mitologia",
+        "entry": "istak",
+        "title": "Istak"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "philyos",
+        "title": "Philyos"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "nimue",
+        "title": "Nimue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "aero",
+        "title": "Aero"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      }
+    ],
+    "mitologia:tyrian": [
+      {
+        "tome": "mitologia",
+        "entry": "anue",
+        "title": "Anue"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "annian",
+        "title": "Annian"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "adros",
+        "title": "Adros"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "rhylan",
+        "title": "Rhylan"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "ivis",
+        "title": "Ivis"
+      }
+    ],
+    "personajes:aeril": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      }
+    ],
+    "personajes:akari-amarant": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Akari y personajes relevantes",
+        "section": "personajes"
+      }
+    ],
+    "personajes:alatariel": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "personajes",
+        "entry": "eirian",
+        "title": "Eirian"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:alrick-lorrell-ii": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:asha-draash": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      }
+    ],
+    "personajes:eirian": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "personajes",
+        "entry": "alatariel",
+        "title": "Alatariel"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:fedross-lorrell-iv": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:fendrell-lorrell": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:hajime-kimura": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:hedda": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:hiroko-bushida": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hajime-kimura",
+        "title": "Hajime Kimura"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Magia Kuro y corrupción",
+        "section": "kuro"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:idalia-lorrell": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "humanos",
+        "title": "Humanos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:norren": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      }
+    ],
+    "personajes:notables": [
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Akari y personajes relevantes",
+        "section": "personajes"
+      }
+    ],
+    "personajes:nyssa": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      }
+    ],
+    "personajes:olme-v": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "enanos",
+        "title": "Enanos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:ozma": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Akari y personajes relevantes",
+        "section": "personajes"
+      }
+    ],
+    "personajes:querendir": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:rhollden": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "montaraces",
+        "title": "Montaraces · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "personajes:shion-hattori": [
+      {
+        "tome": "personajes",
+        "entry": "notables",
+        "title": "Índice de personajes notables"
+      },
+      {
+        "tome": "razas",
+        "entry": "yugen",
+        "title": "Yūgen · Personas y protagonistas",
+        "section": "personajes"
+      }
+    ],
+    "razas:amarant": [
+      {
+        "tome": "atlas",
+        "entry": "elenya",
+        "title": "Elenya · territorio de las Amarant"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-surkei",
+        "title": "Punta Veneno · Dominios Surkei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-avari",
+        "title": "Infierno Verde · Dominios Avari"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-064",
+        "title": "Ruinas de Latherion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-065",
+        "title": "Fuerte Azgereth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-066",
+        "title": "Ruinas de las Lágrimas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-067",
+        "title": "Bastión Heidrun"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-068",
+        "title": "Guardia Zytheria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-069",
+        "title": "Fohn’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-070",
+        "title": "Torreón Ásdris"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-071",
+        "title": "Loth’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-072",
+        "title": "Alandra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-073",
+        "title": "Ris’Veridan"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-place-078",
+        "title": "Atalaya Éyniri"
+      },
+      {
+        "tome": "bestiario",
+        "entry": "catalogo",
+        "title": "Catálogo de especies por territorio"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-amarant",
+        "title": "Anatomía de las Amarant"
+      },
+      {
+        "tome": "personajes",
+        "entry": "ozma",
+        "title": "Ozma el Bardo"
+      },
+      {
+        "tome": "personajes",
+        "entry": "akari-amarant",
+        "title": "Akari · liderazgo de las Amarant"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "historia",
+        "entry": "ennor-defensa-225",
+        "title": "Pactos de defensa de Ennor (año 225)"
+      },
+      {
+        "tome": "economia",
+        "entry": "elenya-recursos-documentados",
+        "title": "Elenya: actividades registradas y vacíos"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Alianzas y relaciones",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Alianzas y relaciones",
+        "section": "alianzas"
+      }
+    ],
+    "razas:elfos": [
+      {
+        "tome": "atlas",
+        "entry": "isilme",
+        "title": "Isilme"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-fallenor",
+        "title": "Meseta de Fallenor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-galanor",
+        "title": "Praderas de Galanor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-ithariamil",
+        "title": "Valle de Ithar’iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-025",
+        "title": "Salones Dorados"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-079",
+        "title": "Aurelith"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-080",
+        "title": "Ifnolir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-081",
+        "title": "Inlyria"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-083",
+        "title": "Essëa"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-084",
+        "title": "Kale"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-085",
+        "title": "Rhori’len"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-087",
+        "title": "Syrann"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-088",
+        "title": "Galathir"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-089",
+        "title": "Elv’Thilion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-092",
+        "title": "Ithar'iamil"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-093",
+        "title": "Bahía Calad"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-094",
+        "title": "Bahía Hirion"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-307",
+        "title": "Aethelas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-308",
+        "title": "Baelwyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-309",
+        "title": "Sylvanis"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-310",
+        "title": "Elorian"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-311",
+        "title": "Khal’doril"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-312",
+        "title": "Eledhyn"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-313",
+        "title": "Sytenth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-314",
+        "title": "Cyn’dorei"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-315",
+        "title": "Er’yelia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-319",
+        "title": "Ouriler"
+      },
+      {
+        "tome": "atlas",
+        "entry": "isilme-place-320",
+        "title": "Bastión Fael’nir"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-elfos",
+        "title": "Anatomía de Altos Elfos"
+      },
+      {
+        "tome": "personajes",
+        "entry": "fendrell-lorrell",
+        "title": "Fendrell de la Casa Lorrell"
+      },
+      {
+        "tome": "personajes",
+        "entry": "querendir",
+        "title": "Querëndir Nhaellya"
+      },
+      {
+        "tome": "historia",
+        "entry": "eldoria-252",
+        "title": "Eldoria y la independencia Yūgen (año 252)"
+      },
+      {
+        "tome": "economia",
+        "entry": "isilme-artes",
+        "title": "Isilme: artesanía, arquería y saberes"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Origen y mestizaje",
+        "section": "origen"
+      }
+    ],
+    "razas:enanos": [
+      {
+        "tome": "atlas",
+        "entry": "kargast",
+        "title": "Kargast"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-sierras",
+        "title": "Montañas de Neithem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-rocas",
+        "title": "Las Rocas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-valle",
+        "title": "Valle de Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-001",
+        "title": "Neithem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-002",
+        "title": "Vruhm"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-003",
+        "title": "Dhalgrim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-004",
+        "title": "La Torre Blanca"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-006",
+        "title": "Colina Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-012",
+        "title": "Reddas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-014",
+        "title": "Faro Durgath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-038",
+        "title": "Fortaleza Vorhel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-299",
+        "title": "Ventia"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-300",
+        "title": "Minas de Rhoslekk"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-301",
+        "title": "Minas de Dürnag"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-302",
+        "title": "Viejo Gündhor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-303",
+        "title": "Vallepiedra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-304",
+        "title": "Kinnor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kargast-place-305",
+        "title": "Rinnos"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-enanos",
+        "title": "Anatomía de Enanos"
+      },
+      {
+        "tome": "personajes",
+        "entry": "olme-v",
+        "title": "Olmë V"
+      },
+      {
+        "tome": "economia",
+        "entry": "mineria-enana",
+        "title": "Kargast: minas, metal e ingeniería"
+      },
+      {
+        "tome": "economia",
+        "entry": "acuerdo-dos-puertas",
+        "title": "Juramento de las Dos Puertas"
+      }
+    ],
+    "razas:humanos": [
+      {
+        "tome": "atlas",
+        "entry": "avalon",
+        "title": "Ávalon"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-reeve",
+        "title": "Ducado de Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-llanuras",
+        "title": "Ducado de las Llanuras"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-bosqueniebla",
+        "title": "Bosqueniebla"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-isla-negra",
+        "title": "Isla Negra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-isla-reina",
+        "title": "Isla de la Reina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-zafiro-norte",
+        "title": "Isla Zafiro — Norte"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-zafiro-sur",
+        "title": "Isla Zafiro — Sur"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-026",
+        "title": "Colinabruma"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-027",
+        "title": "Engerfrost"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-028",
+        "title": "Engerlass"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-029",
+        "title": "Atanner"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-030",
+        "title": "Riwer"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-031",
+        "title": "Nyde"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-032",
+        "title": "Liff"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-033",
+        "title": "Alto Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-034",
+        "title": "Villalago"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-035",
+        "title": "Bajo Reeve"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-036",
+        "title": "Fuerte Hydell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-037",
+        "title": "Archlond"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-039",
+        "title": "Puerto Volker"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-040",
+        "title": "Puerto Elizabeth"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-041",
+        "title": "Lothom"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-042",
+        "title": "Faro Crepuscular"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-043",
+        "title": "Puerto del Ahogado"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-044",
+        "title": "Fuerte Elyssfor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-045",
+        "title": "Monasterio Celendyr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-046",
+        "title": "Kyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-047",
+        "title": "Cyder"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-048",
+        "title": "Atalaya del Búho"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-049",
+        "title": "Fortaleza del Alba"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-050",
+        "title": "Fuerte Nurtac"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-051",
+        "title": "Puerto del Sol"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-052",
+        "title": "Bahía Coral"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-053",
+        "title": "Decamino"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-054",
+        "title": "Puerto de la Luna"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-055",
+        "title": "Marina"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-056",
+        "title": "Bosquemiel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-057",
+        "title": "Guardiavieja"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-058",
+        "title": "Torres Viejas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "avalon-place-103",
+        "title": "Belluart"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-humanos",
+        "title": "Anatomía de Humanos"
+      },
+      {
+        "tome": "personajes",
+        "entry": "fendrell-lorrell",
+        "title": "Fendrell de la Casa Lorrell"
+      },
+      {
+        "tome": "razas",
+        "entry": "norin",
+        "title": "Nórin · Alianzas y relaciones",
+        "section": "alianzas"
+      }
+    ],
+    "razas:montaraces": [
+      {
+        "tome": "atlas",
+        "entry": "bergheim",
+        "title": "Bergheim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "torvask",
+        "title": "Torvask"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-ventisca",
+        "title": "Montañas de la Ventisca"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-guardianas",
+        "title": "Montañas Guardianas"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-bestias",
+        "title": "Montañas de las Bestias"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-mar",
+        "title": "Montañas del Mar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-007",
+        "title": "Rabbenjorg"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-008",
+        "title": "Mossgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-009",
+        "title": "Fjoll"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-010",
+        "title": "Jorundathr"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-011",
+        "title": "Paso de Lory’ell"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-013",
+        "title": "Fortaleza Fjellgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-015",
+        "title": "Alhem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-016",
+        "title": "Vatnar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-017",
+        "title": "Grimskar"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-019",
+        "title": "Skaldal"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-020",
+        "title": "Valgard"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-021",
+        "title": "Valstath"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-022",
+        "title": "Fjjord"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-023",
+        "title": "Haldra"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-024",
+        "title": "Rhunorat"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-100",
+        "title": "Vargheim"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-101",
+        "title": "Ulfvik"
+      },
+      {
+        "tome": "atlas",
+        "entry": "bergheim-place-102",
+        "title": "Cavernas de Varnok"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-montaraces",
+        "title": "Anatomía de Montaraces"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hedda",
+        "title": "Hedda"
+      },
+      {
+        "tome": "personajes",
+        "entry": "rhollden",
+        "title": "Rhollden"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Origen y mestizaje",
+        "section": "origen"
+      }
+    ],
+    "razas:norin": [
+      {
+        "tome": "atlas",
+        "entry": "ennor",
+        "title": "Ennor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-059",
+        "title": "Eirae"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-060",
+        "title": "Comarca Esmeralda"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-097",
+        "title": "Molino Blanco"
+      },
+      {
+        "tome": "atlas",
+        "entry": "ennor-place-306",
+        "title": "Dulcesidra"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-norin",
+        "title": "Anatomía de Nórin"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "historia",
+        "entry": "ennor-defensa-225",
+        "title": "Pactos de defensa de Ennor (año 225)"
+      },
+      {
+        "tome": "economia",
+        "entry": "economia-norin",
+        "title": "Ennor: agricultura, oficios y mediación"
+      },
+      {
+        "tome": "economia",
+        "entry": "gremios-ennor",
+        "title": "Ennor: consejo y representación gremial"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Gobierno y organización",
+        "section": "gobierno"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Relaciones y alianzas",
+        "section": "alianzas"
+      },
+      {
+        "tome": "razas",
+        "entry": "sinhair",
+        "title": "Sin’hair · Alianzas y relaciones",
+        "section": "alianzas"
+      }
+    ],
+    "razas:sinhair": [
+      {
+        "tome": "atlas",
+        "entry": "seriasak",
+        "title": "Seri’asak"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-vahirak",
+        "title": "Territorios del clan Vah’Irak"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-vahamay",
+        "title": "Territorios del clan Vah’amay"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-074",
+        "title": "Fedethrill"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-075",
+        "title": "Driadem"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-076",
+        "title": "Ianelya"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-077",
+        "title": "Coriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-104",
+        "title": "Thyriel"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-105",
+        "title": "Dael’enor"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-place-106",
+        "title": "Lothien"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-sinhair",
+        "title": "Anatomía de Sin’hair"
+      },
+      {
+        "tome": "historia",
+        "entry": "confederacion-tres-hojas",
+        "title": "Confederación de las Tres Hojas"
+      },
+      {
+        "tome": "economia",
+        "entry": "sinhair-caza",
+        "title": "Seri’asak: caza y comunidades del bosque"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Origen y mestizaje",
+        "section": "origen"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Gobierno y organización",
+        "section": "gobierno"
+      },
+      {
+        "tome": "razas",
+        "entry": "amarant",
+        "title": "Amarant · Relaciones y alianzas",
+        "section": "alianzas"
+      }
+    ],
+    "razas:yugen": [
+      {
+        "tome": "atlas",
+        "entry": "amatsura",
+        "title": "Amatsura"
+      },
+      {
+        "tome": "atlas",
+        "entry": "tetsumori",
+        "title": "Tetsumori"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yukishima",
+        "title": "Yukishima"
+      },
+      {
+        "tome": "atlas",
+        "entry": "kazehara",
+        "title": "Kazehara"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yugen-amatsura",
+        "title": "Amatsura · Isla principal"
+      },
+      {
+        "tome": "atlas",
+        "entry": "yugen-tridente",
+        "title": "Amatsura · El Tridente"
+      },
+      {
+        "tome": "medicina",
+        "entry": "anatomia-yugen",
+        "title": "Anatomía de los Yūgen"
+      },
+      {
+        "tome": "personajes",
+        "entry": "fedross-lorrell-iv",
+        "title": "Fedross Lorrell IV"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hajime-kimura",
+        "title": "Hajime Kimura"
+      },
+      {
+        "tome": "personajes",
+        "entry": "hiroko-bushida",
+        "title": "Hiroko Bushida"
+      },
+      {
+        "tome": "personajes",
+        "entry": "shion-hattori",
+        "title": "Shion Hattori"
+      },
+      {
+        "tome": "mitologia",
+        "entry": "eko",
+        "title": "Eko"
+      },
+      {
+        "tome": "historia",
+        "entry": "eldoria-252",
+        "title": "Eldoria y la independencia Yūgen (año 252)"
+      },
+      {
+        "tome": "historia",
+        "entry": "tratados-yugen-932",
+        "title": "Tratados militares Yūgen durante la Guerra de Northia"
+      },
+      {
+        "tome": "razas",
+        "entry": "elfos",
+        "title": "Altos Elfos · Alianzas y relaciones",
+        "section": "alianzas"
+      }
+    ]
+  },
+  "nodeCount": 335,
+  "edgeCount": 1230
+}

@@ -1,0 +1,32 @@
+# Instalar la Gran Biblioteca v1.0.1 en Foroactivo
+
+El módulo se inicia **únicamente** cuando una página contiene `#ae-biblioteca-app`. No sustituye el Atlas, el Bestiario ni el Tomo de Medicina.
+
+## Con el maestro de Aeternalis
+
+1. Conservar el único cargador maestro (`foroactivo/JS_UNICO_MAESTRO_PEGAR.js`).
+2. Crear una página HTML dedicada o un tema con HTML habilitado.
+3. Pegar íntegramente `foroactivo/HTML_BIBLIOTECA_PEGAR.txt`.
+4. Visitar la página y comprobar portada, lectura de un tomo, búsqueda, retratos y notas privadas.
+
+El maestro detecta el contenedor y carga automáticamente y **en orden**:
+`biblioteca/css/biblioteca.css` → `biblioteca/loader-foroactivo.js` → `biblioteca/fragmento-foroactivo.html` → `biblioteca/js/contenido.js` → `biblioteca/js/biblioteca.js`.
+
+## Sin maestro
+
+Instalar `foroactivo/JS_CARGADOR_BIBLIOTECA_ALTERNATIVO.js` **solo en la página de la Biblioteca**. No utilizar ambos cargadores al mismo tiempo.
+
+## Diagnóstico
+
+En la consola del navegador:
+- `window.AeternalisMaestro.getStatus().biblioteca` deberá informar `state: "loaded"`.
+- `document.getElementById('ae-biblioteca-app').dataset.aetBibliotecaBoot` deberá devolver `"ready"`.
+- Comprobar que las imágenes usan `https://morpheus-eko.github.io/aeternalis/biblioteca/assets/`.
+
+La versión independiente está en `https://morpheus-eko.github.io/aeternalis/biblioteca/index.html`.
+
+## Seguridad de integración y reversión
+
+CSS separado en `biblioteca/css`. No se altera el CSS base, h4 ni h5. Sin contenedor, el maestro no carga esta biblioteca. Para revertir, retirar el contenedor del tema o establecer `"biblioteca": false` en `data/sistemas/maestro.json`. No es necesario tocar otros módulos.
+
+**Importante:** el repositorio de GitHub no concede acceso al Panel de Administración de Foroactivo. La publicación del fragmento en una página del foro es el último paso, separado del despliegue a GitHub Pages.

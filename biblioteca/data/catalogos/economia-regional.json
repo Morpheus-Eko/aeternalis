@@ -1,0 +1,928 @@
+{
+  "schema": "aeternalis-economia-territorial-v1",
+  "version": "0.7.0",
+  "sourceNotes": "Todos los registros derivados de fichas raciales, ciudades o crónicas. Sector y territorio son facetas del índice, no clasificaciones canónicas.",
+  "sectors": [
+    {
+      "id": "recursos",
+      "name": "Recursos"
+    },
+    {
+      "id": "produccion",
+      "name": "Producción"
+    },
+    {
+      "id": "comercio",
+      "name": "Comercio"
+    },
+    {
+      "id": "instituciones",
+      "name": "Instituciones"
+    },
+    {
+      "id": "pendiente",
+      "name": "Por documentar"
+    }
+  ],
+  "entries": [
+    {
+      "id": "red-intercambio",
+      "title": "Circuitos económicos del mundo conocido",
+      "sector": "comercio",
+      "economyRealm": "todos",
+      "description": "Índice de intercambios documentados, sin reconstruir caminos que aún no estén trazados.",
+      "paragraphs": [
+        "El Códice distingue una relación económica entre dos localidades de una ruta transitable verificada en el Supermapa. Los vínculos aquí reunidos proceden de las descripciones de ciudades y crónicas.",
+        "Entre los circuitos descritos están madera desde Rabbenjorg para la construcción naval de Grimskar; forjas y arreos de Fjjord y Vargheim para los cuerpos de montaña; alimentos de Tetsumori para Amatsura; y transacciones navales y comerciales de Eirae con Isla Zafiro.",
+        "Los accesos de costa y ribera conservan su clasificación cartográfica; no se transforman automáticamente en puertos equipados."
+      ],
+      "links": [
+        "economia:rabbenjorg-madera",
+        "economia:grimskar-astilleros",
+        "economia:eirae-mercados",
+        "economia:tetsumori-cosechas",
+        "atlas:escalas-de-agua"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "meta": [],
+      "status": "parcial",
+      "group": "Mercados y corredores",
+      "keywords": " comercio todos"
+    },
+    {
+      "id": "rabbenjorg-madera",
+      "title": "Rabbenjorg: bosques, madera y tránsito enano",
+      "sector": "recursos",
+      "economyRealm": "bergheim",
+      "description": "Bosques explotados, caza, recolección y rutas de abastecimiento.",
+      "paragraphs": [
+        "Rabbenjorg dispone de bosques que proporcionan madera, caza y materias para talleres y fortificaciones. Los troncos de gran tamaño son particularmente solicitados por Grimskar.",
+        "La ciudad controla las entradas de superficie y comparte con sus aliados enanos la comunicación con los pasos bajo tierra. El Juramento de las Dos Puertas recuerda esa alianza; no significa que las autoridades montaraces puedan disponer de los corredores enanos por orden propia."
+      ],
+      "links": [
+        "atlas:bergheim-place-007",
+        "economia:grimskar-astilleros",
+        "economia:acuerdo-dos-puertas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Rabbenjorg · Bergheim"
+        ],
+        [
+          "Producción",
+          "Madera, suministros y caza"
+        ],
+        [
+          "Vínculo",
+          "Grimskar y acceso enano"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Recursos y materias primas",
+      "keywords": "bosque carpintería suministro troncos recursos bergheim"
+    },
+    {
+      "id": "grimskar-astilleros",
+      "title": "Grimskar: astilleros de guerra",
+      "sector": "produccion",
+      "economyRealm": "bergheim",
+      "description": "Construcción naval de gran tamaño, lenta y costosa por su dependencia de otros territorios.",
+      "paragraphs": [
+        "Grimskar fabrica grandes navíos de guerra en una isla con poca madera local. Recibe madera de Rabbenjorg y materiales extranjeros a través de los mercaderes de Torvask.",
+        "El hierro y los herrajes proceden de forjas del interior. Vatnar aporta tripulaciones experimentadas y Torvask sostiene encargos y contratos, pero los intereses de los tres puertos pueden diferir.",
+        "La Entrega de la Quilla consagra públicamente el servicio previsto para las nuevas embarcaciones."
+      ],
+      "links": [
+        "atlas:bergheim-place-017",
+        "atlas:torvask",
+        "economia:rabbenjorg-madera",
+        "economia:torvask-servicios"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Grimskar · Montañas del Mar"
+        ],
+        [
+          "Actividad",
+          "Astilleros militares"
+        ],
+        [
+          "Dependencia",
+          "Madera importada y hierro trabajado"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "diques carpintería navíos madera barcos produccion bergheim"
+    },
+    {
+      "id": "torvask-servicios",
+      "title": "Torvask: comercio, aranceles y compañías",
+      "sector": "comercio",
+      "economyRealm": "bergheim",
+      "description": "Puerto neutral y mercado de mercancías, contratos militares y tráfico de cautivos.",
+      "paragraphs": [
+        "La bahía de Torvask reúne muelles, almacenes y compañías mercenarias que venden sus servicios fuera de Bergheim. La ciudad obtiene ingresos de la pesca, aranceles, botines, tráfico de cautivos y contratos de guerra.",
+        "Su neutralidad se rige por el Juramento del Ancla: protege el intercambio y limita la violencia entre compañías dentro de la bahía. Las obligaciones contractuales y las rivalidades continúan fuera de sus aguas.",
+        "Torvask depende de armas y personal de las Cuatro Montañas; el reino recibe por sus muelles alimentos importados, moneda, mercancías y noticias."
+      ],
+      "links": [
+        "atlas:torvask",
+        "economia:grimskar-astilleros",
+        "economia:alimentos-bergheim"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Torvask · Bergheim"
+        ],
+        [
+          "Papel",
+          "Puerto mercantil y contratación militar"
+        ],
+        [
+          "Institución",
+          "Juramento del Ancla"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Mercados y corredores",
+      "keywords": "contrabandistas mercenarios esclavitud aranceles pesca comercio bergheim"
+    },
+    {
+      "id": "fjjord-forja",
+      "title": "Fjjord: forjas de guerra",
+      "sector": "produccion",
+      "economyRealm": "bergheim",
+      "description": "Armas, armaduras y piezas militares para las Cuatro Montañas.",
+      "paragraphs": [
+        "Fjjord concentra hornos y talleres dedicados a la producción de espadones, lanzas, hachas, alabardas y escudos. Parte de sus armas ha circulado hacia compradores extranjeros.",
+        "Sus herramientas y piezas de hierro sostienen tanto el armamento como necesidades de otras ciudades, entre ellas Vargheim y las fortificaciones conectadas por Jorundathr."
+      ],
+      "links": [
+        "atlas:bergheim-place-022",
+        "economia:vargheim-arreos",
+        "economia:jorundathr-logistica"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Fjjord"
+        ],
+        [
+          "Producción",
+          "Forja militar"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "hierro fundición armas espadas alabardas produccion bergheim"
+    },
+    {
+      "id": "valgard-cria",
+      "title": "Valgard: cría de huargos y monturas",
+      "sector": "produccion",
+      "economyRealm": "bergheim",
+      "description": "Selección, crianza y entrenamiento de huargos, lobos y animales de monta.",
+      "paragraphs": [
+        "Valgard desarrolla técnicas de crianza y manejo de grandes bestias mediante conocimiento heredado y entrenamiento. Suministra animales a exploradores, puestos de vigilancia y huestes movilizadas.",
+        "Vargheim recibe animales para adaptar corazas y arreos; Jorundathr los necesita en rutas de montaña y Fjoll los solicita para sus unidades de guerra."
+      ],
+      "links": [
+        "atlas:bergheim-place-020",
+        "economia:vargheim-arreos",
+        "economia:jorundathr-logistica"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Valgard"
+        ],
+        [
+          "Actividad",
+          "Cría y doma"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "huargos lobos monturas animales domesticados produccion bergheim"
+    },
+    {
+      "id": "vargheim-arreos",
+      "title": "Vargheim: corazas y arreos de huargo",
+      "sector": "produccion",
+      "economyRealm": "bergheim",
+      "description": "Talleres de hierro y cuero adaptados a la anatomía de las monturas.",
+      "paragraphs": [
+        "Los talleres de Vargheim elaboran corazas, correas, hebillas y arreos para huargos y otras grandes bestias de guerra. Reciben hierro trabajado de Fjjord, así como madera y carbón de Rabbenjorg.",
+        "La Prueba de la Manada exige que el artífice acompañe al animal en una marcha antes de considerar terminada la protección."
+      ],
+      "links": [
+        "atlas:bergheim-place-100",
+        "economia:fjjord-forja",
+        "economia:valgard-cria",
+        "economia:rabbenjorg-madera"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Vargheim"
+        ],
+        [
+          "Actividad",
+          "Herrería y curtiduría"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "curtidores talabartería equipo huargo produccion bergheim"
+    },
+    {
+      "id": "jorundathr-logistica",
+      "title": "Jorundathr: transporte y reservas",
+      "sector": "comercio",
+      "economyRealm": "bergheim",
+      "description": "Convoyes, caminos de montaña, depósitos y comunicación entre ciudades.",
+      "paragraphs": [
+        "Jorundathr coordina puestos de relevo, patrullas y convoyes. La Cuenta de los Fuegos registra los hogares que dependen de cada ruta y las entregas pendientes.",
+        "Sus rutas distribuyen madera y suministros de Rabbenjorg, bestias de Valgard, equipo de Vargheim y piezas de Fjjord. El documento describe vínculos logísticos, sin afirmar que cada par de ciudades tenga un camino directo."
+      ],
+      "links": [
+        "atlas:bergheim-place-010",
+        "economia:rabbenjorg-madera",
+        "economia:valgard-cria",
+        "economia:fjjord-forja"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Jorundathr"
+        ],
+        [
+          "Actividad",
+          "Logística territorial"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Mercados y corredores",
+      "keywords": "caravanas estaciones reservas convoyes suministros comercio bergheim"
+    },
+    {
+      "id": "alimentos-bergheim",
+      "title": "Bergheim: abastecimiento alimentario",
+      "sector": "comercio",
+      "economyRealm": "bergheim",
+      "description": "Importaciones y circulación interna de provisiones frente al clima y los conflictos.",
+      "paragraphs": [
+        "Las ciudades montañesas dependen de caza, provisiones almacenadas y comercio. Torvask es una puerta para alimentos importados y Jorundathr organiza parte de la distribución terrestre.",
+        "La crisis posterior al cierre de pasos élficos y al cese del suministro de metal Nox redujo los intercambios habituales con Isilme; el hambre fue una de las consecuencias que recoge la crónica."
+      ],
+      "links": [
+        "atlas:bergheim",
+        "atlas:torvask",
+        "historia:cierre-fronteras-918"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "meta": [],
+      "status": "documentado",
+      "group": "Mercados y corredores",
+      "keywords": "grano hambruna importaciones víveres comercio bergheim"
+    },
+    {
+      "id": "mineria-enana",
+      "title": "Kargast: minas, metal e ingeniería",
+      "sector": "recursos",
+      "economyRealm": "kargast",
+      "description": "Extracción minera, fundición, ingeniería y oficios enanos.",
+      "paragraphs": [
+        "La ficha racial de los enanos destaca su experiencia en minería, metalurgia, ingeniería y comercio. Los complejos mineros de Rhoslekk y Dürnag están registrados en el Atlas, aunque sus producciones específicas siguen pendientes de documentar.",
+        "Rabbenjorg mantiene un acuerdo de tránsito y colaboración con vecinos enanos: no deben interpretarse todos los pasos subterráneos como caminos públicos."
+      ],
+      "links": [
+        "razas:enanos",
+        "atlas:kargast",
+        "atlas:kargast-place-300",
+        "atlas:kargast-place-301",
+        "economia:acuerdo-dos-puertas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/enanos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/kargast.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Territorio",
+          "Kargast"
+        ],
+        [
+          "Sector",
+          "Minería, forja e ingeniería"
+        ],
+        [
+          "Minerales concretos",
+          "Por confirmar por yacimiento"
+        ]
+      ],
+      "status": "parcial",
+      "group": "Recursos y materias primas",
+      "keywords": "minas rhoslekk durnag recursos kargast"
+    },
+    {
+      "id": "umbra-engerlass",
+      "title": "Engerlass: Piedra Umbra",
+      "sector": "recursos",
+      "economyRealm": "avalon",
+      "description": "Explotación de un mineral capaz de almacenar maná, asociado a la Capilla.",
+      "paragraphs": [
+        "Engerlass es un enclave minero del Ducado de la Niebla vinculado a la extracción de Piedra Umbra. La crónica de la Cuarta Era documenta su capacidad para almacenar maná y su uso posterior en investigaciones de la Capilla de la Eterna Penitencia.",
+        "El Códice registra ese recurso y su intervención histórica, pero no inventa cifras de producción, rutas mineras ni el volumen de las reservas."
+      ],
+      "links": [
+        "atlas:avalon-place-028",
+        "historia:capilla-umbra"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Engerlass"
+        ],
+        [
+          "Recurso",
+          "Piedra Umbra"
+        ],
+        [
+          "Atributo",
+          "Almacena maná"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Recursos y materias primas",
+      "keywords": "piedra mágica maná minería arcontes recursos avalon"
+    },
+    {
+      "id": "tetsumori-cosechas",
+      "title": "Tetsumori: agricultura y graneros",
+      "sector": "produccion",
+      "economyRealm": "amatsura",
+      "description": "Arrozales, huertas, aldeas agrícolas y mercados de abastecimiento de los Yūgen.",
+      "paragraphs": [
+        "Tetsumori reúne cerca de tres millones de habitantes entre su núcleo urbano y las comarcas agrícolas, según las estimaciones del Atlas. Organiza el regadío, los graneros, el transporte en carros y canales y el intercambio de alimentos.",
+        "Los campos producen arroz, cereales, legumbres, hortalizas y fruta. Una ruta principal la comunica con Yukishima por los pasos interiores; no se deduce que todas las vías secundarias sean navegables."
+      ],
+      "links": [
+        "atlas:tetsumori",
+        "atlas:yukishima",
+        "economia:yukishima-hierro"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Tetsumori · Hanamori"
+        ],
+        [
+          "Población territorial",
+          "3.000.000, estimación"
+        ],
+        [
+          "Sector",
+          "Producción de alimentos"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "arroz grano cosecha frutas molino canales produccion amatsura"
+    },
+    {
+      "id": "yukishima-hierro",
+      "title": "Yukishima: hierro de las montañas",
+      "sector": "recursos",
+      "economyRealm": "amatsura",
+      "description": "Minas de hierro, canteras, forjas y arsenales del dominio Iwagiri.",
+      "paragraphs": [
+        "Yukishima concentra explotación de hierro en las montañas de Iwagiri, con minas conectadas a talleres y arsenales de Kurogane.",
+        "La ciudad depende de caminos transitables para abastecer barrios y guarniciones durante el invierno y mantiene una conexión terrestre destacada con Tetsumori."
+      ],
+      "links": [
+        "atlas:yukishima",
+        "atlas:tetsumori",
+        "economia:tetsumori-cosechas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Yukishima · Iwagiri"
+        ],
+        [
+          "Sector",
+          "Minería de hierro y herrería"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Recursos y materias primas",
+      "keywords": "hierro acero minería Kurogane recursos amatsura"
+    },
+    {
+      "id": "kazehara-pesquerias",
+      "title": "Kazehara: pesca y comercio costero",
+      "sector": "produccion",
+      "economyRealm": "amatsura",
+      "description": "Pesquerías, navegación, talleres y rutas entre ensenadas del dominio Shiranui.",
+      "paragraphs": [
+        "Kazehara reúne muelles y barcos de pesca, comercio y patrulla. Circulan pescado conservado, madera autorizada y productos artesanales, con restricciones naturales causadas por tormentas y acantilados.",
+        "El Códice no deduce una línea marítima directa hacia otro puerto a partir de estas actividades: las rutas específicas se verifican en la carta náutica."
+      ],
+      "links": [
+        "atlas:kazehara",
+        "atlas:escalas-de-agua"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Kazehara · Shiranui"
+        ],
+        [
+          "Sector",
+          "Pesca, navegación y artesanía"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "salazones muelles madera barcos produccion amatsura"
+    },
+    {
+      "id": "eirae-mercados",
+      "title": "Eirae: comercio internacional y finanzas",
+      "sector": "comercio",
+      "economyRealm": "ennor",
+      "description": "Centro multicultural con muelles, casas de cambio, bancos y mercado mayorista.",
+      "paragraphs": [
+        "Eirae es un nodo mercantil de Ennor. El Distrito del Mar concentra muelles y almacenes; el Distrito de Plata reúne bancos, prestamistas, casas de cambio y mercados.",
+        "La ficha cívica describe una fuerte alianza comercial y naval con Isla Zafiro, especialmente con Marina y Puerto de la Luna. Esa relación no implica aquí nuevas rutas no trazadas sobre el mapa."
+      ],
+      "links": [
+        "atlas:ennor-place-059",
+        "atlas:avalon-place-054",
+        "atlas:avalon-place-055",
+        "historia:ennor-zafiro"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json"
+      ],
+      "meta": [
+        [
+          "Lugar",
+          "Eirae · Ennor"
+        ],
+        [
+          "Sectores",
+          "Comercio, puerto y finanzas"
+        ],
+        [
+          "Vínculo documentado",
+          "Isla Zafiro"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Mercados y corredores",
+      "keywords": "bancos prestamistas bazar mercado finanzas alianza comercio ennor"
+    },
+    {
+      "id": "economia-norin",
+      "title": "Ennor: agricultura, oficios y mediación",
+      "sector": "produccion",
+      "economyRealm": "ennor",
+      "description": "Agricultura y recolección Nórin, además de comercio y diplomacia.",
+      "paragraphs": [
+        "El documento racial atribuye a las comunidades Nórin agricultura, recolección y comercio, y describe a sus habitantes como mediadores habituales entre otros pueblos.",
+        "Eirae integra una economía portuaria y de servicios financieros; la existencia de otras pequeñas aldeas no permite asignarles productos específicos sin nueva documentación."
+      ],
+      "links": [
+        "razas:norin",
+        "atlas:ennor",
+        "economia:eirae-mercados"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+      ],
+      "meta": [],
+      "status": "documentado",
+      "group": "Producción y oficios",
+      "keywords": "agricultura huertas gremios mediadores produccion ennor"
+    },
+    {
+      "id": "elenya-recursos-documentados",
+      "title": "Elenya: actividades registradas y vacíos",
+      "sector": "pendiente",
+      "economyRealm": "elenya",
+      "description": "El Atlas permite identificar territorios y accesos, pero no proporciona aún un inventario productivo fiable.",
+      "paragraphs": [
+        "Punta Veneno y el Infierno Verde reúnen las localidades Surkei y Avari. Varias fichas cívicas antiguas contienen descripciones de otros reinos, cifras «XXX» y oficios no corroborados por la información territorial reciente.",
+        "Por esa razón no se atribuyen minas, explotaciones ni volúmenes comerciales específicos a las Amarant. La relación de las Avari con las bestias pertenece a su cultura, no demuestra por sí sola una exportación o industria ganadera.",
+        "Las conexiones fluviales documentadas pueden consultarse en el Atlas; no deben confundirse con embarcaderos construidos."
+      ],
+      "links": [
+        "razas:amarant",
+        "atlas:elenya",
+        "atlas:elenya-surkei",
+        "atlas:elenya-avari",
+        "atlas:escalas-de-agua"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/elenya.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "meta": [
+        [
+          "Estado de recursos",
+          "Inventario por completar"
+        ],
+        [
+          "Territorios",
+          "Surkei y Avari"
+        ]
+      ],
+      "status": "pendiente",
+      "group": "Registros por completar",
+      "keywords": "minería minerales agricultura manufacturas pendiente elenya"
+    },
+    {
+      "id": "isilme-artes",
+      "title": "Isilme: artesanía, arquería y saberes",
+      "sector": "produccion",
+      "economyRealm": "isilme",
+      "description": "Artesanía, escuelas mágicas, arquería y armamento élfico documentado en la ficha racial.",
+      "paragraphs": [
+        "La ficha de los Altos Elfos describe artesanos reputados, eruditos y hechiceros, así como una tradición militar de arqueros y guerreros.",
+        "El Códice todavía no atribuye a sus distritos cantidades exportadas ni materias primas específicas no documentadas. La antigua Compañía de Plata y el embargo fronterizo se desarrollan en Historia."
+      ],
+      "links": [
+        "razas:elfos",
+        "atlas:isilme",
+        "historia:cierre-fronteras-918"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "meta": [],
+      "status": "parcial",
+      "group": "Producción y oficios",
+      "keywords": "artesanía magia arqueros comercio produccion isilme"
+    },
+    {
+      "id": "sinhair-caza",
+      "title": "Seri’asak: caza y comunidades del bosque",
+      "sector": "produccion",
+      "economyRealm": "seriasak",
+      "description": "Prácticas de caza, conocimiento forestal y organización de los clanes Vah’Irak y Vah’Amay.",
+      "paragraphs": [
+        "Los Sin’hair mantienen costumbres relacionadas con la caza, los bosques y la herbolaria de sus comunidades. Los clanes Vah’Irak y Vah’Amay difieren en su relación con los viajeros y los recursos naturales.",
+        "No se asignan exportaciones forestales cuantificadas a localidades cuyas fichas solo contienen plantillas de otros territorios."
+      ],
+      "links": [
+        "razas:sinhair",
+        "atlas:seriasak"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json"
+      ],
+      "meta": [],
+      "status": "parcial",
+      "group": "Producción y oficios",
+      "keywords": "caza bosques recursos naturaleza produccion seriasak"
+    },
+    {
+      "id": "avalon-navios",
+      "title": "Ávalon: armadas, comercio y puertos",
+      "sector": "comercio",
+      "economyRealm": "avalon",
+      "description": "Desarrollo naval desde la Compañía Solaria y nuevas relaciones comerciales.",
+      "paragraphs": [
+        "La Cuarta Era documenta el crecimiento de la Compañía Solaria, el auge de la piratería y la formación posterior de la Compañía Reina-Turquesa, asociada a un pacto defensivo con Ennor.",
+        "Puerto del Sol, Puerto de la Luna y Marina figuran entre los lugares costeros del Atlas. Una cronología histórica no demuestra por sí sola el estado operativo actual de cada muelle."
+      ],
+      "links": [
+        "atlas:avalon",
+        "historia:ennor-defensa-225",
+        "atlas:avalon-place-051",
+        "atlas:avalon-place-054"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/avalon.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+      ],
+      "meta": [],
+      "status": "parcial",
+      "group": "Mercados y corredores",
+      "keywords": "armada compañía solaria piratas zafiro comercio avalon"
+    },
+    {
+      "id": "circuitos-arcadia",
+      "title": "Arcadia: vínculos políticos, no red automática de comercio",
+      "sector": "instituciones",
+      "economyRealm": "todos",
+      "description": "La pertenencia imperial no implica que todos sus caminos y tratados comerciales estén definidos.",
+      "paragraphs": [
+        "Ávalon, Kargast y Bergheim se integraron en el Sacro Imperio de Arcadia en el año 935 de la Cuarta Era. El relato documenta una alianza política y militar tras la guerra, pero no especifica un arancel común ni una red de caminos plenamente abierta.",
+        "El Atlas y las fichas cívicas pueden contener rutas y acuerdos locales documentados independientemente de esta unión."
+      ],
+      "links": [
+        "historia:arcadia-935",
+        "atlas:avalon",
+        "atlas:kargast",
+        "atlas:bergheim"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "meta": [],
+      "status": "parcial",
+      "group": "Organización económica",
+      "keywords": "imperio comercio tratado economía política alianza instituciones todos"
+    },
+    {
+      "id": "acuerdo-dos-puertas",
+      "title": "Juramento de las Dos Puertas",
+      "sector": "instituciones",
+      "economyRealm": "bergheim",
+      "description": "Acuerdo entre Rabbenjorg y sus vecinos enanos sobre accesos y colaboración.",
+      "paragraphs": [
+        "Rabbenjorg conserva el recuerdo de un juramento que articula una alianza con vecinos enanos y sus caminos subterráneos. El acuerdo favorece aprovisionamiento e intercambios de técnicas.",
+        "El tránsito por las galerías depende de la voluntad de los enanos. No es una autorización para trazar un corredor cartográfico nuevo."
+      ],
+      "links": [
+        "atlas:bergheim-place-007",
+        "razas:enanos",
+        "economia:rabbenjorg-madera"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ],
+      "meta": [
+        [
+          "Participantes",
+          "Rabbenjorg y aliados enanos"
+        ],
+        [
+          "Naturaleza",
+          "Alianza y tránsito condicionado"
+        ]
+      ],
+      "status": "documentado",
+      "group": "Organización económica",
+      "keywords": "alianza pacto enanos montaña instituciones bergheim"
+    },
+    {
+      "id": "gremios-ennor",
+      "title": "Ennor: consejo y representación gremial",
+      "sector": "instituciones",
+      "economyRealm": "ennor",
+      "description": "Instituciones electivas que relacionan oficios y gobierno.",
+      "paragraphs": [
+        "La ficha racial Nórin consigna altos consejeros elegidos cada cinco años, junto con un consejo de representantes gremiales y civiles elegido cada diez años.",
+        "No se confunden esas instituciones de Ennor con las autoridades de Elenya o Seri’asak, aunque compartan la Confederación de las Tres Hojas."
+      ],
+      "links": [
+        "razas:norin",
+        "atlas:ennor",
+        "historia:confederacion-tres-hojas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+      ],
+      "meta": [],
+      "status": "documentado",
+      "group": "Organización económica",
+      "keywords": "gremios consejo leyes gobierno elecciones instituciones ennor"
+    }
+  ],
+  "politicalCases": [
+    {
+      "id": "confederacion-tres-hojas",
+      "title": "Confederación de las Tres Hojas",
+      "description": "Acuerdo de gobierno entre Ennor, Elenya y Seri’asak, con instituciones territoriales propias.",
+      "paragraphs": [
+        "La Confederación de las Tres Hojas reúne los reinos de Ennor (Nórin), Elenya (Amarant) y Seri’asak (Sin’hair). Los documentos raciales atribuyen funciones militares a las Amarant, participación comercial y diplomática destacada a los Nórin y autonomía interna a los distintos territorios.",
+        "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes."
+      ],
+      "links": [
+        "razas:amarant",
+        "razas:norin",
+        "razas:sinhair",
+        "atlas:elenya",
+        "atlas:ennor",
+        "atlas:seriasak"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/amarant.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/sinhair.md"
+      ],
+      "meta": [
+        [
+          "Entidades",
+          "Ennor · Elenya · Seri’asak"
+        ],
+        [
+          "Tipo",
+          "Confederación"
+        ]
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "ennor-defensa-225",
+      "title": "Pactos de defensa de Ennor (año 225)",
+      "description": "Tras la destrucción de Latheryon, Ennor acuerda protección terrestre y marítima.",
+      "paragraphs": [
+        "En el año 225 de la Cuarta Era, los ataques piratas destruyeron Latheryon. Ennor cedió territorios amenazados a las Amarant a cambio de protección terrestre y pactó con Ávalon una defensa marítima más amplia.",
+        "La crónica vincula a ese acuerdo la formación de la Compañía Reina-Turquesa. Su alcance actual no debe ampliarse sin revisar las relaciones políticas posteriores."
+      ],
+      "links": [
+        "razas:amarant",
+        "razas:norin",
+        "atlas:ennor",
+        "atlas:avalon",
+        "economia:avalon-navios"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "meta": [
+        [
+          "Fecha",
+          "225, Cuarta Era"
+        ],
+        [
+          "Partes",
+          "Ennor, Amarant y Ávalon"
+        ]
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "ennor-zafiro",
+      "title": "Relación naval y comercial Eirae–Isla Zafiro",
+      "description": "Relación consignada en la ficha cívica de Eirae.",
+      "paragraphs": [
+        "La ficha de Eirae consigna una alianza comercial y naval particularmente fuerte con Isla Zafiro, especialmente Marina y Puerto de la Luna.",
+        "Se registran las relaciones entre ciudades, sin crear trayectos de navegación donde la carta náutica no los haya verificado."
+      ],
+      "links": [
+        "atlas:ennor-place-059",
+        "atlas:avalon-place-055",
+        "atlas:avalon-place-054",
+        "economia:eirae-mercados"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "arcadia-935",
+      "title": "Constitución de Arcadia (año 935)",
+      "description": "Unión de Ávalon, Kargast y Bergheim bajo hegemonía humana.",
+      "paragraphs": [
+        "Tras la Guerra de Northia, en el año 935 Ávalon, Kargast y Bergheim se integraron en el Sacro Imperio de Arcadia, bajo la hegemonía humana.",
+        "La formación de la entidad política no confirma por sí misma la existencia de aduanas unificadas, moneda común o una red comercial nueva."
+      ],
+      "links": [
+        "atlas:avalon",
+        "atlas:kargast",
+        "atlas:bergheim",
+        "economia:circuitos-arcadia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "eldoria-252",
+      "title": "Eldoria y la independencia Yūgen (año 252)",
+      "description": "Proclamación imperial que no incorporó a la isla Yūgen.",
+      "paragraphs": [
+        "En el año 252, Querëndir consolidó Isilme y proclamó el Imperio de Eldoria. Los tres clanes Yūgen conservaron su independencia y negociaron acuerdos externos según sus propios intereses.",
+        "Las alianzas de algunas casas Yūgen con Eldoria durante la Guerra de Northia no implicaron vasallaje de toda Amatsura."
+      ],
+      "links": [
+        "razas:elfos",
+        "razas:yugen",
+        "atlas:amatsura",
+        "atlas:isilme"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "cierre-fronteras-918",
+      "title": "Cierre de Isilme y embargo del metal Nox",
+      "description": "Restricción de rutas y suministros en el año 918.",
+      "paragraphs": [
+        "En el año 918, Querëndir cerró el paso por Isilme a otras razas, afectando rutas de Bergheim y Kargast.",
+        "Los montaraces interrumpieron el suministro del metal Nox hacia Eldoria. La crónica recoge la reducción de alimentos disponibles en Bergheim como consecuencia también de la ruptura de intercambios."
+      ],
+      "links": [
+        "atlas:isilme",
+        "atlas:bergheim",
+        "atlas:kargast",
+        "economia:alimentos-bergheim"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "tratados-yugen-932",
+      "title": "Tratados militares Yūgen durante la Guerra de Northia",
+      "description": "Participación de casas Yūgen mediante compromisos defensivos limitados.",
+      "paragraphs": [
+        "En el año 932, contingentes de casas Yūgen combatieron junto a Eldoria bajo tratados defensivos limitados. No actuaron como tropas de una corona isleña unificada.",
+        "La presencia de esos combatientes no permite inferir alianzas mercantiles, tributación ni subordinación permanente de los tres clanes."
+      ],
+      "links": [
+        "atlas:amatsura",
+        "razas:yugen",
+        "atlas:isilme"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado"
+    },
+    {
+      "id": "capilla-umbra",
+      "title": "Capilla de la Eterna Penitencia y Piedra Umbra",
+      "description": "La investigación sobre la Umbra y los vínculos de esclavitud.",
+      "paragraphs": [
+        "La Capilla de la Eterna Penitencia, organizada en 923, participó en investigaciones sobre la piedra Umbra, capaz de almacenar maná.",
+        "Los arcontes Aeril y Nyssa estudiaron su uso; los documentos de la Cuarta Era registran experimentos con sangre, sellos y vínculos de esclavitud. La ficha no presenta esas prácticas como el funcionamiento habitual de todas las minas de Ávalon."
+      ],
+      "links": [
+        "atlas:avalon-place-028",
+        "economia:umbra-engerlass"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado"
+    }
+  ]
+}

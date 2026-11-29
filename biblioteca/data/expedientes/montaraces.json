@@ -1,0 +1,612 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "montaraces",
+  "race": "Montaraces",
+  "kingdom": "Bergheim",
+  "subtitle": "Clanes, montañas, ciudades y antepasados",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/montaraces.webp"
+  },
+  "territories": [
+    {
+      "id": "bergheim-ventisca",
+      "name": "Montañas de la Ventisca"
+    },
+    {
+      "id": "bergheim-guardianas",
+      "name": "Montañas Guardianas"
+    },
+    {
+      "id": "bergheim-bestias",
+      "name": "Montañas de las Bestias"
+    },
+    {
+      "id": "bergheim-mar",
+      "name": "Montañas del Mar"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-007",
+      "title": "Rabbenjorg",
+      "detail": "Montañas de la Ventisca",
+      "ref": "atlas:bergheim-place-007",
+      "regionId": "bergheim-ventisca"
+    },
+    {
+      "id": "place-008",
+      "title": "Mossgard",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-008",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-009",
+      "title": "Fjoll",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-009",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-010",
+      "title": "Jorundathr",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-010",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-011",
+      "title": "Paso de Lory’ell",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-011",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-013",
+      "title": "Fortaleza Fjellgard",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-013",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-015",
+      "title": "Alhem",
+      "detail": "Montañas del Mar",
+      "ref": "atlas:bergheim-place-015",
+      "regionId": "bergheim-mar"
+    },
+    {
+      "id": "place-016",
+      "title": "Vatnar",
+      "detail": "Montañas del Mar",
+      "ref": "atlas:bergheim-place-016",
+      "regionId": "bergheim-mar"
+    },
+    {
+      "id": "place-017",
+      "title": "Grimskar",
+      "detail": "Montañas del Mar",
+      "ref": "atlas:bergheim-place-017",
+      "regionId": "bergheim-mar"
+    },
+    {
+      "id": "place-018",
+      "title": "Torvask",
+      "detail": "Montañas del Mar",
+      "ref": "atlas:torvask",
+      "regionId": "bergheim-mar"
+    },
+    {
+      "id": "place-019",
+      "title": "Skaldal",
+      "detail": "Montañas de las Bestias",
+      "ref": "atlas:bergheim-place-019",
+      "regionId": "bergheim-bestias"
+    },
+    {
+      "id": "place-020",
+      "title": "Valgard",
+      "detail": "Montañas de las Bestias",
+      "ref": "atlas:bergheim-place-020",
+      "regionId": "bergheim-bestias"
+    },
+    {
+      "id": "place-021",
+      "title": "Valstath",
+      "detail": "Montañas de las Bestias",
+      "ref": "atlas:bergheim-place-021",
+      "regionId": "bergheim-bestias"
+    },
+    {
+      "id": "place-022",
+      "title": "Fjjord",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-022",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-023",
+      "title": "Haldra",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-023",
+      "regionId": "bergheim-guardianas"
+    },
+    {
+      "id": "place-024",
+      "title": "Rhunorat",
+      "detail": "Montañas de las Bestias",
+      "ref": "atlas:bergheim-place-024",
+      "regionId": "bergheim-bestias"
+    },
+    {
+      "id": "place-100",
+      "title": "Vargheim",
+      "detail": "Montañas de la Ventisca",
+      "ref": "atlas:bergheim-place-100",
+      "regionId": "bergheim-ventisca"
+    },
+    {
+      "id": "place-101",
+      "title": "Ulfvik",
+      "detail": "Montañas de la Ventisca",
+      "ref": "atlas:bergheim-place-101",
+      "regionId": "bergheim-ventisca"
+    },
+    {
+      "id": "place-102",
+      "title": "Cavernas de Varnok",
+      "detail": "Montañas Guardianas",
+      "ref": "atlas:bergheim-place-102",
+      "regionId": "bergheim-guardianas"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Montaraces · Bergheim",
+      "paragraphs": [
+        "Bergheim reúne a los pueblos montaraces de las Cuatro Montañas. La ficha describe una población de gran estatura, de costumbres guerreras y ritos de memoria ancestral.",
+        "La autoridad del Hedda se obtiene en el combate ritual Blóðbað. Por debajo se encuentran los jarl hereditarios y los thane que administran asentamientos."
+      ],
+      "links": [
+        "atlas:bergheim",
+        "medicina:anatomia-montaraces"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "Las tradiciones del pueblo remiten al éxodo de sus antepasados y a las montañas de Bergheim.",
+      "paragraphs": [
+        "Las tradiciones del pueblo remiten al éxodo de sus antepasados y a las montañas de Bergheim."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La fuente racial consigna una estatura habitual de 190–210 cm y una longevidad aproximada de 140–160 años.",
+      "paragraphs": [
+        "La fuente racial consigna una estatura habitual de 190–210 cm y una longevidad aproximada de 140–160 años.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-montaraces"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Bergheim a 4 regiones.",
+      "paragraphs": [
+        "Bergheim reúne a los pueblos montaraces de las Cuatro Montañas. La ficha describe una población de gran estatura, de costumbres guerreras y ritos de memoria ancestral.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:bergheim-ventisca",
+        "atlas:bergheim-guardianas",
+        "atlas:bergheim-bestias",
+        "atlas:bergheim-mar"
+      ],
+      "records": [
+        {
+          "title": "Montañas de la Ventisca",
+          "detail": "Bergheim",
+          "ref": "atlas:bergheim-ventisca"
+        },
+        {
+          "title": "Montañas Guardianas",
+          "detail": "Bergheim",
+          "ref": "atlas:bergheim-guardianas"
+        },
+        {
+          "title": "Montañas de las Bestias",
+          "detail": "Bergheim",
+          "ref": "atlas:bergheim-bestias"
+        },
+        {
+          "title": "Montañas del Mar",
+          "detail": "Bergheim",
+          "ref": "atlas:bergheim-mar"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "19 puntos de interés cartografiados en Bergheim.",
+      "paragraphs": [
+        "El Atlas contiene 19 localidades o lugares especiales asociados a Montaraces.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:bergheim"
+      ],
+      "records": [
+        {
+          "id": "place-007",
+          "title": "Rabbenjorg",
+          "detail": "Montañas de la Ventisca",
+          "ref": "atlas:bergheim-place-007",
+          "regionId": "bergheim-ventisca"
+        },
+        {
+          "id": "place-008",
+          "title": "Mossgard",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-008",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-009",
+          "title": "Fjoll",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-009",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-010",
+          "title": "Jorundathr",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-010",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-011",
+          "title": "Paso de Lory’ell",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-011",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-013",
+          "title": "Fortaleza Fjellgard",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-013",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-015",
+          "title": "Alhem",
+          "detail": "Montañas del Mar",
+          "ref": "atlas:bergheim-place-015",
+          "regionId": "bergheim-mar"
+        },
+        {
+          "id": "place-016",
+          "title": "Vatnar",
+          "detail": "Montañas del Mar",
+          "ref": "atlas:bergheim-place-016",
+          "regionId": "bergheim-mar"
+        },
+        {
+          "id": "place-017",
+          "title": "Grimskar",
+          "detail": "Montañas del Mar",
+          "ref": "atlas:bergheim-place-017",
+          "regionId": "bergheim-mar"
+        },
+        {
+          "id": "place-018",
+          "title": "Torvask",
+          "detail": "Montañas del Mar",
+          "ref": "atlas:torvask",
+          "regionId": "bergheim-mar"
+        },
+        {
+          "id": "place-019",
+          "title": "Skaldal",
+          "detail": "Montañas de las Bestias",
+          "ref": "atlas:bergheim-place-019",
+          "regionId": "bergheim-bestias"
+        },
+        {
+          "id": "place-020",
+          "title": "Valgard",
+          "detail": "Montañas de las Bestias",
+          "ref": "atlas:bergheim-place-020",
+          "regionId": "bergheim-bestias"
+        },
+        {
+          "id": "place-021",
+          "title": "Valstath",
+          "detail": "Montañas de las Bestias",
+          "ref": "atlas:bergheim-place-021",
+          "regionId": "bergheim-bestias"
+        },
+        {
+          "id": "place-022",
+          "title": "Fjjord",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-022",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-023",
+          "title": "Haldra",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-023",
+          "regionId": "bergheim-guardianas"
+        },
+        {
+          "id": "place-024",
+          "title": "Rhunorat",
+          "detail": "Montañas de las Bestias",
+          "ref": "atlas:bergheim-place-024",
+          "regionId": "bergheim-bestias"
+        },
+        {
+          "id": "place-100",
+          "title": "Vargheim",
+          "detail": "Montañas de la Ventisca",
+          "ref": "atlas:bergheim-place-100",
+          "regionId": "bergheim-ventisca"
+        },
+        {
+          "id": "place-101",
+          "title": "Ulfvik",
+          "detail": "Montañas de la Ventisca",
+          "ref": "atlas:bergheim-place-101",
+          "regionId": "bergheim-ventisca"
+        },
+        {
+          "id": "place-102",
+          "title": "Cavernas de Varnok",
+          "detail": "Montañas Guardianas",
+          "ref": "atlas:bergheim-place-102",
+          "regionId": "bergheim-guardianas"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/bergheim.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "El Hedda es elegido mediante el Blóðbað, en el que participan dos guerreros por clan; los jarl son líderes hereditarios y los thane administradores locales.",
+      "paragraphs": [
+        "El Hedda es elegido mediante el Blóðbað, en el que participan dos guerreros por clan; los jarl son líderes hereditarios y los thane administradores locales."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "lifsatt",
+      "title": "Lífsátt y memoria de los clanes",
+      "icon": "ᚱ",
+      "status": "parcial",
+      "lead": "La supervivencia como principio compartido",
+      "paragraphs": [
+        "La doctrina Lífsátt recoge el principio de que nadie sobrevive solo, y otorga importancia a la sangre y a los vínculos de defensa mutua.",
+        "Su consulta se mantiene vinculada al registro del Códice sobre los pueblos de Bergheim."
+      ],
+      "links": [
+        "mitologia:lifsatt"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "Los clanes conservan tatuajes de rango y hazañas, tradiciones religiosas y fiestas ceremoniales.",
+      "paragraphs": [
+        "Los clanes conservan tatuajes de rango y hazañas, tradiciones religiosas y fiestas ceremoniales."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "Bergheim alberga centros de construcción, caza, forja y actividad marítima. La información específica de cada localidad se consulta en el Atlas.",
+      "paragraphs": [
+        "Bergheim alberga centros de construcción, caza, forja y actividad marítima. La información específica de cada localidad se consulta en el Atlas.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:rabbenjorg-madera",
+        "economia:torvask-servicios"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "La ficha resalta la formación guerrera, el combate y la organización clánica.",
+      "paragraphs": [
+        "La ficha resalta la formación guerrera, el combate y la organización clánica."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "Luell recibe el culto principal entre los montaraces; también hay devoción a Istak y, en algunas comunidades, a Rhoroe.",
+      "paragraphs": [
+        "Luell recibe el culto principal entre los montaraces; también hay devoción a Istak y, en algunas comunidades, a Rhoroe."
+      ],
+      "links": [
+        "mitologia:luell",
+        "mitologia:istak",
+        "mitologia:rhoroe",
+        "mitologia:lifsatt"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "documentado",
+      "lead": "El bestiario regional de Bergheim cuenta actualmente con cuatro volúmenes y cuarenta criaturas registradas.",
+      "paragraphs": [
+        "El bestiario regional de Bergheim cuenta actualmente con cuatro volúmenes y cuarenta criaturas registradas.",
+        "Las criaturas relacionadas se consultan en los volúmenes regionales del Bestiario."
+      ],
+      "links": [
+        "bestiario:bergheim-01",
+        "bestiario:bergheim-11",
+        "bestiario:bergheim-31"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "parcial",
+      "lead": "Figuras relacionadas con Montaraces",
+      "paragraphs": [
+        "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
+      ],
+      "links": [
+        "personajes:hedda",
+        "personajes:rhollden"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "Bergheim participó con Kargast y Ávalon en la formación del Sacro Imperio de Arcadia en 935.",
+      "paragraphs": [
+        "Bergheim participó con Kargast y Ávalon en la formación del Sacro Imperio de Arcadia en 935."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/montaraces.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

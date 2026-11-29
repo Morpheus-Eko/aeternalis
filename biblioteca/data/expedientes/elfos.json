@@ -1,0 +1,646 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "elfos",
+  "race": "Altos Elfos",
+  "kingdom": "Isilme",
+  "subtitle": "Bosques antiguos, Isilme y Eldoria",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/elfos.webp"
+  },
+  "territories": [
+    {
+      "id": "isilme-fallenor",
+      "name": "Meseta de Fallenor"
+    },
+    {
+      "id": "isilme-galanor",
+      "name": "Praderas de Galanor"
+    },
+    {
+      "id": "isilme-ithariamil",
+      "name": "Valle de Ithar’iamil"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-025",
+      "title": "Salones Dorados",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-025",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-079",
+      "title": "Aurelith",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-079",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-080",
+      "title": "Ifnolir",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-080",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-081",
+      "title": "Inlyria",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-081",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-083",
+      "title": "Essëa",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-083",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-084",
+      "title": "Kale",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-084",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-085",
+      "title": "Rhori’len",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-085",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-087",
+      "title": "Syrann",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-087",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-088",
+      "title": "Galathir",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-088",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-089",
+      "title": "Elv’Thilion",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-089",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-092",
+      "title": "Ithar'iamil",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-092",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-093",
+      "title": "Bahía Calad",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-093",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-094",
+      "title": "Bahía Hirion",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-094",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-307",
+      "title": "Aethelas",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-307",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-308",
+      "title": "Baelwyn",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-308",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-309",
+      "title": "Sylvanis",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-309",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-310",
+      "title": "Elorian",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-310",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-311",
+      "title": "Khal’doril",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-311",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-312",
+      "title": "Eledhyn",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-312",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-313",
+      "title": "Sytenth",
+      "detail": "Meseta de Fallenor",
+      "ref": "atlas:isilme-place-313",
+      "regionId": "isilme-fallenor"
+    },
+    {
+      "id": "place-314",
+      "title": "Cyn’dorei",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-314",
+      "regionId": "isilme-galanor"
+    },
+    {
+      "id": "place-315",
+      "title": "Er’yelia",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-315",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-319",
+      "title": "Ouriler",
+      "detail": "Valle de Ithar’iamil",
+      "ref": "atlas:isilme-place-319",
+      "regionId": "isilme-ithariamil"
+    },
+    {
+      "id": "place-320",
+      "title": "Bastión Fael’nir",
+      "detail": "Praderas de Galanor",
+      "ref": "atlas:isilme-place-320",
+      "regionId": "isilme-galanor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Altos Elfos · Isilme",
+      "paragraphs": [
+        "Los Altos Elfos conservan instituciones imperiales, ciudades históricas y una tradición de arquería, hechicería y artesanías.",
+        "La ficha actual señala relaciones con los Yūgen que no suponen vasallaje de Amatsura."
+      ],
+      "links": [
+        "atlas:isilme",
+        "medicina:anatomia-elfos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "Los pueblos élficos figuran en las crónicas anteriores a la expansión humana, con asentamientos antiguos en Isilme.",
+      "paragraphs": [
+        "Los pueblos élficos figuran en las crónicas anteriores a la expansión humana, con asentamientos antiguos en Isilme."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La ficha racial indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
+      "paragraphs": [
+        "La ficha racial indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-elfos"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Isilme a 3 regiones.",
+      "paragraphs": [
+        "Los Altos Elfos conservan instituciones imperiales, ciudades históricas y una tradición de arquería, hechicería y artesanías.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:isilme-fallenor",
+        "atlas:isilme-galanor",
+        "atlas:isilme-ithariamil"
+      ],
+      "records": [
+        {
+          "title": "Meseta de Fallenor",
+          "detail": "Isilme",
+          "ref": "atlas:isilme-fallenor"
+        },
+        {
+          "title": "Praderas de Galanor",
+          "detail": "Isilme",
+          "ref": "atlas:isilme-galanor"
+        },
+        {
+          "title": "Valle de Ithar’iamil",
+          "detail": "Isilme",
+          "ref": "atlas:isilme-ithariamil"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "24 puntos de interés cartografiados en Isilme.",
+      "paragraphs": [
+        "El Atlas contiene 24 localidades o lugares especiales asociados a Altos Elfos.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:isilme"
+      ],
+      "records": [
+        {
+          "id": "place-025",
+          "title": "Salones Dorados",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-025",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-079",
+          "title": "Aurelith",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-079",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-080",
+          "title": "Ifnolir",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-080",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-081",
+          "title": "Inlyria",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-081",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-083",
+          "title": "Essëa",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-083",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-084",
+          "title": "Kale",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-084",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-085",
+          "title": "Rhori’len",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-085",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-087",
+          "title": "Syrann",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-087",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-088",
+          "title": "Galathir",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-088",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-089",
+          "title": "Elv’Thilion",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-089",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-092",
+          "title": "Ithar'iamil",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-092",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-093",
+          "title": "Bahía Calad",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-093",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-094",
+          "title": "Bahía Hirion",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-094",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-307",
+          "title": "Aethelas",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-307",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-308",
+          "title": "Baelwyn",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-308",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-309",
+          "title": "Sylvanis",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-309",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-310",
+          "title": "Elorian",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-310",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-311",
+          "title": "Khal’doril",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-311",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-312",
+          "title": "Eledhyn",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-312",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-313",
+          "title": "Sytenth",
+          "detail": "Meseta de Fallenor",
+          "ref": "atlas:isilme-place-313",
+          "regionId": "isilme-fallenor"
+        },
+        {
+          "id": "place-314",
+          "title": "Cyn’dorei",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-314",
+          "regionId": "isilme-galanor"
+        },
+        {
+          "id": "place-315",
+          "title": "Er’yelia",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-315",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-319",
+          "title": "Ouriler",
+          "detail": "Valle de Ithar’iamil",
+          "ref": "atlas:isilme-place-319",
+          "regionId": "isilme-ithariamil"
+        },
+        {
+          "id": "place-320",
+          "title": "Bastión Fael’nir",
+          "detail": "Praderas de Galanor",
+          "ref": "atlas:isilme-place-320",
+          "regionId": "isilme-galanor"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/isilme.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "Isilme y el Imperio de Eldoria reconocen la sucesión imperial por primogenitura; los distritos cuentan con representantes vinculados a Ifnolir, Essëa e Ithar’iamil.",
+      "paragraphs": [
+        "Isilme y el Imperio de Eldoria reconocen la sucesión imperial por primogenitura; los distritos cuentan con representantes vinculados a Ifnolir, Essëa e Ithar’iamil."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "Son reconocidos por los Salones Dorados, sus artes mágicas, arquería, armaduras, artesanías, monumentos y la conservación de sus linajes.",
+      "paragraphs": [
+        "Son reconocidos por los Salones Dorados, sus artes mágicas, arquería, armaduras, artesanías, monumentos y la conservación de sus linajes."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "La fuente destaca talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
+      "paragraphs": [
+        "La fuente destaca talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:isilme-artes"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "La milicia combina arqueros, guerreros y hechiceros; la Compañía de Plata participa en la historia naval de la Cuarta Era.",
+      "paragraphs": [
+        "La milicia combina arqueros, guerreros y hechiceros; la Compañía de Plata participa en la historia naval de la Cuarta Era."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "La ficha menciona devoción a las divinidades y respeto por la naturaleza, sin adjudicar aquí un único culto dominante.",
+      "paragraphs": [
+        "La ficha menciona devoción a las divinidades y respeto por la naturaleza, sin adjudicar aquí un único culto dominante."
+      ],
+      "links": [
+        "mitologia:panteones"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "pendiente",
+      "lead": "El volumen regional del Bestiario de Isilme todavía no está incorporado a la biblioteca.",
+      "paragraphs": [
+        "El volumen regional del Bestiario de Isilme todavía no está incorporado a la biblioteca.",
+        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "parcial",
+      "lead": "Figuras relacionadas con Altos Elfos",
+      "paragraphs": [
+        "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
+      ],
+      "links": [
+        "personajes:querendir",
+        "personajes:alatariel",
+        "personajes:eirian"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "El Imperio de Eldoria surgió en 252. Los acuerdos con casas Yūgen no convirtieron a Amatsura en parte del imperio.",
+      "paragraphs": [
+        "El Imperio de Eldoria surgió en 252. Los acuerdos con casas Yūgen no convirtieron a Amatsura en parte del imperio."
+      ],
+      "links": [
+        "historia:cronologia",
+        "razas:yugen"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/elfos.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}

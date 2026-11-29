@@ -1,0 +1,30 @@
+# Gran Biblioteca de Aeternalis · Versión 1.0 — Sala de consulta
+
+Esta versión extiende la 0.9, **sin reemplazar ni modificar el canon**. Conserva los ocho tomos, 335 entradas, ocho expedientes raciales, el Bestiario de Bergheim y Yūgen, y el conjunto de referencias documentales ya existentes. El Bestiario de Elenya/Amarant sigue reservado, sin especies inventadas.
+
+## Cartografía documental («Conexiones»)
+
+Cada ficha permite revisar dos direcciones de vínculos: «Esta ficha remite a» y «Otras fichas que la citan». Se usan exclusivamente los enlaces explícitos de entradas y expedientes. El lector también puede elegir un tomo de destino y solicitar el recorrido más corto, limitado a **cuatro pasos de referencias documentales**. Los pasos pueden recorrer enlaces en ambos sentidos y conducen a fichas existentes; **no equivalen a caminos físicos, alianzas ni relaciones narrativas inferidas**. Cuando no existe ruta documentada, se indica expresamente. Para expedientes se agrupan las referencias de sus distintos apartados en la ficha racial.
+
+## Notas personales y respaldo («Notas»)
+
+Cada ficha o apartado racial puede guardar una nota privada de hasta 3.000 caracteres. El guardado se realiza al escribir, usando el mismo almacenamiento local que las marcas y lecturas recientes de la v0.9. Se mantienen hasta 120 notas independientes, sin compartirlas públicamente ni insertarlas en los contenidos del mundo. El usuario puede borrar una nota o exportar un `.json` de respaldo, y luego importarlo (previa confirmación para sustituir su cuaderno). Los respaldos inválidos se rechazan; al recuperar, solo se aceptan claves de fichas y apartados existentes. Si se deshabilita localStorage, las anotaciones solo sobreviven durante la sesión.
+
+La versión conserva navegación con flechas, índice, continuar leyendo, marcas, historial, avance de consulta, búsqueda, filtros por tomo y concordancias inversas.
+
+## Estructura
+
+- `index.html`: portada, lector, pestañas de consulta.
+- `css/biblioteca.css`: toda la presentación encapsulada bajo `.aet-codex`.
+- `js/biblioteca.js`: controlador con navegación, red documental y cuaderno.
+- `js/contenido.js`: datos generados **sin editar manualmente**.
+- `data/*`: fuentes editoriales y generación `python data/generate_content.py`.
+- `tests/validar_codex.py`: validación del contenido canónico.
+- `tests/test_ui_playwright.py`: pruebas de interacción en Chromium, escritorio y móvil.
+- `previews/`: capturas verificadas en las pruebas.
+
+Abrir `index.html` en un navegador para revisar el prototipo. Para probar enlaces profundos o sincronización, publicarlo bajo HTTPS; la versión 1.0 **no implementa sincronización entre navegadores** y **no está publicada en GitHub ni instalada en Foroactivo**. No cambiar la CSS base del foro; al integrar, cargar JS y CSS de la Biblioteca por separado.
+
+## Pruebas
+
+`python tests/validar_codex.py` y `python tests/test_ui_playwright.py`.

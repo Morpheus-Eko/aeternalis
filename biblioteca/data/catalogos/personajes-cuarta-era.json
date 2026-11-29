@@ -1,0 +1,550 @@
+{
+  "schema": "aeternalis-personajes-cuarta-era-v1",
+  "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md",
+  "status": "biografías breves verificadas, sin datos inventados",
+  "members": [
+    {
+      "id": "fendrell-lorrell",
+      "title": "Fendrell de la Casa Lorrell",
+      "category": "otros",
+      "group": "Figuras de Ávalon",
+      "description": "Primer interlocutor humano de Querëndir; recibió su amistad y enseñanzas de arquitectura y escritura.",
+      "keywords": "Fendrell Lorrell Avalon Isilme",
+      "paragraphs": [
+        "Vinculado a los contactos entre humanos y Altos Elfos durante los primeros años de la Cuarta Era.",
+        "Querëndir Nhaellya le ofreció amistad y enseñó a los humanos arquitectura, escritura y artes."
+      ],
+      "links": [
+        "razas:humanos",
+        "razas:elfos",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Figuras de Ávalon"
+        ],
+        [
+          "Contexto",
+          "Primeros contactos humanos"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "querendir",
+      "title": "Querëndir Nhaellya",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Soberano de Isilme que proclamó Eldoria en el año 252.",
+      "keywords": "Querëndir Nhaellya Isilme Eldoria 252 918",
+      "paragraphs": [
+        "Soberano de Isilme, estableció vínculos con las comunidades humanas iniciales. Proclamó el Imperio de Eldoria en el año 252 de la Cuarta Era.",
+        "En el año 918 restringió el tránsito de otras razas por sus dominios, afectando importantes rutas comerciales."
+      ],
+      "links": [
+        "razas:elfos",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Isilme y Eldoria"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "fedross-lorrell-iv",
+      "title": "Fedross Lorrell IV",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Ordenó perseguir a los habitantes de Nyde después de la tragedia del año 232.",
+      "keywords": "Fedross Nyde Yugen persecución",
+      "paragraphs": [
+        "La muerte de sus hijos durante la catástrofe de Nyde, año 232, fue seguida de su orden de persecución contra los habitantes de la ciudad.",
+        "Querëndir impidió la matanza y permitió refugio temporal en Rhori’len."
+      ],
+      "links": [
+        "razas:yugen",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Ávalon y Nyde"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "hajime-kimura",
+      "title": "Hajime Kimura",
+      "category": "estudiosos",
+      "group": "Estudiosos",
+      "description": "Investigador cuya demostración mágica se descontroló en Nyde en 232.",
+      "keywords": "Hajime Kimura Nyde Kuro 232",
+      "paragraphs": [
+        "En el año 232, Hajime Kimura intentó demostrar el resultado de investigaciones mágicas ante los príncipes de Ávalon.",
+        "La demostración se descontroló y provocó la muerte de los príncipes y de numerosos habitantes de Nyde."
+      ],
+      "links": [
+        "personajes:hiroko-bushida",
+        "razas:yugen",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Estudiosos"
+        ],
+        [
+          "Contexto",
+          "Catástrofe de Nyde"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "hiroko-bushida",
+      "title": "Hiroko Bushida",
+      "category": "otros",
+      "group": "Figuras de la memoria",
+      "description": "Primera portadora de Kuro; murió protegiendo a supervivientes en Nyde.",
+      "keywords": "Hiroko Bushida Kuro Eko Nyde 232",
+      "paragraphs": [
+        "Durante la catástrofe del año 232, Eko concedió a Hiroko Bushida la capacidad de manifestar Kuro.",
+        "Hiroko levantó barreras para proteger a los supervivientes, consumió su esencia vital y murió."
+      ],
+      "links": [
+        "mitologia:eko",
+        "razas:yugen",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Figuras de la memoria"
+        ],
+        [
+          "Contexto",
+          "Primera manifestación de Kuro"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "alrick-lorrell-ii",
+      "title": "Alrick Lorrell II",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Rey de Ávalon y posterior emperador de Arcadia durante la Guerra de Northia.",
+      "keywords": "Alrick Lorrell II Avalon Arcadia 932 936",
+      "paragraphs": [
+        "El rey Alrick Lorrell II endureció las prohibiciones contra la magia y el acceso de los Altos Elfos en Ávalon en el año 924.",
+        "Fue capturado durante la primera ofensiva contra Faro Crepuscular y devuelto en una tregua negociada en 936, cuando ya era emperador de Arcadia."
+      ],
+      "links": [
+        "historia:cronologia",
+        "historia:alianzas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Ávalon y Arcadia"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "idalia-lorrell",
+      "title": "Idalia Lorrell",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Reina de Ávalon asesinada en 932; su muerte precipitó la Guerra de Northia.",
+      "keywords": "Idalia Lorrell reina asesina 932",
+      "paragraphs": [
+        "La reina Idalia Lorrell murió asesinada en el año 932 de la Cuarta Era.",
+        "La crónica describe rumores relacionados con La Sombra y señala su muerte como detonante de la Guerra de Northia; no ofrece una atribución judicial definitiva."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Crisis del año 932"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "shion-hattori",
+      "title": "Shion Hattori",
+      "category": "guerreros",
+      "group": "Guerreros",
+      "description": "General Yūgen que murió en Elyssfor durante la batalla del año 934.",
+      "keywords": "Shion Hattori Yugen Elyssfor 934",
+      "paragraphs": [
+        "General Yūgen vinculado a casas que combatieron por tratados defensivos limitados.",
+        "Murió en Elyssfor en 934 tras herir gravemente al príncipe Norren y dar muerte al rey enano Olmë V y al Hedda Rhollden."
+      ],
+      "links": [
+        "razas:yugen",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Guerreros"
+        ],
+        [
+          "Contexto",
+          "Guerra de Northia"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "olme-v",
+      "title": "Olmë V",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Rey enano caído en Elyssfor en el año 934.",
+      "keywords": "Olmë rey enanos Elyssfor 934",
+      "paragraphs": [
+        "La crónica de la Cuarta Era identifica a Olmë V como rey enano.",
+        "Murió durante la batalla de Elyssfor, en 934, en el enfrentamiento con Shion Hattori."
+      ],
+      "links": [
+        "razas:enanos",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Guerra de Northia"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "rhollden",
+      "title": "Rhollden",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Hedda de Bergheim caído en Elyssfor en el año 934.",
+      "keywords": "Rhollden Hedda montaraces Elyssfor 934",
+      "paragraphs": [
+        "Rhollden aparece en la crónica como Hedda de Bergheim.",
+        "Murió durante la batalla de Elyssfor en el año 934, en combate contra Shion Hattori."
+      ],
+      "links": [
+        "razas:montaraces",
+        "atlas:bergheim",
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Guerra de Northia"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "norren",
+      "title": "Norren",
+      "category": "guerreros",
+      "group": "Guerreros",
+      "description": "Príncipe herido gravemente por Shion Hattori en Elyssfor.",
+      "keywords": "Norren príncipe batalla Elyssfor",
+      "paragraphs": [
+        "La crónica registra que el príncipe Norren resultó gravemente herido por Shion Hattori durante la batalla de Elyssfor, en el año 934.",
+        "No se identifica en este extracto una biografía adicional."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Guerreros"
+        ],
+        [
+          "Contexto",
+          "Guerra de Northia"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "alatariel",
+      "title": "Alatariel",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Emperatriz que negoció en 936 una tregua a espaldas de Querëndir.",
+      "keywords": "Alatariel emperatriz tregua 936",
+      "paragraphs": [
+        "En el año 936, la emperatriz Alatariel negoció una tregua con el príncipe Eirian sin conocimiento de Querëndir.",
+        "El acuerdo posibilitó la devolución de Alrick."
+      ],
+      "links": [
+        "historia:cronologia",
+        "personajes:eirian"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Tregua de 936"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "eirian",
+      "title": "Eirian",
+      "category": "gobernantes",
+      "group": "Gobernantes",
+      "description": "Príncipe que negoció con Alatariel una tregua en el año 936.",
+      "keywords": "Eirian príncipe tregua 936",
+      "paragraphs": [
+        "Participó con la emperatriz Alatariel en la negociación de una tregua en el año 936.",
+        "La cronología no detalla aquí su biografía completa."
+      ],
+      "links": [
+        "historia:cronologia",
+        "personajes:alatariel"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Gobernantes"
+        ],
+        [
+          "Contexto",
+          "Tregua de 936"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "asha-draash",
+      "title": "Asha Draash",
+      "category": "estudiosos",
+      "group": "Estudiosos",
+      "description": "Hechicera expulsada de los Salones Dorados, impulsora de los Susurradores en 928.",
+      "keywords": "Asha Draash Salones Dorados Susurradores magia 928",
+      "paragraphs": [
+        "Hechicera expulsada de los Salones Dorados.",
+        "En el año 928 impulsó a los Susurradores, que cuestionaban el dogma de neutralidad de las escuelas de magia."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Estudiosos"
+        ],
+        [
+          "Contexto",
+          "Susurradores"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "aeril",
+      "title": "Aeril",
+      "category": "estudiosos",
+      "group": "Estudiosos",
+      "description": "Arconte vinculado a las investigaciones de la Capilla sobre la piedra Umbra.",
+      "keywords": "Aeril arconte Umbra Capilla",
+      "paragraphs": [
+        "La crónica de la Cuarta Era lo identifica como uno de los arcontes que investigaron la piedra Umbra junto a Nyssa.",
+        "Su trabajo permitió explorar aplicaciones de la energía almacenada en ese mineral."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Estudiosos"
+        ],
+        [
+          "Contexto",
+          "Piedra Umbra"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    },
+    {
+      "id": "nyssa",
+      "title": "Nyssa",
+      "category": "estudiosos",
+      "group": "Estudiosos",
+      "description": "Arconte vinculada a las investigaciones de la Capilla sobre la piedra Umbra.",
+      "keywords": "Nyssa arconte Umbra Capilla",
+      "paragraphs": [
+        "La crónica la identifica como arconte junto a Aeril durante las investigaciones de la piedra Umbra.",
+        "No consta en esta fuente una trayectoria independiente suficientemente desarrollada."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ],
+      "status": "documentado",
+      "meta": [
+        [
+          "Registro",
+          "Estudiosos"
+        ],
+        [
+          "Contexto",
+          "Piedra Umbra"
+        ],
+        [
+          "Fuente",
+          "Crónica de la Cuarta Era"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+<main id="aet-biblioteca" class="aet-codex" aria-label="Gran Biblioteca de Aeternalis">
+    <header class="aet-codex__topbar">
+      <div class="aet-codex__identity">
+        <span class="aet-codex__sigil" aria-hidden="true">✧</span>
+        <div><span class="aet-codex__eyebrow">El códice del mundo conocido</span><h1>Gran Biblioteca de <span>Aeternalis</span></h1></div>
+      </div>
+      <div class="aet-codex__tools">
+        <label class="aet-search" for="aet-search-input"><span aria-hidden="true">⌕</span><input id="aet-search-input" type="search" autocomplete="off" placeholder="Buscar personajes, pueblos, criaturas, lugares…" aria-label="Buscar en todos los tomos"><kbd>/</kbd></label>
+        <button id="aet-index-open" class="aet-icon-button" title="Índice general" aria-label="Abrir índice general">☷</button>
+      </div>
+    </header>
+
+    <section id="aet-search-results" class="aet-results" hidden aria-label="Resultados de búsqueda">
+      <div class="aet-results__heading"><strong id="aet-result-count">Resultados</strong><label class="aet-results__scope" for="aet-search-tome">Tomo <select id="aet-search-tome"><option value="todos">Todos</option></select></label><button id="aet-search-close" class="aet-link-button" type="button">Cerrar búsqueda ×</button></div>
+      <div id="aet-results-list" class="aet-results__list"></div>
+    </section>
+
+    <section class="aet-codex__hero" aria-label="Salón principal y ocho tomos">
+      <div class="aet-codex__scene" id="aet-scene">
+        <div class="aet-codex__scene-vignette" aria-hidden="true"></div>
+        <div class="aet-codex__scene-title" aria-hidden="true"><span>UNA BIBLIOTECA</span><strong>Ocho caminos al conocimiento</strong></div>
+        <div class="aet-codex__books-on-stands" id="aet-scene-books"></div>
+        <div class="aet-codex__scene-tip">Selecciona un tomo para abrir sus páginas</div>
+      </div>
+      <div class="aet-codex__mobile-banner" aria-hidden="true"></div>
+    </section>
+
+    <nav class="aet-codex__shelf" aria-label="Selección de tomos" id="aet-shelf"></nav>
+
+    <footer class="aet-codex__footbar">
+      <span>✦ Biblioteca del mundo conocido</span>
+      <span>Versión 1.0 · Sala de consulta</span>
+    </footer>
+
+    <div class="aet-reader-layer" id="aet-reader-layer" hidden>
+      <div class="aet-reader-backdrop" data-action="close" aria-hidden="true"></div>
+      <section class="aet-reader" role="dialog" aria-modal="true" aria-labelledby="aet-reader-title" tabindex="-1">
+        <div class="aet-reader__top">
+          <div class="aet-reader__breadcrumb" id="aet-breadcrumb">Biblioteca / Códice</div>
+          <div class="aet-reader__actions">
+            <button id="aet-reader-back" class="aet-reader__mini" type="button" title="Volver a la ficha visitada antes" disabled>↶ <span>Volver</span></button>
+            <button id="aet-reader-mark" class="aet-reader__mini aet-reader__bookmark" type="button" aria-pressed="false">☆ <span>Guardar página</span></button>
+            <button id="aet-reader-mobile-toggle" class="aet-reader__mini aet-reader__mobile-toggle" type="button" aria-label="Cambiar entre lectura e índice">Ver índice</button>
+            <button id="aet-reader-copy" class="aet-reader__mini" type="button" title="Copiar referencia de lectura">⧉ <span>Copiar referencia</span></button>
+            <button id="aet-reader-index" class="aet-reader__mini" type="button" title="Ver índice del tomo">☷ <span>Índice</span></button>
+            <button id="aet-reader-close" class="aet-reader__close" aria-label="Cerrar libro" type="button">×</button>
+          </div>
+        </div>
+        <div class="aet-reader__book" id="aet-reader-book">
+          <div class="aet-reader__page aet-reader__page--left">
+            <div class="aet-reader__running-title" id="aet-reader-running">Códice de Aeternalis</div>
+            <div class="aet-reader__article">
+              <p class="aet-reader__chapter" id="aet-reader-chapter">TOMO I</p>
+              <h2 id="aet-reader-title">Códice de las Razas</h2>
+              <div class="aet-reader__rule" aria-hidden="true">❖</div>
+              <p id="aet-reader-summary" class="aet-reader__summary"></p>
+              <button id="aet-reader-resume" class="aet-reader__resume" type="button" hidden></button>
+              <div id="aet-dossier-hero" class="aet-dossier__hero" hidden>
+                <img id="aet-dossier-portrait" class="aet-dossier__portrait" src="assets/dossiers/amarant-surkei.webp" alt="Ilustración de una guerrera Amarant" loading="lazy">
+                <div class="aet-dossier__hero-copy"><span id="aet-dossier-hero-eyebrow" class="aet-dossier__eyebrow">EXPEDIENTE RACIAL · ELENYA</span><p id="aet-dossier-hero-subtitle">Surkei y Avari</p><small>Explora los apartados del índice a tu derecha. Cada registro enlaza con su tomo de origen.</small></div>
+              </div>
+              <p id="aet-reader-description" class="aet-reader__description"></p>
+              <div id="aet-dossier-content" class="aet-dossier__content" hidden aria-live="polite">
+                <div class="aet-dossier__section-head"><h3 id="aet-dossier-section-title"></h3><span id="aet-dossier-status" class="aet-dossier__status"></span></div>
+                <p id="aet-dossier-lead" class="aet-dossier__lead"></p>
+                <div id="aet-dossier-paragraphs" class="aet-dossier__paragraphs"></div>
+                <div id="aet-dossier-records" class="aet-dossier__records"></div>
+                <div id="aet-dossier-notes" class="aet-dossier__notes"></div>
+                <div id="aet-dossier-sources" class="aet-dossier__sources"></div>
+              </div>
+              <div class="aet-entry-meta" id="aet-reader-meta" hidden></div>
+              <div class="aet-reader__links" id="aet-reader-links"></div>
+              <div class="aet-concordance" id="aet-reader-concordance" hidden></div>
+            </div>
+            <div class="aet-reader__page-bottom"><span>Biblioteca de Aeternalis</span><span id="aet-page-left">I</span></div>
+          </div>
+          <div class="aet-reader__page aet-reader__page--right">
+            <div class="aet-reader__running-title">Índice y referencias</div>
+            <div class="aet-reader__index-head"><h3 id="aet-reader-index-heading">Capítulos</h3><span id="aet-reader-entry-count">0 entradas</span></div>
+            <div class="aet-reader__tabs" role="group" aria-label="Secciones del cuaderno de lectura">
+              <button type="button" data-reading-tab="indice" aria-pressed="true">Índice</button>
+              <button type="button" data-reading-tab="guardados" aria-pressed="false">Marcas (0)</button>
+              <button type="button" data-reading-tab="recientes" aria-pressed="false">Recientes (0)</button>
+              <button type="button" data-reading-tab="conexiones" aria-pressed="false">Conexiones</button>
+              <button type="button" data-reading-tab="notas" aria-pressed="false">Notas</button>
+            </div>
+            <div class="aet-reader__reading-progress" id="aet-reader-progress" aria-label="Avance de consulta"></div>
+            <div id="aet-reader-notebook" class="aet-notebook" hidden aria-live="polite"></div>
+            <section id="aet-reader-connections" class="aet-knowledge" aria-label="Conexiones documentales" hidden>
+              <p class="aet-knowledge__intro">Concordancias expresas entre fichas, agrupadas por origen y destino. Las cantidades reúnen fichas distintas; un mismo texto puede tener varias citas. Los recorridos no representan rutas geográficas ni vínculos históricos deducidos.</p>
+              <div class="aet-knowledge__route">
+                <label for="aet-knowledge-target">Buscar un recorrido hacia otro tomo
+                  <select id="aet-knowledge-target"></select>
+                </label>
+                <div id="aet-knowledge-route" class="aet-knowledge__route-list" aria-live="polite"></div>
+              </div>
+              <div id="aet-knowledge-graph" class="aet-knowledge__graph"></div>
+            </section>
+            <section id="aet-reader-notes" class="aet-notes" aria-label="Anotaciones personales" hidden>
+              <p class="aet-notes__intro">Apuntes privados asociados a la ficha o al apartado actual. Nunca se incorporan al canon ni a los artículos públicos.</p>
+              <label for="aet-notes-text">Mis apuntes de lectura</label>
+              <textarea id="aet-notes-text" rows="8" maxlength="3000" placeholder="Escribe aquí tus anotaciones…" spellcheck="true"></textarea>
+              <div class="aet-notes__controls"><span id="aet-notes-status" role="status">Se guardan automáticamente en este dispositivo.</span><button type="button" id="aet-notes-clear">Borrar nota</button></div>
+              <details class="aet-notes__backup">
+                <summary>Respaldo de mi cuaderno</summary>
+                <p>Exporta o recupera tus marcas, notas y lecturas recientes. El archivo se mantiene en tu dispositivo.</p>
+                <div class="aet-notes__backup-actions"><button type="button" id="aet-notes-export">Exportar cuaderno (.json)</button><label for="aet-notes-import">Importar respaldo <input type="file" id="aet-notes-import" accept=".json,application/json"></label></div>
+                <p id="aet-notes-import-status" role="status" class="aet-notes__status"></p>
+              </details>
+            </section>
+            <div id="aet-bestiar-filter" class="aet-bestiar__filter" hidden aria-label="Filtros del Bestiario">
+              <div class="aet-bestiar__regions" role="group" aria-label="Filtrar por región">
+                <button type="button" data-bestiary-region="todos" aria-pressed="true">Todas</button>
+                <button type="button" data-bestiary-region="bergheim" aria-pressed="false">Bergheim</button>
+                <button type="button" data-bestiary-region="yugen" aria-pressed="false">Yūgen</button>
+              </div>
+              <label for="aet-bestiary-volume">Volumen <select id="aet-bestiary-volume"><option value="todos">Todos</option><option value="1">I</option><option value="2">II</option><option value="3">III</option><option value="4">IV</option></select></label>
+              <label for="aet-bestiary-query">Buscar criaturas <input id="aet-bestiary-query" type="search" placeholder="Nombre de criatura…" autocomplete="off"></label>
+              <span id="aet-bestiary-shown" aria-live="polite"></span>
+            </div>
+            <div id="aet-catalog-filter" class="aet-bestiar__filter aet-catalog__filter" hidden aria-label="Filtros del índice histórico y mitológico">
+              <span id="aet-catalog-heading" class="aet-catalog__label">Clasificar fichas</span>
+              <div class="aet-bestiar__regions" role="group" aria-label="Filtrar fichas">
+                <button type="button" data-catalog-tome="mitologia" data-catalog-category="todos" aria-pressed="true">Todos</button>
+                <button type="button" data-catalog-tome="mitologia" data-catalog-category="aonen">Aonen</button>
+                <button type="button" data-catalog-tome="mitologia" data-catalog-category="aehnir">Aehnir</button>
+                <button type="button" data-catalog-tome="mitologia" data-catalog-category="otros">Relatos</button>
+                <button type="button" data-catalog-tome="mitologia" data-catalog-category="doctrina">Doctrinas</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="todos" aria-pressed="true">Todos</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="gobernantes">Gobernantes</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="guerreros">Guerreros</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="estudiosos">Estudiosos</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="narradores">Narradores</button>
+                <button type="button" data-catalog-tome="personajes" data-catalog-category="otros">Otros</button>
+              </div>
+              <label for="aet-catalog-query">Buscar en este tomo <input id="aet-catalog-query" type="search" placeholder="Nombre, ámbito, acontecimiento…" autocomplete="off"></label>
+              <span id="aet-catalog-shown" aria-live="polite"></span>
+            </div>
+            <div id="aet-atlas-filter" class="aet-bestiar__filter aet-atlas__filter" hidden aria-label="Filtros del Atlas">
+              <label for="aet-atlas-realm">Reino o territorio<select id="aet-atlas-realm"><option value="todos">Todos los territorios</option></select></label>
+              <label for="aet-atlas-kind">Tipo de registro<select id="aet-atlas-kind">
+                <option value="todos">Todos los registros</option><option value="reino">Reinos</option><option value="region">Regiones</option><option value="localidad">Localidades</option><option value="navegacion">Puertos y accesos al agua</option>
+              </select></label>
+              <label for="aet-atlas-query">Buscar lugar<input id="aet-atlas-query" type="search" autocomplete="off" placeholder="Nombre, región o función…"></label>
+              <span id="aet-atlas-shown" aria-live="polite"></span>
+              <a id="aet-atlas-map" class="aet-atlas__map-link" href="https://morpheus-eko.github.io/aeternalis/supermapa-rutas-preview.html" target="_blank" rel="noopener noreferrer">Abrir Supermapa completo ↗</a>
+            </div>
+            <div id="aet-economy-filter" class="aet-bestiar__filter aet-economy__filter" hidden aria-label="Filtros de economía y recursos">
+              <label for="aet-economy-realm">Territorio<select id="aet-economy-realm"><option value="todos">Todos los territorios</option></select></label>
+              <label for="aet-economy-sector">Materia<select id="aet-economy-sector"><option value="todos">Todas las materias</option><option value="recursos">Recursos naturales</option><option value="produccion">Producción y oficios</option><option value="comercio">Comercio y logística</option><option value="instituciones">Instituciones y pactos</option><option value="pendiente">Por documentar</option></select></label>
+              <label for="aet-economy-query">Buscar actividad<input id="aet-economy-query" type="search" autocomplete="off" placeholder="Madera, hierro, agricultura, puerto…"></label>
+              <span id="aet-economy-shown" aria-live="polite"></span>
+            </div>
+            <div class="aet-reader__chapter-list" id="aet-reader-chapters"></div>
+            <div class="aet-dossier__sections" id="aet-dossier-sections" hidden role="group" aria-label="Apartados del expediente racial"></div>
+            <div class="aet-reader__page-bottom"><span>✧ Un mundo por descubrir ✧</span><span id="aet-page-right">II</span></div>
+          </div>
+          <div class="aet-reader__spine" aria-hidden="true"></div>
+        </div>
+        <div class="aet-reader__nav">
+          <button id="aet-prev" class="aet-reader__nav-button" type="button">‹ <span>Página anterior</span></button>
+          <div class="aet-reader__nav-status" id="aet-reader-position">Tomo I · Índice</div>
+          <button id="aet-next" class="aet-reader__nav-button" type="button"><span>Página siguiente</span> ›</button>
+        </div>
+      </section>
+    </div>
+  </main>

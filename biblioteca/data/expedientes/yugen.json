@@ -1,0 +1,370 @@
+{
+  "schema": "aeternalis-expediente-racial-v0.5",
+  "id": "yugen",
+  "race": "Yūgen",
+  "kingdom": "Amatsura",
+  "subtitle": "Tres clanes, una isla y la herencia de Kuro",
+  "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
+  "sources": [
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json",
+    "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+  ],
+  "images": {
+    "primary": "assets/dossiers/yugen.webp"
+  },
+  "territories": [
+    {
+      "id": "yugen-amatsura",
+      "name": "Amatsura · Isla principal"
+    },
+    {
+      "id": "yugen-tridente",
+      "name": "Amatsura · El Tridente"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-316",
+      "title": "Yukishima",
+      "detail": "Amatsura · Isla principal",
+      "ref": "atlas:yukishima",
+      "regionId": "yugen-amatsura"
+    },
+    {
+      "id": "place-317",
+      "title": "Tetsumori",
+      "detail": "Amatsura · Isla principal",
+      "ref": "atlas:tetsumori",
+      "regionId": "yugen-amatsura"
+    },
+    {
+      "id": "place-318",
+      "title": "Kazehara",
+      "detail": "Amatsura · El Tridente",
+      "ref": "atlas:kazehara",
+      "regionId": "yugen-tridente"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Presentación del pueblo",
+      "icon": "✦",
+      "status": "documentado",
+      "lead": "Yūgen · Amatsura",
+      "paragraphs": [
+        "En la isla de Amatsura, los Yūgen viven bajo las autoridades de Iwagiri, Hanamori y Shiranui, sin una corona única.",
+        "Sus comunidades se distribuyen entre las fortalezas montañosas, los valles agrícolas y las poblaciones de la costa."
+      ],
+      "links": [
+        "atlas:amatsura",
+        "medicina:anatomia-yugen"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "origen",
+      "title": "Origen e historia",
+      "icon": "❧",
+      "status": "documentado",
+      "lead": "Tras la catástrofe de Nyde en 232, los supervivientes partieron hacia una isla del mar de Ithar’iamil. Fundaron asentamientos en 236–237; la isla no se incorporó a Eldoria.",
+      "paragraphs": [
+        "Tras la catástrofe de Nyde en 232, los supervivientes partieron hacia una isla del mar de Ithar’iamil. Fundaron asentamientos en 236–237; la isla no se incorporó a Eldoria."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía y longevidad",
+      "icon": "☤",
+      "status": "documentado",
+      "lead": "La ficha racial registra apariencia semejante a la humana y longevidad de unos 90 años; el Códice Médico documenta por separado los efectos de la corrupción de Kuro.",
+      "paragraphs": [
+        "La ficha racial registra apariencia semejante a la humana y longevidad de unos 90 años; el Códice Médico documenta por separado los efectos de la corrupción de Kuro.",
+        "La descripción médica especializada se consulta en el Códice Médico."
+      ],
+      "links": [
+        "medicina:anatomia-yugen"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+      ]
+    },
+    {
+      "id": "territorios",
+      "title": "Regiones y territorios",
+      "icon": "⌖",
+      "status": "cartografiado",
+      "lead": "El Atlas vincula Amatsura a 2 regiones.",
+      "paragraphs": [
+        "En la isla de Amatsura, los Yūgen viven bajo las autoridades de Iwagiri, Hanamori y Shiranui, sin una corona única.",
+        "Cada región abre su entrada del Atlas y permite continuar hasta sus localidades."
+      ],
+      "links": [
+        "atlas:yugen-amatsura",
+        "atlas:yugen-tridente"
+      ],
+      "records": [
+        {
+          "title": "Amatsura · Isla principal",
+          "detail": "Amatsura",
+          "ref": "atlas:yugen-amatsura"
+        },
+        {
+          "title": "Amatsura · El Tridente",
+          "detail": "Amatsura",
+          "ref": "atlas:yugen-tridente"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ]
+    },
+    {
+      "id": "localidades",
+      "title": "Ciudades, aldeas y lugares",
+      "icon": "♜",
+      "status": "cartografiado",
+      "lead": "3 puntos de interés cartografiados en Amatsura.",
+      "paragraphs": [
+        "El Atlas contiene 3 localidades o lugares especiales asociados a Yūgen.",
+        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+      ],
+      "links": [
+        "atlas:amatsura"
+      ],
+      "records": [
+        {
+          "id": "place-316",
+          "title": "Yukishima",
+          "detail": "Amatsura · Isla principal",
+          "ref": "atlas:yukishima",
+          "regionId": "yugen-amatsura"
+        },
+        {
+          "id": "place-317",
+          "title": "Tetsumori",
+          "detail": "Amatsura · Isla principal",
+          "ref": "atlas:tetsumori",
+          "regionId": "yugen-amatsura"
+        },
+        {
+          "id": "place-318",
+          "title": "Kazehara",
+          "detail": "Amatsura · El Tridente",
+          "ref": "atlas:kazehara",
+          "regionId": "yugen-tridente"
+        }
+      ],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/yugen.json"
+      ]
+    },
+    {
+      "id": "gobierno",
+      "title": "Gobierno e instituciones",
+      "icon": "♟",
+      "status": "documentado",
+      "lead": "Los clanes Iwagiri, Hanamori y Shiranui conservan gobiernos feudales propios, casas vasallas, guerreros hereditarios y comunidades rurales.",
+      "paragraphs": [
+        "Los clanes Iwagiri, Hanamori y Shiranui conservan gobiernos feudales propios, casas vasallas, guerreros hereditarios y comunidades rurales."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "cultura",
+      "title": "Cultura y vida cotidiana",
+      "icon": "✥",
+      "status": "documentado",
+      "lead": "Las familias y los templos conservan juramentos, genealogías, ritos de duelo y calendarios estacionales. La Senda del Acero Quieto aparece como nombre propuesto en la ficha actual.",
+      "paragraphs": [
+        "Las familias y los templos conservan juramentos, genealogías, ritos de duelo y calendarios estacionales. La Senda del Acero Quieto aparece como nombre propuesto en la ficha actual."
+      ],
+      "links": [],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Oficios, recursos y producción",
+      "icon": "⚒",
+      "status": "parcial",
+      "lead": "Arrozales, riego, pesca, saladeros y rutas portuarias sostienen a una isla densamente poblada.",
+      "paragraphs": [
+        "Arrozales, riego, pesca, saladeros y rutas portuarias sostienen a una isla densamente poblada.",
+        "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
+      ],
+      "links": [
+        "economia:oficios",
+        "economia:rutas",
+        "economia:tetsumori-cosechas",
+        "economia:yukishima-hierro"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "armamento",
+      "title": "Fuerzas y tradición militar",
+      "icon": "⚔",
+      "status": "parcial",
+      "lead": "Iwagiri protege pasos y fortificaciones; Shiranui concentra parte de la actividad marítima. En la Guerra de Northia, algunas casas cumplieron tratados militares limitados.",
+      "paragraphs": [
+        "Iwagiri protege pasos y fortificaciones; Shiranui concentra parte de la actividad marítima. En la Guerra de Northia, algunas casas cumplieron tratados militares limitados."
+      ],
+      "links": [
+        "historia:alianzas"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "kuro",
+      "title": "Magia Kuro y corrupción",
+      "icon": "✧",
+      "status": "documentado",
+      "lead": "El legado de Eko a Hiroko Bushida",
+      "paragraphs": [
+        "Kuro fue manifestado por primera vez durante la catástrofe de Nyde en 232.",
+        "Se trata de materia sobrenatural creada a partir de la esencia del portador; produce una corrupción irreversible. No se clasifica como una invocación de espíritus."
+      ],
+      "links": [
+        "mitologia:eko",
+        "personajes:hiroko-bushida",
+        "medicina:anatomia-yugen"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Dioses, cultos y costumbres",
+      "icon": "☼",
+      "status": "parcial",
+      "lead": "Eko concedió a Hiroko Bushida la primera manifestación de Kuro en el desastre de Nyde. El poder consume esencia y produce corrupción irreversible.",
+      "paragraphs": [
+        "Eko concedió a Hiroko Bushida la primera manifestación de Kuro en el desastre de Nyde. El poder consume esencia y produce corrupción irreversible."
+      ],
+      "links": [
+        "mitologia:eko",
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "fauna",
+      "title": "Fauna y Bestiario",
+      "icon": "♧",
+      "status": "documentado",
+      "lead": "El Bestiario Yūgen reúne cuarenta especies en cuatro volúmenes, con fichas de fauna regional.",
+      "paragraphs": [
+        "El Bestiario Yūgen reúne cuarenta especies en cuatro volúmenes, con fichas de fauna regional.",
+        "Las criaturas relacionadas se consultan en los volúmenes regionales del Bestiario."
+      ],
+      "links": [
+        "bestiario:yugen-01",
+        "bestiario:yugen-03",
+        "bestiario:yugen-23"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "personajes",
+      "title": "Personas y protagonistas",
+      "icon": "♙",
+      "status": "parcial",
+      "lead": "Figuras relacionadas con Yūgen",
+      "paragraphs": [
+        "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
+      ],
+      "links": [
+        "personajes:hiroko-bushida",
+        "personajes:shion-hattori",
+        "personajes:hajime-kimura"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md"
+      ]
+    },
+    {
+      "id": "alianzas",
+      "title": "Alianzas y relaciones",
+      "icon": "◈",
+      "status": "parcial",
+      "lead": "Amatsura no quedó sometida a Eldoria en 252. Algunas casas enviaron combatientes por acuerdos limitados durante la Guerra de Northia.",
+      "paragraphs": [
+        "Amatsura no quedó sometida a Eldoria en 252. Algunas casas enviaron combatientes por acuerdos limitados durante la Guerra de Northia."
+      ],
+      "links": [
+        "historia:cronologia"
+      ],
+      "records": [],
+      "notes": [],
+      "keywords": [],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/yugen.md",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+      ]
+    }
+  ]
+}
