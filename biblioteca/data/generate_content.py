@@ -32,6 +32,37 @@ if catalog_file:
             'links':['atlas:bergheim' if c['region']=='bergheim' else 'atlas:amatsura'],
             'sources':[c['source']],'status':'fuente-indexada'
         })
+# Suplemento general: no alterar ni redistribuir el catálogo regional de 80 especies.
+supplement_file=index.pop('bestiarySupplementCatalog',None)
+if supplement_file:
+    supplement=json.loads((ROOT/supplement_file).read_text(encoding='utf-8'))
+    assert supplement['schema']=='aeternalis-bestiario-suplemento-v1'
+    bestiary=next(t for t in index['tomes'] if t['id']=='bestiario')
+    regional={entry['id'] for entry in bestiary['entries']}
+    for rec in supplement['creatures']:
+        if rec['id'] in regional: raise ValueError('Criatura duplicada: '+rec['id'])
+        meta=[
+            ['Taxonomía',rec['taxon']],['Clasificación',rec['classification']],
+            ['Hábitat registrado',rec['habitat']],['Tamaño',rec['size']],
+            ['Desplazamiento',rec['speed']],['Peligrosidad',rec['danger']]
+        ]+[[key,str(value)] for key,value in rec['stats'].items()]
+        bestiary['entries'].append({
+            'id':rec['id'],'title':rec['name'],'region':'general','volume':0,
+            'description':'Registro suplementario del Bestiario general. '+rec['classification']+'. Hábitat: '+rec['habitat'],
+            'keywords':rec['name']+' · '+rec['taxon']+' · '+rec['classification']+' · bestiario general · criatura',
+            'paragraphs':[
+                'Descripción física. '+rec['appearance'],
+                'Comportamiento. '+rec['behavior'],
+                'Propiedades. '+rec['properties'],
+                'Testimonios. '+' '.join(rec.get('testimonies',[])),
+                'El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada.'
+            ],'meta':meta,
+            'image':'https://morpheus-eko.github.io/aeternalis/'+rec['image'],
+            'links':[], 'sources':['Documento facilitado: '+supplement['source']],
+            'status':'fuente-documental'
+        })
+        regional.add(rec['id'])
+
 # Catálogos editoriales: cada figura conserva su fuente propia y se regenera de una sola entrada.
 for catalog_key,tome_id in [('mythologyCatalog','mitologia'),('peopleCatalog','personajes')]:
     relpath=index.pop(catalog_key,None)

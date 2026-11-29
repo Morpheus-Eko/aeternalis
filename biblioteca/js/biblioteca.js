@@ -459,6 +459,14 @@
       (e.paragraphs?e.paragraphs.join('\n\n'):(e.status==='indice'?'Entrada de índice en desarrollo. El texto completo se incorporará desde las fuentes canónicas del proyecto.':'Ficha introductoria vinculada al universo. El artículo completo se incorporará desde la fuente de referencia.')):
       'Selecciona un capítulo en la página derecha o utiliza las flechas para recorrer el contenido. Los conceptos relacionados permiten cruzar entre tomos.';
     $('#aet-reader-description').hidden=dossierOpen;
+    const creatureFigure=$('#aet-creature-figure');
+    const showCreature=Boolean(e&&e.image&&!dossierOpen);
+    creatureFigure.hidden=!showCreature;
+    if(showCreature){
+      const img=$('#aet-creature-portrait');
+      img.src=resolveAsset(e.image);
+      img.alt='Ilustración: '+e.title;
+    }
     updateReadingButtons();
     $('#aet-dossier-hero').hidden=!dossierOpen;
     $('#aet-dossier-content').hidden=!dossierOpen;
@@ -670,6 +678,7 @@
   $('#aet-atlas-query').addEventListener('input',e=>{atlasQuery=e.target.value;if(currentTome?.id==='atlas')renderReader();});
   for(const b of root.querySelectorAll('[data-bestiary-region]'))b.addEventListener('click',()=>{
     bestiaryRegion=b.dataset.bestiaryRegion;
+    if(bestiaryRegion==='general'){bestiaryVolume='todos';$('#aet-bestiary-volume').value='todos';}
     if(currentTome?.id==='bestiario')renderReader();
   });
   $('#aet-bestiary-volume').addEventListener('change',e=>{
