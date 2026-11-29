@@ -34,3 +34,7 @@ CSS separado en `biblioteca/css`. No se altera el CSS base, h4 ni h5. Sin conten
 ## Apariencia v1.1
 
 Con el maestro actualizado se cargan los nuevos iconos ornamentales, el botón Inicio y el fondo de pergamino; Notas permanece activo y conserva la misma clave de almacenamiento en navegador.
+
+## Aspecto v1.2.0
+
+El maestro carga la nueva interfaz con cache bust 1.2.0. No se requiere copiar CSS ni scripts en el foro. Al abrir el lector se crea un portal de visor fuera del contenedor con overflow del tema, para evitar el corte superior. La tecla Escape y el botón Inicio mantienen sus funciones. Se preservan las notas de los jugadores bajo la misma clave de almacenamiento local.

@@ -49,3 +49,16 @@ assert "button.querySelector('[data-tab-label]')" in engine
 # Los registros nuevos son suplementarios y las notas del lector no cambian.
 assert all(x in nodes for x in ('bestiario:general-dragon-buho-nieves','bestiario:general-serpalea-silvana'))
 assert 'aeternalis:biblioteca:lector:v1' in (ROOT/'js/biblioteca.js').read_text(encoding='utf-8')
+
+# Interfaz v1.2 · verificación editorial de las mejoras de lectura.
+css=(ROOT/'css/biblioteca.css').read_text(encoding='utf-8')
+engine=(ROOT/'js/biblioteca.js').read_text(encoding='utf-8')
+assert 'v1.2 · Pergamino envejecido' in css
+assert "font-family:'Cinzel Decorative'" in css
+assert 'flex:none!important' in css
+assert 'portal.append(readerLayer)' in engine
+assert "readerLayer.querySelectorAll('.aet-reader__page')" in engine
+assert "readerLayer.querySelectorAll('[data-reading-tab]')" in engine
+assert 'aeternalis:biblioteca:lector:v1' in engine
+assert (ROOT/'assets/ui/pergamino-envejecido.webp').exists()
+assert manifest.get('interfaceVersion')=='1.2.0'
