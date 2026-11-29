@@ -435,9 +435,12 @@
     for(const button of root.querySelectorAll('[data-reading-tab]')){
       const active=button.dataset.readingTab===readerTab;
       button.setAttribute('aria-pressed',String(active));
-      if(button.dataset.readingTab==='guardados')button.textContent=`Marcas (${journal.bookmarks.length})`;
-      if(button.dataset.readingTab==='recientes')button.textContent=`Recientes (${journal.recent.length})`;
-      if(button.dataset.readingTab==='notas')button.textContent=journal.notes[currentReading()]?'Notas ✎':'Notas';
+      // Actualizar etiquetas sin reemplazar iconos ornamentales.
+      const label=button.querySelector('[data-tab-label]');
+      if(!label)continue;
+      if(button.dataset.readingTab==='guardados')label.textContent=`Marcas (${journal.bookmarks.length})`;
+      if(button.dataset.readingTab==='recientes')label.textContent=`Recientes (${journal.recent.length})`;
+      if(button.dataset.readingTab==='notas')label.textContent=journal.notes[currentReading()]?'Notas ✎':'Notas';
     }
     const visited=journal.seen.filter(x=>x.startsWith(currentTome.id+':')).length;
     $('#aet-reader-progress').textContent=`${visited} de ${currentTome.entries.length} fichas consultadas`;
@@ -711,6 +714,11 @@
     setTimeout(()=>{button.innerHTML=original;},1800);
   });
   $('#aet-reader-index').addEventListener('click',()=>{readerTab='indice';setArticle(-1);});
+  $('#aet-reader-home').addEventListener('click',()=>{
+    closeReader();
+    root.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    $('#aet-index-open').focus({preventScroll:true});
+  });
   $('#aet-reader-back').addEventListener('click',goBackReading);
   $('#aet-reader-mark').addEventListener('click',()=>{
     const key=currentReading();if(!key)return;
