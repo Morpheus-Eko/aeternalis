@@ -1,0 +1,36 @@
+{
+  "schema": "aeternalis-codex-asset-preparation-v1",
+  "generatedDate": "2026-11-29",
+  "status": "binarios_preparados_localmente_pendientes_de_subida",
+  "sourceSheets": 27,
+  "individualPngFiles": 171,
+  "categories": {
+    "bestiario": 16,
+    "botones": 36,
+    "flora_fauna": 14,
+    "iconos": 21,
+    "monturas": 24,
+    "razas_amarant": 6,
+    "razas_elfos": 12,
+    "razas_enanos": 6,
+    "razas_hobbits": 6,
+    "razas_humanos": 12,
+    "razas_montaraces": 6,
+    "razas_norin": 6,
+    "razas_yugen": 6
+  },
+  "intendedGitHubFolder": "assets/codex/",
+  "packages": {
+    "individual": "Aeternalis_Codex_Recortes.zip",
+    "sources": "Aeternalis_Codex_Laminas_Originales.zip",
+    "full": "Aeternalis_Codex_Assets_Recortados.zip",
+    "visualIndex": "Aeternalis_Assets_Indice.jpg",
+    "detailedManifest": "Aeternalis_Codex_Catalogo_GitHub.json"
+  },
+  "notes": [
+    "Las imágenes se recortaron en archivos PNG individuales y se organizaron por categoría.",
+    "Solo se prepararon recortes con transparencia cuando el fondo de la lámina permite distinguir las figuras sin perder detalles; los demás preservan fondo de pergamino.",
+    "GitHub no contiene todavía los binarios de estas imágenes: el catálogo registra el estado de preparación y la estructura destino.",
+    "No se deben generar URLs de assets/codex a partir de este catálogo hasta completar una subida binaria verificable."
+  ]
+}
