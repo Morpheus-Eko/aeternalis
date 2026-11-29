@@ -8871,5 +8871,541 @@
       "verified": "Polilínea y nodos comprobados frente a evidencia hexagonal; pendiente del cotejo visual sobre Mapa 3.3",
       "status": "trazado_costero_provisional"
     }
+  },
+  {
+    "id": "atlas-faelnir-rhori-len",
+    "from": "place-320",
+    "to": "place-085",
+    "kind": "road",
+    "terrain": "normal",
+    "climate": "normal",
+    "via": [
+      {
+        "x": 540,
+        "y": 1095
+      },
+      {
+        "x": 548,
+        "y": 1092
+      },
+      {
+        "x": 555,
+        "y": 1091
+      },
+      {
+        "x": 561,
+        "y": 1096
+      },
+      {
+        "x": 565,
+        "y": 1103
+      },
+      {
+        "x": 569,
+        "y": 1110
+      },
+      {
+        "x": 576,
+        "y": 1114
+      },
+      {
+        "x": 580,
+        "y": 1119
+      },
+      {
+        "x": 588,
+        "y": 1118
+      },
+      {
+        "x": 595,
+        "y": 1114
+      },
+      {
+        "x": 598,
+        "y": 1107
+      },
+      {
+        "x": 598,
+        "y": 1099
+      },
+      {
+        "x": 596,
+        "y": 1091
+      },
+      {
+        "x": 593,
+        "y": 1084
+      },
+      {
+        "x": 589,
+        "y": 1077
+      },
+      {
+        "x": 586,
+        "y": 1070
+      },
+      {
+        "x": 584,
+        "y": 1062
+      },
+      {
+        "x": 582,
+        "y": 1054
+      },
+      {
+        "x": 588,
+        "y": 1041
+      },
+      {
+        "x": 590,
+        "y": 1033
+      },
+      {
+        "x": 592,
+        "y": 1024
+      },
+      {
+        "x": 597,
+        "y": 1017
+      },
+      {
+        "x": 604,
+        "y": 1012
+      },
+      {
+        "x": 617,
+        "y": 1015
+      },
+      {
+        "x": 631,
+        "y": 1016
+      },
+      {
+        "x": 640,
+        "y": 1015
+      },
+      {
+        "x": 649,
+        "y": 1012
+      }
+    ],
+    "status": "confirmada",
+    "origin": "mapa_3_31_puntos_rojos_y_conexiones_confirmadas_por_autor",
+    "priority": "alta",
+    "cartographicEvidence": {
+      "source": "Mapa_3.31.png",
+      "method": "calco_manual_de_camino_sobre_puntos_rojos",
+      "confidence": "media_alta_raster",
+      "checked": "Conexión afirmada por autor; geometría fina bajo rótulos pendiente de cotejo",
+      "status": "existencia_confirmada_geometria_en_revision"
+    }
+  },
+  {
+    "id": "atlas-faelnir-essea",
+    "from": "place-320",
+    "to": "place-083",
+    "kind": "road",
+    "terrain": "forest",
+    "climate": "normal",
+    "via": [
+      {
+        "x": 540,
+        "y": 1095
+      },
+      {
+        "x": 548,
+        "y": 1092
+      },
+      {
+        "x": 555,
+        "y": 1091
+      },
+      {
+        "x": 561,
+        "y": 1096
+      },
+      {
+        "x": 565,
+        "y": 1103
+      },
+      {
+        "x": 569,
+        "y": 1110
+      },
+      {
+        "x": 576,
+        "y": 1114
+      },
+      {
+        "x": 580,
+        "y": 1119
+      },
+      {
+        "x": 588,
+        "y": 1118
+      },
+      {
+        "x": 595,
+        "y": 1114
+      },
+      {
+        "x": 598,
+        "y": 1107
+      },
+      {
+        "x": 598,
+        "y": 1099
+      },
+      {
+        "x": 596,
+        "y": 1091
+      },
+      {
+        "x": 593,
+        "y": 1084
+      },
+      {
+        "x": 589,
+        "y": 1077
+      },
+      {
+        "x": 586,
+        "y": 1070
+      },
+      {
+        "x": 584,
+        "y": 1062
+      },
+      {
+        "x": 582,
+        "y": 1054
+      },
+      {
+        "x": 572,
+        "y": 1049
+      },
+      {
+        "x": 564,
+        "y": 1052
+      },
+      {
+        "x": 555,
+        "y": 1054
+      },
+      {
+        "x": 547,
+        "y": 1051
+      },
+      {
+        "x": 538,
+        "y": 1048
+      },
+      {
+        "x": 529,
+        "y": 1047
+      },
+      {
+        "x": 521,
+        "y": 1046
+      },
+      {
+        "x": 512,
+        "y": 1044
+      },
+      {
+        "x": 496,
+        "y": 1035
+      },
+      {
+        "x": 482,
+        "y": 1026
+      },
+      {
+        "x": 474,
+        "y": 1023
+      },
+      {
+        "x": 466,
+        "y": 1018
+      },
+      {
+        "x": 458,
+        "y": 1016
+      },
+      {
+        "x": 449,
+        "y": 1014
+      },
+      {
+        "x": 438,
+        "y": 1014
+      },
+      {
+        "x": 428,
+        "y": 1016
+      },
+      {
+        "x": 418,
+        "y": 1017
+      }
+    ],
+    "status": "confirmada",
+    "origin": "mapa_3_31_puntos_rojos_y_conexiones_confirmadas_por_autor",
+    "priority": "alta",
+    "cartographicEvidence": {
+      "source": "Mapa_3.31.png",
+      "method": "calco_manual_de_camino_sobre_puntos_rojos",
+      "confidence": "media_alta_raster",
+      "checked": "Conexión afirmada por autor; geometría fina bajo rótulos pendiente de cotejo",
+      "status": "existencia_confirmada_geometria_en_revision"
+    }
+  },
+  {
+    "id": "atlas-faelnir-ouriler",
+    "from": "place-320",
+    "to": "place-319",
+    "kind": "trail",
+    "terrain": "forest",
+    "climate": "normal",
+    "via": [
+      {
+        "x": 540,
+        "y": 1095
+      },
+      {
+        "x": 548,
+        "y": 1092
+      },
+      {
+        "x": 555,
+        "y": 1091
+      },
+      {
+        "x": 561,
+        "y": 1096
+      },
+      {
+        "x": 565,
+        "y": 1103
+      },
+      {
+        "x": 569,
+        "y": 1110
+      },
+      {
+        "x": 576,
+        "y": 1114
+      },
+      {
+        "x": 580,
+        "y": 1119
+      },
+      {
+        "x": 577,
+        "y": 1126
+      },
+      {
+        "x": 577,
+        "y": 1134
+      },
+      {
+        "x": 577,
+        "y": 1141
+      },
+      {
+        "x": 570,
+        "y": 1145
+      },
+      {
+        "x": 562,
+        "y": 1147
+      },
+      {
+        "x": 554,
+        "y": 1146
+      },
+      {
+        "x": 549,
+        "y": 1153
+      },
+      {
+        "x": 542,
+        "y": 1156
+      },
+      {
+        "x": 535,
+        "y": 1168
+      },
+      {
+        "x": 529,
+        "y": 1171
+      },
+      {
+        "x": 516,
+        "y": 1163
+      },
+      {
+        "x": 507,
+        "y": 1161
+      },
+      {
+        "x": 500,
+        "y": 1156
+      },
+      {
+        "x": 491,
+        "y": 1158
+      },
+      {
+        "x": 484,
+        "y": 1163
+      },
+      {
+        "x": 478,
+        "y": 1170
+      },
+      {
+        "x": 471,
+        "y": 1176
+      },
+      {
+        "x": 466,
+        "y": 1183
+      },
+      {
+        "x": 464,
+        "y": 1192
+      },
+      {
+        "x": 465,
+        "y": 1218
+      }
+    ],
+    "status": "confirmada",
+    "origin": "mapa_3_31_puntos_rojos_y_conexiones_confirmadas_por_autor",
+    "priority": "alta",
+    "cartographicEvidence": {
+      "source": "Mapa_3.31.png",
+      "method": "calco_manual_de_camino_sobre_puntos_rojos",
+      "confidence": "media_alta_raster",
+      "checked": "Conexión afirmada por autor; geometría fina bajo rótulos pendiente de cotejo",
+      "status": "existencia_confirmada_geometria_en_revision"
+    }
+  },
+  {
+    "id": "atlas-faelnir-eryelia",
+    "from": "place-320",
+    "to": "place-315",
+    "kind": "trail",
+    "terrain": "forest",
+    "climate": "normal",
+    "via": [
+      {
+        "x": 540,
+        "y": 1095
+      },
+      {
+        "x": 548,
+        "y": 1092
+      },
+      {
+        "x": 555,
+        "y": 1091
+      },
+      {
+        "x": 561,
+        "y": 1096
+      },
+      {
+        "x": 565,
+        "y": 1103
+      },
+      {
+        "x": 569,
+        "y": 1110
+      },
+      {
+        "x": 576,
+        "y": 1114
+      },
+      {
+        "x": 580,
+        "y": 1119
+      },
+      {
+        "x": 577,
+        "y": 1126
+      },
+      {
+        "x": 577,
+        "y": 1134
+      },
+      {
+        "x": 577,
+        "y": 1141
+      },
+      {
+        "x": 570,
+        "y": 1145
+      },
+      {
+        "x": 562,
+        "y": 1147
+      },
+      {
+        "x": 554,
+        "y": 1146
+      },
+      {
+        "x": 549,
+        "y": 1153
+      },
+      {
+        "x": 542,
+        "y": 1156
+      },
+      {
+        "x": 541,
+        "y": 1165
+      },
+      {
+        "x": 545,
+        "y": 1170
+      },
+      {
+        "x": 553,
+        "y": 1174
+      },
+      {
+        "x": 561,
+        "y": 1176
+      },
+      {
+        "x": 569,
+        "y": 1181
+      },
+      {
+        "x": 573,
+        "y": 1189
+      },
+      {
+        "x": 576,
+        "y": 1198
+      },
+      {
+        "x": 580,
+        "y": 1206
+      }
+    ],
+    "status": "confirmada",
+    "origin": "mapa_3_31_puntos_rojos_y_conexiones_confirmadas_por_autor",
+    "priority": "alta",
+    "cartographicEvidence": {
+      "source": "Mapa_3.31.png",
+      "method": "calco_manual_de_camino_sobre_puntos_rojos",
+      "confidence": "media_alta_raster",
+      "checked": "Conexión afirmada por autor; geometría fina bajo rótulos pendiente de cotejo",
+      "status": "existencia_confirmada_geometria_en_revision"
+    }
   }
 ]
