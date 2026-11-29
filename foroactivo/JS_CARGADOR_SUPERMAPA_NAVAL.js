@@ -3,7 +3,7 @@
 (function(){
  'use strict';
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.0';
+ var VERSION='3.9.1';
  function start(){
    if(!document.getElementById('aeternalis-atlas'))return;
    if(!document.getElementById('ae-supermapa-naval-css')){
