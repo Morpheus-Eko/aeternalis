@@ -7,7 +7,7 @@
  if(window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__) return;
  window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=true;
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.0';
+ var VERSION='3.9.1';
  var MAX_WAIT=90;
  var retries=0;
  function loadJSON(file){return fetch(BASE+file+'?v='+VERSION,{credentials:'omit',mode:'cors'}).then(function(r){if(!r.ok)throw Error(file+': '+r.status);return r.json();});}
@@ -158,9 +158,9 @@
      // sustituyen por rectas ni se unen fragmentos que el autor dejó separados.
      var traceEdges=traceGraph.edges,traceNodes=traceGraph.nodes,traceAnchors=new Map();
      function traceLength(points){var n=0;for(var i=1;i<points.length;i++)n+=Math.hypot(points[i][0]-points[i-1][0],points[i][1]-points[i-1][1]);return n;}
-     function nearestTracedPoint(id){
+     function nearestTracedPoint(id,limit){
        var p=pinById.get(id);if(!p)return null;
-       var best=null,bestSq=36*36;
+       var best=null,bestSq=Math.pow(limit||60,2);
        traceEdges.forEach(function(edge,ei){
          for(var j=0;j<edge.p.length-1;j++){
            var a=edge.p[j],b=edge.p[j+1],dx=b[0]-a[0],dy=b[1]-a[1],sq=dx*dx+dy*dy;
@@ -172,7 +172,19 @@
        });
        return best;
      }
-     nav.ports.forEach(function(port){if(!port.endpoint)return;var a=nearestTracedPoint(port.id);if(a)traceAnchors.set(port.id,a);});
+     var knownPortIds=new Set(nav.ports.map(function(p){return p.id;})),additionalPorts=[];
+     D.places.forEach(function(p){
+       if(!p||p.atlasArchiveReason||knownPortIds.has(p.id)||!nearestTracedPoint(p.id,48))return;
+       additionalPorts.push({id:p.id,role:'escala_cian',endpoint:true,accessBasis:'mapa_nelson_cian_2026_11_29'});
+       knownPortIds.add(p.id);
+     });
+     Array.prototype.push.apply(nav.ports,additionalPorts);
+     nav.ports.forEach(function(port){
+       if(!port.endpoint)return;
+       var limit=port.accessBasis==='mapa_nelson_cian_2026_11_29'?48:150;
+       var a=nearestTracedPoint(port.id,limit);
+       if(a)traceAnchors.set(port.id,a);
+     });
      function traceConnection(fromId,toId){
        var start=traceAnchors.get(fromId),finish=traceAnchors.get(toId);
        if(!start||!finish)return null;
@@ -311,17 +323,26 @@
          }).bindTooltip('Corredor marítimo o fluvial del autor · Mapa Nelson 1.1').addTo(traceNetworkLayer);
        });
      }
+     function drawTracedEmbarkations(){
+       traceAnchors.forEach(function(anchor,id){
+         if(anchor.distance<12)return;
+         L.circleMarker(coord(anchor.point[0],anchor.point[1]),{
+           radius:3,color:'#eec389',fillColor:'#75d5cf',fillOpacity:1,
+           weight:1,className:'ae-naval-embarkation'
+         }).bindTooltip('Acceso de '+placeLabel(id)+' a ruta cian').addTo(traceNetworkLayer);
+       });
+     }
      function showTracedVoyage(route){
        routeLayer.clearLayers();
        var coords=route.waypoints.map(function(p){return coord(p[0],p[1]);});
        L.polyline(coords,{color:'#eec389',weight:4.6,opacity:.98,
          className:'ae-naval-manual-route-selected'}).addTo(routeLayer);
-       var hexApprox=Math.round(route.pixels/(Math.sqrt(3)*R));
+       var hexApprox=Math.round(route.pixels/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
        result.innerHTML='<strong>'+html(placeLabel(route.from))+' → '+html(placeLabel(route.to))+'</strong>'+
          '<span>Ruta dibujada por el autor · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
-         '<p class="ae-naval-fluvial-note">Recorrido trazado sobre las líneas celestes de Mapa Nelson 1.1. Puede incluir mar abierto, costa y cauces interiores: la duración y el calado se comprueban por tramo.</p>'+
+         '<span>'+hours+' horas · '+(hours/24).toLocaleString('es-CL',{maximumFractionDigits:2})+' días · misma velocidad para mar y río</span>'+
          ((route.fromSnap>10||route.toSnap>10)?'<p class="ae-naval-access-warning">El marcador del lugar se encuentra a cierta distancia de la línea dibujada; el acceso exacto al embarcadero está pendiente de cotejo.</p>':'');
-       state.route={from:route.from,to:route.to,kind:'author-trace',pixels:route.pixels,hexesApprox:hexApprox};
+       state.route={from:route.from,to:route.to,kind:'author-trace',pixels:route.pixels,hexesApprox:hexApprox,hours:hours};
        if(!state.active){state.active=true;setVisible();}
        if(coords.length>1)map.fitBounds(L.latLngBounds(coords).pad(.14),{maxZoom:.65,padding:[38,38]});
      }
@@ -364,12 +385,12 @@
      function showVerifiedRiver(resultRoute){
        var points=resultRoute.waypoints,routePoints=drawRiverPath(points);
        var riverPx=riverLengthPixels(points),
-          hexApprox=Math.round(riverPx/(Math.sqrt(3)*R));
+          hexApprox=Math.round(riverPx/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
        result.innerHTML='<strong>'+html(placeLabel(resultRoute.from))+' → '+html(placeLabel(resultRoute.to))+'</strong>'+
          '<span>Río rojo georreferenciado · '+resultRoute.legs+
          (resultRoute.legs===1?' tramo':' tramos')+' fluviales</span>'+
          '<span>Recorrido aproximado: '+hexApprox+' hexágonos equivalentes</span>'+
-         '<p class="ae-naval-fluvial-note">El cauce sigue la cartografía original de Kargast. No se asignan horas de travesía porque la velocidad de navegación fluvial no está reglamentada.</p>';
+         '<span>'+hours+' horas de navegación por río · velocidad marítima</span>';
        state.route={from:resultRoute.from,to:resultRoute.to,kind:'river',
          status:'trazado_rojo_verificado',riverPx:riverPx,hexesApprox:hexApprox,
          points:points.length};
@@ -454,6 +475,14 @@
      function ensureSeaCorridors(){
        if(networkRequested)return;
        networkRequested=true;
+       // Red del autor: no dibujar conexiones automáticas que no aparecen en el cian.
+       if(traceEdges.length){
+         routes.routes=[];drawNetwork();updateNearby();
+         q('ae-naval-metrics').textContent=
+           traceEdges.length+' tramos del autor · '+traceAnchors.size+
+           ' escalas vinculadas ('+additionalPorts.length+' incorporadas automáticamente).';
+         return;
+       }
        rebuildSeaCorridors();
      }
      function rebuildSeaCorridors(){
@@ -610,7 +639,7 @@
      q('ae-naval-toggle-hex').addEventListener('change',function(e){state.showHex=e.target.checked;setVisible();});
      q('ae-naval-toggle-regions').addEventListener('change',function(e){state.showRegions=e.target.checked;setVisible();});
      q('ae-naval-toggle-network').addEventListener('change',function(e){state.showNetwork=e.target.checked;setVisible();});
-     plotZones();drawPorts();drawVerifiedRivers();drawTracedNetwork();setVisible();
+     plotZones();drawPorts();drawVerifiedRivers();drawTracedNetwork();drawTracedEmbarkations();setVisible();
      // Public API for other modules, deliberately read-only for region and water data.
      window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014')};}};
      // Optional deep-link: ?naval=1 opens the maritime chart directly.
