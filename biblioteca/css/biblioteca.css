@@ -1412,3 +1412,6 @@
   display:none!important;
   background-image:none!important;
 }
+
+/* Portada sobria v2: el salón tiene el protagonismo; textos de navegación permanecen fuera de la escena. */
+.aet-codex__scene-title,.aet-codex__scene-tip{display:none!important}
