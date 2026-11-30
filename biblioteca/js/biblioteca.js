@@ -244,9 +244,42 @@
     set('--aet-page-scene-right',scenes.length?scenes[(first+1)%scenes.length]:null);
   }
 
+  // v1.4.5: ajuste visual de escala y contraste por civilización.
+  const raceVisualTuning={
+    amarant:{illustrationWidth:'34%',illustrationHeight:'48%',illustrationOpacity:.21,sceneHeight:'97%',sceneTablet:'91%',sceneMobile:'86%',sceneOpacity:.24,sceneMarginOpacity:.12},
+    elfos:{illustrationWidth:'34%',illustrationHeight:'48%',illustrationOpacity:.22,sceneHeight:'98%',sceneTablet:'92%',sceneMobile:'86%',sceneOpacity:.24,sceneMarginOpacity:.12},
+    enanos:{illustrationWidth:'33%',illustrationHeight:'46%',illustrationOpacity:.24,sceneHeight:'97%',sceneTablet:'91%',sceneMobile:'85%',sceneOpacity:.25,sceneMarginOpacity:.13},
+    humanos:{illustrationWidth:'34%',illustrationHeight:'48%',illustrationOpacity:.21,sceneHeight:'98%',sceneTablet:'92%',sceneMobile:'86%',sceneOpacity:.23,sceneMarginOpacity:.12},
+    bergheim:{illustrationWidth:'33%',illustrationHeight:'47%',illustrationOpacity:.23,sceneHeight:'98%',sceneTablet:'92%',sceneMobile:'86%',sceneOpacity:.24,sceneMarginOpacity:.13},
+    norin:{illustrationWidth:'37%',illustrationHeight:'53%',illustrationOpacity:.25,sceneHeight:'110%',sceneTablet:'103%',sceneMobile:'96%',sceneOpacity:.26,sceneMarginOpacity:.14},
+    sinhair:{illustrationWidth:'36%',illustrationHeight:'51%',illustrationOpacity:.24,sceneHeight:'106%',sceneTablet:'100%',sceneMobile:'94%',sceneOpacity:.25,sceneMarginOpacity:.14},
+    yugen:{illustrationWidth:'38%',illustrationHeight:'54%',illustrationOpacity:.26,sceneHeight:'114%',sceneTablet:'106%',sceneMobile:'98%',sceneOpacity:.26,sceneMarginOpacity:.15},
+    hobbits:{illustrationWidth:'34%',illustrationHeight:'48%',illustrationOpacity:.22,sceneHeight:'98%',sceneTablet:'92%',sceneMobile:'87%',sceneOpacity:.23,sceneMarginOpacity:.12}
+  };
+  function paintRaceVisualTuning(tome,entry,reader){
+    const key=codexSceneRace(tome,entry);
+    const tune=raceVisualTuning[key]||{
+      illustrationWidth:'34%',illustrationHeight:'48%',illustrationOpacity:.22,
+      sceneHeight:'98%',sceneTablet:'92%',sceneMobile:'86%',
+      sceneOpacity:.24,sceneMarginOpacity:.12
+    };
+    const props={
+      '--aet-page-illustration-width':tune.illustrationWidth,
+      '--aet-page-illustration-height':tune.illustrationHeight,
+      '--aet-page-illustration-opacity':String(tune.illustrationOpacity),
+      '--aet-page-scene-height':tune.sceneHeight,
+      '--aet-page-scene-height-tablet':tune.sceneTablet,
+      '--aet-page-scene-height-mobile':tune.sceneMobile,
+      '--aet-page-scene-opacity':String(tune.sceneOpacity),
+      '--aet-page-scene-margin-opacity':String(tune.sceneMarginOpacity)
+    };
+    Object.entries(props).forEach(([name,value])=>reader.style.setProperty(name,value));
+  }
+
   function paintLeafArt(tome,entry,dossier){
     const reader=$('.aet-reader');
     if(!reader || !tome)return;
+    paintRaceVisualTuning(tome,entry,reader);
     const primary=entryArt(tome,entry);
     const race=tome.id==='razas'&&entry?raceLeafArt[entry.id]:null;
     const section=dossier?.sections?.find(s=>s.id===activeDossierSection);
