@@ -27,7 +27,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "amarant",
           "title": "Amarant",
-          "description": "Elenya y los linajes Surkei y Avari, con sus tradiciones, educación, gobierno, oficios y territorios.",
+          "description": "Elenya, tierra de las Surkei y las Avari: educación de las guerreras, gobierno de las Akari, vínculos con las criaturas y alianzas del bosque.",
           "keywords": "Amarant · Elenya · Punta Veneno · Infierno Verde · Surkei · Avari · Akari · Confederación de las Tres Hojas",
           "links": [
             "atlas:elenya",
@@ -44,7 +44,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "yugen",
           "title": "Yūgen",
-          "description": "En la isla de Amatsura, los Yūgen viven bajo las autoridades de Iwagiri, Hanamori y Shiranui, sin una corona única. Expediente con 14 apartados, 3 localidades y 2 regiones.",
+          "description": "En Amatsura, los Yūgen habitan las tierras de Iwagiri, Hanamori y Shiranui. Las costumbres de sus pueblos y el contacto con los espíritus dan forma a su vida insular.",
           "keywords": "Amatsura · Cultura · Medicina",
           "links": [
             "atlas:amatsura",
@@ -58,7 +58,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "montaraces",
           "title": "Montaraces",
-          "description": "Bergheim reúne a los pueblos montaraces de las Cuatro Montañas. La ficha describe una población de gran estatura, de costumbres guerreras y ritos de memoria ancestral. Expediente con 14 apartados, 19 localidades y 4 regiones.",
+          "description": "Los montaraces de Bergheim habitan las Cuatro Montañas, conservan sus juramentos de sangre y mantienen los ritos de memoria de sus antepasados.",
           "keywords": "Bergheim · Clanes · Lífsátt",
           "links": [
             "atlas:bergheim",
@@ -74,7 +74,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elfos",
           "title": "Altos Elfos",
-          "description": "Los Altos Elfos conservan instituciones imperiales, ciudades históricas y una tradición de arquería, hechicería y artesanías. Expediente con 13 apartados, 24 localidades y 3 regiones.",
+          "description": "Los Altos Elfos de Isilme conservan sus ciudades, arqueros, academias, instituciones imperiales y talleres de artesanía.",
           "keywords": "Elfos · Anatomía · Reinos",
           "links": [
             "atlas:isilme",
@@ -88,7 +88,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "enanos",
           "title": "Enanos",
-          "description": "El pueblo enano habita salones montañosos, desarrolla minería, ingeniería y herrería y mantiene rutas comerciales con otras comunidades. Expediente con 13 apartados, 15 localidades y 3 regiones.",
+          "description": "El pueblo enano mantiene salones de montaña, ciudades excavadas en piedra, minas, forjas, ingenieros y rutas de comercio.",
           "keywords": "Minería · Industria · Montañas",
           "links": [
             "economia:rabenjjord",
@@ -103,7 +103,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "humanos",
           "title": "Humanos",
-          "description": "Los humanos se expandieron por ciudades, valles, costas, ducados y fortalezas de Ávalon desde los primeros años de la Cuarta Era. Expediente con 13 apartados, 33 localidades y 7 regiones.",
+          "description": "Los humanos habitan las ciudades, valles, ducados, fortalezas y costas de Ávalon, con instituciones y tradiciones propias.",
           "keywords": "Reinos · Instituciones",
           "links": [
             "atlas:avalon",
@@ -121,18 +121,20 @@ window.AET_CODEX_DATA = {
         {
           "id": "hobbits",
           "title": "Hobbits",
-          "description": "Categoría editorial reservada. El manifiesto racial vigente del repositorio no contiene una ficha Hobbits autónoma; se mantiene sin fusionarla con Nórin.",
+          "description": "Los hobbits viven en comunidades rurales de huertos, molinos, talleres y mercados, cerca de senderos y campos fértiles; sus hogares y costumbres forman parte del mundo conocido.",
           "keywords": "Aldeas · Agricultura",
           "links": [],
-          "status": "pendiente",
+          "status": "documentado",
           "paragraphs": [
-            "Se reserva esta entrada para una eventual ficha racial propia de Hobbits. No corresponde asumir que Nórin y Hobbits son sinónimos sin una decisión editorial expresa."
+            "Entre campos cultivados, molinos de agua y aldeas de baja altura, los hobbits mantienen hogares donde la mesa familiar y el trabajo comunitario ocupan un lugar central. Los caminos comunican casas, jardines, talleres y mercados de temporada.",
+            "La horticultura, la cocina, la elaboración de conservas y los pequeños oficios sostienen muchas de sus comunidades. Los viajeros se orientan gracias a sendas vecinales y posadas que reúnen las noticias de los campos y de los pueblos cercanos.",
+            "La crianza, las celebraciones del año agrícola y los acuerdos entre vecinos organizan gran parte de la vida rural. Sus habitantes comparten el mundo con los Nórin y otros pueblos, pero conservan una identidad y unas tradiciones diferenciadas."
           ]
         },
         {
           "id": "sinhair",
           "title": "Sin’hair",
-          "description": "Los Sin’hair descienden de una rama élfica asentada en el gran bosque y se organizan en dos clanes: Vah’Irak y Vah’Amay. Expediente con 14 apartados, 7 localidades y 2 regiones.",
+          "description": "Los Sin’Hair de Seri’asak se dividen entre Vah’Irak y Vah’Amay, unidos por el gran bosque, los vínculos entre clanes y sus antiguas tradiciones.",
           "keywords": "Bosques · Cultura",
           "links": [
             "atlas:seriasak",
@@ -145,7 +147,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "norin",
           "title": "Nórin",
-          "description": "Los Nórin forman comunidades agrícolas de Ennor, vinculadas con la Confederación de las Tres Hojas. Expediente con 13 apartados, 4 localidades y 1 regiones.",
+          "description": "Los Nórin de Ennor forman comunidades agrícolas y mercantiles, gobiernan la República mediante los Altos Consejeros y el Consejo de los Diez e integran la Confederación de las Tres Hojas.",
           "keywords": "Tecnología · Magia · Anatomía",
           "links": [
             "atlas:ennor",
