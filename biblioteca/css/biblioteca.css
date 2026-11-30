@@ -1066,3 +1066,117 @@
   }
   .aet-codex .aet-reader__actions .aet-reader__close{min-height:31px}
 }
+
+
+/* v1.4.2 · Barra de herramientas de lectura: placas de cuero y bronce. */
+/* Sólo afecta al lector de El gran archivo; no modifica botones de Foroactivo. */
+.aet-codex .aet-reader__top{
+  align-items:center;gap:10px;flex-wrap:nowrap!important;
+}
+.aet-codex .aet-reader__breadcrumb{flex:0 1 158px;max-width:158px}
+.aet-codex .aet-reader__search-wrap{flex:1 1 210px;min-width:170px}
+.aet-codex .aet-reader__actions{
+  position:relative;display:flex;align-items:center;justify-content:flex-end;
+  flex:0 0 auto;flex-wrap:nowrap!important;gap:7px;
+  width:auto;min-width:0;max-width:100%;
+  padding:5px 7px;border:1px solid #785137;border-radius:12px;
+  background:linear-gradient(180deg,#2d1b22 0%,#160e15 100%);
+  box-shadow:inset 0 1px 0 #d7a76a35,inset 0 -1px 0 #0008,0 4px 12px #0005;
+  white-space:nowrap;
+}
+.aet-codex .aet-reader__actions::before{
+  content:"";position:absolute;inset:3px;border:1px solid #c49b5940;
+  border-radius:9px;pointer-events:none;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini,
+.aet-codex .aet-reader__actions .aet-reader__close{
+  display:inline-flex!important;align-items:center;justify-content:center;
+  flex:0 0 auto;gap:6px;position:relative;
+  height:42px;min-height:42px;min-width:0;
+  margin:0;padding:0 13px!important;border:1px solid #ad7a4d;
+  border-radius:9px;
+  background:linear-gradient(180deg,#492928 0%,#29171c 55%,#1b1017 100%);
+  color:#efd4a2;font:13px/1 'Marcellus',Georgia,serif!important;
+  letter-spacing:.01em;white-space:nowrap;text-decoration:none;
+  text-shadow:0 1px 1px #130b0f;
+  box-shadow:inset 0 1px 0 #ffe4ae26,inset 0 0 0 2px #bd874526,0 2px 6px #0007;
+  transition:background .2s,border-color .2s,box-shadow .2s,color .2s;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini::before,
+.aet-codex .aet-reader__actions .aet-reader__close::before{
+  content:"";position:absolute;inset:4px;border:1px solid #c994553e;
+  border-radius:5px;pointer-events:none;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini span{
+  display:inline!important;font:inherit!important;color:inherit;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini:hover:not(:disabled),
+.aet-codex .aet-reader__actions .aet-reader__close:hover{
+  background:linear-gradient(180deg,#62372e,#351e22 60%,#28151b);
+  color:#ffe8b9;border-color:#d9a56b;
+  box-shadow:inset 0 1px 0 #ffe2aa43,inset 0 0 0 2px #d3a36945,
+    0 0 12px #bb7b4440,0 3px 8px #0009;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini:disabled{
+  opacity:.49;cursor:default;filter:saturate(.65);
+}
+.aet-codex .aet-reader__actions #aet-reader-mobile-toggle{
+  background:linear-gradient(180deg,#63372d 0%,#401f24 65%,#2c151c 100%);
+  border-color:#c99a61;
+}
+.aet-codex .aet-reader__actions #aet-reader-mobile-toggle[aria-expanded="true"],
+.aet-codex .aet-reader__actions #aet-reader-mark[aria-pressed="true"]{
+  background:linear-gradient(180deg,#754332 0%,#54282a 65%,#391b21 100%);
+  color:#ffe3ab;border-color:#e3bb7d;
+  box-shadow:inset 0 1px 0 #ffe2ad52,inset 0 0 0 2px #d6a36755,
+    0 0 13px #be84454a,0 3px 8px #0008;
+}
+.aet-codex .aet-reader__actions .aet-reader__close{
+  width:42px;min-width:42px;padding:0!important;font-size:23px!important;
+}
+.aet-codex .aet-reader__actions .aet-reader__mini:focus-visible,
+.aet-codex .aet-reader__actions .aet-reader__close:focus-visible{
+  outline:2px solid #fbe2ad;outline-offset:2px;
+}
+/* Nunca se parten ni se ocultan las acciones: a menor anchura, tienen
+   su propia fila deslizable bajo el buscador y fuera del pliego. */
+@media(max-width:1180px){
+  .aet-codex .aet-reader__top{flex-wrap:wrap!important;row-gap:7px}
+  .aet-codex .aet-reader__breadcrumb{display:none}
+  .aet-codex .aet-reader__search-wrap{
+    order:0;flex:1 1 100%!important;width:100%;max-width:none;min-width:0;
+  }
+  .aet-codex .aet-reader__actions{
+    order:1;flex:0 1 100%;width:100%;max-width:100%;
+    justify-content:flex-start;flex-wrap:nowrap!important;
+    overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;
+    scrollbar-width:thin;scrollbar-color:#a6784c #20131b;
+    scroll-padding-inline:10px;
+  }
+  .aet-codex .aet-reader__actions::-webkit-scrollbar{height:5px}
+  .aet-codex .aet-reader__actions::-webkit-scrollbar-track{background:#20131b}
+  .aet-codex .aet-reader__actions::-webkit-scrollbar-thumb{
+    background:#a6784c;border-radius:10px;
+  }
+}
+@media(max-width:620px){
+  .aet-codex .aet-reader__actions{gap:5px;padding:4px 6px}
+  .aet-codex .aet-reader__actions .aet-reader__mini,
+  .aet-codex .aet-reader__actions .aet-reader__close{
+    height:38px;min-height:38px;padding:0 11px!important;font-size:12px!important;
+  }
+  .aet-codex .aet-reader__actions .aet-reader__close{
+    width:38px;min-width:38px;padding:0!important;font-size:21px!important;
+  }
+  .aet-codex #aet-reader-back span,
+  .aet-codex #aet-reader-mark span,
+  .aet-codex #aet-reader-copy span{display:inline!important}
+}
+@media(max-width:440px){
+  .aet-codex .aet-reader__actions .aet-reader__mini,
+  .aet-codex .aet-reader__actions .aet-reader__close{display:inline-flex!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .aet-codex .aet-reader__actions .aet-reader__mini,
+  .aet-codex .aet-reader__actions .aet-reader__close{transition:none}
+}
