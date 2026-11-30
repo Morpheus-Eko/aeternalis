@@ -1304,3 +1304,45 @@
     opacity:var(--aet-page-scene-margin-opacity,.12);
   }
 }
+
+
+/* v1.4.6 · Láminas completas a sangre, una por hoja. */
+/*
+  Las láminas del códice son FONDOS de página completa, no ilustraciones
+  marginales. Su diseño incluye bordes, escenas y espacios de escritura:
+  dibujar cada imagen entera, sin recortarla ni repetirla.
+  Los pequeños assets recortados siguen en ::after como adorno independiente.
+*/
+.aet-codex .aet-reader--scene .aet-reader__page::before,
+.aet-codex .aet-reader--scene .aet-reader__page--left::before {
+  inset:0;
+  background-image:var(--aet-page-scene-right,none),var(--aet-page-background);
+  background-position:center center,center center;
+  background-size:100% 100%,100% 100%;
+  background-repeat:no-repeat,no-repeat;
+  opacity:var(--aet-page-scene-opacity,.25);
+  filter:sepia(.15) saturate(.88);
+}
+.aet-codex .aet-reader--scene .aet-reader__page--left::before {
+  background-image:var(--aet-page-scene-left,none),var(--aet-page-background);
+}
+/* Mantener discretos los adornos aislados: son distintos a la hoja completa. */
+.aet-codex .aet-reader--scene .aet-reader__page::after {
+  opacity:var(--aet-page-scene-margin-opacity,.12);
+}
+/* Mismo fondo completo en todas las resoluciones, sin reducir la lámina. */
+@media(max-width:900px) {
+  .aet-codex .aet-reader--scene .aet-reader__page::before,
+  .aet-codex .aet-reader--scene .aet-reader__page--left::before {
+    background-position:center,center;
+    background-size:100% 100%,100% 100%;
+    opacity:var(--aet-page-scene-opacity,.25);
+  }
+}
+@media(max-width:730px) {
+  .aet-codex .aet-reader--scene .aet-reader__page::before,
+  .aet-codex .aet-reader--scene .aet-reader__page--left::before {
+    background-size:100% 100%,100% 100%;
+    opacity:var(--aet-page-scene-opacity,.25);
+  }
+}
