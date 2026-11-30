@@ -104,3 +104,13 @@ como arte marginal de su sección correspondiente.
 El sistema utiliza solamente imágenes existentes; no genera ni sube nuevas.
 La revisión de caché es `1.4.3`. No cambia la clave de las notas locales,
 los datos editoriales ni el estilo del foro ajeno al Códice.
+
+## Ilustraciones del Códice v1.4.4
+
+Se añadieron **112 láminas optimizadas** bajo `assets/codex/ilustraciones-v144/`, organizadas por civilización. Se recortaron las planchas de varias hojas en archivos individuales y conservaron las páginas completas, disponibles para su reutilización temática.
+
+El lector utiliza un catálogo reproducible (`biblioteca/data/ilustraciones-v144.json`) y selecciona **108 láminas asignadas** según la civilización y el tema de lectura: gobierno, cultura, rituales, oficios, guerra y territorios. Las cuatro láminas sin clasificación definitiva están en `otros` y no se asignan automáticamente. Las hojas ilustradas cambian con el pliego; se muestran como veladuras discretas y no alteran el flujo de columnas, notas ni botones.
+
+**No se integró el hombre-gato Nórin**, tal como se solicitó; tampoco se subió a la biblioteca. Las imágenes anatómicas anteriores permanecen reservadas al apartado de anatomía. Las rutas HTML y los cargadores usan revisión de caché `1.4.4`.
+
+Ver `assets/codex/ilustraciones-v144/README.md` para el inventario editorial.
