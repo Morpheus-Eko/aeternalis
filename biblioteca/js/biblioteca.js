@@ -434,8 +434,9 @@
     const book=$('#aet-reader-book'),flow=$('.aet-reader__flow-viewport > .aet-reader__article');
     if(!book||!flow)return;
     flow.style.transform='translate3d('+(-spreadIndex*book.clientWidth)+'px,0,0)';
-    $('#aet-page-left').textContent=String(spreadIndex*2+1);
-    $('#aet-page-right').textContent=String(spreadIndex*2+2);
+    const leavesPerSpread=window.matchMedia('(max-width:730px)').matches?1:2;
+    $('#aet-page-left').textContent=String(spreadIndex*leavesPerSpread+1);
+    $('#aet-page-right').textContent=String(spreadIndex*leavesPerSpread+2);
     const entry=currentTome.entries[currentIndex],dossier=getDossier(currentTome,entry);
     const section=dossier?dossier.sections.findIndex(s=>s.id===activeDossierSection):-1;
     const hasNextSection=dossier && section<dossier.sections.length-1;
@@ -451,9 +452,10 @@
     // El ancho visible de cada hoja es 1/2 del libro. El desbordamiento
     // horizontal de las columnas permite conocer el número real de hojas.
     const padding=parseFloat(getComputedStyle(book).getPropertyValue('--aet-leaf-pad'))||36;
-    const pitch=book.clientWidth/($('.aet-reader').classList.contains('aet-reader--single')?1:2);
+    const leavesPerSpread=window.matchMedia('(max-width:730px)').matches?1:2;
+    const pitch=book.clientWidth/leavesPerSpread;
     const totalPages=Math.max(1,Math.ceil((flow.scrollWidth+2*padding-1)/pitch));
-    spreadCount=Math.max(1,Math.ceil(totalPages/(book.classList.contains('aet-reader__book--single')?1:2)));
+    spreadCount=Math.max(1,Math.ceil(totalPages/leavesPerSpread));
     if(pendingLastSpread){spreadIndex=spreadCount-1;pendingLastSpread=false;}
     applySpread();
   }
