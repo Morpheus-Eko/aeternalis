@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-puertos-atlas-v1",
-  "version": "3.8.0",
+  "version": "3.9.2",
   "source": "data/atlas/manifest.json",
   "description": "Escalas costeras y fluviales del Atlas. Los accesos confirmados por el autor aparecen en la Carta Náutica aunque todavía falte verificar el curso exacto del agua. Ninguna escala supone automáticamente infraestructura portuaria, calado apto para grandes buques ni puente entre hexágonos terrestres.",
   "ports": [
@@ -393,17 +393,18 @@
     },
     {
       "id": "place-306",
-      "role": "ribera",
+      "role": "puerto",
       "endpoint": true,
-      "accessBasis": "indicacion_cartografica_del_autor_2026_11_27",
-      "note": "Acceso al litoral o río declarado por el autor. No confirma infraestructura portuaria ni navegabilidad del cauce."
+      "accessBasis": "confirmacion_del_autor_2026_11_30",
+      "note": "Dulcesidra posee salida navegable hacia el golfo. Su canal de acceso debe seguir las aguas del Atlas; no habilitar un atajo por tierra.",
+      "seaOutlet": true
     },
     {
       "id": "place-060",
-      "role": "ribera",
+      "role": "puerto",
       "endpoint": true,
-      "accessBasis": "indicacion_cartografica_del_autor_2026_11_27",
-      "note": "Acceso al litoral o río declarado por el autor. No confirma infraestructura portuaria ni navegabilidad del cauce."
+      "accessBasis": "confirmacion_del_autor_2026_11_30",
+      "note": "Comarca Esmeralda es puerto. Vincular el embarcadero a los corredores náuticos mediante trazo sobre el agua, no por tierra."
     },
     {
       "id": "place-318",
