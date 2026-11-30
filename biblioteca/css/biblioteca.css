@@ -1404,3 +1404,11 @@
     width:100%!important;height:100%!important;object-fit:fill!important;opacity:.62;
   }
 }
+
+
+/* v1.4.10 · Base: eliminar la caja decorativa rectangular heredada. */
+.aet-codex .aet-reader .aet-reader__page::after{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+}
