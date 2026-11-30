@@ -422,8 +422,9 @@
     drawer.hidden=!open;
     reader.dataset.mobileView=open?'index':'reading';
     $('#aet-drawer-fab').setAttribute('aria-expanded',String(open));
-    $('#aet-reader-mobile-toggle').textContent=open?'Cerrar menú':'Abrir menú';
+    $('#aet-reader-mobile-toggle').textContent=open?'Cerrar cuaderno':'Cuaderno';
     $('#aet-reader-mobile-toggle').setAttribute('aria-expanded',String(open));
+    $('#aet-reader-mobile-toggle').setAttribute('title',open?'Plegar menú flotante':'Abrir menú flotante de herramientas');
     $('#aet-reader-index').setAttribute('aria-expanded',String(open));
   }
   // CSS multicolumna distribuye los párrafos entre hojas de altura fija.
