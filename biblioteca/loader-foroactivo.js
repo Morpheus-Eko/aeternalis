@@ -1,4 +1,4 @@
-/* Gran Biblioteca Aeternalis · cargador para Foroactivo (sin CSS integrado).
+/* Gran Archivo Aeternalis · cargador para Foroactivo (sin CSS integrado).
    Este módulo se inicia exclusivamente cuando existe #ae-biblioteca-app. */
 (function(){
   'use strict';
@@ -7,7 +7,7 @@
   host.dataset.aetBibliotecaBoot='loading';
   var DEFAULT_BASE='https://morpheus-eko.github.io/aeternalis/biblioteca/';
   var BASE=String(window.AETERNALIS_BIBLIOTECA_BASE||DEFAULT_BASE).replace(/\/?$/, '/');
-  var REVISION='1.3.0';
+  var REVISION='1.4.0';
   var resource=function(path){return BASE+path+'?v='+encodeURIComponent(REVISION);};
   function loadScript(path,id){
     return new Promise(function(resolve,reject){
@@ -21,7 +21,7 @@
   }
   function fail(error){
     host.dataset.aetBibliotecaBoot='error';
-    host.textContent='No se pudo abrir la Gran Biblioteca de Aeternalis. ';
+    host.textContent='No se pudo abrir la Gran Archivo de Aeternalis. ';
     var link=document.createElement('a');link.href=BASE+'index.html';
     link.target='_blank';link.rel='noopener noreferrer';
     link.textContent='Abrir la versión independiente';host.appendChild(link);
@@ -36,11 +36,11 @@
       main.dataset.aetAssetsBase=BASE;
       main.querySelectorAll('[src^="assets/"]').forEach(function(img){img.setAttribute('src',BASE+img.getAttribute('src'));});
       host.replaceChildren(main);
-      return loadScript('js/contenido.js','ae-biblioteca-contenido-v130');
+      return loadScript('js/contenido.js','ae-biblioteca-contenido-v140');
     })
     .then(function(){
       if(!window.AET_CODEX_DATA || !Array.isArray(window.AET_CODEX_DATA.tomes))throw new Error('Índice no disponible');
-      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v130');
+      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v140');
     })
     .then(function(){
       if(!host.querySelector('#aet-biblioteca[data-ready="true"]'))throw new Error('La Biblioteca no inició');
