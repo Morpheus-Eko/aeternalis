@@ -86,3 +86,21 @@ modificar el orden. Se mantiene todo el CSS encapsulado en
 `biblioteca/css/biblioteca.css`, sin cambios al CSS base de Foroactivo ni al
 contenido narrativo. Las rutas HTML y los cargadores de Foroactivo usan la
 revisión de caché `1.4.2`.
+
+## Apariencia v1.4.3 · Ilustraciones temáticas por hoja
+
+Se corrigió la superposición de grandes árboles y fondos repetidos. El papel de
+lectura emplea una textura neutra y tenue; el arte de los márgenes es ahora
+independiente para la hoja izquierda y la derecha, de tamaño restringido y
+con bordes suavizados para no competir con los párrafos.
+
+Se revisaron los assets ya presentes y se seleccionó un repertorio por raza
+(Amarant, Altos Elfos, Enanos, Humanos, Montaraces, Nórin, Sin'hair y Yūgen).
+En los expedientes se alternan imágenes por apartado (gobierno, cultura,
+anatomía, armas, religión, economía, navegación, fauna y otros) y por pliego
+sin alterar el contenido. Las ocho láminas anatómicas únicamente se emplean
+como arte marginal de su sección correspondiente.
+
+El sistema utiliza solamente imágenes existentes; no genera ni sube nuevas.
+La revisión de caché es `1.4.3`. No cambia la clave de las notas locales,
+los datos editoriales ni el estilo del foro ajeno al Códice.
