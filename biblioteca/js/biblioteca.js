@@ -22,6 +22,8 @@
   }
   const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’´]/g,"'");
   const readerLayer=$('#aet-reader-layer');
+  let spreadIndex=0, spreadCount=1, pendingLastSpread=false, paginationTicket=0;
+  const pageArtByRace={amarant:"pagina_amarant.webp",yugen:"pagina_yugen.webp",montaraces:"pagina_montaraces.webp",sinhair:"pagina_sinhair.webp",norin:"pagina_norin.webp",enanos:"pagina_enanos.webp",humanos:"pagina_humanos.webp",elfos:"pagina_altos_elfos.webp"};
   const artOrigin=(()=>{try{const base=root.dataset.aetAssetsBase||new URL('.',document.baseURI).href;return new URL('../',base).href;}
     catch(_err){return 'https://morpheus-eko.github.io/aeternalis/';}
   })();
@@ -102,6 +104,14 @@
     const set=(key,path)=>container.style.setProperty(key,path?`url("${artUrl(path)}")`:'none');
     set('--aet-chapter-crest',art.seal);set('--aet-chapter-corner',art.corner);
     set('--aet-chapter-divider',art.divider);
+    const racePage=tome.id==='razas'&&entry&&pageArtByRace[entry.id]?`assets/medicina/tomo-v02/${pageArtByRace[entry.id]}`:null;
+    const background=tome.id==='razas'?'assets/codex/paginas/pergamino_arbol_01.webp':tome.id==='historia'||tome.id==='atlas'?'assets/codex/paginas/pergamino_castillo_01.webp':'assets/codex/paginas/pergamino_vertical_ornamental_01.webp';
+    set('--aet-page-background',background);
+    set('--aet-page-illustration',racePage||art.plate);
+    set('--aet-page-emblem',art.seal);
+    const dEmblem=$('#aet-dossier-emblem'),dOrnament=$('#aet-dossier-ornament');
+    if(dEmblem){dEmblem.src=artUrl(art.seal);dEmblem.alt='';}
+    if(dOrnament){dOrnament.src=artUrl(art.corner||art.divider);dOrnament.alt='';}
     const seal=$('#aet-art-index-seal');seal.src=artUrl(art.seal);seal.alt='';
     $('#aet-art-index-label').textContent=art.label||tome.name;
     $('#aet-art-divider').src=artUrl(art.divider||art.seal);
@@ -387,39 +397,83 @@
     const d=getDossier(tome,entry);
     activeDossierSection=(d && d.sections.some(s=>s.id===sectionId))?sectionId:(d?.sections[0]?.id||'resumen');
     readerLayer.hidden=false;
+    spreadIndex=0;pendingLastSpread=false;
     document.body.style.overflow='hidden';
     trackReading();
     renderReader();
-    showMobile(currentIndex===-1?'index':'reading');
+    showMobile('reading');
     $('.aet-reader').focus();
     const hash=`#codex/${id}${entry?'/'+entry.id:''}${entry&&d&&activeDossierSection!=='resumen'?'/'+activeDossierSection:''}`;
     if(location.hash!==hash){try{history.replaceState(null,'',hash)}catch(_err){/* vista aislada sin URL navegable */}}
   }
   function closeReader(){
     if(readerLayer.hidden)return;
+    showMobile('reading');
     readerLayer.hidden=true;
     document.body.style.overflow=previousBodyOverflow;
     currentTome=null;currentIndex=-1;
     if(location.hash.startsWith('#codex/')){try{history.replaceState(null,'',location.pathname+location.search)}catch(_err){}}
     previousFocus?.focus?.();
   }
+  // El cuaderno se despliega sobre el libro. Ninguna hoja aloja el índice.
   function showMobile(view){
-    const reader=$('.aet-reader');
-    const previous=reader.dataset.mobileView;
-    reader.dataset.mobileView=view;
-    if(previous!==view)$('#aet-reader-book').scrollTop=0;
-    $('#aet-reader-mobile-toggle').textContent=view==='index'?'Ver lectura':'Ver índice';
-    $('#aet-reader-mobile-toggle').setAttribute('aria-label',view==='index'?'Cambiar a la página de lectura':'Cambiar al índice de capítulos');
+    const open=view==='index';
+    const drawer=$('#aet-reader-drawer'),reader=$('.aet-reader');
+    drawer.hidden=!open;
+    reader.dataset.mobileView=open?'index':'reading';
+    $('#aet-drawer-fab').setAttribute('aria-expanded',String(open));
+    $('#aet-reader-mobile-toggle').textContent=open?'Cerrar menú':'Abrir menú';
+    $('#aet-reader-mobile-toggle').setAttribute('aria-expanded',String(open));
+    $('#aet-reader-index').setAttribute('aria-expanded',String(open));
+  }
+  // CSS multicolumna distribuye los párrafos entre hojas de altura fija.
+  // Las columnas tercera/cuarta pertenecen al pliego siguiente, sin scroll.
+  function applySpread(){
+    if(readerLayer.hidden || !currentTome)return;
+    spreadIndex=Math.max(0,Math.min(spreadIndex,spreadCount-1));
+    const book=$('#aet-reader-book'),flow=$('.aet-reader__flow-viewport > .aet-reader__article');
+    if(!book||!flow)return;
+    flow.style.transform='translate3d('+(-spreadIndex*book.clientWidth)+'px,0,0)';
+    $('#aet-page-left').textContent=String(spreadIndex*2+1);
+    $('#aet-page-right').textContent=String(spreadIndex*2+2);
+    const entry=currentTome.entries[currentIndex],dossier=getDossier(currentTome,entry);
+    const section=dossier?dossier.sections.findIndex(s=>s.id===activeDossierSection):-1;
+    const hasNextSection=dossier && section<dossier.sections.length-1;
+    $('#aet-prev').disabled=spreadIndex===0 && currentIndex===-1;
+    $('#aet-next').disabled=spreadIndex>=spreadCount-1 && currentIndex===currentTome.entries.length-1 && !hasNextSection;
+    const base=dossier?(dossier.race+' · '+(section+1)+' de '+dossier.sections.length):(currentTome.name+' · '+(currentIndex===-1?'Apertura':(currentIndex+1)+' de '+currentTome.entries.length));
+    $('#aet-reader-position').textContent=base+' · Pliego '+(spreadIndex+1)+' de '+spreadCount;
+  }
+  function paginateBook(){
+    if(readerLayer.hidden || !currentTome)return;
+    const book=$('#aet-reader-book'),flow=$('.aet-reader__flow-viewport > .aet-reader__article');
+    if(!book||!flow||!book.clientWidth)return;
+    // El ancho visible de cada hoja es 1/2 del libro. El desbordamiento
+    // horizontal de las columnas permite conocer el número real de hojas.
+    const padding=parseFloat(getComputedStyle(book).getPropertyValue('--aet-leaf-pad'))||36;
+    const pitch=book.clientWidth/($('.aet-reader').classList.contains('aet-reader--single')?1:2);
+    const totalPages=Math.max(1,Math.ceil((flow.scrollWidth+2*padding-1)/pitch));
+    spreadCount=Math.max(1,Math.ceil(totalPages/(book.classList.contains('aet-reader__book--single')?1:2)));
+    if(pendingLastSpread){spreadIndex=spreadCount-1;pendingLastSpread=false;}
+    applySpread();
+  }
+  function schedulePagination(){
+    const ticket=++paginationTicket;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      if(ticket===paginationTicket)paginateBook();
+    }));
   }
   function moveReader(delta){
     if(!currentTome)return;
-    const e=currentTome.entries[currentIndex];
-    const dossier=getDossier(currentTome,e);
+    if(delta>0 && spreadIndex<spreadCount-1){spreadIndex++;applySpread();return;}
+    if(delta<0 && spreadIndex>0){spreadIndex--;applySpread();return;}
+    const e=currentTome.entries[currentIndex],dossier=getDossier(currentTome,e);
     if(dossier){
       const ix=dossier.sections.findIndex(s=>s.id===activeDossierSection);
       const next=dossier.sections[ix+delta];
       if(next){
         activeDossierSection=next.id;
+        spreadIndex=0;pendingLastSpread=delta<0;
         trackReading();renderReader();showMobile('reading');
         try{history.replaceState(null,'',`#codex/${currentTome.id}/${e.id}/${next.id}`)}catch(_err){}
         return;
@@ -434,9 +488,10 @@
     const dossier=getDossier(currentTome,e);
     activeDossierSection=landOnLastDossier && dossier?dossier.sections.at(-1).id:(dossier?.sections[0]?.id||'resumen');
     readerTab='indice';
+    spreadIndex=0;pendingLastSpread=landOnLastDossier;
     trackReading();
     renderReader();
-    showMobile(currentIndex===-1?'index':'reading');
+    showMobile('reading');
     const suffix=dossier&&activeDossierSection!=='resumen'?'/'+activeDossierSection:'';
     try{history.replaceState(null,'',`#codex/${currentTome.id}${e?'/'+e.id+suffix:''}`)}catch(_err){}
   }
@@ -732,6 +787,7 @@
     renderNotes();
     const pages=readerLayer.querySelectorAll('.aet-reader__page');for(const pg of pages)pg.scrollTop=0;
     $('#aet-reader-book').scrollTop=0;
+    schedulePagination();
     $('#aet-reader-book').animate?.([{opacity:.8,transform:'scale(.997)'},{opacity:1,transform:'scale(1)'}],{duration:150,easing:'ease-out'});
   }
   function runSearch(){
@@ -835,7 +891,9 @@
     }
     setTimeout(()=>{button.innerHTML=original;},1800);
   });
-  $('#aet-reader-index').addEventListener('click',()=>{readerTab='indice';setArticle(-1);});
+  $('#aet-reader-index').addEventListener('click',()=>{readerTab='indice';renderReader();showMobile('index');});
+  $('#aet-drawer-fab').addEventListener('click',()=>showMobile($('.aet-reader').dataset.mobileView==='index'?'reading':'index'));
+  $('#aet-drawer-close').addEventListener('click',()=>showMobile('reading'));
   $('#aet-reader-home').addEventListener('click',()=>{
     closeReader();
     root.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
@@ -903,7 +961,7 @@
   $('#aet-next').addEventListener('click',()=>moveReader(1));
   readerLayer.addEventListener('click',e=>{if(e.target.dataset.action==='close')closeReader()});
   document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'){if(!readerLayer.hidden)closeReader();else if(!resultsPanel.hidden)resultsPanel.hidden=true;return;}
+    if(e.key==='Escape'){if(!readerLayer.hidden && $('.aet-reader').dataset.mobileView==='index')showMobile('reading');else if(!readerLayer.hidden)closeReader();else if(!resultsPanel.hidden)resultsPanel.hidden=true;return;}
     if((e.key==='/'||e.key==='¿') && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName||'') && readerLayer.hidden){e.preventDefault();searchBox.focus();return;}
     if(!readerLayer.hidden && !['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)){
       if(e.key==='ArrowRight' && !$('#aet-next').disabled)moveReader(1);
@@ -922,6 +980,11 @@
   portal.className='aet-codex aet-codex--reader-portal';
   document.body.append(portal);
   portal.append(readerLayer);
+  // Ajustar la cantidad de pliegos cuando terminan de cargar imágenes o fuentes.
+  readerLayer.addEventListener('load',e=>{if(e.target.closest?.('#aet-reader-flow-viewport'))schedulePagination();},true);
+  if(document.fonts?.ready)document.fonts.ready.then(()=>{if(!readerLayer.hidden)schedulePagination();});
+  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{if(!readerLayer.hidden)schedulePagination();}).observe($('#aet-reader-book'));
+  else window.addEventListener('resize',()=>{if(!readerLayer.hidden)schedulePagination();});
   // Permite enlaces externos como #codex/razas o #codex/atlas/tetsumori.
   const match=location.hash.match(/^#codex\/([\w-]+)(?:\/([\w-]+))?(?:\/([\w-]+))?$/);
   if(match)openTome(match[1],match[2],match[3]);
