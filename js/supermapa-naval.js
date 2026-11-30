@@ -452,9 +452,11 @@
        L.polyline(coords,{color:'#eec389',weight:4.6,opacity:.98,
          className:'ae-naval-manual-route-selected'}).addTo(routeLayer);
        var hexApprox=Math.round(route.pixels/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
+       var newAccess=harborFeeders.has(route.from)||harborFeeders.has(route.to);
        result.innerHTML='<strong>'+html(placeLabel(route.from))+' → '+html(placeLabel(route.to))+'</strong>'+
-         '<span>Ruta dibujada por el autor · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
+         '<span>'+(newAccess?'Acceso portuario trazado sobre agua roja y unido a corredor cian':'Corredor dibujado por el autor')+' · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
          '<span>'+hours+' horas · '+(hours/24).toLocaleString('es-CL',{maximumFractionDigits:2})+' días · misma velocidad para mar y río</span>'+
+         (newAccess?'<p class="ae-naval-access-warning">El acceso nuevo sigue las celdas de agua del Atlas; el calado y los bordes fluviales deben revisarse antes de declararlo verificado.</p>':'')+
          ((route.fromSnap>10||route.toSnap>10)?'<p class="ae-naval-access-warning">El marcador del lugar se encuentra a cierta distancia de la línea dibujada; el acceso exacto al embarcadero está pendiente de cotejo.</p>':'');
        state.route={from:route.from,to:route.to,kind:'author-trace',pixels:route.pixels,hexesApprox:hexApprox,hours:hours};
        if(!state.active){state.active=true;setVisible();}
