@@ -70,3 +70,19 @@ La navegación entre pliegos utiliza los botones góticos existentes en `assets/
 En las fichas raciales, el retrato y la presentación solo se muestran en la sección de apertura. Los apartados siguientes usan un epígrafe pequeño del pueblo y el título del tema actual, sin volver a ocupar la página izquierda con el bloque introductorio. En pantallas pequeñas el buscador y las herramientas se disponen en dos filas, manteniendo los controles accesibles.
 
 El cargador de Foroactivo y el maestro utilizan la revisión de caché `1.4.1`. Se conservan datos narrativos, enlaces, notas privadas y funciones existentes.
+
+
+## Apariencia v1.4.2 · Barra de lectura de cuero y bronce
+
+La cabecera del lector conserva los seis controles existentes (Volver, Guardar página,
+Cuaderno, Copiar referencia, Índice y Cerrar) y todos sus identificadores y eventos.
+Se sustituyen solamente sus estilos por placas coherentes de cuero oscuro, marcos
+de bronce envejecido, estados para Cuaderno abierto y página guardada, y foco
+visible por teclado. Los controles mantienen igual altura y no parten las etiquetas.
+
+Para pantallas de hasta 1180 px, la búsqueda ocupa una fila y los botones otra;
+la fila de acciones permite desplazamiento horizontal sin ocultar botones ni
+modificar el orden. Se mantiene todo el CSS encapsulado en
+`biblioteca/css/biblioteca.css`, sin cambios al CSS base de Foroactivo ni al
+contenido narrativo. Las rutas HTML y los cargadores de Foroactivo usan la
+revisión de caché `1.4.2`.
