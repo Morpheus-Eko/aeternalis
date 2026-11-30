@@ -234,9 +234,12 @@
     const race=codexSceneRace(tome,entry);
     const all=race?codexPageScenes[race]:null;
     const isAnatomy=section?.id==='anatomia';
+    const anatomySheet=isAnatomy&&tome?.id==='razas'&&entry&&pageArtByRace[entry.id]
+      ?'assets/medicina/tomo-v02/'+pageArtByRace[entry.id]:null;
     const topic=codexSceneTopic(section,entry,tome);
     const favorites=all&&!isAnatomy?[...new Set((codexScenePriorities[race]||{})[topic]||[])]:[];
-    const scenes=all&&!isAnatomy?[...new Set([...favorites,...all])]:[];
+    // Las láminas de anatomía son páginas enteras; nunca miniaturas de esquina.
+    const scenes=anatomySheet?[anatomySheet]:(all&&!isAnatomy?[...new Set([...favorites,...all])]:[]);
     const others=scenes.filter(path=>!favorites.includes(path));
     const oneLeaf=window.matchMedia('(max-width:730px)').matches;
     const first=spreadIndex*(oneLeaf?1:2);
@@ -245,6 +248,9 @@
       .split('').reduce((hash,char)=>((hash*33)^char.charCodeAt(0))>>>0,5381);
     const fullPageFor=(leafNumber)=>{
       if(!scenes.length)return null;
+      // La lámina médica completa aparece una sola vez al iniciar anatomía.
+      // Las siguientes hojas dejan respirar al texto y no repiten el marco.
+      if(anatomySheet)return leafNumber===0?anatomySheet:null;
       // 0: imagen, 1-2: pergamino; 3: imagen, 4-5: pergamino.
       // En escritorio: primer pliego (imagen + adorno), segundo (adorno + imagen),
       // tercero (dos pergaminos). En móvil progresa de a una hoja.
@@ -261,6 +267,7 @@
     const right=fullPageFor(first+1);
     reader.classList.remove('aet-reader--scene');
     reader.classList.toggle('aet-reader--full-page-art',scenes.length>0);
+    reader.classList.toggle('aet-reader--anatomy-sheet',Boolean(anatomySheet));
     const set=(key,path)=>reader.style.setProperty(key,path?'url("'+artUrl(path)+'")':'none');
     set('--aet-page-scene-left',left);
     set('--aet-page-scene-right',right);
