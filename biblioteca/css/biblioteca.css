@@ -1048,3 +1048,6 @@
   .aet-codex .aet-reader__search input{font-size:11px!important}
   .aet-codex .aet-reader__nav-button{width:33px;height:56px;min-width:33px}
 }
+
+/* La barra incluye siempre el acceso al cuaderno flotante, no solo en móviles. */
+.aet-codex .aet-reader__actions #aet-reader-mobile-toggle{display:inline-flex!important}
