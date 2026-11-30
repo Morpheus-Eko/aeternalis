@@ -40,6 +40,8 @@ if catalog_file:
               f"{c['name']}, criatura de {region}." + (f" Hábitat: {habitat}." if habitat else ''),
             'keywords':f"{c['name']} · {region} · fauna · criatura · tomo {c['volume']}",
             'paragraphs':paragraphs, 'blocks':blocks,'meta':facts,
+            # Ilustración propia de la criatura, conservada por el bestiario regional.
+            'image':('https://i.imgur.com/'+str(original['imgurId'])+'h.png') if original and original.get('imgurId') else None,
             'links':['atlas:bergheim' if c['region']=='bergheim' else 'atlas:amatsura'],
             'sources':[c['source']],'status':'documentado'
         })

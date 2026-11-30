@@ -685,3 +685,7 @@
 }
 @media(max-width:420px){.aet-codex .aet-art__chapter{width:100%;float:none;margin:15px auto}}
 
+
+/* v1.3 · Retratos raciales de mayor presencia, sin afectar el tamaño de lectura. */
+.aet-codex .aet-dossier__portrait{width:145px;height:165px;object-fit:contain;object-position:center bottom}
+@media(max-width:760px){.aet-codex .aet-dossier__portrait{width:100px;height:125px}}

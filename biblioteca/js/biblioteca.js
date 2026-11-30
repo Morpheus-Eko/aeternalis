@@ -77,7 +77,24 @@
       tome.id==='atlas' && entry?.atlasRealm==='elenya'?artByRace.amarant :
       tome.id==='atlas' && entry?.atlasRealm==='ennor'?artByRace.norin :
       tome.id==='atlas' && entry?.atlasRealm==='seriasak'?artByRace.sinhair : null;
-    return {...base,...(mapTome||{}),...(emphasis||{})};
+    const combined={...base,...(mapTome||{}),...(emphasis||{})};
+    // Láminas anatómicas ya existentes, una por raza, sin ilustraciones inventadas.
+    if(tome.id==='medicina' && entry){
+      const subject=(entry.title+' '+entry.id).toLowerCase();
+      const illustrations=[
+        [/amarant|amazona/, 'pagina_amarant.webp'],
+        [/montara|bergheim/, 'pagina_montaraces.webp'],
+        [/y[uūü]gen|amatsura/, 'pagina_yugen.webp'],
+        [/sin.?hair|seriasak/, 'pagina_sinhair.webp'],
+        [/n[oó]rin|medianos/, 'pagina_norin.webp'],
+        [/enanos?|enana/, 'pagina_enanos.webp'],
+        [/altos?.?elf|elfos?/, 'pagina_altos_elfos.webp'],
+        [/humanos?|humana/, 'pagina_humanos.webp']
+      ];
+      const found=illustrations.find(([pattern])=>pattern.test(subject));
+      if(found)combined.plate='assets/medicina/tomo-v02/'+found[1];
+    }
+    return combined;
   }
   function paintArt(tome,entry,dossier){
     const art=entryArt(tome,entry);
@@ -553,8 +570,22 @@
     creatureFigure.hidden=!showCreature;
     if(showCreature){
       const img=$('#aet-creature-portrait');
-      img.src=resolveAsset(e.image);
+      // Imgur conserva retratos individuales de los ochenta tomos regionales.
+      // Usar alternativas de extensión sin mostrar una imagen rota.
+      const requested=resolveAsset(e.image);
+      const match=/^(https:\/\/i\.imgur\.com\/[A-Za-z0-9]+h)\.(png|jpg|jpeg|webp)$/.exec(requested);
+      const candidates=match?[match[1]+'.png',match[1]+'.jpg',match[1]+'.jpeg',match[1]+'.webp']:[requested];
+      let next=0;
+      img.onerror=()=>{
+        next++;
+        if(next<candidates.length){img.src=candidates[next];return;}
+        creatureFigure.hidden=true;
+        img.onerror=null;
+      };
+      img.src=candidates[0];
       img.alt='Ilustración: '+e.title;
+    }else{
+      const img=$('#aet-creature-portrait');img.onerror=null;img.removeAttribute('src');
     }
     updateReadingButtons();
     $('#aet-dossier-hero').hidden=!dossierOpen;
