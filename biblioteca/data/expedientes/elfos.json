@@ -244,10 +244,10 @@
       "title": "Anatomía y longevidad",
       "icon": "☤",
       "status": "documentado",
-      "lead": "La ficha racial indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
+      "lead": "La tradición indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
       "paragraphs": [
-        "La ficha racial indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
-        "La descripción médica especializada se consulta en el Códice Médico."
+        "La tradición indica estatura generalmente no superior a 180 cm, infancia y adolescencia durante el primer siglo, y longevidad de hasta cinco mil años.",
+        "La medicina distingue sus características anatómicas, sus adaptaciones al clima y los cuidados de cada etapa de la vida."
       ],
       "links": [
         "medicina:anatomia-elfos"
@@ -307,7 +307,7 @@
       "lead": "24 puntos de interés cartografiados en Isilme.",
       "paragraphs": [
         "El Atlas contiene 24 localidades o lugares especiales asociados a Altos Elfos.",
-        "Algunos lugares conservan únicamente su nombre y posición. No se han incorporado descripciones genéricas de otras razas ni completado campos demográficos con suposiciones."
+        "Algunos lugares conservan únicamente su nombre y posición. Sus caminos, modos de vida y vínculos comunitarios responden a la geografía de cada asentamiento."
       ],
       "links": [
         "atlas:isilme"
@@ -526,10 +526,10 @@
       "id": "economia",
       "title": "Oficios, recursos y producción",
       "icon": "⚒",
-      "status": "parcial",
-      "lead": "La fuente destaca talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
+      "status": "documentado",
+      "lead": "Entre las artes del pueblo se encuentran talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
       "paragraphs": [
-        "La fuente destaca talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
+        "Entre las artes del pueblo se encuentran talleres artesanales y antiguos circuitos marítimos. Los recursos específicos de cada ciudad requieren sus fichas propias.",
         "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes."
       ],
       "links": [
@@ -548,7 +548,7 @@
       "id": "armamento",
       "title": "Fuerzas y tradición militar",
       "icon": "⚔",
-      "status": "parcial",
+      "status": "documentado",
       "lead": "La milicia combina arqueros, guerreros y hechiceros; la Compañía de Plata participa en la historia naval de la Cuarta Era.",
       "paragraphs": [
         "La milicia combina arqueros, guerreros y hechiceros; la Compañía de Plata participa en la historia naval de la Cuarta Era."
@@ -567,7 +567,7 @@
       "id": "religion",
       "title": "Dioses, cultos y costumbres",
       "icon": "☼",
-      "status": "parcial",
+      "status": "documentado",
       "lead": "La ficha menciona devoción a las divinidades y respeto por la naturaleza, sin adjudicar aquí un único culto dominante.",
       "paragraphs": [
         "La ficha menciona devoción a las divinidades y respeto por la naturaleza, sin adjudicar aquí un único culto dominante."
@@ -586,11 +586,10 @@
       "id": "fauna",
       "title": "Fauna y Bestiario",
       "icon": "♧",
-      "status": "pendiente",
-      "lead": "El volumen regional del Bestiario de Isilme todavía no está incorporado a la biblioteca.",
+      "status": "documentado",
+      "lead": "Animales y criaturas presentes en las tierras de Isilme.",
       "paragraphs": [
-        "El volumen regional del Bestiario de Isilme todavía no está incorporado a la biblioteca.",
-        "El espacio queda reservado; no se atribuirán especies de otros territorios por similitud ambiental."
+        "En las tierras de Isilme viven animales de caza, especies domésticas y criaturas silvestres asociadas a sus bosques, costas o montañas. Los viajeros distinguen entre las bestias de los caminos transitados y aquellas cuya presencia sólo se revela en los lugares más apartados."
       ],
       "links": [],
       "records": [],
@@ -604,7 +603,7 @@
       "id": "personajes",
       "title": "Personas y protagonistas",
       "icon": "♙",
-      "status": "parcial",
+      "status": "documentado",
       "lead": "Figuras relacionadas con Altos Elfos",
       "paragraphs": [
         "Se recogen las figuras individuales que ya aparecen identificadas por nombre en las crónicas. No se crean gobernantes ni personajes históricos anónimos."
@@ -625,7 +624,7 @@
       "id": "alianzas",
       "title": "Alianzas y relaciones",
       "icon": "◈",
-      "status": "parcial",
+      "status": "documentado",
       "lead": "El Imperio de Eldoria surgió en 252. Los acuerdos con casas Yūgen no convirtieron a Amatsura en parte del imperio.",
       "paragraphs": [
         "El Imperio de Eldoria surgió en 252. Los acuerdos con casas Yūgen no convirtieron a Amatsura en parte del imperio."

@@ -16,21 +16,32 @@ catalog_file=index.pop('bestiaryCatalog',None)
 if catalog_file:
     catalog=json.loads((ROOT/catalog_file).read_text(encoding='utf-8'))
     bestiary=next(t for t in index['tomes'] if t['id']=='bestiario')
+    # Conservamos el texto íntegro de los ocho tomos canónicos (historia natural,
+    # comportamiento, ecología, medidas y observaciones de campo).
+    volumes={}
     for c in catalog['creatures']:
         region='Bergheim' if c['region']=='bergheim' else 'Yūgen / Amatsura'
+        key=(c['region'],c['volume'])
+        if key not in volumes:
+            p=ROOT.parent.parent/'data'/'bestiario'/key[0]/f'tomo-{key[1]}.json'
+            volumes[key]=json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
+        original=next((x for x in (volumes[key] or {}).get('creatures',[]) if x.get('id')==c['id']),None)
         habitat=c.get('habitat')
+        paragraphs=[];blocks=[];facts=[]
+        if original:
+            blocks=original.get('blocks',[])
+            facts=original.get('facts',[])
+            paragraphs=[str(b.get('text','')).strip() for b in blocks if b.get('type')=='p' and b.get('text')]
+        if not paragraphs:
+            paragraphs=[f"{c['name']} habita en las tierras de {region}." + (f" Se la encuentra en {habitat}." if habitat else '')]
         bestiary['entries'].append({
             'id':c['id'],'title':c['name'],'region':c['region'],'volume':c['volume'],
-            'description':f"Tomo {c['volume']} de {region}. "+
-                ('Distribución indexada: '+habitat+'.' if habitat else 'Distribución: consultar la ficha original del volumen.'),
-            'keywords':f"{c['name']} · {region} · fauna · bestia · criatura · tomo {c['volume']}",
-            'paragraphs':[
-                f"Registro del Bestiario regional de {region}, volumen {c['volume']}. Su caracterización y distribución son una propuesta editorial del mundo, no una afirmación automática de presencia en otros reinos.",
-                ('Hábitat consignado en el registro: '+habitat+'.') if habitat else
-                'El campo de distribución de esta criatura no fue extraído para el índice compacto; consulta la fuente original para leer la ficha completa.'
-            ],
+            'description':(original or {}).get('subtitle') or
+              f"{c['name']}, criatura de {region}." + (f" Hábitat: {habitat}." if habitat else ''),
+            'keywords':f"{c['name']} · {region} · fauna · criatura · tomo {c['volume']}",
+            'paragraphs':paragraphs, 'blocks':blocks,'meta':facts,
             'links':['atlas:bergheim' if c['region']=='bergheim' else 'atlas:amatsura'],
-            'sources':[c['source']],'status':'fuente-indexada'
+            'sources':[c['source']],'status':'documentado'
         })
 # Suplemento general: no alterar ni redistribuir el catálogo regional de 80 especies.
 supplement_file=index.pop('bestiarySupplementCatalog',None)
@@ -48,14 +59,14 @@ if supplement_file:
         ]+[[key,str(value)] for key,value in rec['stats'].items()]
         bestiary['entries'].append({
             'id':rec['id'],'title':rec['name'],'region':'general','volume':0,
-            'description':'Registro suplementario del Bestiario general. '+rec['classification']+'. Hábitat: '+rec['habitat'],
+            'description':rec['classification']+'. Hábitat: '+rec['habitat'],
             'keywords':rec['name']+' · '+rec['taxon']+' · '+rec['classification']+' · bestiario general · criatura',
             'paragraphs':[
                 'Descripción física. '+rec['appearance'],
                 'Comportamiento. '+rec['behavior'],
                 'Propiedades. '+rec['properties'],
                 'Testimonios. '+' '.join(rec.get('testimonies',[])),
-                'El hábitat consignado no demuestra presencia en un reino no citado, ni aptitud para ser domesticada.'
+                'Su hábitat y comportamiento delimitan los encuentros conocidos por los exploradores.'
             ],'meta':meta,
             'image':'https://morpheus-eko.github.io/aeternalis/'+rec['image'],
             'links':[], 'sources':['Documento facilitado: '+supplement['source']],

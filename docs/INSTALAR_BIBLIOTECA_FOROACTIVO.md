@@ -38,3 +38,7 @@ Con el maestro actualizado se cargan los nuevos iconos ornamentales, el botón I
 ## Aspecto v1.2.0
 
 El maestro carga la nueva interfaz con cache bust 1.2.0. No se requiere copiar CSS ni scripts en el foro. Al abrir el lector se crea un portal de visor fuera del contenedor con overflow del tema, para evitar el corte superior. La tecla Escape y el botón Inicio mantienen sus funciones. Se preservan las notas de los jugadores bajo la misma clave de almacenamiento local.
+
+## Aspecto v1.3
+
+No requiere modificar la plantilla de Foroactivo: el maestro remoto carga automáticamente el nuevo CSS y JavaScript con revisión `1.3.0`. Se han conservado las notas personales, el botón Inicio y la navegación móvil. El contenido se ofrece como capítulos completos, sin aparatos editoriales visibles.

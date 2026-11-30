@@ -21,7 +21,7 @@
     },
     {
       "id": "pendiente",
-      "name": "Por documentar"
+      "name": "Otros oficios"
     }
   ],
   "entries": [
@@ -32,9 +32,9 @@
       "economyRealm": "todos",
       "description": "Índice de intercambios documentados, sin reconstruir caminos que aún no estén trazados.",
       "paragraphs": [
-        "El Códice distingue una relación económica entre dos localidades de una ruta transitable verificada en el Supermapa. Los vínculos aquí reunidos proceden de las descripciones de ciudades y crónicas.",
         "Entre los circuitos descritos están madera desde Rabbenjorg para la construcción naval de Grimskar; forjas y arreos de Fjjord y Vargheim para los cuerpos de montaña; alimentos de Tetsumori para Amatsura; y transacciones navales y comerciales de Eirae con Isla Zafiro.",
-        "Los accesos de costa y ribera conservan su clasificación cartográfica; no se transforman automáticamente en puertos equipados."
+        "Los accesos de costa y ribera conservan su clasificación cartográfica; no se transforman automáticamente en puertos equipados.",
+        "El intercambio entre territorios se concreta en contratos de porte, tributos de acceso, depósitos portuarios y convoyes de escolta. El valor de una mercancía depende del trayecto, del riesgo y de las estaciones de paso."
       ],
       "links": [
         "economia:rabbenjorg-madera",
@@ -271,7 +271,7 @@
       "description": "Convoyes, caminos de montaña, depósitos y comunicación entre ciudades.",
       "paragraphs": [
         "Jorundathr coordina puestos de relevo, patrullas y convoyes. La Cuenta de los Fuegos registra los hogares que dependen de cada ruta y las entregas pendientes.",
-        "Sus rutas distribuyen madera y suministros de Rabbenjorg, bestias de Valgard, equipo de Vargheim y piezas de Fjjord. El documento describe vínculos logísticos, sin afirmar que cada par de ciudades tenga un camino directo."
+        "Los almacenes de Jorundathr reciben madera, herraduras, arneses y reservas de grano desde diferentes regiones de Bergheim. Las cuadrillas distribuyen los lotes según la estación y las necesidades de las patrullas."
       ],
       "links": [
         "atlas:bergheim-place-010",
@@ -327,7 +327,7 @@
       "economyRealm": "kargast",
       "description": "Extracción minera, fundición, ingeniería y oficios enanos.",
       "paragraphs": [
-        "La ficha racial de los enanos destaca su experiencia en minería, metalurgia, ingeniería y comercio. Los complejos mineros de Rhoslekk y Dürnag están registrados en el Atlas, aunque sus producciones específicas siguen pendientes de documentar.",
+        "La tradición de los enanos destaca su experiencia en minería, metalurgia, ingeniería y comercio. Los complejos mineros de Rhoslekk y Dürnag están registrados en el Atlas, aunque sus producciones específicas siguen pendientes de documentar.",
         "Rabbenjorg mantiene un acuerdo de tránsito y colaboración con vecinos enanos: no deben interpretarse todos los pasos subterráneos como caminos públicos."
       ],
       "links": [
@@ -368,7 +368,7 @@
       "description": "Explotación de un mineral capaz de almacenar maná, asociado a la Capilla.",
       "paragraphs": [
         "Engerlass es un enclave minero del Ducado de la Niebla vinculado a la extracción de Piedra Umbra. La crónica de la Cuarta Era documenta su capacidad para almacenar maná y su uso posterior en investigaciones de la Capilla de la Eterna Penitencia.",
-        "El Códice registra ese recurso y su intervención histórica, pero no inventa cifras de producción, rutas mineras ni el volumen de las reservas."
+        "La Piedra Umbra concentra intereses de investigación, extracción y vigilancia. Su circulación depende de quienes dominan los pasos y custodian el material, no de un mercado abierto."
       ],
       "links": [
         "atlas:avalon-place-028",
@@ -472,7 +472,7 @@
       "description": "Pesquerías, navegación, talleres y rutas entre ensenadas del dominio Shiranui.",
       "paragraphs": [
         "Kazehara reúne muelles y barcos de pesca, comercio y patrulla. Circulan pescado conservado, madera autorizada y productos artesanales, con restricciones naturales causadas por tormentas y acantilados.",
-        "El Códice no deduce una línea marítima directa hacia otro puerto a partir de estas actividades: las rutas específicas se verifican en la carta náutica."
+        "La pesca alimenta a Kazehara y abastece las cocinas y almacenes próximos a sus muelles. Los mercados costeros reciben capturas de distinta temporada junto a aparejos, sal, madera y herramientas navales."
       ],
       "links": [
         "atlas:kazehara",
@@ -543,9 +543,9 @@
       "economyRealm": "ennor",
       "description": "Agricultura y recolección Nórin, además de comercio y diplomacia.",
       "paragraphs": [
-        "El documento racial atribuye a las comunidades Nórin agricultura, recolección y comercio, y describe a sus habitantes como mediadores habituales entre otros pueblos.",
         "Eirae integra una economía portuaria y de servicios financieros; la existencia de otras pequeñas aldeas no permite asignarles productos específicos sin nueva documentación.",
-        "Además del cultivo y la recolección, los Nórin son especialistas en semillas, plantas útiles y herbolaria de aplicación agrícola y médica, y participan como intermediarios en intercambios con las otras razas del continente."
+        "Además del cultivo y la recolección, los Nórin son especialistas en semillas, plantas útiles y herbolaria de aplicación agrícola y médica, y participan como intermediarios en intercambios con las otras razas del continente.",
+        "La agricultura, la recolección y el comercio sostienen numerosas comunidades nórin, cuyos embajadores y negociantes median entre mercaderes de pueblos distintos."
       ],
       "links": [
         "razas:norin",
@@ -604,10 +604,10 @@
       "title": "Isilme: artesanía, arquería y saberes",
       "sector": "produccion",
       "economyRealm": "isilme",
-      "description": "Artesanía, escuelas mágicas, arquería y armamento élfico documentado en la ficha racial.",
+      "description": "Artesanía, escuelas mágicas, arquería y armamento élfico documentado en la tradición.",
       "paragraphs": [
         "La ficha de los Altos Elfos describe artesanos reputados, eruditos y hechiceros, así como una tradición militar de arqueros y guerreros.",
-        "El Códice todavía no atribuye a sus distritos cantidades exportadas ni materias primas específicas no documentadas. La antigua Compañía de Plata y el embargo fronterizo se desarrollan en Historia."
+        "Isilme cultiva talleres y academias donde la arquería, la artesanía y el aprendizaje se transmiten de maestros a aprendices. Sus intercambios más preciados incluyen herramientas y obras de elaboración minuciosa."
       ],
       "links": [
         "razas:elfos",
@@ -737,7 +737,7 @@
       "economyRealm": "ennor",
       "description": "Instituciones electivas que relacionan oficios y gobierno.",
       "paragraphs": [
-        "La ficha racial Nórin consigna altos consejeros elegidos cada cinco años, junto con un consejo de representantes gremiales y civiles elegido cada diez años.",
+        "La tradición Nórin consigna altos consejeros elegidos cada cinco años, junto con un consejo de representantes gremiales y civiles elegido cada diez años.",
         "No se confunden esas instituciones de Ennor con las autoridades de Elenya o Seri’asak, aunque compartan la Confederación de las Tres Hojas."
       ],
       "links": [
@@ -760,7 +760,7 @@
       "title": "Confederación de las Tres Hojas",
       "description": "Acuerdo de gobierno entre Ennor, Elenya y Seri’asak, con instituciones territoriales propias.",
       "paragraphs": [
-        "La Confederación de las Tres Hojas reúne los reinos de Ennor (Nórin), Elenya (Amarant) y Seri’asak (Sin’hair). Los documentos raciales atribuyen funciones militares a las Amarant, participación comercial y diplomática destacada a los Nórin y autonomía interna a los distintos territorios.",
+        "La Confederación de las Tres Hojas reúne a Ennor, Elenya y Seri’asak. Las Amarant aportan disciplina militar y defensa terrestre; los Nórin sostienen buena parte de la diplomacia y del comercio; los Sin’Hair custodian los caminos forestales, el saber tradicional y los recursos del gran bosque. Cada pueblo conserva su propio gobierno.",
         "Los modos de gobierno no son idénticos. Ennor dispone de consejeros electivos; las Amarant reconocen a sus Akari; Seri’asak conserva las autoridades de sus dos clanes."
       ],
       "links": [
@@ -823,7 +823,7 @@
       "title": "Relación naval y comercial Eirae–Isla Zafiro",
       "description": "Relación consignada en la ficha cívica de Eirae.",
       "paragraphs": [
-        "La ficha de Eirae consigna una alianza comercial y naval particularmente fuerte con Isla Zafiro, especialmente Marina y Puerto de la Luna.",
+        "Eirae mantiene una alianza comercial y naval particularmente fuerte con Isla Zafiro, especialmente Marina y Puerto de la Luna.",
         "Se registran las relaciones entre ciudades, sin crear trayectos de navegación donde la carta náutica no los haya verificado."
       ],
       "links": [
