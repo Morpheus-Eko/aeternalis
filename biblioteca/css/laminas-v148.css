@@ -1,0 +1,95 @@
+/* Aeternalis · láminas de página completa · v1.4.8
+   Hoja izquierda y derecha tienen su propia imagen, ocupando TODO el papel.
+   Hoja ornamentada ≠ recorte marginal. Este archivo se carga al final
+   para sustituir las reglas de escala reducida que puedan seguir en caché.
+   Sólo afecta al lector del Gran Archivo, no al resto de Foroactivo. */
+
+/* Compatibilidad con el motor previo: las páginas se pintan mediante ::before. */
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page::before,
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page--left::before,
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page--right::before {
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  opacity:.50!important;
+  filter:sepia(.10) saturate(.88)!important;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page--left::before {
+  background-image:var(--aet-page-scene-left,none)!important;
+}
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page--right::before {
+  background-image:var(--aet-page-scene-right,none)!important;
+}
+
+/* Motor actual: <img> de fondo independiente dentro de cada hoja. */
+.aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page {
+  position:relative!important;
+  overflow:hidden!important;
+}
+.aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
+  display:block!important;
+  position:absolute!important;
+  top:0!important;
+  left:0!important;
+  right:0!important;
+  bottom:0!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:100%!important;
+  min-height:100%!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:fill!important;
+  object-position:center!important;
+  border:0!important;
+  padding:0!important;
+  margin:0!important;
+  transform:none!important;
+  opacity:.60!important;
+  mix-blend-mode:multiply;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+.aet-codex .aet-reader .aet-reader__page > img.aet-reader__full-page-art[hidden] {
+  display:none!important;
+}
+
+/* Cuando hay lámina completa no superponer miniaturas de antiguos fondos. */
+.aet-codex .aet-reader.aet-reader--scene .aet-reader__page::after,
+.aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page::after {
+  opacity:0!important;
+}
+.aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page::before {
+  background:var(--aet-page-background) center/100% 100% no-repeat!important;
+  opacity:.03!important;
+}
+/* El texto, los números de página, el índice y los controles prevalecen. */
+.aet-codex .aet-reader .aet-reader__page > :not(.aet-reader__full-page-art) {
+  position:relative;
+  z-index:2;
+}
+.aet-codex .aet-reader .aet-reader__page .aet-reader__page-bottom,
+.aet-codex .aet-reader .aet-reader__page .aet-reader__running-title {
+  z-index:3;
+}
+/* El tamaño de la lámina nunca cambia a 72%, 63%, 55% ni valores clamp. */
+@media(max-width:900px) {
+  .aet-codex .aet-reader.aet-reader--scene .aet-reader__page::before {background-size:100% 100%!important;}
+  .aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
+    width:100%!important;height:100%!important;opacity:.58!important;
+  }
+}
+@media(max-width:730px) {
+  .aet-codex .aet-reader.aet-reader--scene .aet-reader__page::before {background-size:100% 100%!important;}
+  .aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
+    width:100%!important;height:100%!important;opacity:.55!important;
+  }
+}
