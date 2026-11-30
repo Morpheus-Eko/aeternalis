@@ -238,10 +238,40 @@
     ])]:[];
     const oneLeaf=window.matchMedia('(max-width:730px)').matches;
     const first=spreadIndex*(oneLeaf?1:2);
-    reader.classList.toggle('aet-reader--scene',scenes.length>0);
+    // v1.4.7: una lámina de fondo real por hoja, no una miniatura CSS.
+    // Los antiguos pseudoelementos --scene quedan desactivados para evitar
+    // superposiciones y mantener separadas las imágenes de cada página.
+    reader.classList.remove('aet-reader--scene');
+    reader.classList.toggle('aet-reader--full-page-art',scenes.length>0);
     const set=(key,path)=>reader.style.setProperty(key,path?'url("'+artUrl(path)+'")':'none');
-    set('--aet-page-scene-left',scenes.length?scenes[first%scenes.length]:null);
-    set('--aet-page-scene-right',scenes.length?scenes[(first+1)%scenes.length]:null);
+    const left=scenes.length?scenes[first%scenes.length]:null;
+    const right=scenes.length?scenes[(first+1)%scenes.length]:null;
+    set('--aet-page-scene-left',left);
+    set('--aet-page-scene-right',right);
+    const drawPlate=(side,path)=>{
+      const leaf=reader.querySelector('.aet-reader__page--'+side);
+      if(!leaf)return;
+      let img=leaf.querySelector(':scope > .aet-reader__full-page-art');
+      if(!img){
+        img=document.createElement('img');
+        img.className='aet-reader__full-page-art';
+        img.setAttribute('alt','');
+        img.setAttribute('aria-hidden','true');
+        img.draggable=false;
+        img.decoding='async';
+        leaf.prepend(img);
+      }
+      if(path){
+        const url=artUrl(path);
+        if(img.getAttribute('src')!==url)img.src=url;
+        img.hidden=false;
+      }else{
+        img.hidden=true;
+        img.removeAttribute('src');
+      }
+    };
+    drawPlate('left',left);
+    drawPlate('right',right);
   }
 
   // v1.4.5: ajuste visual de escala y contraste por civilización.
