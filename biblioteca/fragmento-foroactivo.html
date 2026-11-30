@@ -37,12 +37,16 @@
       <section class="aet-reader" role="dialog" aria-modal="true" aria-labelledby="aet-reader-title" tabindex="-1">
         <div class="aet-reader__top">
           <div class="aet-reader__breadcrumb" id="aet-breadcrumb">Biblioteca / Códice</div>
-          <div class="aet-reader__actions">
+          <div class="aet-reader__search-wrap">
+            <label class="aet-reader__search" for="aet-reader-search"><span aria-hidden="true">⌕</span><input id="aet-reader-search" type="search" autocomplete="off" placeholder="Buscar en los compendios…" aria-label="Buscar en todo El Gran Archivo" aria-controls="aet-reader-search-results"><kbd>/</kbd></label>
+            <div class="aet-reader__search-results" id="aet-reader-search-results" role="listbox" aria-label="Coincidencias del archivo" hidden></div>
+          </div>
+          <div class="aet-reader__actions" role="toolbar" aria-label="Herramientas de lectura">
             <button id="aet-reader-back" class="aet-reader__mini" type="button" title="Volver a la ficha visitada antes" disabled>↶ <span>Volver</span></button>
             <button id="aet-reader-mark" class="aet-reader__mini aet-reader__bookmark" type="button" aria-pressed="false">☆ <span>Guardar página</span></button>
             <button id="aet-reader-mobile-toggle" class="aet-reader__mini aet-reader__mobile-toggle" type="button" aria-label="Abrir o cerrar el cuaderno del escriba">Menú</button>
             <button id="aet-reader-copy" class="aet-reader__mini" type="button" title="Copiar referencia de lectura">⧉ <span>Copiar referencia</span></button>
-            <button id="aet-reader-index" class="aet-reader__mini" type="button" title="Ver índice del tomo">☷ <span>Índice</span></button>
+            <button id="aet-reader-index" class="aet-reader__mini" type="button" title="Volver al índice de este tomo">☷ <span>Índice</span></button>
             <button id="aet-reader-close" class="aet-reader__close" aria-label="Cerrar libro" type="button">×</button>
           </div>
         </div>
