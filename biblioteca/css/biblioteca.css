@@ -1346,3 +1346,61 @@
     opacity:var(--aet-page-scene-opacity,.25);
   }
 }
+
+
+/* v1.4.7 · Cada lámina como imagen de fondo real en su hoja. */
+/*
+  No usar background-size:contain, porcentajes menores ni recuadros.
+  Los diseños fueron elaborados como planas completas: ocupan el 100% del
+  papel (incluidos sus marcos y sus áreas centrales de escritura).
+  El propio lector agrega y cambia un IMG en cada página, sin afectar
+  la medida de columnas ni introducir desplazamiento vertical.
+*/
+.aet-codex .aet-reader--full-page-art .aet-reader__page {
+  position:relative;
+  overflow:hidden;
+}
+.aet-codex .aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art {
+  display:block!important;
+  position:absolute!important;
+  inset:0!important;
+  top:0!important;right:0!important;bottom:0!important;left:0!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:100%!important;
+  max-width:none!important;
+  min-height:100%!important;
+  max-height:none!important;
+  object-fit:fill!important;
+  object-position:center!important;
+  z-index:0!important;
+  opacity:.66;
+  mix-blend-mode:multiply;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  pointer-events:none!important;
+  user-select:none;
+}
+.aet-codex .aet-reader__page > img.aet-reader__full-page-art[hidden] {
+  display:none!important;
+}
+.aet-codex .aet-reader--full-page-art .aet-reader__page::after {
+  opacity:0!important;
+}
+.aet-codex .aet-reader--full-page-art .aet-reader__page::before {
+  background:var(--aet-page-background) center/100% 100% no-repeat;
+  opacity:.05;
+}
+@media(max-width:900px) {
+  .aet-codex .aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art {
+    width:100%!important;height:100%!important;object-fit:fill!important;opacity:.64;
+  }
+}
+@media(max-width:730px) {
+  .aet-codex .aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art {
+    width:100%!important;height:100%!important;object-fit:fill!important;opacity:.62;
+  }
+}
