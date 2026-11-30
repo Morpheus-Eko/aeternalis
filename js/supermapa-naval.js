@@ -585,16 +585,50 @@
        }
        return null;
      }
+     // La malla de corredores cian sigue intacta. Estos dos puertos
+     // tienen además hasta dos enlaces marítimos cortos calculados sobre
+     // hexágonos marinos con bordes verificados, sin atravesar tierra.
+     function buildNewPortSeaRoutes(){
+       var selected=[],dedupe=new Set();
+       ['place-060','place-306'].forEach(function(id){
+         if(!hasOpenSeaAccess(id))return;
+         var a=anchorById.get(id),candidates=maritimePorts.filter(function(p){return p.id!==id;})
+           .map(function(p){var b=anchorById.get(p.id);return {id:p.id,d:distance(a.hex,b.hex)};})
+           .filter(function(p){return p.d>0&&p.d<=65;})
+           .sort(function(a,b){return a.d-b.d;});
+         var added=0;
+         for(var i=0;i<candidates.length&&added<2;i++){
+           var other=candidates[i],pair=[id,other.id].sort().join('|');
+           if(dedupe.has(pair))continue;
+           var limit=Math.min(110,Math.ceil(other.d*1.75+8));
+           var cells=findPath(id,other.id,limit);
+           if(!cells||cells.length<2||cells.length-1>limit)continue;
+           var points=cells.map(function(n){var p=center(n[0],n[1]);return [+p[0].toFixed(1),+p[1].toFixed(1)];});
+           var accessA=anchorById.get(id),accessB=anchorById.get(other.id);
+           if(accessA&&Array.isArray(accessA.outletPath))points=accessA.outletPath.slice(0,-1).concat(points);
+           if(accessB&&Array.isArray(accessB.outletPath))points=points.concat(accessB.outletPath.slice(0,-1).reverse());
+           selected.push({id:'ennor-'+id+'-'+other.id,from:id,to:other.id,
+             kind:'water-verified-nearby',status:'salida_nueva_sobre_agua_roja',
+             hexes:cells.length-1,waypoints:points,
+             qa:{source:source.revision,redWaterOnly:true,riverAccessPreliminary:!!(accessA&&accessA.outletPath)}});
+           dedupe.add(pair);added++;
+         }
+       });
+       return selected;
+     }
+
      var networkRequested=false;
      function ensureSeaCorridors(){
        if(networkRequested)return;
        networkRequested=true;
        // Red del autor: no dibujar conexiones automáticas que no aparecen en el cian.
        if(traceEdges.length){
-         routes.routes=[];drawNetwork();updateNearby();
+         routes.routes=buildNewPortSeaRoutes();
+         drawNetwork();updateNearby();
          q('ae-naval-metrics').textContent=
            traceEdges.length+' tramos del autor · '+traceAnchors.size+
-           ' escalas vinculadas ('+additionalPorts.length+' incorporadas automáticamente).';
+           ' escalas vinculadas · '+routes.routes.length+
+           ' conexiones locales adicionales sobre agua roja.';
          return;
        }
        rebuildSeaCorridors();
