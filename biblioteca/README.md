@@ -48,3 +48,15 @@ El visor se traslada fuera del contenedor visual del foro para no quedar recorta
 ## Biblioteca v1.3 · Atlas de artes y crónicas completas
 
 La interfaz muestra el índice y el cuaderno a la izquierda y la lectura a la derecha. Los sellos, retratos, animales, motivos navales y sellos médicos proceden exclusivamente de las bibliotecas de imágenes existentes en `assets/`, con configuración en `biblioteca/data/arte-v13.json`. El Códice incorpora las descripciones completas de los ocho tomos regionales del Bestiario, más los cuatro registros generales. Los expedientes Nórin, Sin’Hair y Amarant y las ciudades de Veridia se desarrollan como crónicas autónomas. Las referencias técnicas de procedencia permanecen en el JSON interno, pero no se muestran en las páginas. La clave del cuaderno personal se mantiene inalterada.
+
+## El gran archivo · v1.4 — lectura por pliegos
+
+La portada adopta el título **El gran archivo** y presenta los tomos como **Los compendios de los escribas**.
+
+El lector ya no dedica una hoja al índice: ambas hojas son equivalentes y se reservan a la lectura y las ilustraciones. Los párrafos se distribuyen en columnas de altura fija; al completar un pliego, las flechas y las teclas de dirección muestran el siguiente. No hay desplazamiento vertical en las páginas. En pantallas estrechas se presenta una sola hoja por turno, conservando la progresión.
+
+Índice, filtros de tomos, marcadores, recientes, cartografía de conexiones, notas y exportación/importación del cuaderno se conservaron en un **panel flotante** que puede abrirse y plegarse sobre el libro. Su desplazamiento, cuando hay muchos registros, es independiente de la lectura. Las notas siguen utilizando la clave local `aeternalis:biblioteca:lector:v1`.
+
+El papel incorpora fondos existentes de `assets/codex/paginas/` y láminas específicas por raza de `assets/medicina/tomo-v02/`, además de los sellos, retratos y ornamentos ya catalogados. No se han modificado datos narrativos ni fuentes canónicas; solo presentación y navegación.
+
+**Archivos:** `index.html`, `fragmento-foroactivo.html`, `css/biblioteca.css`, `js/biblioteca.js`, `loader-foroactivo.js`, `js/aeternalis-maestro.js` y el cargador alternativo. Se aplicó la revisión de caché `1.4.0` para evitar mezclas entre versiones. Se añadió `tests/test_ui_v14.py` (Playwright + Chromium) para probar escritorio, móvil, paginación, notas y panel flotante. No hace falta cambiar el CSS base del foro.

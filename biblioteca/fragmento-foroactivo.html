@@ -1,8 +1,8 @@
-<main id="aet-biblioteca" class="aet-codex" aria-label="Gran Biblioteca de Aeternalis">
+<main id="aet-biblioteca" class="aet-codex" aria-label="El gran archivo de Aeternalis">
     <header class="aet-codex__topbar">
       <div class="aet-codex__identity">
         <span class="aet-codex__sigil" aria-hidden="true">✧</span>
-        <div><span class="aet-codex__eyebrow">El códice del mundo conocido</span><h1>Gran Biblioteca de <span>Aeternalis</span></h1></div>
+        <div><span class="aet-codex__eyebrow">El códice del mundo conocido</span><h1>El gran archivo</h1></div>
       </div>
       <div class="aet-codex__tools">
         <label class="aet-search" for="aet-search-input"><span aria-hidden="true">⌕</span><input id="aet-search-input" type="search" autocomplete="off" placeholder="Buscar personajes, pueblos, criaturas, lugares…" aria-label="Buscar en todos los tomos"><kbd>/</kbd></label>
@@ -18,7 +18,7 @@
     <section class="aet-codex__hero" aria-label="Salón principal y ocho tomos">
       <div class="aet-codex__scene" id="aet-scene">
         <div class="aet-codex__scene-vignette" aria-hidden="true"></div>
-        <div class="aet-codex__scene-title" aria-hidden="true"><span>UNA BIBLIOTECA</span><strong>Ocho caminos al conocimiento</strong></div>
+        <div class="aet-codex__scene-title" aria-hidden="true"><span>EL CÓDICE DEL MUNDO CONOCIDO</span><strong>Los compendios de los escribas</strong></div>
         <div class="aet-codex__books-on-stands" id="aet-scene-books"></div>
         <div class="aet-codex__scene-tip">Selecciona un tomo para abrir sus páginas</div>
       </div>
@@ -29,7 +29,7 @@
 
     <footer class="aet-codex__footbar">
       <span>✦ Biblioteca del mundo conocido</span>
-      <span>Versión 1.0 · Sala de consulta</span>
+      <span>Versión 1.4 · Libro de lectura</span>
     </footer>
 
     <div class="aet-reader-layer" id="aet-reader-layer" hidden>
@@ -40,15 +40,26 @@
           <div class="aet-reader__actions">
             <button id="aet-reader-back" class="aet-reader__mini" type="button" title="Volver a la ficha visitada antes" disabled>↶ <span>Volver</span></button>
             <button id="aet-reader-mark" class="aet-reader__mini aet-reader__bookmark" type="button" aria-pressed="false">☆ <span>Guardar página</span></button>
-            <button id="aet-reader-mobile-toggle" class="aet-reader__mini aet-reader__mobile-toggle" type="button" aria-label="Cambiar entre lectura e índice">Ver índice</button>
+            <button id="aet-reader-mobile-toggle" class="aet-reader__mini aet-reader__mobile-toggle" type="button" aria-label="Abrir o cerrar el cuaderno del escriba">Menú</button>
             <button id="aet-reader-copy" class="aet-reader__mini" type="button" title="Copiar referencia de lectura">⧉ <span>Copiar referencia</span></button>
             <button id="aet-reader-index" class="aet-reader__mini" type="button" title="Ver índice del tomo">☷ <span>Índice</span></button>
             <button id="aet-reader-close" class="aet-reader__close" aria-label="Cerrar libro" type="button">×</button>
           </div>
         </div>
         <div class="aet-reader__book" id="aet-reader-book">
-          <div class="aet-reader__page aet-reader__page--left">
-            <div class="aet-reader__running-title" id="aet-reader-running">Códice de Aeternalis</div>
+          <div class="aet-reader__page aet-reader__page--left" aria-label="Página izquierda">
+            <div class="aet-reader__running-title" id="aet-reader-running">El códice del mundo conocido</div>
+            <div class="aet-reader__leaf-emblem" aria-hidden="true"></div>
+            <div class="aet-reader__leaf-ornament" aria-hidden="true"></div>
+            <div class="aet-reader__page-bottom"><span>El gran archivo · Aeternalis</span><span id="aet-page-left">1</span></div>
+          </div>
+          <div class="aet-reader__page aet-reader__page--right" aria-label="Página derecha">
+            <div class="aet-reader__running-title">Los compendios de los escribas</div>
+            <div class="aet-reader__leaf-emblem" aria-hidden="true"></div>
+            <div class="aet-reader__leaf-ornament" aria-hidden="true"></div>
+            <div class="aet-reader__page-bottom"><span>El gran archivo · Aeternalis</span><span id="aet-page-right">2</span></div>
+          </div>
+          <div class="aet-reader__flow-viewport" id="aet-reader-flow-viewport">
             <div class="aet-reader__article">
               <p class="aet-reader__chapter" id="aet-reader-chapter">TOMO I</p>
               <h2 id="aet-reader-title">Códice de las Razas</h2>
@@ -59,7 +70,9 @@
               <button id="aet-reader-resume" class="aet-reader__resume" type="button" hidden></button>
               <div id="aet-dossier-hero" class="aet-dossier__hero" hidden>
                 <img id="aet-dossier-portrait" class="aet-dossier__portrait" src="assets/dossiers/amarant-surkei.webp" alt="Ilustración de una guerrera Amarant" loading="lazy">
-                <div class="aet-dossier__hero-copy"><span id="aet-dossier-hero-eyebrow" class="aet-dossier__eyebrow">EXPEDIENTE RACIAL · ELENYA</span><p id="aet-dossier-hero-subtitle">Surkei y Avari</p><small>Explora los apartados en la hoja izquierda y descubre las historias, caminos y tradiciones de cada pueblo.</small></div>
+                <img id="aet-dossier-emblem" class="aet-dossier__emblem" alt="" loading="lazy">
+                <img id="aet-dossier-ornament" class="aet-dossier__ornament" alt="" loading="lazy">
+                <div class="aet-dossier__hero-copy"><span id="aet-dossier-hero-eyebrow" class="aet-dossier__eyebrow">EXPEDIENTE RACIAL · ELENYA</span><p id="aet-dossier-hero-subtitle">Surkei y Avari</p><small>Consulta los apartados en el menú del escriba y descubre las historias, caminos y tradiciones de cada pueblo.</small></div>
               </div>
               <p id="aet-reader-description" class="aet-reader__description"></p>
               <div id="aet-reader-blocks" class="aet-reader__blocks" hidden></div>
@@ -75,10 +88,12 @@
               <div class="aet-reader__links" id="aet-reader-links"></div>
               <div class="aet-concordance" id="aet-reader-concordance" hidden></div>
             </div>
-            <div class="aet-reader__page-bottom"><span>Biblioteca de Aeternalis</span><span id="aet-page-left">I</span></div>
           </div>
-          <div class="aet-reader__page aet-reader__page--right">
-            <div class="aet-reader__running-title">Índice y referencias</div>
+          <div class="aet-reader__spine" aria-hidden="true"></div>
+        </div>
+        <button id="aet-drawer-fab" class="aet-reader__drawer-fab" type="button" aria-controls="aet-reader-drawer" aria-expanded="false" title="Abrir cuaderno del escriba">☷ <span>Índice y notas</span></button>
+          <div class="aet-reader__drawer" id="aet-reader-drawer" role="navigation" aria-label="Cuaderno del escriba" hidden>
+            <div class="aet-reader__drawer-head"><span>Cuaderno del escriba</span><button id="aet-drawer-close" type="button" aria-label="Cerrar menú de navegación">×</button></div>
             <div class="aet-art__index-seal"><img id="aet-art-index-seal" alt="" loading="lazy"><span id="aet-art-index-label">Índice de los tomos</span></div>
             <div class="aet-reader__index-head"><h3 id="aet-reader-index-heading">Capítulos</h3><span id="aet-reader-entry-count">0 entradas</span></div>
             <div class="aet-reader__tabs" role="group" aria-label="Secciones del cuaderno de lectura">
@@ -159,10 +174,8 @@
             </div>
             <div class="aet-reader__chapter-list" id="aet-reader-chapters"></div>
             <div class="aet-dossier__sections" id="aet-dossier-sections" hidden role="group" aria-label="Apartados del expediente racial"></div>
-            <div class="aet-reader__page-bottom"><span>✧ Un mundo por descubrir ✧</span><span id="aet-page-right">II</span></div>
+            <div class="aet-reader__page-bottom"><span>✧ Un mundo por descubrir ✧</span><span id="aet-drawer-page">II</span></div>
           </div>
-          <div class="aet-reader__spine" aria-hidden="true"></div>
-        </div>
         <div class="aet-reader__nav">
           <button id="aet-prev" class="aet-reader__nav-button" type="button">‹ <span>Página anterior</span></button>
           <div class="aet-reader__nav-status" id="aet-reader-position">Tomo I · Índice</div>

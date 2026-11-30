@@ -42,3 +42,9 @@ El maestro carga la nueva interfaz con cache bust 1.2.0. No se requiere copiar C
 ## Aspecto v1.3
 
 No requiere modificar la plantilla de Foroactivo: el maestro remoto carga automáticamente el nuevo CSS y JavaScript con revisión `1.3.0`. Se han conservado las notas personales, el botón Inicio y la navegación móvil. El contenido se ofrece como capítulos completos, sin aparatos editoriales visibles.
+
+## Actualización v1.4 · El gran archivo
+
+El maestro y el cargador integrado pasan a la revisión `1.4.0`. No es necesario sustituir el contenedor `#ae-biblioteca-app`, ni editar CSS en Foroactivo. La interfaz ahora utiliza ambas hojas para lectura paginada y despliega las herramientas del lector en el cuaderno flotante. El archivo `biblioteca/fragmento-foroactivo.html` se mantiene sincronizado con la versión independiente; el cargador alternativo también utiliza la revisión `1.4.0`.
+
+Si el navegador conserva archivos antiguos, recargar la página sin caché. Si se han instalado cargadores duplicados, conservar solo uno.

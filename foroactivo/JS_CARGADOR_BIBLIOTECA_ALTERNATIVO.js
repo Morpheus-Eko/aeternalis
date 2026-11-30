@@ -2,13 +2,13 @@
    No usar simultáneamente con el cargador maestro. */
 (function(){
 'use strict';
-if(!document.getElementById('ae-biblioteca-app')||document.getElementById('ae-biblioteca-css-v130'))return;
+if(!document.getElementById('ae-biblioteca-app')||document.getElementById('ae-biblioteca-css-v140'))return;
 var base='https://morpheus-eko.github.io/aeternalis/biblioteca/';
-var link=document.createElement('link');link.rel='stylesheet';link.id='ae-biblioteca-css-v130';
-link.href=base+'css/biblioteca.css?v=1.3.0';
+var link=document.createElement('link');link.rel='stylesheet';link.id='ae-biblioteca-css-v140';
+link.href=base+'css/biblioteca.css?v=1.4.0';
 link.onload=function(){
  var script=document.createElement('script');
- script.src=base+'loader-foroactivo.js?v=1.3.0';script.async=true;
+ script.src=base+'loader-foroactivo.js?v=1.4.0';script.async=true;
  document.head.appendChild(script);
 };
 document.head.appendChild(link);
