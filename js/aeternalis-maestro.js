@@ -95,8 +95,8 @@
     root:'#ae-biblioteca-app',
     guard:function(){var r=doc.getElementById('ae-biblioteca-app');return !!(r && r.dataset.aetBibliotecaBoot);},
     start:function(){
-      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v130',
-        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v130','1.3.0')
+      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v140',
+        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v140','1.4.0')
         .then(function(){
           return new Promise(function(resolve,reject){
             var started=Date.now();
