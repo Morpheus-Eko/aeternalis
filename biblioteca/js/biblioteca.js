@@ -502,7 +502,9 @@
   function isDossierEntry(t,e){return Boolean(getDossier(t,e));}
   function renderDossier(section,dossier){
     const hero=$('#aet-dossier-hero'),content=$('#aet-dossier-content');
-    hero.hidden=false;content.hidden=false;
+    // La apertura conserva el retrato; los demás apartados son páginas de lectura,
+    // sin repetir en cada pliego la presentación racial completa.
+    hero.hidden=section.id!=='resumen';content.hidden=false;
     const img=$('#aet-dossier-portrait');
     img.src=resolveAsset(dossier.images[section.id] || dossier.images.primary || dossier.images.surkei || dossier.images.avari || '');
     img.alt='Retrato de '+dossier.race;
@@ -611,11 +613,18 @@
     $('#aet-reader-running').textContent=t.name;
     const realmName=e&&t.id==='atlas'?(data.atlasRealms||[]).find(r=>r.id===e.atlasRealm)?.name:null;
     $('#aet-breadcrumb').textContent=e?`Biblioteca / ${t.short}${realmName?' / '+realmName:''} / ${e.title}`:`Biblioteca / ${t.short}`;
-    $('#aet-reader-chapter').textContent=currentIndex===-1?'APERTURA DEL TOMO':`CAPÍTULO ${String(currentIndex+1).padStart(2,'0')}`;
-    $('#aet-reader-title').textContent=e?e.title:t.name;
-    $('#aet-reader-summary').textContent=e?String(e.description||'').replace(/\s*[|·]\s*Inspiraci[oó]n:.*$/i,''):t.subtitle+'. Sus capítulos recorren historias, personas, lugares y saberes de Aeternalis.';
     const dossier=getDossier(t,e);
     const dossierOpen=Boolean(dossier);
+    const section=dossierOpen?dossier.sections.find(s=>s.id===activeDossierSection)||dossier.sections[0]:null;
+    const compactSection=Boolean(section&&section.id!=='resumen');
+    $('#aet-reader-chapter').textContent=compactSection
+      ?`${dossier.race} · ${section.title}`
+      :currentIndex===-1?'APERTURA DEL TOMO':`CAPÍTULO ${String(currentIndex+1).padStart(2,'0')}`;
+    $('#aet-reader-title').textContent=e?e.title:t.name;
+    $('#aet-reader-title').hidden=compactSection;
+    $('#aet-reader-summary').textContent=e?String(e.description||'').replace(/\s*[|·]\s*Inspiraci[oó]n:.*$/i,''):t.subtitle+'. Sus capítulos recorren historias, personas, lugares y saberes de Aeternalis.';
+    $('#aet-reader-summary').hidden=compactSection;
+    $('.aet-reader').classList.toggle('aet-reader--dossier-section',compactSection);
     $('#aet-reader-description').textContent=e?
       (e.paragraphs?e.paragraphs.join('\n\n'):e.description||'Las crónicas de esta materia forman parte de la tradición de Aeternalis.'):
       'Explora los capítulos desde el cuaderno flotante del escriba. Las referencias y los emblemas enlazan los distintos saberes y pueblos de Aeternalis.';
@@ -646,7 +655,7 @@
       const img=$('#aet-creature-portrait');img.onerror=null;img.removeAttribute('src');
     }
     updateReadingButtons();
-    $('#aet-dossier-hero').hidden=!dossierOpen;
+    $('#aet-dossier-hero').hidden=!dossierOpen||compactSection;
     $('#aet-dossier-content').hidden=!dossierOpen;
     $('#aet-dossier-sections').hidden=!dossierOpen;
     if(dossierOpen){renderDossier(dossier.sections.find(s=>s.id===activeDossierSection)||dossier.sections[0],dossier);}
@@ -789,6 +798,7 @@
     renderKnowledge();
     renderNotes();
     const pages=readerLayer.querySelectorAll('.aet-reader__page');for(const pg of pages)pg.scrollTop=0;
+    const query=$('#aet-reader-search');if(query){query.value='';$('#aet-reader-search-results').hidden=true;}
     $('#aet-reader-book').scrollTop=0;
     schedulePagination();
     $('#aet-reader-book').animate?.([{opacity:.8,transform:'scale(.997)'},{opacity:1,transform:'scale(1)'}],{duration:150,easing:'ease-out'});
@@ -833,6 +843,54 @@
     if(ranked.length>shown.length)list.append(el('p','aet-results__more',`Se muestran las primeras ${shown.length} coincidencias. Añade otra palabra o filtra por tomo.`));
     if(!ranked.length)list.append(el('p','',`No hay entradas que coincidan con «${searchBox.value.trim()}» en este tomo.`));
   }
+  // Búsqueda integrada al lector, compartiendo el mismo índice canónico.
+  // No desplaza páginas ni altera la búsqueda de la portada.
+  const readerSearch=$('#aet-reader-search');
+  const readerHits=$('#aet-reader-search-results');
+  let visibleReaderMatches=[];
+  function runReaderSearch(){
+    const phrase=normalize(readerSearch.value.trim()).replace(/\s+/g,' ');
+    const terms=phrase.split(' ').filter(Boolean);
+    readerHits.replaceChildren();visibleReaderMatches=[];
+    if(phrase.length<2){readerHits.hidden=true;return;}
+    const ranked=[];
+    for(const hit of allItems){
+      const title=normalize(hit.kind==='dossier'?hit.section.title:hit.entry.title);
+      const description=normalize(hit.kind==='dossier'?hit.section.lead:hit.entry.description);
+      const keywords=normalize(hit.entry.keywords);
+      const searchable=normalize([hit.tome.name,hit.tome.short,title,description,keywords,hit.searchable].join(' '));
+      if(!terms.every(term=>searchable.includes(term)))continue;
+      const score=(title===phrase?200:title.startsWith(phrase)?120:title.includes(phrase)?60:0)
+        +terms.filter(term=>title.includes(term)).length*30+(keywords.includes(phrase)?20:0);
+      ranked.push({hit,score});
+    }
+    ranked.sort((a,b)=>b.score-a.score || String(a.hit.entry.title).localeCompare(String(b.hit.entry.title),'es'));
+    visibleReaderMatches=ranked.slice(0,20).map(row=>row.hit);
+    for(const hit of visibleReaderMatches){
+      const label=hit.kind==='dossier'?hit.section.title:hit.entry.title;
+      const b=el('button','aet-reader__search-hit');b.type='button';b.setAttribute('role','option');
+      b.append(el('span','',label),el('small','',hit.tome.short+(hit.kind==='dossier'?' · '+hit.entry.title:'')));
+      b.addEventListener('click',()=>{
+        readerHits.hidden=true;readerSearch.value='';
+        openTome(hit.tome.id,hit.entry.id,hit.kind==='dossier'?hit.section.id:undefined);
+      });
+      readerHits.append(b);
+    }
+    if(!ranked.length)readerHits.append(el('p','aet-reader__search-empty','No se encontraron coincidencias.'));
+    if(ranked.length>visibleReaderMatches.length)readerHits.append(el('p','aet-reader__search-more','Se muestran las primeras 20 coincidencias. Escribe otra palabra para precisar.'));
+    readerHits.hidden=false;
+  }
+  readerSearch.addEventListener('input',runReaderSearch);
+  readerSearch.addEventListener('keydown',event=>{
+    if(event.key==='Enter'&&visibleReaderMatches.length){
+      event.preventDefault();readerHits.querySelector('button')?.click();
+    }
+    if(event.key==='Escape'){event.stopPropagation();readerHits.hidden=true;readerSearch.blur();}
+  });
+  readerLayer.addEventListener('click',event=>{
+    if(!event.target.closest('.aet-reader__search-wrap'))readerHits.hidden=true;
+  });
+
   for(const tome of data.tomes){
     const opt=el('option','',tome.short);opt.value=tome.id;searchTome.append(opt);
   }
@@ -965,7 +1023,9 @@
   readerLayer.addEventListener('click',e=>{if(e.target.dataset.action==='close')closeReader()});
   document.addEventListener('keydown',e=>{
     if(e.key==='Escape'){if(!readerLayer.hidden && $('.aet-reader').dataset.mobileView==='index')showMobile('reading');else if(!readerLayer.hidden)closeReader();else if(!resultsPanel.hidden)resultsPanel.hidden=true;return;}
-    if((e.key==='/'||e.key==='¿') && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName||'') && readerLayer.hidden){e.preventDefault();searchBox.focus();return;}
+    if((e.key==='/'||e.key==='¿') && !e.ctrlKey && !e.metaKey && !e.altKey && !['INPUT','TEXTAREA'].includes(document.activeElement?.tagName||'')){
+      e.preventDefault();if(readerLayer.hidden)searchBox.focus();else readerSearch.focus();return;
+    }
     if(!readerLayer.hidden && !['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)){
       if(e.key==='ArrowRight' && !$('#aet-next').disabled)moveReader(1);
       if(e.key==='ArrowLeft' && !$('#aet-prev').disabled)moveReader(-1);
