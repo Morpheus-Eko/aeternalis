@@ -6492,6 +6492,7 @@ window.AET_CODEX_DATA = {
               "Alta en manada; especialmente al defender crías o presas."
             ]
           ],
+          "image": "https://i.imgur.com/cztiBC1h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -6605,6 +6606,7 @@ window.AET_CODEX_DATA = {
               "Extrema de cerca; encuentros muy infrecuentes."
             ]
           ],
+          "image": "https://i.imgur.com/LeB3haQh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -6718,6 +6720,7 @@ window.AET_CODEX_DATA = {
               "Muy alta en espacios estrechos o cerca de la guarida."
             ]
           ],
+          "image": "https://i.imgur.com/asKiyZvh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -6831,6 +6834,7 @@ window.AET_CODEX_DATA = {
               "Media-alta; rara vez ataca grupos humanos."
             ]
           ],
+          "image": "https://i.imgur.com/1ZlMRBWh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -6944,6 +6948,7 @@ window.AET_CODEX_DATA = {
               "Extrema si se sorprende a corta distancia."
             ]
           ],
+          "image": "https://i.imgur.com/uwds6wih.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7057,6 +7062,7 @@ window.AET_CODEX_DATA = {
               "Muy alta en el celo y ante una amenaza próxima."
             ]
           ],
+          "image": "https://i.imgur.com/YzvInbhh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7170,6 +7176,7 @@ window.AET_CODEX_DATA = {
               "Media; peligrosa si está acorralada o habituada a corrales."
             ]
           ],
+          "image": "https://i.imgur.com/5pdIipeh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7283,6 +7290,7 @@ window.AET_CODEX_DATA = {
               "Alta; ataques principalmente defensivos."
             ]
           ],
+          "image": "https://i.imgur.com/4a8ZYzvh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7396,6 +7404,7 @@ window.AET_CODEX_DATA = {
               "Media-alta; muy peligrosa si se siente acorralada."
             ]
           ],
+          "image": "https://i.imgur.com/iO0xSkch.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7509,6 +7518,7 @@ window.AET_CODEX_DATA = {
               "Muy alta; embestida capaz de derribar defensas ligeras."
             ]
           ],
+          "image": "https://i.imgur.com/ZTRsxwWh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7635,6 +7645,7 @@ window.AET_CODEX_DATA = {
               "Escaso; conocido en las grandes cuencas"
             ]
           ],
+          "image": "https://i.imgur.com/4oBbDMAh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7756,6 +7767,7 @@ window.AET_CODEX_DATA = {
               "Frecuente en los riscos adecuados"
             ]
           ],
+          "image": "https://i.imgur.com/2mKgwI6h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -7877,6 +7889,7 @@ window.AET_CODEX_DATA = {
               "Localmente abundante; vulnerable a guerras y sequías"
             ]
           ],
+          "image": "https://i.imgur.com/DEt8chQh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8003,6 +8016,7 @@ window.AET_CODEX_DATA = {
               "Muy escaso; pocas parejas reproductoras"
             ]
           ],
+          "image": "https://i.imgur.com/YcZnWOjh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8124,6 +8138,7 @@ window.AET_CODEX_DATA = {
               "Poco frecuente; concentrado en quebradas cálidas"
             ]
           ],
+          "image": "https://i.imgur.com/71xPbIvh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8245,6 +8260,7 @@ window.AET_CODEX_DATA = {
               "Muy raro; avistamientos separados por décadas"
             ]
           ],
+          "image": "https://i.imgur.com/kwTFpsdh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8371,6 +8387,7 @@ window.AET_CODEX_DATA = {
               "Legendario; población mínima y aislada"
             ]
           ],
+          "image": "https://i.imgur.com/fJjyZXxh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8492,6 +8509,7 @@ window.AET_CODEX_DATA = {
               "Muy raro; registros indirectos de minas antiguas"
             ]
           ],
+          "image": "https://i.imgur.com/NyE5Q1Zh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8613,6 +8631,7 @@ window.AET_CODEX_DATA = {
               "Escaso; limitado a humedales extensos"
             ]
           ],
+          "image": "https://i.imgur.com/u83thwdh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8734,6 +8753,7 @@ window.AET_CODEX_DATA = {
               "Muy escaso; núcleos aislados"
             ]
           ],
+          "image": "https://i.imgur.com/Cu0gHMRh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8865,6 +8885,7 @@ window.AET_CODEX_DATA = {
               "Baja; mordeduras defensivas y posible cornada al capturarlo"
             ]
           ],
+          "image": "https://i.imgur.com/pzRK27jh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -8996,6 +9017,7 @@ window.AET_CODEX_DATA = {
               "Baja; mordedura defensiva y alarma que delata a los intrusos"
             ]
           ],
+          "image": "https://i.imgur.com/6cUJT3Rh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9127,6 +9149,7 @@ window.AET_CODEX_DATA = {
               "Alta en pasos estrechos, especialmente durante la crianza y el celo"
             ]
           ],
+          "image": "https://i.imgur.com/w0KdW2hh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9258,6 +9281,7 @@ window.AET_CODEX_DATA = {
               "Alta en espacios cerrados por mordedura, veneno y pánico de las presas"
             ]
           ],
+          "image": "https://i.imgur.com/gKXPeMOh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9389,6 +9413,7 @@ window.AET_CODEX_DATA = {
               "Extrema; amenaza regional, no depredador común"
             ]
           ],
+          "image": "https://i.imgur.com/bZiRCoIh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9520,6 +9545,7 @@ window.AET_CODEX_DATA = {
               "Alta cerca de la orilla, en especial al crepúsculo"
             ]
           ],
+          "image": "https://i.imgur.com/bEN0R2ph.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9651,6 +9677,7 @@ window.AET_CODEX_DATA = {
               "Extrema en aguas cerradas y desembocaduras estrechas"
             ]
           ],
+          "image": "https://i.imgur.com/OmmBkMRh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9782,6 +9809,7 @@ window.AET_CODEX_DATA = {
               "Alta en proximidad a refugios y cuando defiende alimento"
             ]
           ],
+          "image": "https://i.imgur.com/L6NyJjuh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -9913,6 +9941,7 @@ window.AET_CODEX_DATA = {
               "Extrema en galerías inundadas y pasos fluviales angostos"
             ]
           ],
+          "image": "https://i.imgur.com/aVwdzCDh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10044,6 +10073,7 @@ window.AET_CODEX_DATA = {
               "Moderada; puede tornarse alta al defender puestas o refugios"
             ]
           ],
+          "image": "https://i.imgur.com/SOuamNhh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10166,6 +10196,7 @@ window.AET_CODEX_DATA = {
               "Kraken de la tradición nórdica"
             ]
           ],
+          "image": "https://i.imgur.com/rhcqQOvh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10288,6 +10319,7 @@ window.AET_CODEX_DATA = {
               "Hafgufa de los relatos marítimos islandeses"
             ]
           ],
+          "image": "https://i.imgur.com/79RP4bGh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10415,6 +10447,7 @@ window.AET_CODEX_DATA = {
               "Lyngbakr de las sagas y bestiarios islandeses"
             ]
           ],
+          "image": "https://i.imgur.com/azxPF65h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10537,6 +10570,7 @@ window.AET_CODEX_DATA = {
               "Iku-Turso de la tradición finlandesa"
             ]
           ],
+          "image": "https://i.imgur.com/Z2cok17h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10659,6 +10693,7 @@ window.AET_CODEX_DATA = {
               "Akhlut de las narraciones inuit"
             ]
           ],
+          "image": "https://i.imgur.com/IuvsTq9h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10781,6 +10816,7 @@ window.AET_CODEX_DATA = {
               "Selkie del folclore escocés e irlandés"
             ]
           ],
+          "image": "https://i.imgur.com/YruOkLSh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -10903,6 +10939,7 @@ window.AET_CODEX_DATA = {
               "Jörmungandr de la mitología nórdica"
             ]
           ],
+          "image": "https://i.imgur.com/AI1yubuh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -11025,6 +11062,7 @@ window.AET_CODEX_DATA = {
               "Valravn del folclore danés"
             ]
           ],
+          "image": "https://i.imgur.com/byaU9Hxh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -11147,6 +11185,7 @@ window.AET_CODEX_DATA = {
               "Hræsvelgr de la mitología nórdica"
             ]
           ],
+          "image": "https://i.imgur.com/8MMEtl3h.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -11288,6 +11327,7 @@ window.AET_CODEX_DATA = {
               "Mare, pesadilla nocturna de tradición germánica"
             ]
           ],
+          "image": "https://i.imgur.com/jRr4mmrh.png",
           "links": [
             "atlas:bergheim"
           ],
@@ -11397,6 +11437,7 @@ window.AET_CODEX_DATA = {
               "Moderada en estado salvaje; alta si se amenaza una camada o se fuerza a un ejemplar herido"
             ]
           ],
+          "image": "https://i.imgur.com/HNrBYyRh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -11506,6 +11547,7 @@ window.AET_CODEX_DATA = {
               "Alta si se acosa; encuentros extremadamente poco frecuentes"
             ]
           ],
+          "image": "https://i.imgur.com/sdfpnXrh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -11615,6 +11657,7 @@ window.AET_CODEX_DATA = {
               "Baja; mordidas defensivas y riesgo de enfermedades si se manipula"
             ]
           ],
+          "image": "https://i.imgur.com/eRpsjRlh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -11724,6 +11767,7 @@ window.AET_CODEX_DATA = {
               "Media por su velocidad, garras y ataques defensivos; no comparable con grandes depredadores"
             ]
           ],
+          "image": "https://i.imgur.com/hMXDypmh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -11833,6 +11877,7 @@ window.AET_CODEX_DATA = {
               "Alta ante viajeros caídos o aislados; muy elevada al defender cachorros"
             ]
           ],
+          "image": "https://i.imgur.com/YxkFwprh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -11942,6 +11987,7 @@ window.AET_CODEX_DATA = {
               "Media-alta; emboscador peligroso para ganado menor y personas aisladas"
             ]
           ],
+          "image": "https://i.imgur.com/DJamT9dh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12051,6 +12097,7 @@ window.AET_CODEX_DATA = {
               "Baja salvo acorralamiento y defensa de crías; gran riesgo por pisoteo"
             ]
           ],
+          "image": "https://i.imgur.com/H2Tn7Mbh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12160,6 +12207,7 @@ window.AET_CODEX_DATA = {
               "Muy alta en su territorio, especialmente durante tormentas y cría"
             ]
           ],
+          "image": "https://i.imgur.com/pASQtUch.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12269,6 +12317,7 @@ window.AET_CODEX_DATA = {
               "Moderada si se manipula; la mayor parte de encuentros termina en huida"
             ]
           ],
+          "image": "https://i.imgur.com/mkxrNZwh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12407,6 +12456,7 @@ window.AET_CODEX_DATA = {
               "Baja para personas; importante riesgo indirecto por derrumbes de taludes o canales"
             ]
           ],
+          "image": "https://i.imgur.com/kfWuPTTh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12520,6 +12570,7 @@ window.AET_CODEX_DATA = {
               "Muy alta en espacios estrechos"
             ]
           ],
+          "image": "https://i.imgur.com/mJckZqDh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12633,6 +12684,7 @@ window.AET_CODEX_DATA = {
               "Alta cerca de madrigueras activas"
             ]
           ],
+          "image": "https://i.imgur.com/vCmfQRah.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12746,6 +12798,7 @@ window.AET_CODEX_DATA = {
               "Alta cuando se atraviesa una tela activa"
             ]
           ],
+          "image": "https://i.imgur.com/cXFpjxNh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12859,6 +12912,7 @@ window.AET_CODEX_DATA = {
               "Baja salvo defensa de crías o acorralamiento"
             ]
           ],
+          "image": "https://i.imgur.com/dD1Sgwnh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -12972,6 +13026,7 @@ window.AET_CODEX_DATA = {
               "Muy alta cerca de cachorros o territorio defendido"
             ]
           ],
+          "image": "https://i.imgur.com/P3dOe2rh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13085,6 +13140,7 @@ window.AET_CODEX_DATA = {
               "Media; alta ante crías o alimento defendido"
             ]
           ],
+          "image": "https://i.imgur.com/S2jCiish.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13198,6 +13254,7 @@ window.AET_CODEX_DATA = {
               "Baja; puede atraer a viajeros mediante imitaciones involuntarias"
             ]
           ],
+          "image": "https://i.imgur.com/MYSlZYLh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13311,6 +13368,7 @@ window.AET_CODEX_DATA = {
               "Media; alta durante el celo o si se amenaza a una cría"
             ]
           ],
+          "image": "https://i.imgur.com/7MeRCtMh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13424,6 +13482,7 @@ window.AET_CODEX_DATA = {
               "Alta cerca de raíces activas y ramas bajas"
             ]
           ],
+          "image": "https://i.imgur.com/pEygJrFh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13575,6 +13634,7 @@ window.AET_CODEX_DATA = {
               "Muy baja; sensible a la destrucción del hábitat"
             ]
           ],
+          "image": "https://i.imgur.com/TR1SAi8h.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13688,6 +13748,7 @@ window.AET_CODEX_DATA = {
               "Baja frente a adultos sanos; alta por aplastamiento y contaminación de aguas"
             ]
           ],
+          "image": "https://i.imgur.com/FKkKkU7h.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13801,6 +13862,7 @@ window.AET_CODEX_DATA = {
               "Muy alta cuando defiende crías, refugio o territorio"
             ]
           ],
+          "image": "https://i.imgur.com/pdGlCMmh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -13914,6 +13976,7 @@ window.AET_CODEX_DATA = {
               "Media; alta cerca de nidos en canales estrechos"
             ]
           ],
+          "image": "https://i.imgur.com/uU5QKF4h.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14027,6 +14090,7 @@ window.AET_CODEX_DATA = {
               "Alta, especialmente cerca del agua y durante la noche"
             ]
           ],
+          "image": "https://i.imgur.com/ouHOzHXh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14140,6 +14204,7 @@ window.AET_CODEX_DATA = {
               "Muy alta por masa y desplazamiento de agua; agresividad moderada"
             ]
           ],
+          "image": "https://i.imgur.com/3ybSr8kh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14253,6 +14318,7 @@ window.AET_CODEX_DATA = {
               "Baja en circunstancias ordinarias; media si se acorrala"
             ]
           ],
+          "image": "https://i.imgur.com/hmgOumOh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14366,6 +14432,7 @@ window.AET_CODEX_DATA = {
               "Extrema en hábitat acuático, baja fuera del agua"
             ]
           ],
+          "image": "https://i.imgur.com/Mu88QXKh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14479,6 +14546,7 @@ window.AET_CODEX_DATA = {
               "Extrema en espacios cerrados y mareas bajas"
             ]
           ],
+          "image": "https://i.imgur.com/8VvkqQuh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14592,6 +14660,7 @@ window.AET_CODEX_DATA = {
               "Extrema para embarcaciones pequeñas por desplazamiento de agua"
             ]
           ],
+          "image": "https://i.imgur.com/Yk8ehMXh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14743,6 +14812,7 @@ window.AET_CODEX_DATA = {
               "Alta para buzos y embarcaciones menores"
             ]
           ],
+          "image": "https://i.imgur.com/KU03M4Eh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14850,6 +14920,7 @@ window.AET_CODEX_DATA = {
               "80–130 años (estimación)"
             ]
           ],
+          "image": "https://i.imgur.com/suSdtkLh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -14957,6 +15028,7 @@ window.AET_CODEX_DATA = {
               "12–20 años (estimación)"
             ]
           ],
+          "image": "https://i.imgur.com/bjbxEx1h.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15064,6 +15136,7 @@ window.AET_CODEX_DATA = {
               "45–70 años"
             ]
           ],
+          "image": "https://i.imgur.com/7ygzdz9h.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15171,6 +15244,7 @@ window.AET_CODEX_DATA = {
               "25–40 años"
             ]
           ],
+          "image": "https://i.imgur.com/mrovyiWh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15278,6 +15352,7 @@ window.AET_CODEX_DATA = {
               "40–60 años"
             ]
           ],
+          "image": "https://i.imgur.com/Uw6cRash.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15385,6 +15460,7 @@ window.AET_CODEX_DATA = {
               "30–50 años"
             ]
           ],
+          "image": "https://i.imgur.com/Hy4jLlqh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15492,6 +15568,7 @@ window.AET_CODEX_DATA = {
               "60–90 años"
             ]
           ],
+          "image": "https://i.imgur.com/hH20qtFh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15599,6 +15676,7 @@ window.AET_CODEX_DATA = {
               "25–35 años"
             ]
           ],
+          "image": "https://i.imgur.com/fSteKjVh.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15706,6 +15784,7 @@ window.AET_CODEX_DATA = {
               "12–18 años"
             ]
           ],
+          "image": "https://i.imgur.com/essULwih.png",
           "links": [
             "atlas:amatsura"
           ],
@@ -15856,6 +15935,7 @@ window.AET_CODEX_DATA = {
               "15–22 años"
             ]
           ],
+          "image": "https://i.imgur.com/9Rg9PzUh.png",
           "links": [
             "atlas:amatsura"
           ],
