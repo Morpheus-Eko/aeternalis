@@ -226,7 +226,12 @@
        while(cur!==START){var leg=prev[cur];if(!leg)return null;legs.push(leg.pts);cur=leg.node;}
        legs.reverse();var pts=[];
        legs.forEach(function(part,i){Array.prototype.push.apply(pts,i?part.slice(1):part);});
-       return {from:fromId,to:toId,waypoints:pts,pixels:dist[END],fromSnap:start.distance,toSnap:finish.distance};
+       // La travesía comienza y termina en el puerto, no lejos sobre la línea cian.
+     var feederA=harborFeeders.get(fromId),feederB=harborFeeders.get(toId);
+     if(feederA)pts=feederA.points.slice(0,-1).concat(pts);
+     if(feederB)pts=pts.concat(feederB.points.slice(0,-1).reverse());
+     return {from:fromId,to:toId,waypoints:pts,pixels:traceLength(pts),
+       fromSnap:feederA?0:start.distance,toSnap:feederB?0:finish.distance};
      }
 
 
@@ -324,7 +329,8 @@
      var policy=localPolicy.parameters;
      function hasOpenSeaAccess(id){
        var a=anchorById.get(id),p=portById.get(id);
-       if(!a||a.snap_distance>10||!p)return false;
+       if(!a||!p)return false;
+       if(a.snap_distance>10&&!Array.isArray(a.outletPath))return false;
        return !(p.fluvialConnection&&p.role==='ribera'&&!p.seaOutlet);
      }
      var maritimePorts=ports.filter(function(p){return hasOpenSeaAccess(p.id);});
@@ -412,6 +418,23 @@
            color:'#75d5cf',weight:2.8,opacity:.78,dashArray:'5 6',
            interactive:true,className:'ae-naval-manual-cyan'
          }).bindTooltip('Corredor marítimo o fluvial del autor · Mapa Nelson 1.1').addTo(traceNetworkLayer);
+       });
+       harborFeeders.forEach(function(feeder,id){
+         L.polyline(feeder.points.map(function(p){return coord(p[0],p[1]);}),{
+           color:'#75d5cf',weight:2.8,opacity:.88,dashArray:'5 6',
+           className:'ae-naval-harbor-feeder',interactive:true
+         }).bindTooltip('Acceso a '+placeLabel(id)+' · canal trazado sobre agua roja; calado en revisión')
+           .addTo(traceNetworkLayer);
+       });
+       ['place-060','place-306'].forEach(function(id){
+         if(harborFeeders.has(id))return;
+         var a=anchorById.get(id);
+         if(a&&Array.isArray(a.outletPath)&&a.outletPath.length>1)
+           L.polyline(a.outletPath.map(function(p){return coord(p[0],p[1]);}),{
+             color:'#75d5cf',weight:2.8,opacity:.85,dashArray:'5 6',
+             className:'ae-naval-harbor-outlet',interactive:true
+           }).bindTooltip('Salida al golfo de '+placeLabel(id)+' · cauce en revisión')
+             .addTo(traceNetworkLayer);
        });
      }
      function drawTracedEmbarkations(){
@@ -708,15 +731,21 @@
         if(start&&accessFrom&&accessFrom.accessStatus==='desembocadura_roja_verificada'&&riverOutlet){
           L.polyline(riverOutlet.waypoints.map(function(p){return coord(p[0],p[1]);}),
             {color:'#89ccbf',weight:3.5,dashArray:'5 4',opacity:.95,interactive:false}).addTo(routeLayer);
-        }else if(start&&accessFrom&&accessFrom.snap_distance<=10)
+        }else if(start&&accessFrom&&Array.isArray(accessFrom.outletPath))
+          L.polyline(accessFrom.outletPath.map(function(p){return coord(p[0],p[1]);}),{
+            color:'#8de4d6',weight:3.4,dashArray:'5 4',opacity:.9,interactive:false}).addTo(routeLayer);
+        else if(start&&accessFrom&&accessFrom.snap_distance<=10)
           L.polyline([coord(start.x,start.y),latlngs[0]],{color:'#d7ae72',weight:2,dashArray:'3 5',opacity:.7,interactive:false}).addTo(routeLayer);
         if(end&&accessTo&&accessTo.accessStatus==='desembocadura_roja_verificada'&&riverOutlet){
           L.polyline(riverOutlet.waypoints.slice().reverse().map(function(p){return coord(p[0],p[1]);}),
             {color:'#89ccbf',weight:3.5,dashArray:'5 4',opacity:.95,interactive:false}).addTo(routeLayer);
-        }else if(end&&accessTo&&accessTo.snap_distance<=10)
+        }else if(end&&accessTo&&Array.isArray(accessTo.outletPath))
+          L.polyline(accessTo.outletPath.slice().reverse().map(function(p){return coord(p[0],p[1]);}),{
+            color:'#8de4d6',weight:3.4,dashArray:'5 4',opacity:.9,interactive:false}).addTo(routeLayer);
+        else if(end&&accessTo&&accessTo.snap_distance<=10)
           L.polyline([latlngs[latlngs.length-1],coord(end.x,end.y)],{color:'#d7ae72',weight:2,dashArray:'3 5',opacity:.7,interactive:false}).addTo(routeLayer);
         var hexes=path.length-1,hours=hexes*[24,18,12,8][state.sails-1];
-       var pendingAccess=!!((accessFrom&&accessFrom.snap_distance>10)||(accessTo&&accessTo.snap_distance>10));
+       var pendingAccess=!!((accessFrom&&accessFrom.snap_distance>10&&!accessFrom.outletPath)||(accessTo&&accessTo.snap_distance>10&&!accessTo.outletPath));
         result.innerHTML='<strong>'+html(placeLabel(first))+' → '+html(placeLabel(last))+'</strong><span>'+hexes.toLocaleString('es-CL')+' hexágonos sobre red preliminar</span><span>'+hours.toLocaleString('es-CL')+' horas · '+(hours/24).toLocaleString('es-CL',{maximumFractionDigits:2})+' días estimados</span>'+(pendingAccess?'<p class="ae-naval-access-warning">Acceso fluvial aún no verificado entre la localidad y la red oceánica. El tiempo no incluye ese tramo; no se dibuja una línea sobre tierra.</p>':'<p class="ae-naval-access-warning">Ruta provisional sobre hexágonos marinos del Mapa Nelson 1.1. Los lagos y ríos aparecen como agua, pero no están habilitados automáticamente para buques.</p>');
         state.route={from:first,to:last,hexes:hexes,hours:hours,points:path.length};
        if(!state.active){state.active=true;setVisible();}
@@ -732,7 +761,7 @@
      q('ae-naval-toggle-network').addEventListener('change',function(e){state.showNetwork=e.target.checked;setVisible();});
      plotZones();drawPorts();drawVerifiedRivers();drawTracedNetwork();drawTracedEmbarkations();setVisible();
      // Public API for other modules, deliberately read-only for region and water data.
-     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014')};}};
+     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014'),newHarborAccess:portAccessDiagnostics};}};
      // Optional deep-link: ?naval=1 opens the maritime chart directly.
      if(new URLSearchParams(window.location.search).get('naval')==='1'){state.active=true;setVisible();ensureSeaCorridors();}
    }).catch(function(err){console.error('[Supermapa Naval]',err);window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=false;});
