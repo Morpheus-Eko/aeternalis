@@ -1,0 +1,135 @@
+{
+  "schema": "aeternalis-art-library-v13",
+  "version": "1.3.0",
+  "description": "Assets existentes del repositorio; se aplican según tomo, raza y tema del capítulo.",
+  "tomes": {
+    "razas": {
+      "seal": "assets/codex/emblemas/silvestre_nudo_elfico_01.webp",
+      "plate": "assets/codex/esculturas/busto_alto_elfo_02.webp",
+      "divider": "assets/codex/separadores/silvestre_hojas_jade_01.webp",
+      "corner": "assets/codex/esquinas/hojas_derecha_01.webp",
+      "label": "Pueblos y linajes"
+    },
+    "atlas": {
+      "seal": "assets/codex/astrolabios/brujula_vientos_01.webp",
+      "plate": "assets/naval/navegacion/mapa_busqueda_tesoro.webp",
+      "divider": "assets/codex/separadores/estrella_brujula_01.webp",
+      "corner": "assets/codex/esquinas/bronce_superior_derecha_01.webp",
+      "label": "Tierras y caminos"
+    },
+    "bestiario": {
+      "seal": "assets/codex/emblemas/fauna_dragon_01.webp",
+      "plate": "assets/codex/esculturas/busto_bestial_generico_01.webp",
+      "divider": "assets/codex/separadores/craneo_plumas_01.webp",
+      "corner": "assets/codex/esquinas/gotica_craneo_ciervo_01.webp",
+      "label": "Huellas y criaturas"
+    },
+    "medicina": {
+      "seal": "assets/codex/separadores/silvestre_flor_blanca_01.webp",
+      "plate": "assets/medicina/tomo-v02/portada_cuero_serpiente.webp",
+      "divider": "assets/codex/separadores/flor_lirio_01.webp",
+      "corner": "assets/codex/esquinas/bronce_superior_izquierda_01.webp",
+      "label": "Anatomía y remedios"
+    },
+    "personajes": {
+      "seal": "assets/codex/emblemas/arcada_gotica_01.webp",
+      "plate": "assets/codex/esculturas/busto_guerrero_humano_01.webp",
+      "divider": "assets/codex/separadores/pluma_dorada_01.webp",
+      "corner": "assets/codex/esquinas/gotica_estrella_01.webp",
+      "label": "Vidas y nombres"
+    },
+    "mitologia": {
+      "seal": "assets/codex/astrolabios/constelaciones_01.webp",
+      "plate": "assets/codex/astrolabios/circulo_estelar_01.webp",
+      "divider": "assets/codex/separadores/fases_lunares_01.webp",
+      "corner": "assets/codex/esquinas/gotica_luna_01.webp",
+      "label": "Los Aonen y sus cultos"
+    },
+    "historia": {
+      "seal": "assets/codex/estandartes/castillo_01.webp",
+      "plate": "assets/codex/esculturas/estatua_cuervo_01.webp",
+      "divider": "assets/codex/separadores/runas_gema_central_01.webp",
+      "corner": "assets/codex/esquinas/gotica_libro_pluma_01.webp",
+      "label": "Reinos y acontecimientos"
+    },
+    "economia": {
+      "seal": "assets/naval/norin/medallon_norin_gremio_comercio.webp",
+      "plate": "assets/codex/objetos/esfera_armilar_01.webp",
+      "divider": "assets/codex/separadores/libro_alas_01.webp",
+      "corner": "assets/codex/esquinas/bronce_inferior_derecha_01.webp",
+      "label": "Oficios y rutas"
+    }
+  },
+  "races": {
+    "amarant": {
+      "seal": "assets/naval/amarant/medallon_amarant_jaguar.webp",
+      "plate": "assets/razas/imagenes/amarant.webp"
+    },
+    "norin": {
+      "seal": "assets/naval/norin/medallon_norin_gremio_comercio.webp",
+      "plate": "assets/razas/imagenes/norin.webp"
+    },
+    "sinhair": {
+      "seal": "assets/naval/sinhair/medallon_sinhair_arbol_mareas.webp",
+      "plate": "assets/razas/imagenes/sinhair.webp"
+    },
+    "yugen": {
+      "seal": "assets/naval/yugen/emblema_yugen_luna_flores.webp",
+      "plate": "assets/razas/imagenes/yugen.webp"
+    },
+    "montaraces": {
+      "seal": "assets/runas/general/emblema-runico-de-montanas-heladas.webp",
+      "plate": "assets/razas/imagenes/montaraces.webp"
+    },
+    "enanos": {
+      "seal": "assets/codex/esculturas/busto_guerrero_enano_01.webp",
+      "plate": "assets/razas/imagenes/enanos.webp"
+    },
+    "humanos": {
+      "seal": "assets/naval/humanos/medallon_humano_leon.webp",
+      "plate": "assets/razas/imagenes/humanos.webp"
+    },
+    "elfos": {
+      "seal": "assets/naval/elficos/medallon_elfico_cisne_estelar.webp",
+      "plate": "assets/razas/imagenes/elfos.webp"
+    }
+  },
+  "topics": {
+    "naval": {
+      "seal": "assets/naval/navegacion/brujula_mareas.webp",
+      "plate": "assets/naval/navegacion/icono_comercio_maritimo.webp",
+      "divider": "assets/codex/separadores/brujula_plumas_01.webp",
+      "label": "Mares y navegación"
+    },
+    "war": {
+      "seal": "assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
+      "plate": "assets/codex/esculturas/busto_guerrero_humano_02.webp",
+      "divider": "assets/codex/separadores/runas_gema_central_01.webp",
+      "label": "Guerra y defensa"
+    },
+    "forest": {
+      "seal": "assets/codex/emblemas/arbol_ancestral_01.webp",
+      "plate": "assets/codex/emblemas/silvestre_ciervo_01.webp",
+      "divider": "assets/codex/separadores/silvestre_hojas_jade_01.webp",
+      "label": "Bosques y criaturas"
+    },
+    "medical": {
+      "seal": "assets/codex/separadores/silvestre_flor_blanca_01.webp",
+      "plate": "assets/medicina/tomo-v02/pagina_humanos.webp",
+      "divider": "assets/codex/separadores/flor_lirio_01.webp",
+      "label": "Salud y herbolaria"
+    },
+    "arcane": {
+      "seal": "assets/codex/sellos/sello_arcano_01.webp",
+      "plate": "assets/codex/astrolabios/constelaciones_01.webp",
+      "divider": "assets/codex/separadores/fases_lunares_01.webp",
+      "label": "Ritos y arcanos"
+    },
+    "market": {
+      "seal": "assets/naval/norin/medallon_norin_gremio_comercio.webp",
+      "plate": "assets/codex/objetos/pila_libros_01.webp",
+      "divider": "assets/codex/separadores/pluma_dorada_01.webp",
+      "label": "Comercio y gremios"
+    }
+  }
+}

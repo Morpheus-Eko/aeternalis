@@ -44,3 +44,7 @@ Se han añadido seis botones heráldicos con iconos SVG en `biblioteca/assets/ui
 ## Interfaz v1.2 · Lector ampliado
 
 El visor se traslada fuera del contenedor visual del foro para no quedar recortado. Cada hoja tiene desplazamiento completo y el índice no posee scroll interno que oculte entradas. Se amplía la anchura hasta 1680 px, se usan fuentes Cinzel Decorative, IM Fell English y Marcellus (con sustitutos locales), papel WebP envejecido, y un motivo gráfico y paleta por tomo tomados de los assets existentes. El CSS permanece completamente separado del JavaScript. Se conservan el canon, los marcadores y el almacenamiento local de notas.
+
+## Biblioteca v1.3 · Atlas de artes y crónicas completas
+
+La interfaz muestra el índice y el cuaderno a la izquierda y la lectura a la derecha. Los sellos, retratos, animales, motivos navales y sellos médicos proceden exclusivamente de las bibliotecas de imágenes existentes en `assets/`, con configuración en `biblioteca/data/arte-v13.json`. El Códice incorpora las descripciones completas de los ocho tomos regionales del Bestiario, más los cuatro registros generales. Los expedientes Nórin, Sin’Hair y Amarant y las ciudades de Veridia se desarrollan como crónicas autónomas. Las referencias técnicas de procedencia permanecen en el JSON interno, pero no se muestran en las páginas. La clave del cuaderno personal se mantiene inalterada.

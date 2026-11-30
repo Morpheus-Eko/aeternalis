@@ -61,4 +61,4 @@ assert "readerLayer.querySelectorAll('.aet-reader__page')" in engine
 assert "readerLayer.querySelectorAll('[data-reading-tab]')" in engine
 assert 'aeternalis:biblioteca:lector:v1' in engine
 assert (ROOT/'assets/ui/pergamino-envejecido.webp').exists()
-assert manifest.get('interfaceVersion')=='1.2.0'
+assert manifest.get('interfaceVersion')=='1.3.0'

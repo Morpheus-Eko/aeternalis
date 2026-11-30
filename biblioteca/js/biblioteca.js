@@ -22,6 +22,114 @@
   }
   const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’´]/g,"'");
   const readerLayer=$('#aet-reader-layer');
+  const artOrigin=(()=>{try{const base=root.dataset.aetAssetsBase||new URL('.',document.baseURI).href;return new URL('../',base).href;}
+    catch(_err){return 'https://morpheus-eko.github.io/aeternalis/';}
+  })();
+  const artUrl=(name)=>name ? (/^(?:https?:|data:|blob:)/i.test(name)?name:new URL(name,artOrigin).href) : '';
+  const codexArt=window.AET_CODEX_ART||null;
+  const themeArt={
+    razas:{seal:'assets/codex/emblemas/silvestre_nudo_elfico_01.webp',plate:'assets/codex/esculturas/busto_alto_elfo_02.webp',divider:'assets/codex/separadores/silvestre_hojas_jade_01.webp',corner:'assets/codex/esquinas/hojas_derecha_01.webp',label:'Pueblos y linajes'},
+    atlas:{seal:'assets/codex/astrolabios/brujula_vientos_01.webp',plate:'assets/naval/navegacion/mapa_busqueda_tesoro.webp',divider:'assets/codex/separadores/estrella_brujula_01.webp',corner:'assets/codex/esquinas/bronce_superior_derecha_01.webp',label:'Tierras y caminos'},
+    bestiario:{seal:'assets/codex/emblemas/fauna_dragon_01.webp',plate:'assets/codex/esculturas/busto_bestial_generico_01.webp',divider:'assets/codex/separadores/craneo_plumas_01.webp',corner:'assets/codex/esquinas/gotica_craneo_ciervo_01.webp',label:'Huellas y criaturas'},
+    medicina:{seal:'assets/codex/separadores/silvestre_flor_blanca_01.webp',plate:'assets/medicina/tomo-v02/portada_cuero_serpiente.webp',divider:'assets/codex/separadores/flor_lirio_01.webp',corner:'assets/codex/esquinas/bronce_superior_izquierda_01.webp',label:'Anatomía y remedios'},
+    personajes:{seal:'assets/codex/emblemas/arcada_gotica_01.webp',plate:'assets/codex/esculturas/busto_guerrero_humano_01.webp',divider:'assets/codex/separadores/pluma_dorada_01.webp',corner:'assets/codex/esquinas/gotica_estrella_01.webp',label:'Vidas y nombres'},
+    mitologia:{seal:'assets/codex/astrolabios/constelaciones_01.webp',plate:'assets/codex/astrolabios/circulo_estelar_01.webp',divider:'assets/codex/separadores/fases_lunares_01.webp',corner:'assets/codex/esquinas/gotica_luna_01.webp',label:'Los Aonen y sus cultos'},
+    historia:{seal:'assets/codex/estandartes/castillo_01.webp',plate:'assets/codex/esculturas/estatua_cuervo_01.webp',divider:'assets/codex/separadores/runas_gema_central_01.webp',corner:'assets/codex/esquinas/gotica_libro_pluma_01.webp',label:'Reinos y acontecimientos'},
+    economia:{seal:'assets/naval/norin/medallon_norin_gremio_comercio.webp',plate:'assets/codex/objetos/esfera_armilar_01.webp',divider:'assets/codex/separadores/libro_alas_01.webp',corner:'assets/codex/esquinas/bronce_inferior_derecha_01.webp',label:'Oficios y rutas'}
+  };
+  const artByRace={
+    amarant:{seal:'assets/naval/amarant/medallon_amarant_jaguar.webp',plate:'assets/razas/imagenes/amarant.webp'},
+    norin:{seal:'assets/naval/norin/medallon_norin_gremio_comercio.webp',plate:'assets/razas/imagenes/norin.webp'},
+    sinhair:{seal:'assets/naval/sinhair/medallon_sinhair_arbol_mareas.webp',plate:'assets/razas/imagenes/sinhair.webp'},
+    yugen:{seal:'assets/naval/yugen/emblema_yugen_luna_flores.webp',plate:'assets/razas/imagenes/yugen.webp'},
+    montaraces:{seal:'assets/runas/general/emblema-runico-de-montanas-heladas.webp',plate:'assets/razas/imagenes/montaraces.webp'},
+    enanos:{seal:'assets/codex/esculturas/busto_guerrero_enano_01.webp',plate:'assets/razas/imagenes/enanos.webp'},
+    humanos:{seal:'assets/naval/humanos/medallon_humano_leon.webp',plate:'assets/razas/imagenes/humanos.webp'},
+    elfos:{seal:'assets/naval/elficos/medallon_elfico_cisne_estelar.webp',plate:'assets/razas/imagenes/elfos.webp'}
+  };
+  const artByTopic={
+    naval:{seal:'assets/naval/navegacion/brujula_mareas.webp',plate:'assets/naval/navegacion/icono_comercio_maritimo.webp',divider:'assets/codex/separadores/brujula_plumas_01.webp',label:'Mares y navegación'},
+    war:{seal:'assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp',plate:'assets/codex/esculturas/busto_guerrero_humano_02.webp',divider:'assets/codex/separadores/runas_gema_central_01.webp',label:'Guerra y defensa'},
+    forest:{seal:'assets/codex/emblemas/arbol_ancestral_01.webp',plate:'assets/codex/emblemas/silvestre_ciervo_01.webp',divider:'assets/codex/separadores/silvestre_hojas_jade_01.webp',label:'Bosques y criaturas'},
+    medical:{seal:'assets/codex/separadores/silvestre_flor_blanca_01.webp',plate:'assets/medicina/tomo-v02/pagina_humanos.webp',divider:'assets/codex/separadores/flor_lirio_01.webp',label:'Salud y herbolaria'},
+    arcane:{seal:'assets/codex/sellos/sello_arcano_01.webp',plate:'assets/codex/astrolabios/constelaciones_01.webp',divider:'assets/codex/separadores/fases_lunares_01.webp',label:'Ritos y arcanos'},
+    market:{seal:'assets/naval/norin/medallon_norin_gremio_comercio.webp',plate:'assets/codex/objetos/pila_libros_01.webp',divider:'assets/codex/separadores/pluma_dorada_01.webp',label:'Comercio y gremios'}
+  };
+  function topicFor(entry,tome){
+    if(!entry)return null;
+    if(tome.id==='medicina')return 'medical';
+    const name=normalize([entry.title,entry.keywords||'',entry.group||''].join(' '));
+    if(/naval|maritim|marino|pirat|puerto|flota|astillero|pesquer|pesca|carta nautica|naveg|barco|navio|bahia|ensenada|riber/.test(name))return 'naval';
+    if(/batalla|guerra|defensa|fortaleza|espada|armament|guerr|militar|guardia|castillo|huargo|forja/.test(name))return 'war';
+    if(/bosque|selva|sinhair|veridia|narai|naturaleza|caza|cazador|herba|planta/.test(name))return 'forest';
+    if(/medic|sanator|anatom|enferm|herid|pestil|remedio/.test(name))return 'medical';
+    if(/dios|relig|culto|arcano|ritual|magia|divin|aonen|aehnir|cronologia|genesis/.test(name))return 'arcane';
+    if(/comerc|gremio|econom|mercado|recurso|ruta comercial|finanza|contrato|produccion|banco/.test(name))return 'market';
+    return null;
+  }
+  function entryArt(tome,entry){
+    const base=themeArt[tome.id]||themeArt.historia;
+    const race=tome.id==='razas'&&entry?artByRace[entry.id]:null;
+    const topic=topicFor(entry,tome);
+    const emphasis=tome.id==='razas' ? race : topic ? artByTopic[topic] : null;
+    const mapTome=tome.id==='atlas' && entry?.atlasRealm==='bergheim' ? artByRace.montaraces :
+      tome.id==='atlas' && entry?.atlasRealm==='amatsura'?artByRace.yugen :
+      tome.id==='atlas' && entry?.atlasRealm==='elenya'?artByRace.amarant :
+      tome.id==='atlas' && entry?.atlasRealm==='ennor'?artByRace.norin :
+      tome.id==='atlas' && entry?.atlasRealm==='seriasak'?artByRace.sinhair : null;
+    const combined={...base,...(mapTome||{}),...(emphasis||{})};
+    // Láminas anatómicas ya existentes, una por raza, sin ilustraciones inventadas.
+    if(tome.id==='medicina' && entry){
+      const subject=(entry.title+' '+entry.id).toLowerCase();
+      const illustrations=[
+        [/amarant|amazona/, 'pagina_amarant.webp'],
+        [/montara|bergheim/, 'pagina_montaraces.webp'],
+        [/y[uūü]gen|amatsura/, 'pagina_yugen.webp'],
+        [/sin.?hair|seriasak/, 'pagina_sinhair.webp'],
+        [/n[oó]rin|medianos/, 'pagina_norin.webp'],
+        [/enanos?|enana/, 'pagina_enanos.webp'],
+        [/altos?.?elf|elfos?/, 'pagina_altos_elfos.webp'],
+        [/humanos?|humana/, 'pagina_humanos.webp']
+      ];
+      const found=illustrations.find(([pattern])=>pattern.test(subject));
+      if(found)combined.plate='assets/medicina/tomo-v02/'+found[1];
+    }
+    return combined;
+  }
+  function paintArt(tome,entry,dossier){
+    const art=entryArt(tome,entry);
+    const container=$('.aet-reader');
+    const set=(key,path)=>container.style.setProperty(key,path?`url("${artUrl(path)}")`:'none');
+    set('--aet-chapter-crest',art.seal);set('--aet-chapter-corner',art.corner);
+    set('--aet-chapter-divider',art.divider);
+    const seal=$('#aet-art-index-seal');seal.src=artUrl(art.seal);seal.alt='';
+    $('#aet-art-index-label').textContent=art.label||tome.name;
+    $('#aet-art-divider').src=artUrl(art.divider||art.seal);
+    const figure=$('#aet-art-chapter');
+    const display=!(entry?.image) && !dossier;
+    figure.hidden=!display;
+    if(display){
+      let photo=art.plate;
+      if(tome.id==='bestiario'&&entry?.region==='bergheim')photo='assets/codex/emblemas/silvestre_lobo_01.webp';
+      if(tome.id==='bestiario'&&entry?.region==='yugen')photo='assets/codex/emblemas/silvestre_zorro_espiritual_01.webp';
+      $('#aet-art-plate').src=artUrl(photo);
+      $('#aet-art-plate').alt='Ornamento de '+(art.label||tome.name);
+      $('#aet-art-plate-caption').textContent=art.label||tome.name;
+    }
+  }
+  function renderFullBlocks(entry){
+    const target=$('#aet-reader-blocks');target.replaceChildren();
+    const blocks=entry?.blocks||[];
+    target.hidden=!blocks.length;
+    if(!blocks.length)return;
+    for(const block of blocks){
+      const content=String(block?.text||'').trim();if(!content)continue;
+      if(block.type==='h')target.append(el('h3','aet-reader__section-heading',content));
+      else if(block.type==='quote')target.append(el('blockquote','aet-reader__field-quote',content));
+      else target.append(el('p','aet-reader__block-p',content));
+    }
+  }
+
   const searchBox=$('#aet-search-input');
   const resultsPanel=$('#aet-search-results');
   const searchTome=$('#aet-search-tome');
@@ -332,7 +440,7 @@
     const suffix=dossier&&activeDossierSection!=='resumen'?'/'+activeDossierSection:'';
     try{history.replaceState(null,'',`#codex/${currentTome.id}${e?'/'+e.id+suffix:''}`)}catch(_err){}
   }
-  const dossierStatusLabels={'documentado':'Fuente documentada','cartografiado':'Ubicación cartografiada','parcial':'Desarrollo parcial','pendiente':'Por documentar','fuentes-distintas':'Fuentes divergentes'};
+  const dossierStatusLabels={};
   function getDossier(t,e){return t?.id==='razas' && e ? dossiers[e.id]||null : null;}
   function isDossierEntry(t,e){return Boolean(getDossier(t,e));}
   function renderDossier(section,dossier){
@@ -340,12 +448,12 @@
     hero.hidden=false;content.hidden=false;
     const img=$('#aet-dossier-portrait');
     img.src=resolveAsset(dossier.images[section.id] || dossier.images.primary || dossier.images.surkei || dossier.images.avari || '');
-    img.alt='Ilustración conceptual del expediente racial: '+dossier.race;
+    img.alt='Retrato de '+dossier.race;
     $('#aet-dossier-section-title').textContent=section.title;
-    $('#aet-dossier-hero-eyebrow').textContent='EXPEDIENTE RACIAL · '+(dossier.kingdom||'AETERNALIS').toUpperCase();
+    $('#aet-dossier-hero-eyebrow').textContent='PUEBLOS DE '+(dossier.kingdom||'AETERNALIS').toUpperCase();
     $('#aet-dossier-hero-subtitle').textContent=dossier.subtitle||dossier.race;
     $('#aet-dossier-sections').setAttribute('aria-label','Apartados de '+dossier.race);
-    $('#aet-dossier-status').textContent=dossierStatusLabels[section.status]||section.status;
+    $('#aet-dossier-status').textContent='';$('#aet-dossier-status').hidden=true;
     $('#aet-dossier-status').dataset.status=section.status;
     $('#aet-dossier-lead').textContent=section.lead;
     const paragraphs=$('#aet-dossier-paragraphs');paragraphs.replaceChildren();
@@ -360,16 +468,8 @@
       if(target)b.addEventListener('click',()=>openTome(target.tome.id,target.entry.id));
       records.append(b);
     }
-    const notes=$('#aet-dossier-notes');notes.replaceChildren();notes.hidden=!section.notes.length;
-    for(const n of section.notes){notes.append(el('p','',`Nota editorial: ${n}`));}
-    const sources=$('#aet-dossier-sources');sources.replaceChildren();
-    if(section.sources?.length){
-      sources.append(el('span','',`Fuentes: `));
-      for(const [i,url] of section.sources.entries()){
-        const a=el('a','',`Documento ${i+1}`);a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.title=url;
-        sources.append(a);
-      }
-    }
+    const notes=$('#aet-dossier-notes');notes.replaceChildren();notes.hidden=true;
+    const sources=$('#aet-dossier-sources');sources.replaceChildren();sources.hidden=true;
     const sectionButtons=$('#aet-dossier-sections');sectionButtons.replaceChildren();sectionButtons.hidden=false;
     for(const s of dossier.sections){
       const btn=el('button','aet-dossier__section-button');btn.type='button';
@@ -456,20 +556,36 @@
     $('#aet-breadcrumb').textContent=e?`Biblioteca / ${t.short}${realmName?' / '+realmName:''} / ${e.title}`:`Biblioteca / ${t.short}`;
     $('#aet-reader-chapter').textContent=currentIndex===-1?'APERTURA DEL TOMO':`CAPÍTULO ${String(currentIndex+1).padStart(2,'0')}`;
     $('#aet-reader-title').textContent=e?e.title:t.name;
-    $('#aet-reader-summary').textContent=e?e.description:t.subtitle+'. Este tomo reúne entradas relacionadas y sus vínculos con las demás disciplinas de Aeternalis.';
+    $('#aet-reader-summary').textContent=e?String(e.description||'').replace(/\s*[|·]\s*Inspiraci[oó]n:.*$/i,''):t.subtitle+'. Sus capítulos recorren historias, personas, lugares y saberes de Aeternalis.';
     const dossier=getDossier(t,e);
     const dossierOpen=Boolean(dossier);
     $('#aet-reader-description').textContent=e?
-      (e.paragraphs?e.paragraphs.join('\n\n'):(e.status==='indice'?'Entrada de índice en desarrollo. El texto completo se incorporará desde las fuentes canónicas del proyecto.':'Ficha introductoria vinculada al universo. El artículo completo se incorporará desde la fuente de referencia.')):
-      'Selecciona un capítulo en la página derecha o utiliza las flechas para recorrer el contenido. Los conceptos relacionados permiten cruzar entre tomos.';
-    $('#aet-reader-description').hidden=dossierOpen;
+      (e.paragraphs?e.paragraphs.join('\n\n'):e.description||'Las crónicas de esta materia forman parte de la tradición de Aeternalis.'):
+      'Explora los capítulos desde la hoja izquierda. Las referencias y los emblemas enlazan los distintos saberes y pueblos de Aeternalis.';
+    $('#aet-reader-description').hidden=dossierOpen||Boolean(e?.blocks?.length);
+    renderFullBlocks(e);
+    paintArt(t,e,dossier);
     const creatureFigure=$('#aet-creature-figure');
     const showCreature=Boolean(e&&e.image&&!dossierOpen);
     creatureFigure.hidden=!showCreature;
     if(showCreature){
       const img=$('#aet-creature-portrait');
-      img.src=resolveAsset(e.image);
+      // Imgur conserva retratos individuales de los ochenta tomos regionales.
+      // Usar alternativas de extensión sin mostrar una imagen rota.
+      const requested=resolveAsset(e.image);
+      const match=/^(https:\/\/i\.imgur\.com\/[A-Za-z0-9]+h)\.(png|jpg|jpeg|webp)$/.exec(requested);
+      const candidates=match?[match[1]+'.png',match[1]+'.jpg',match[1]+'.jpeg',match[1]+'.webp']:[requested];
+      let next=0;
+      img.onerror=()=>{
+        next++;
+        if(next<candidates.length){img.src=candidates[next];return;}
+        creatureFigure.hidden=true;
+        img.onerror=null;
+      };
+      img.src=candidates[0];
       img.alt='Ilustración: '+e.title;
+    }else{
+      const img=$('#aet-creature-portrait');img.onerror=null;img.removeAttribute('src');
     }
     updateReadingButtons();
     $('#aet-dossier-hero').hidden=!dossierOpen;
@@ -479,7 +595,7 @@
 
     const metadata=$('#aet-reader-meta');metadata.replaceChildren();metadata.hidden=!(e && !dossierOpen && e.meta?.length);
     if(e && !dossierOpen && Array.isArray(e.meta)){
-      for(const pair of e.meta){const item=el('div','aet-entry-meta__item');item.append(el('span','',pair[0]),el('strong','',pair[1]));metadata.append(item);}
+      for(const pair of e.meta){if(/fuente|documento|revision|estado editorial|origen de ficha/i.test(String(pair[0])))continue;const item=el('div','aet-entry-meta__item');item.append(el('span','',pair[0]),el('strong','',pair[1]));metadata.append(item);}
     }
     const links=$('#aet-reader-links');links.replaceChildren();
     if(e){
@@ -490,16 +606,7 @@
         b.addEventListener('click',()=>openTome(hit.tome.id,hit.entry.id));links.append(b);
       }
     }
-    if(e && !dossierOpen && Array.isArray(e.sources)){
-      const sourceBox=el('div','aet-reader__sources');
-      sourceBox.append(el('span','',`Fuentes documentales: `));
-      for(const [i,url] of e.sources.entries()){
-        if(!/^https:\/\/(github\.com|morpheus-eko\.github\.io)\//.test(url))continue;
-        const a=el('a','',`Fuente ${i+1}`);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
-        sourceBox.append(a);
-      }
-      links.append(sourceBox);
-    }
+    // La procedencia interna se conserva en datos, no se imprime en el relato.
     // Concordancias inversas: solo los vínculos expresos presentes en datos.
     const concordance=$('#aet-reader-concordance');
     concordance.replaceChildren();
@@ -508,7 +615,7 @@
     if(incoming.length){
       const details=el('details','aet-concordance__details');
       const summary=el('summary','aet-concordance__summary',`Otras fichas que remiten aquí (${incoming.length})`);
-      const description=el('p','aet-concordance__intro','Referencias explícitas registradas en otros tomos y apartados del Códice.');
+      const description=el('p','aet-concordance__intro','Capítulos y crónicas relacionados con este pasaje.');
       const list=el('div','aet-concordance__list');
       let visible=incoming.length>12?12:incoming.length;
       function populate(){
@@ -538,7 +645,7 @@
       a.target='_blank';a.rel='noopener noreferrer';a.title='Abre el Atlas general, sin centrar automáticamente esta localidad';
       links.append(a);
     }
-    $('#aet-reader-index-heading').textContent=dossierOpen?'Glosario '+dossier.race:'Índice del tomo';
+    $('#aet-reader-index-heading').textContent=dossierOpen?'Apartados de '+dossier.race:'Índice del tomo';
     $('#aet-reader-entry-count').textContent=dossierOpen?dossier.sections.length+' apartados':t.entries.length+' entradas';
     const filterBar=$('#aet-bestiar-filter');filterBar.hidden=t.id!=='bestiario';
     const atlasBar=$('#aet-atlas-filter');atlasBar.hidden=t.id!=='atlas';
@@ -581,6 +688,7 @@
       }
       shown++;
       const btn=el('button','aet-reader__chapter-link');btn.type='button';
+      const mark=el('img','aet-reader__chapter-icon');mark.alt='';mark.loading='lazy';mark.src=artUrl(entryArt(t,entry).seal);btn.append(mark);
       if(i===currentIndex)btn.setAttribute('aria-current','true');
       btn.append(el('span','',entry.title),el('small','',String(i+1).padStart(2,'0')));
       btn.addEventListener('click',()=>setArticle(i));chapters.append(btn);
@@ -613,7 +721,7 @@
     const journalMode=readerTab!=='indice';
     $('#aet-reader-chapters').hidden=journalMode||dossierOpen;
     $('#aet-dossier-sections').hidden=journalMode||!dossierOpen;
-    $('#aet-reader-index-heading').textContent=journalMode?({guardados:'Mi cuaderno',recientes:'Lecturas recientes',conexiones:'Cartografía documental',notas:'Notas del lector'}[readerTab]):(dossierOpen?'Glosario '+dossier.race:'Índice del tomo');
+    $('#aet-reader-index-heading').textContent=journalMode?({guardados:'Mi cuaderno',recientes:'Lecturas recientes',conexiones:'Cartografía documental',notas:'Notas del lector'}[readerTab]):(dossierOpen?'Apartados de '+dossier.race:'Índice del tomo');
     $('#aet-reader-entry-count').hidden=journalMode;
     filterBar.hidden=journalMode||t.id!=='bestiario';
     atlasBar.hidden=journalMode||t.id!=='atlas';
