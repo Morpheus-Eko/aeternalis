@@ -60,3 +60,13 @@ El lector ya no dedica una hoja al índice: ambas hojas son equivalentes y se re
 El papel incorpora fondos existentes de `assets/codex/paginas/` y láminas específicas por raza de `assets/medicina/tomo-v02/`, además de los sellos, retratos y ornamentos ya catalogados. No se han modificado datos narrativos ni fuentes canónicas; solo presentación y navegación.
 
 **Archivos:** `index.html`, `fragmento-foroactivo.html`, `css/biblioteca.css`, `js/biblioteca.js`, `loader-foroactivo.js`, `js/aeternalis-maestro.js` y el cargador alternativo. Se aplicó la revisión de caché `1.4.0` para evitar mezclas entre versiones. Se añadió `tests/test_ui_v14.py` (Playwright + Chromium) para probar escritorio, móvil, paginación, notas y panel flotante. No hace falta cambiar el CSS base del foro.
+
+## Ajustes v1.4.1 · Navegación y búsqueda sobre el libro
+
+La búsqueda global está visible en la cabecera del lector y presenta resultados clicables sin abandonar el pliego. En la misma barra se muestran Índice, Cuaderno, Volver, Marcas y opciones de lectura. El panel plegable se abre a la izquierda y no ocupa ninguna hoja.
+
+La navegación entre pliegos utiliza los botones góticos existentes en `assets/codex/botones/gotico/`, situados verticalmente a mitad de los bordes exteriores del libro. Las rutas CSS a esos assets se resuelven desde `biblioteca/css/` mediante `../../assets/codex/`.
+
+En las fichas raciales, el retrato y la presentación solo se muestran en la sección de apertura. Los apartados siguientes usan un epígrafe pequeño del pueblo y el título del tema actual, sin volver a ocupar la página izquierda con el bloque introductorio. En pantallas pequeñas el buscador y las herramientas se disponen en dos filas, manteniendo los controles accesibles.
+
+El cargador de Foroactivo y el maestro utilizan la revisión de caché `1.4.1`. Se conservan datos narrativos, enlaces, notas privadas y funciones existentes.
