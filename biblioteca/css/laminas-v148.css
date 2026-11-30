@@ -72,8 +72,11 @@
   opacity:.03!important;
 }
 /* El texto, los números de página, el índice y los controles prevalecen. */
-.aet-codex .aet-reader .aet-reader__page > :not(.aet-reader__full-page-art) {
-  position:relative;
+/* Los contenidos permanecen sobre la imagen sin modificar su position
+   original. En particular, los pies siguen anclados abajo de la hoja. */
+.aet-codex .aet-reader .aet-reader__page > .aet-reader__running-title,
+.aet-codex .aet-reader .aet-reader__page > .aet-reader__leaf-emblem,
+.aet-codex .aet-reader .aet-reader__page > .aet-reader__leaf-ornament {
   z-index:2;
 }
 .aet-codex .aet-reader .aet-reader__page .aet-reader__page-bottom,
@@ -92,4 +95,24 @@
   .aet-codex .aet-reader.aet-reader--full-page-art .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
     width:100%!important;height:100%!important;opacity:.25!important;
   }
+}
+
+
+/* v1.4.9 · Intercalación editorial de láminas y páginas con ornamentos.
+   La transparencia y los assets de cada página se gobiernan por hoja. */
+.aet-codex .aet-reader.aet-reader--full-page-art
+.aet-reader__page.aet-reader__page--has-plate::after {
+  opacity:0!important;
+}
+.aet-codex .aet-reader.aet-reader--full-page-art
+.aet-reader__page:not(.aet-reader__page--has-plate)::after {
+  opacity:.18!important;
+  filter:sepia(.38) saturate(.65);
+}
+.aet-codex .aet-reader .aet-reader__page > .aet-reader__page-bottom {
+  position:absolute!important;
+  bottom:12px!important;
+  left:var(--aet-leaf-pad)!important;
+  right:var(--aet-leaf-pad)!important;
+  z-index:3!important;
 }
