@@ -22,6 +22,15 @@ jobs:
           python .tmp/v13/clean_v13.py biblioteca
           python .tmp/v13/visual_v13.py biblioteca
           python .tmp/v13/install_v13.py .
+          # Conservar las aserciones funcionales heredadas y actualizar la versión esperada.
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('biblioteca/tests/validar_codex.py')
+          text=p.read_text()
+          needle="manifest.get('interfaceVersion')=='1.2.0'"
+          assert needle in text
+          p.write_text(text.replace(needle,"manifest.get('interfaceVersion')=='1.3.0'"))
+          PY
           python biblioteca/data/generate_content.py
       - name: Validar estructura, JS y contenido
         run: |
