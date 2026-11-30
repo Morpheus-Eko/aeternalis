@@ -7,7 +7,7 @@
  if(window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__) return;
  window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=true;
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.1';
+ var VERSION='3.9.2';
  var MAX_WAIT=90;
  var retries=0;
  function loadJSON(file){return fetch(BASE+file+'?v='+VERSION,{credentials:'omit',mode:'cors'}).then(function(r){if(!r.ok)throw Error(file+': '+r.status);return r.json();});}
@@ -228,6 +228,97 @@
        legs.forEach(function(part,i){Array.prototype.push.apply(pts,i?part.slice(1):part);});
        return {from:fromId,to:toId,waypoints:pts,pixels:dist[END],fromSnap:start.distance,toSnap:finish.distance};
      }
+
+
+     // Accesos nuevos solicitados por el autor: puertos de Ennor.
+     // Se usan sólo hexágonos de agua roja, nunca líneas rectas sobre tierra.
+     var harborFeeders=new Map(),redCells=new Map(waterNodes),portAccessDiagnostics={};
+     surfaceWater.forEach(function(n){redCells.set(n[0]+','+n[1],n);});
+     function nearestRedCell(x,y,marineOnly){
+       var q0=Math.round(x/(1.5*R)),best=null,score=Infinity;
+       for(var dq=-2;dq<=2;dq++){
+         var q=q0+dq,r0=Math.round(y/H-q/2);
+         for(var dr=-2;dr<=2;dr++){
+           var rr=r0+dr,n=(marineOnly?waterNodes:redCells).get(q+','+rr);
+           if(!n)continue;
+           var p=center(q,rr),d=Math.hypot(p[0]-x,p[1]-y);
+           if(d<score){score=d;best={node:n,key:q+','+rr,distance:d};}
+         }
+       }
+       return best&&score<=25?best:null;
+     }
+     function connectNewHarbors(){
+       var targetCells=new Map();
+       traceEdges.forEach(function(e,ei){
+         for(var j=0;j<e.p.length-1;j++){
+           var a=e.p[j],b=e.p[j+1],len=Math.hypot(b[0]-a[0],b[1]-a[1]);
+           var count=Math.max(1,Math.ceil(len/8));
+           for(var k=0;k<=count;k++){
+             var t=k/count,x=a[0]+(b[0]-a[0])*t,y=a[1]+(b[1]-a[1])*t;
+             var cell=nearestRedCell(x,y,true);
+             if(!cell||cell.distance>12)continue;
+             var prev=targetCells.get(cell.key);
+             if(!prev||cell.distance<prev.distance)
+               targetCells.set(cell.key,{edge:ei,seg:j,t:t,point:[x,y],distance:cell.distance});
+           }
+         }
+       });
+       function plan(id,limit){
+         var p=pinById.get(id),start=p&&nearestRedCell(p.x,p.y,false);
+         if(!start){traceAnchors.delete(id);portAccessDiagnostics[id]='sin cauce rojo próximo';return;}
+         var queue=[start.key],at=0,parent=new Map([[start.key,null]]),
+             depth=new Map([[start.key,0]]),goal=null,sea=null;
+         while(at<queue.length){
+           var key=queue[at++],n=redCells.get(key),d=depth.get(key);
+           if(n[2]!==3&&!sea)sea=key;
+           if(targetCells.has(key)){goal=key;break;}
+           if(d>=limit)continue;
+           for(var k=0;k<steps.length;k++){
+             var delta=steps[k],nextKey=(n[0]+delta[0])+','+(n[1]+delta[1]),v=redCells.get(nextKey);
+             if(!v||parent.has(nextKey))continue;
+             // Borde marino certificado; cauce interior expresamente autorizado,
+             // pero pendiente de revisar el calado y la continuidad de cada orilla.
+             if(n[2]!==3&&v[2]!==3&&!(n[4]&(1<<k)))continue;
+             parent.set(nextKey,key);depth.set(nextKey,d+1);queue.push(nextKey);
+           }
+         }
+         function waypoints(key){
+           var chain=[],cur=key;
+           while(cur!==null){chain.push(cur);cur=parent.get(cur);}
+           chain.reverse();
+           var out=[[p.x,p.y]];
+           chain.forEach(function(c){
+             var n=redCells.get(c),xy=center(n[0],n[1]),point=[+xy[0].toFixed(1),+xy[1].toFixed(1)];
+             if(Math.hypot(point[0]-out[out.length-1][0],point[1]-out[out.length-1][1])>.5)out.push(point);
+           });
+           return out;
+         }
+         if(sea){
+           var node=redCells.get(sea),old=anchorById.get(id);
+           // Sólo estos dos destinos disponen de acceso rojo por orden del autor.
+           if(!old||old.snap_distance>10||start.node[2]===3)
+             anchorById.set(id,{id:id,hex:[node[0],node[1]],snap_distance:0,
+               water_type:node[2],accessStatus:'salida-al-golfo-en-revision',
+               outletPath:waypoints(sea)});
+         }
+         if(goal){
+           var hit=targetCells.get(goal),points=waypoints(goal);
+           if(Math.hypot(points[points.length-1][0]-hit.point[0],
+                         points[points.length-1][1]-hit.point[1])>.5)points.push(hit.point);
+           harborFeeders.set(id,{points:points});
+           traceAnchors.set(id,{edge:hit.edge,seg:hit.seg,t:hit.t,
+             point:hit.point,distance:0,verifiedFeeder:true});
+           portAccessDiagnostics[id]='conectado a corredor cian, '+(points.length-1)+' tramos';
+         }else{
+           traceAnchors.delete(id);
+           portAccessDiagnostics[id]=sea?'salida al golfo localizada; corredor cian distante':
+             'continuidad hacia el golfo pendiente de cartografiar';
+         }
+       }
+       plan('place-060',85);
+       plan('place-306',110);
+     }
+     connectNewHarbors();
 
      var ports=nav.ports.filter(function(p){return p.endpoint&&(pinById.has(p.id)||riverSiteById.has(p.id));});
      var policy=localPolicy.parameters;
