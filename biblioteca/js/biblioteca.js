@@ -638,6 +638,7 @@
         if(next<candidates.length){img.src=candidates[next];return;}
         creatureFigure.hidden=true;
         img.onerror=null;
+        schedulePagination();
       };
       img.src=candidates[0];
       img.alt='Ilustración: '+e.title;
