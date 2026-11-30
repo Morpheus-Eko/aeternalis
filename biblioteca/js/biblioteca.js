@@ -619,7 +619,7 @@
     const section=dossierOpen?dossier.sections.find(s=>s.id===activeDossierSection)||dossier.sections[0]:null;
     const compactSection=Boolean(section&&section.id!=='resumen');
     $('#aet-reader-chapter').textContent=compactSection
-      ?`${dossier.race} · ${section.title}`
+      ?`Pueblos de ${dossier.kingdom||'Aeternalis'} · ${dossier.race}`
       :currentIndex===-1?'APERTURA DEL TOMO':`CAPÍTULO ${String(currentIndex+1).padStart(2,'0')}`;
     $('#aet-reader-title').textContent=e?e.title:t.name;
     $('#aet-reader-title').hidden=compactSection;
