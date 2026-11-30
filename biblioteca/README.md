@@ -114,3 +114,24 @@ El lector utiliza un catálogo reproducible (`biblioteca/data/ilustraciones-v144
 **No se integró el hombre-gato Nórin**, tal como se solicitó; tampoco se subió a la biblioteca. Las imágenes anatómicas anteriores permanecen reservadas al apartado de anatomía. Las rutas HTML y los cargadores usan revisión de caché `1.4.4`.
 
 Ver `assets/codex/ilustraciones-v144/README.md` para el inventario editorial.
+
+
+## Ilustración v1.4.9 · Rotación editorial y lectura despejada
+
+Las láminas completas ocupan toda la hoja, pero no aparecen en todas las
+páginas. La secuencia de seis hojas utiliza ilustraciones completas en la
+primera y la cuarta y deja las cuatro restantes como pergamino con ornamentos
+individuales, preservando la lectura. El sistema combina láminas priorizadas
+por tema con otras imágenes de la misma civilización y cambia la selección
+entre apartados; las páginas consecutivas no reutilizan la misma ilustración
+completa. En móvil se respeta el avance por hoja.
+
+Se excluyó del catálogo y del repositorio la lámina Amarant sobrecargada
+`assets/codex/ilustraciones-v144/amarant/pagina_39.webp`, sustituida
+por ilustraciones de la misma raza más despejadas.
+
+La transparencia de las láminas completas se redujo a 30 % en escritorio,
+27 % en tablet y 25 % en móvil. El corrector aislado
+`biblioteca/css/laminas-v148.css` también restituye los pies de página
+anclados al borde inferior. Se publica mediante revisión de caché `1.4.9`,
+sin modificar textos, datos, marcadores ni CSS base de Foroactivo.
