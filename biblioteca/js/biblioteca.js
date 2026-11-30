@@ -228,24 +228,40 @@
     if(/cultura|fauna|monturas|costumbre|sociedad/.test(raw))return 'sociedad';
     return 'intro';
   }
+  // v1.4.9: pliegos respirados. Una lámina completa cada tres hojas,
+  // alternada con pergamino y assets marginales. Sin repetición consecutiva.
   function paintSceneArt(tome,entry,section,reader){
     const race=codexSceneRace(tome,entry);
     const all=race?codexPageScenes[race]:null;
     const isAnatomy=section?.id==='anatomia';
-    // En anatomía se reserva el espacio para su propia lámina anatómica.
-    const scenes=all&&!isAnatomy?[...new Set([
-      ...((codexScenePriorities[race]||{})[codexSceneTopic(section,entry,tome)]||[]),...all
-    ])]:[];
+    const topic=codexSceneTopic(section,entry,tome);
+    const favorites=all&&!isAnatomy?[...new Set((codexScenePriorities[race]||{})[topic]||[])]:[];
+    const scenes=all&&!isAnatomy?[...new Set([...favorites,...all])]:[];
+    const others=scenes.filter(path=>!favorites.includes(path));
     const oneLeaf=window.matchMedia('(max-width:730px)').matches;
     const first=spreadIndex*(oneLeaf?1:2);
-    // v1.4.7: una lámina de fondo real por hoja, no una miniatura CSS.
-    // Los antiguos pseudoelementos --scene quedan desactivados para evitar
-    // superposiciones y mantener separadas las imágenes de cada página.
+    // La misma ficha recupera las mismas imágenes al volver a ella.
+    const salt=[race,tome?.id,entry?.id,section?.id].join(':')
+      .split('').reduce((hash,char)=>((hash*33)^char.charCodeAt(0))>>>0,5381);
+    const fullPageFor=(leafNumber)=>{
+      if(!scenes.length)return null;
+      // 0: imagen, 1-2: pergamino; 3: imagen, 4-5: pergamino.
+      // En escritorio: primer pliego (imagen + adorno), segundo (adorno + imagen),
+      // tercero (dos pergaminos). En móvil progresa de a una hoja.
+      const pos=leafNumber%6;
+      if(pos!==0&&pos!==3)return null;
+      const slot=Math.floor(leafNumber/6)*2+(pos===3?1:0);
+      if(favorites.length && (slot%2===0||!others.length)){
+        return favorites[(Math.floor(slot/2)+salt)%favorites.length];
+      }
+      const pool=others.length?others:scenes;
+      return pool[(Math.floor(slot/2)+salt)%pool.length];
+    };
+    const left=fullPageFor(first);
+    const right=fullPageFor(first+1);
     reader.classList.remove('aet-reader--scene');
     reader.classList.toggle('aet-reader--full-page-art',scenes.length>0);
     const set=(key,path)=>reader.style.setProperty(key,path?'url("'+artUrl(path)+'")':'none');
-    const left=scenes.length?scenes[first%scenes.length]:null;
-    const right=scenes.length?scenes[(first+1)%scenes.length]:null;
     set('--aet-page-scene-left',left);
     set('--aet-page-scene-right',right);
     const drawPlate=(side,path)=>{
@@ -261,6 +277,7 @@
         img.decoding='async';
         leaf.prepend(img);
       }
+      leaf.classList.toggle('aet-reader__page--has-plate',Boolean(path));
       if(path){
         const url=artUrl(path);
         if(img.getAttribute('src')!==url)img.src=url;
