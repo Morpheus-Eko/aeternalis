@@ -835,7 +835,7 @@
   overflow-y:auto;overflow-x:hidden;padding:15px 24px 24px;
   color:#503a29;background:
     linear-gradient(110deg,#f6e6c3f2,#e2c393f6),
-    url('../assets/codex/paginas/pergamino_vertical_ornamental_01.webp') center/cover;
+    url('../../assets/codex/paginas/pergamino_vertical_ornamental_01.webp') center/cover;
   border:5px solid #88633f;border-radius:6px 0 0 6px;
   box-shadow:-15px 15px 45px #1b0d0cbd,inset 0 0 0 2px #f7e4b5;
   scrollbar-width:thin;scrollbar-color:#936b47 #dec69f;
@@ -995,11 +995,11 @@
 }
 .aet-codex #aet-prev{
   left:0!important;right:auto!important;
-  background-image:url('../assets/codex/botones/gotico/boton_izquierda_gotico_01.webp')!important;
+  background-image:url('../../assets/codex/botones/gotico/boton_izquierda_gotico_01.webp')!important;
 }
 .aet-codex #aet-next{
   right:0!important;left:auto!important;
-  background-image:url('../assets/codex/botones/gotico/boton_derecha_gotico_01.webp')!important;
+  background-image:url('../../assets/codex/botones/gotico/boton_derecha_gotico_01.webp')!important;
 }
 .aet-codex .aet-reader__nav-button:hover:not(:disabled){
   background-color:transparent!important;filter:brightness(1.18) drop-shadow(0 4px 9px #432316);
