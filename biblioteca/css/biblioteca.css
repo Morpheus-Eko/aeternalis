@@ -1180,3 +1180,39 @@
   .aet-codex .aet-reader__actions .aet-reader__mini,
   .aet-codex .aet-reader__actions .aet-reader__close{transition:none}
 }
+
+
+/* v1.4.3 · Arte de página contextual y reducido por pliego. */
+/* El papel conserva una textura suave, sin árboles gigantes en ambas hojas. */
+.aet-codex .aet-reader__page::before{
+  background:var(--aet-page-background) center/100% 100% no-repeat;
+  opacity:.09;filter:sepia(.23) saturate(.55);
+}
+/* Ilustraciones independientes para izquierda y derecha.
+   Acotadas a los márgenes inferiores, sin competir con la lectura. */
+.aet-codex .aet-reader__page::after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  top:auto;left:auto;right:3.5%;bottom:59px;
+  width:clamp(110px,27%,210px);
+  height:clamp(135px,39%,285px);
+  background:var(--aet-page-illustration-right,none) center/contain no-repeat;
+  opacity:.17;filter:sepia(.45) saturate(.65);
+  -webkit-mask-image:radial-gradient(ellipse at center,#000 40%,transparent 88%);
+  mask-image:radial-gradient(ellipse at center,#000 40%,transparent 88%);
+}
+.aet-codex .aet-reader__page--left::after{
+  left:3.5%;right:auto;transform:none;
+  background-image:var(--aet-page-illustration-left,none);
+}
+@media(max-width:900px){
+  .aet-codex .aet-reader__page::after{
+    width:clamp(100px,25%,175px);height:clamp(120px,34%,230px);
+    opacity:.14;
+  }
+}
+@media(max-width:730px){
+  .aet-codex .aet-reader__page::after{
+    width:clamp(95px,29%,155px);height:clamp(110px,35%,205px);
+    bottom:46px;opacity:.13;
+  }
+}
