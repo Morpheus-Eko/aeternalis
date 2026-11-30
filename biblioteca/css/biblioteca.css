@@ -1224,7 +1224,7 @@
 .aet-codex .aet-reader--scene .aet-reader__page::before{
   background-image:var(--aet-page-scene-right,none),var(--aet-page-background);
   background-position:right 5% bottom 4%,center;
-  background-size:auto 85%,100% 100%;
+  background-size:auto 72%,100% 100%;
   background-repeat:no-repeat,no-repeat;
   opacity:.21;
   filter:sepia(.28) saturate(.58);
@@ -1238,14 +1238,14 @@
 }
 @media(max-width:900px){
   .aet-codex .aet-reader--scene .aet-reader__page::before{
-    background-size:auto 75%,100% 100%;
+    background-size:auto 63%,100% 100%;
     opacity:.18;
   }
   .aet-codex .aet-reader--scene .aet-reader__page::after{opacity:.07}
 }
 @media(max-width:730px){
   .aet-codex .aet-reader--scene .aet-reader__page::before{
-    background-size:auto 68%,100% 100%;
+    background-size:auto 55%,100% 100%;
     opacity:.15;
   }
   .aet-codex .aet-reader--scene .aet-reader__page::after{opacity:.06}
