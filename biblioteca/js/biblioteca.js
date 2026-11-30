@@ -618,7 +618,7 @@
     const dossierOpen=Boolean(dossier);
     $('#aet-reader-description').textContent=e?
       (e.paragraphs?e.paragraphs.join('\n\n'):e.description||'Las crónicas de esta materia forman parte de la tradición de Aeternalis.'):
-      'Explora los capítulos desde la hoja izquierda. Las referencias y los emblemas enlazan los distintos saberes y pueblos de Aeternalis.';
+      'Explora los capítulos desde el cuaderno flotante del escriba. Las referencias y los emblemas enlazan los distintos saberes y pueblos de Aeternalis.';
     $('#aet-reader-description').hidden=dossierOpen||Boolean(e?.blocks?.length);
     renderFullBlocks(e);
     paintArt(t,e,dossier);
