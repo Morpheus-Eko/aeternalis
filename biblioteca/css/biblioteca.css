@@ -1051,3 +1051,18 @@
 
 /* La barra incluye siempre el acceso al cuaderno flotante, no solo en móviles. */
 .aet-codex .aet-reader__actions #aet-reader-mobile-toggle{display:inline-flex!important}
+
+/* En móvil el buscador ocupa su propia fila; los controles permanecen accesibles. */
+@media(max-width:530px){
+  .aet-codex .aet-reader__top{flex-wrap:wrap!important;row-gap:5px}
+  .aet-codex .aet-reader__search-wrap{order:1;flex:1 0 100%!important;max-width:none}
+  .aet-codex .aet-reader__actions{
+    order:2;flex:1 0 100%;width:100%;gap:4px;
+    display:flex;justify-content:space-between;
+  }
+  .aet-codex .aet-reader__actions .aet-reader__mini{
+    display:inline-flex!important;min-width:32px;min-height:31px;
+    padding:4px 6px!important;font-size:12px;
+  }
+  .aet-codex .aet-reader__actions .aet-reader__close{min-height:31px}
+}
