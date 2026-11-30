@@ -1,0 +1,80 @@
+name: Pulir y cerrar Biblioteca v1.3
+on:
+  push:
+    branches:
+      - biblioteca-v13-arte-cronicas
+    paths:
+      - '.github/workflows/finalizar-v13.yml'
+permissions:
+  contents: write
+jobs:
+  cerrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: biblioteca-v13-arte-cronicas
+      - name: Eliminar metatextos de apertura y ajustar orientación
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,re
+          root=Path('biblioteca')
+          path=root/'data/indice.json'
+          data=json.loads(path.read_text(encoding='utf8'))
+          tomes=next(t for t in data['tomes'] if t['id']=='razas')
+          summaries={
+            'amarant':'Elenya, tierra de las Surkei y las Avari: educación de las guerreras, gobierno de las Akari, vínculos con las criaturas y alianzas del bosque.',
+            'yugen':'En Amatsura, los Yūgen habitan las tierras de Iwagiri, Hanamori y Shiranui. Las costumbres de sus pueblos y el contacto con los espíritus dan forma a su vida insular.',
+            'montaraces':'Los montaraces de Bergheim habitan las Cuatro Montañas, conservan sus juramentos de sangre y mantienen los ritos de memoria de sus antepasados.',
+            'elfos':'Los Altos Elfos de Isilme conservan sus ciudades, arqueros, academias, instituciones imperiales y talleres de artesanía.',
+            'enanos':'El pueblo enano mantiene salones de montaña, ciudades excavadas en piedra, minas, forjas, ingenieros y rutas de comercio.',
+            'humanos':'Los humanos habitan las ciudades, valles, ducados, fortalezas y costas de Ávalon, con instituciones y tradiciones propias.',
+            'hobbits':'Los hobbits viven en comunidades rurales de huertos, molinos, talleres y mercados, cerca de senderos y campos fértiles; sus hogares y costumbres forman parte del mundo conocido.',
+            'sinhair':'Los Sin’Hair de Seri’asak se dividen entre Vah’Irak y Vah’Amay, unidos por el gran bosque, los vínculos entre clanes y sus antiguas tradiciones.',
+            'norin':'Los Nórin de Ennor forman comunidades agrícolas y mercantiles, gobiernan la República mediante los Altos Consejeros y el Consejo de los Diez e integran la Confederación de las Tres Hojas.'
+          }
+          for entry in tomes['entries']:
+            if entry['id'] in summaries:entry['description']=summaries[entry['id']]
+            if entry['id']=='hobbits':
+              entry['status']='documentado'
+              entry['paragraphs']=[
+                'Entre campos cultivados, molinos de agua y aldeas de baja altura, los hobbits mantienen hogares donde la mesa familiar y el trabajo comunitario ocupan un lugar central. Los caminos comunican casas, jardines, talleres y mercados de temporada.',
+                'La horticultura, la cocina, la elaboración de conservas y los pequeños oficios sostienen muchas de sus comunidades. Los viajeros se orientan gracias a sendas vecinales y posadas que reúnen las noticias de los campos y de los pueblos cercanos.',
+                'La crianza, las celebraciones del año agrícola y los acuerdos entre vecinos organizan gran parte de la vida rural. Sus habitantes comparten el mundo con los Nórin y otros pueblos, pero conservan una identidad y unas tradiciones diferenciadas.'
+              ]
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+          for p in (root/'index.html',root/'fragmento-foroactivo.html'):
+            txt=p.read_text(encoding='utf8')
+            txt=txt.replace('Explora los apartados del índice a tu derecha. Cada registro enlaza con su tomo de origen.',
+                            'Explora los apartados en la hoja izquierda y descubre las historias, caminos y tradiciones de cada pueblo.')
+            p.write_text(txt,encoding='utf8')
+          PY
+          python biblioteca/data/generate_content.py
+      - name: Validar y retirar archivos auxiliares
+        run: |
+          python biblioteca/tests/validar_codex.py
+          node --check biblioteca/js/biblioteca.js
+          node --check biblioteca/js/contenido.js
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('biblioteca')
+          j=json.loads((root/'data/indice.json').read_text())
+          races=next(t for t in j['tomes'] if t['id']=='razas')
+          assert len(races['entries'])==9
+          assert not any('Expediente con' in e.get('description','') or 'Categoría editorial' in e.get('description','') for e in races['entries'])
+          assert all('a tu derecha' not in (root/p).read_text() for p in ('index.html','fragmento-foroactivo.html'))
+          assert (root/'MANIFIESTO.json').exists()
+          assert '1.3.0' in (root/'MANIFIESTO.json').read_text()
+          PY
+          rm -rf .tmp/v13
+          rm -f .github/workflows/compilar-v13.yml .github/workflows/finalizar-v13.yml
+          git diff --exit-code HEAD -- data/atlas/localidades/bergheim.json data/atlas/localidades/yugen.json data/bestiario/bergheim data/bestiario/yugen biblioteca/data/expedientes/yugen.json biblioteca/data/expedientes/montaraces.json
+      - name: Publicar rama definitiva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(biblioteca): limpiar metatextos y concluir v1.3"
+          git push origin HEAD:biblioteca-v13-arte-cronicas
