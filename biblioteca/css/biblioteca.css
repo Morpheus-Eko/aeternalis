@@ -1250,3 +1250,57 @@
   }
   .aet-codex .aet-reader--scene .aet-reader__page::after{opacity:.06}
 }
+
+
+/* v1.4.5 · Escala y contraste del arte contextual por civilización. */
+/* El arte es decorativo; los textos y controles conservan su propia capa.
+   Sólo cambiamos tamaño y opacidad, sin scroll ni alteración de la paginación. */
+.aet-codex .aet-reader__page::after{
+  width:clamp(145px,var(--aet-page-illustration-width,34%),295px);
+  height:clamp(175px,var(--aet-page-illustration-height,48%),380px);
+  bottom:52px;
+  opacity:var(--aet-page-illustration-opacity,.22);
+  filter:sepia(.4) saturate(.75);
+  -webkit-mask-image:radial-gradient(ellipse at center,#000 47%,transparent 92%);
+  mask-image:radial-gradient(ellipse at center,#000 47%,transparent 92%);
+}
+.aet-codex .aet-reader--scene .aet-reader__page::before{
+  background-size:auto var(--aet-page-scene-height,98%),100% 100%;
+  background-position:right 2% bottom 2%,center;
+  opacity:var(--aet-page-scene-opacity,.24);
+}
+.aet-codex .aet-reader--scene .aet-reader__page--left::before{
+  background-position:left 2% bottom 2%,center;
+}
+.aet-codex .aet-reader--scene .aet-reader__page::after{
+  opacity:var(--aet-page-scene-margin-opacity,.12);
+}
+@media(max-width:900px){
+  .aet-codex .aet-reader__page::after{
+    width:clamp(130px,var(--aet-page-illustration-width,34%),250px);
+    height:clamp(155px,var(--aet-page-illustration-height,48%),305px);
+    opacity:var(--aet-page-illustration-opacity,.22);
+  }
+  .aet-codex .aet-reader--scene .aet-reader__page::before{
+    background-size:auto var(--aet-page-scene-height-tablet,92%),100% 100%;
+    opacity:var(--aet-page-scene-opacity,.24);
+  }
+  .aet-codex .aet-reader--scene .aet-reader__page::after{
+    opacity:var(--aet-page-scene-margin-opacity,.12);
+  }
+}
+@media(max-width:730px){
+  .aet-codex .aet-reader__page::after{
+    width:clamp(120px,var(--aet-page-illustration-width,34%),215px);
+    height:clamp(145px,var(--aet-page-illustration-height,48%),270px);
+    bottom:42px;
+    opacity:var(--aet-page-illustration-opacity,.22);
+  }
+  .aet-codex .aet-reader--scene .aet-reader__page::before{
+    background-size:auto var(--aet-page-scene-height-mobile,86%),100% 100%;
+    opacity:var(--aet-page-scene-opacity,.24);
+  }
+  .aet-codex .aet-reader--scene .aet-reader__page::after{
+    opacity:var(--aet-page-scene-margin-opacity,.12);
+  }
+}
