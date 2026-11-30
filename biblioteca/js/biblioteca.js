@@ -104,11 +104,10 @@
     const set=(key,path)=>container.style.setProperty(key,path?`url("${artUrl(path)}")`:'none');
     set('--aet-chapter-crest',art.seal);set('--aet-chapter-corner',art.corner);
     set('--aet-chapter-divider',art.divider);
-    const racePage=tome.id==='razas'&&entry&&pageArtByRace[entry.id]?`assets/medicina/tomo-v02/${pageArtByRace[entry.id]}`:null;
-    const background=tome.id==='razas'?'assets/codex/paginas/pergamino_arbol_01.webp':tome.id==='historia'||tome.id==='atlas'?'assets/codex/paginas/pergamino_castillo_01.webp':'assets/codex/paginas/pergamino_vertical_ornamental_01.webp';
-    set('--aet-page-background',background);
-    set('--aet-page-illustration',racePage||art.plate);
+    // El pergamino es sólo una textura tenue: los motivos de cada hoja se eligen aparte.
+    set('--aet-page-background','biblioteca/assets/ui/pergamino-envejecido.webp');
     set('--aet-page-emblem',art.seal);
+    paintLeafArt(tome,entry,dossier);
     const dEmblem=$('#aet-dossier-emblem'),dOrnament=$('#aet-dossier-ornament');
     if(dEmblem){dEmblem.src=artUrl(art.seal);dEmblem.alt='';}
     if(dOrnament){dOrnament.src=artUrl(art.corner||art.divider);dOrnament.alt='';}
@@ -127,6 +126,114 @@
       $('#aet-art-plate-caption').textContent=art.label||tome.name;
     }
   }
+
+  // Arte marginal rotativo: una elección contextual por apartado y por hoja.
+  // Todas las rutas proceden del catálogo existente en GitHub.
+  // Las láminas anatómicas sólo aparecen al consultar anatomía, no en cada sección racial.
+  const raceLeafArt={
+    amarant:{
+      portrait:'biblioteca/assets/dossiers/amarant-surkei.webp',
+      crest:'assets/naval/amarant/medallon_amarant_jaguar.webp',
+      society:'biblioteca/assets/dossiers/amarant-avari.webp',
+      war:'assets/naval/amarant/mascaron_amarant_jaguar.webp',
+      nature:'assets/codex/emblemas/silvestre_ciervo_01.webp',
+      travel:'assets/naval/amarant/navio_amarant_asalto_selvatico.webp'
+    },
+    elfos:{
+      portrait:'assets/codex/esculturas/busto_alto_elfo_02.webp',
+      crest:'assets/naval/elficos/medallon_elfico_cisne_estelar.webp',
+      society:'assets/codex/esculturas/busto_arquera_alto_elfo_01.webp',
+      war:'assets/naval/elficos/mascaron_elfico_cisne.webp',
+      nature:'assets/codex/emblemas/arbol_ancestral_01.webp',
+      travel:'assets/naval/elficos/navio_elfico_cisne_lunar.webp'
+    },
+    enanos:{
+      portrait:'assets/codex/esculturas/busto_guerrero_enano_01.webp',
+      crest:'assets/codex/emblemas/arcada_gotica_01.webp',
+      society:'assets/codex/esculturas/busto_guerrero_enano_02.webp',
+      war:'assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp',
+      nature:'assets/codex/objetos/linterna_magica_01.webp',
+      travel:'assets/codex/objetos/esfera_armilar_01.webp'
+    },
+    humanos:{
+      portrait:'assets/codex/esculturas/busto_guerrero_humano_01.webp',
+      crest:'assets/naval/humanos/medallon_humano_leon.webp',
+      society:'assets/codex/esculturas/busto_guerrero_humano_02.webp',
+      war:'assets/codex/estandartes/castillo_01.webp',
+      nature:'assets/codex/emblemas/castillo_01.webp',
+      travel:'assets/naval/humanos/navio_humano_galeon_heraldico.webp'
+    },
+    montaraces:{
+      portrait:'assets/naval/nordicos/busto_capitan_nordico.webp',
+      crest:'assets/runas/general/emblema-runico-de-montanas-heladas.webp',
+      society:'assets/naval/nordicos/medallon_nordico_cuervo.webp',
+      war:'assets/naval/nordicos/hachas_cruzadas_nordicas.webp',
+      nature:'assets/codex/emblemas/silvestre_lobo_01.webp',
+      travel:'assets/naval/nordicos/navio_nordico_drakkar_vela_runica.webp'
+    },
+    norin:{
+      portrait:'biblioteca/assets/dossiers/norin.webp',
+      crest:'assets/naval/norin/medallon_norin_gremio_comercio.webp',
+      society:'assets/codex/objetos/pila_libros_01.webp',
+      war:'assets/naval/norin/timon_norin_bronce_mecanico.webp',
+      nature:'assets/codex/emblemas/silvestre_flor_cristal_01.webp',
+      travel:'assets/naval/norin/navio_norin_mercante_tecnificado.webp'
+    },
+    sinhair:{
+      portrait:'biblioteca/assets/dossiers/sinhair.webp',
+      crest:'assets/naval/sinhair/medallon_sinhair_arbol_mareas.webp',
+      society:'assets/codex/emblemas/silvestre_arbol_raices_01.webp',
+      war:'assets/naval/sinhair/mascaron_sinhair_ciervo_vivo.webp',
+      nature:'assets/codex/emblemas/silvestre_ciervo_01.webp',
+      travel:'assets/naval/sinhair/navio_sinhair_bosque_vivo.webp'
+    },
+    yugen:{
+      portrait:'biblioteca/assets/dossiers/yugen.webp',
+      crest:'assets/naval/yugen/emblema_yugen_luna_flores.webp',
+      society:'assets/naval/yugen/medallon_yugen_crisantemo_olas.webp',
+      war:'assets/naval/yugen/katanas_cruzadas_yugen.webp',
+      nature:'assets/codex/emblemas/silvestre_zorro_espiritual_01.webp',
+      travel:'assets/naval/yugen/navio_yugen_japones_cubierta_abierta.webp'
+    }
+  };
+  function paintLeafArt(tome,entry,dossier){
+    const reader=$('.aet-reader');
+    if(!reader || !tome)return;
+    const primary=entryArt(tome,entry);
+    const race=tome.id==='razas'&&entry?raceLeafArt[entry.id]:null;
+    const section=dossier?.sections?.find(s=>s.id===activeDossierSection);
+    const topic=section?.id||topicFor(entry,tome)||'resumen';
+    const anatomy=race&&pageArtByRace[entry.id]?
+      'assets/medicina/tomo-v02/'+pageArtByRace[entry.id]:null;
+    let artList;
+    if(race){
+      const base=[race.portrait,race.crest,race.society,race.nature];
+      if(topic==='anatomia')artList=[anatomy,race.portrait,race.society,race.crest];
+      else if(/gobierno|personajes|clanes|lifsatt|alianzas/.test(topic))
+        artList=[race.crest,race.portrait,race.society,primary.divider];
+      else if(/armamento|surkei|war/.test(topic))
+        artList=[race.war,race.crest,race.portrait,primary.divider];
+      else if(/avari|fauna|monturas|cultura|religion|kuro|arcane/.test(topic))
+        artList=[race.nature,race.society,race.crest,race.portrait];
+      else if(/economia|navegacion|naval|market/.test(topic))
+        artList=[race.travel,race.crest,race.society,primary.seal];
+      else if(/territorios|localidades|origen|forest/.test(topic))
+        artList=[race.society,race.nature,race.crest,race.portrait];
+      else artList=base;
+    }else{
+      artList=[primary.plate,primary.seal,primary.divider,primary.corner];
+    }
+    const pool=[...new Set(artList.filter(Boolean))];
+    if(!pool.length)return;
+    // La elección es estable: al regresar al mismo pliego aparecen los mismos adornos.
+    // En una pantalla estrecha, una hoja es un paso de lectura.
+    const oneLeaf=window.matchMedia('(max-width:730px)').matches;
+    const first=spreadIndex*(oneLeaf?1:2);
+    const set=(name,path)=>reader.style.setProperty(name,'url("'+artUrl(path)+'")');
+    set('--aet-page-illustration-left',pool[first%pool.length]);
+    set('--aet-page-illustration-right',pool[(first+1)%pool.length]);
+  }
+
   function renderFullBlocks(entry){
     const target=$('#aet-reader-blocks');target.replaceChildren();
     const blocks=entry?.blocks||[];
@@ -439,6 +546,7 @@
     $('#aet-page-left').textContent=String(spreadIndex*leavesPerSpread+1);
     $('#aet-page-right').textContent=String(spreadIndex*leavesPerSpread+2);
     const entry=currentTome.entries[currentIndex],dossier=getDossier(currentTome,entry);
+    paintLeafArt(currentTome,entry,dossier);
     const section=dossier?dossier.sections.findIndex(s=>s.id===activeDossierSection):-1;
     const hasNextSection=dossier && section<dossier.sections.length-1;
     $('#aet-prev').disabled=spreadIndex===0 && currentIndex===-1;
