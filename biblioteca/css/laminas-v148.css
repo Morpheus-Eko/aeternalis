@@ -1,4 +1,4 @@
-/* Aeternalis · láminas de página completa · v1.4.9
+/* Aeternalis · láminas de página completa · v1.4.10
    Hoja izquierda y derecha tienen su propia imagen, ocupando TODO el papel.
    Hoja ornamentada ≠ recorte marginal. Este archivo se carga al final
    para sustituir las reglas de escala reducida que puedan seguir en caché.
@@ -115,4 +115,30 @@
   left:var(--aet-leaf-pad)!important;
   right:var(--aet-leaf-pad)!important;
   z-index:3!important;
+}
+
+/* v1.4.10 · Sin miniaturas rectangulares en los márgenes. */
+/*
+  Algunos activos de 'pagina_*.webp' habían terminado en ::after (es una
+  caja rectangular de anchura/altura limitadas). Se suprime definitivamente
+  esa capa: páginas completas sólo en <img.aet-reader__full-page-art>.
+  Los sellos, separadores y orlas siguen en sus propios elementos HTML.
+*/
+.aet-codex .aet-reader .aet-reader__page::after,
+.aet-codex .aet-reader.aet-reader--full-page-art
+  .aet-reader__page:not(.aet-reader__page--has-plate)::after {
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  background-image:none!important;
+}
+.aet-codex .aet-reader.aet-reader--full-page-art.aet-reader--anatomy-sheet
+  .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
+  opacity:.23!important;
+}
+@media(max-width:730px) {
+  .aet-codex .aet-reader.aet-reader--full-page-art.aet-reader--anatomy-sheet
+    .aet-reader__page > img.aet-reader__full-page-art:not([hidden]) {
+    opacity:.20!important;
+  }
 }
