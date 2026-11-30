@@ -7,7 +7,7 @@
   host.dataset.aetBibliotecaBoot='loading';
   var DEFAULT_BASE='https://morpheus-eko.github.io/aeternalis/biblioteca/';
   var BASE=String(window.AETERNALIS_BIBLIOTECA_BASE||DEFAULT_BASE).replace(/\/?$/, '/');
-  var REVISION='1.4.1';
+  var REVISION='1.4.2';
   var resource=function(path){return BASE+path+'?v='+encodeURIComponent(REVISION);};
   function loadScript(path,id){
     return new Promise(function(resolve,reject){
@@ -36,11 +36,11 @@
       main.dataset.aetAssetsBase=BASE;
       main.querySelectorAll('[src^="assets/"]').forEach(function(img){img.setAttribute('src',BASE+img.getAttribute('src'));});
       host.replaceChildren(main);
-      return loadScript('js/contenido.js','ae-biblioteca-contenido-v141');
+      return loadScript('js/contenido.js','ae-biblioteca-contenido-v142');
     })
     .then(function(){
       if(!window.AET_CODEX_DATA || !Array.isArray(window.AET_CODEX_DATA.tomes))throw new Error('Índice no disponible');
-      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v141');
+      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v142');
     })
     .then(function(){
       if(!host.querySelector('#aet-biblioteca[data-ready="true"]'))throw new Error('La Biblioteca no inició');
