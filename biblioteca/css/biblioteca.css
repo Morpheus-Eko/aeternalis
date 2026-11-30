@@ -29,7 +29,7 @@
 .aet-icon-button{border:1px solid #ad8854;color:#eed39c;background:#261b1e;width:42px;height:42px;flex:0 0 42px;border-radius:50%;font-size:25px}
 .aet-icon-button:hover,.aet-icon-button:focus-visible{background:#5f3a2a}
 .aet-codex__hero{position:relative;background:#07090b}
-.aet-codex__scene{position:relative;width:100%;aspect-ratio:1672 / 941;background:#15121d url('../assets/backgrounds/salon_principal_biblioteca.webp') center/cover no-repeat;isolation:isolate;overflow:hidden}
+.aet-codex__scene{position:relative;width:100%;aspect-ratio:1672 / 941;background-color:#15121d;background-image:url('../assets/backgrounds/salon_principal_biblioteca_sobrio_v2.webp'),url('../assets/backgrounds/salon_principal_biblioteca.webp');background-position:center center,center center;background-size:cover,cover;background-repeat:no-repeat,no-repeat;isolation:isolate;overflow:hidden}
 .aet-codex__scene-vignette{position:absolute;inset:0;background:linear-gradient(180deg,#090b138c 0%,transparent 20%,transparent 70%,#08070a35);pointer-events:none;z-index:1}
 .aet-codex__scene-title{position:absolute;z-index:3;top:1.5%;left:50%;transform:translateX(-50%);text-align:center;text-shadow:0 2px 14px black,0 1px 5px black;white-space:nowrap;color:#f6dcaa}
 .aet-codex__scene-title span{display:block;font-size:clamp(8px,.8vw,13px);letter-spacing:.35em}
