@@ -1,64 +1,159 @@
 {
-  "schema": "aeternalis-ruta-directa-del-autor-v1",
-  "revision": "2026-12-01",
+  "schema": "aeternalis-red-directa-ennor-v2",
+  "revision": "2026-12-01-ramal-sur-dulcesidra",
   "source": "Mapa_Nelson_1.1(2).jpg",
+  "coordinateSystem": "pixeles_logicos_atlas_2048x1571",
   "sourceDimensions": {
     "width": 2048,
     "height": 1571
   },
-  "description": "Ramal azul corto de Eirae a Comarca Esmeralda trazado por el autor. Evita el rodeo occidental de la red náutica.",
-  "from": "place-059",
-  "to": "place-060",
-  "status": "geometria_extraida_directamente_del_trazo_azul",
-  "waypoints": [
-    [
-      1146,
-      866
-    ],
-    [
-      1139,
-      859
-    ],
-    [
-      1101,
-      895
-    ],
-    [
-      1088,
-      924
-    ],
-    [
-      1082,
-      959
-    ],
-    [
-      1052,
-      1028
-    ],
-    [
-      1051,
-      1049
-    ],
-    [
-      1043,
-      1062
-    ],
-    [
-      1049,
-      1173
-    ],
-    [
-      1032,
-      1208
-    ],
-    [
-      1035,
-      1225
-    ],
-    [
-      1040,
-      1223
-    ]
+  "description": "Corredor azul directo Eirae ↔ Comarca Esmeralda, con ramal de acceso meridional para Dulcesidra; rutas bidireccionales sin el circuito occidental.",
+  "junction": [
+    1043,
+    1062
   ],
-  "caveat": "Las escalas de navegación se estiman por longitud cartográfica; calado y navegabilidad fluvial no validados."
+  "legs": [
+    {
+      "id": "ennor-eirae-junction",
+      "from": "place-059",
+      "to": "ennor-junction",
+      "waypoints": [
+        [
+          1146,
+          866
+        ],
+        [
+          1139,
+          859
+        ],
+        [
+          1128,
+          868
+        ],
+        [
+          1110,
+          886
+        ],
+        [
+          1102,
+          896
+        ],
+        [
+          1093,
+          911
+        ],
+        [
+          1089,
+          926
+        ],
+        [
+          1085,
+          947
+        ],
+        [
+          1082,
+          961
+        ],
+        [
+          1073,
+          985
+        ],
+        [
+          1063,
+          1005
+        ],
+        [
+          1052,
+          1028
+        ],
+        [
+          1051,
+          1049
+        ],
+        [
+          1043,
+          1062
+        ]
+      ]
+    },
+    {
+      "id": "ennor-junction-comarca",
+      "from": "ennor-junction",
+      "to": "place-060",
+      "waypoints": [
+        [
+          1043,
+          1062
+        ],
+        [
+          1046,
+          1098
+        ],
+        [
+          1048,
+          1142
+        ],
+        [
+          1049,
+          1173
+        ],
+        [
+          1043,
+          1191
+        ],
+        [
+          1032,
+          1208
+        ],
+        [
+          1035,
+          1225
+        ],
+        [
+          1040,
+          1223
+        ]
+      ]
+    },
+    {
+      "id": "ennor-junction-dulcesidra",
+      "from": "ennor-junction",
+      "to": "place-306",
+      "waypoints": [
+        [
+          1043,
+          1062
+        ],
+        [
+          1051,
+          1050
+        ],
+        [
+          1065,
+          1043
+        ],
+        [
+          1082,
+          1042
+        ],
+        [
+          1101,
+          1041
+        ],
+        [
+          1124,
+          1045
+        ],
+        [
+          1147,
+          1049
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "El ramal de Dulcesidra se conecta por el sector meridional al corredor Eirae–Comarca.",
+    "Los trayectos usan los segmentos dibujados en azul por el autor; no se generan atajos por tierra.",
+    "La navegabilidad de los cauces interiores se mantiene sujeta a verificación cartográfica."
+  ]
 }
