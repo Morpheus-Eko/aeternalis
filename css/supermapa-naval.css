@@ -147,3 +147,6 @@
 #aeternalis-atlas .ae-naval-river-outlet-selected{
  filter:drop-shadow(0 0 3px #061c20);
 }
+
+/* Rhori’len: hexágono de acceso agregado por el autor en el mapa 1.1(3). */
+#aeternalis-atlas .ae-naval-hex-rhorilen{fill:#52abdc;fill-opacity:.18;stroke:#70c5ee;stroke-opacity:.9;stroke-width:1.6px;stroke-dasharray:3 2;}
