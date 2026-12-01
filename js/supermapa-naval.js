@@ -7,7 +7,7 @@
  if(window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__) return;
  window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=true;
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.3';
+ var VERSION='3.9.4';
  var MAX_WAIT=90;
  var retries=0;
  function loadJSON(file){return fetch(BASE+file+'?v='+VERSION,{credentials:'omit',mode:'cors'}).then(function(r){if(!r.ok)throw Error(file+': '+r.status);return r.json();});}
@@ -35,9 +35,11 @@
      loadJSON('data/atlas/naval/red-fluvial-declarada-v01.json'),
      loadJSON('data/atlas/naval/politica-corredores-cercanos-v01.json'),
      loadJSON('data/atlas/naval/cauces-verificados-kargast-v01.json'),
-     loadJSON('data/atlas/naval/corredores-manuales-cian-nelson-1-1.json')
+     loadJSON('data/atlas/naval/corredores-manuales-cian-nelson-1-1.json'),
+     loadJSON('data/atlas/naval/ruta-eirae-comarca-directa.json')
    ]).then(async function(docs){
-     var source=docs[0],routes=docs[1],zones=docs[2],nav=docs[3],fluvial=docs[4],localPolicy=docs[5],riverRaster=docs[6],traceDoc=docs[7];
+     var source=docs[0],routes=docs[1],zones=docs[2],nav=docs[3],fluvial=docs[4],localPolicy=docs[5],riverRaster=docs[6],traceDoc=docs[7],ennorDoc=docs[8];
+     if(!ennorDoc||ennorDoc.schema!=='aeternalis-red-directa-ennor-v2'||!Array.isArray(ennorDoc.legs)||ennorDoc.legs.length!==3)throw Error('Red directa de Ennor incompatible');
      if(traceDoc.schema!=='aeternalis-corredores-manuales-cian-v1'||traceDoc.encoding!=='deflate-base64')throw Error('Trazado cian del autor incompatible');
      var traceGraph=JSON.parse(new TextDecoder().decode(await decodeRedWater(traceDoc.packed)));
      if(traceDoc.extensions){Array.prototype.push.apply(traceGraph.nodes,traceDoc.extensions.nodes||[]);Array.prototype.push.apply(traceGraph.edges,traceDoc.extensions.edges||[]);}
@@ -185,7 +187,38 @@
        var a=nearestTracedPoint(port.id,limit);
        if(a)traceAnchors.set(port.id,a);
      });
-     function traceConnection(fromId,toId){
+     // Tres tramos pintados directamente por el autor: Eirae ↔ unión ↔
+     // Comarca Esmeralda, con acceso al sur para Dulcesidra.
+     // Se guardan como una pequeña red topológica bidireccional, sin rodeos.
+     var ennorPortIds=new Set(['place-059','place-060','place-306']);
+     var ennorAdj=new Map();
+     ennorDoc.legs.forEach(function(leg){
+       if(!Array.isArray(leg.waypoints)||leg.waypoints.length<2)throw Error('Tramo de Ennor incompleto');
+       if(!ennorAdj.has(leg.from))ennorAdj.set(leg.from,[]);
+       if(!ennorAdj.has(leg.to))ennorAdj.set(leg.to,[]);
+       ennorAdj.get(leg.from).push({to:leg.to,points:leg.waypoints});
+       ennorAdj.get(leg.to).push({to:leg.from,points:leg.waypoints.slice().reverse()});
+     });
+     function directEnnorRoute(fromId,toId){
+       if(fromId===toId||!ennorPortIds.has(fromId)||!ennorPortIds.has(toId))return null;
+       var queue=[{id:fromId,points:[]}],visited=new Set([fromId]);
+       while(queue.length){
+         var current=queue.shift();
+         if(current.id===toId&&current.points.length>1){
+           return {from:fromId,to:toId,waypoints:current.points,
+             pixels:traceLength(current.points),fromSnap:0,toSnap:0,
+             kind:'ennor-directo'};
+         }
+         (ennorAdj.get(current.id)||[]).forEach(function(edge){
+           if(visited.has(edge.to))return;
+           visited.add(edge.to);
+           queue.push({id:edge.to,points:current.points.length?
+             current.points.concat(edge.points.slice(1)):edge.points.slice()});
+         });
+       }
+       return null;
+     }
+     function cyanTraceConnection(fromId,toId){
        var start=traceAnchors.get(fromId),finish=traceAnchors.get(toId);
        if(!start||!finish)return null;
        var count=traceNodes.length,START=count,END=count+1,adj=Array.from({length:count+2},function(){return [];});
@@ -237,6 +270,36 @@
          fromSnap:start.distance,toSnap:finish.distance};
      }
 
+
+     // Elegir el recorrido más corto cuando un extremo es Eirae,
+     // Comarca Esmeralda o Dulcesidra. La nueva red puede actuar como
+     // conexión hacia la malla general sin obligar a bordear la costa.
+     function traceConnection(fromId,toId){
+       var direct=directEnnorRoute(fromId,toId);
+       if(direct)return direct;
+       var legacy=cyanTraceConnection(fromId,toId);
+       if(!ennorPortIds.has(fromId)&&!ennorPortIds.has(toId))return legacy;
+       var candidates=legacy?[legacy]:[];
+       ['place-059','place-060'].forEach(function(hub){
+         if(ennorPortIds.has(fromId)&&!ennorPortIds.has(toId)){
+           var feeder=directEnnorRoute(fromId,hub),ocean=cyanTraceConnection(hub,toId);
+           if(feeder&&ocean){
+             var pts=feeder.waypoints.concat(ocean.waypoints.slice(1));
+             candidates.push({from:fromId,to:toId,waypoints:pts,pixels:traceLength(pts),
+               fromSnap:0,toSnap:ocean.toSnap,kind:'ennor-directo-conectado'});
+           }
+         }else if(!ennorPortIds.has(fromId)&&ennorPortIds.has(toId)){
+           var oceanBack=cyanTraceConnection(fromId,hub),feederBack=directEnnorRoute(hub,toId);
+           if(oceanBack&&feederBack){
+             var backPts=oceanBack.waypoints.concat(feederBack.waypoints.slice(1));
+             candidates.push({from:fromId,to:toId,waypoints:backPts,pixels:traceLength(backPts),
+               fromSnap:oceanBack.fromSnap,toSnap:0,kind:'ennor-directo-conectado'});
+           }
+         }
+       });
+       candidates.sort(function(a,b){return a.pixels-b.pixels;});
+       return candidates[0]||null;
+     }
 
      // Ruta única: respetar el trazo de la imagen actualizada, sin cauces inventados.
      
@@ -334,6 +397,12 @@
            interactive:true,className:'ae-naval-manual-cyan'
          }).bindTooltip('Corredor marítimo o fluvial del autor · Mapa Nelson 1.1').addTo(traceNetworkLayer);
        });
+       ennorDoc.legs.forEach(function(leg){
+         L.polyline(leg.waypoints.map(function(p){return coord(p[0],p[1]);}),{
+           color:'#5daee2',weight:3.1,opacity:.95,dashArray:'4 5',
+           interactive:true,className:'ae-naval-ennor-direct'
+         }).bindTooltip('Ruta directa de Ennor · trazado azul del autor').addTo(traceNetworkLayer);
+       });
        ['place-060','place-306'].forEach(function(id){
          var a=traceAnchors.get(id),p=pinById.get(id);
          if(!p||!a||a.distance>12)return;
@@ -359,13 +428,14 @@
        L.polyline(coords,{color:'#eec389',weight:4.6,opacity:.98,
          className:'ae-naval-manual-route-selected'}).addTo(routeLayer);
        var hexApprox=Math.round(route.pixels/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
-       var newAccess=['place-060','place-306'].some(function(id){return id===route.from||id===route.to;});
+       var newAccess=route.kind==='ennor-directo'||route.kind==='ennor-directo-conectado'||
+         ['place-060','place-306'].some(function(id){return id===route.from||id===route.to;});
        result.innerHTML='<strong>'+html(placeLabel(route.from))+' → '+html(placeLabel(route.to))+'</strong>'+
-         '<span>Ruta sobre el trazado celeste y azul actualizado del autor · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
+         '<span>'+(route.kind==='ennor-directo'?'Ruta directa de Ennor, sin rodeo':route.kind==='ennor-directo-conectado'?'Enlace directo de Ennor y red náutica':'Ruta sobre el trazado celeste y azul del autor')+' · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
          '<span>'+hours+' horas · '+(hours/24).toLocaleString('es-CL',{maximumFractionDigits:2})+' días · velocidad fluvial equiparada</span>'+
          (newAccess?'<p class="ae-naval-fluvial-note">Puerto unido a su ramal cartográfico; calado del cauce sin verificar.</p>':'')+
          ((route.fromSnap>14||route.toSnap>14)?'<p class="ae-naval-access-warning">El marcador está separado de la línea náutica; se debe revisar el embarcadero.</p>':'');
-       state.route={from:route.from,to:route.to,kind:'author-trace',pixels:route.pixels,hexesApprox:hexApprox,hours:hours};
+       state.route={from:route.from,to:route.to,kind:route.kind||'author-trace',pixels:route.pixels,hexesApprox:hexApprox,hours:hours};
        if(!state.active){state.active=true;setVisible();}
        if(coords.length>1)map.fitBounds(L.latLngBounds(coords).pad(.14),{maxZoom:.65,padding:[38,38]});
      }
@@ -665,7 +735,7 @@
      q('ae-naval-toggle-network').addEventListener('change',function(e){state.showNetwork=e.target.checked;setVisible();});
      plotZones();drawPorts();drawVerifiedRivers();drawTracedNetwork();drawTracedEmbarkations();setVisible();
      // Public API for other modules, deliberately read-only for region and water data.
-     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014'),newHarborAccess:Object.fromEntries(['place-060','place-306'].map(function(id){var a=traceAnchors.get(id);return [id,{linked:!!a,distancePx:a?+a.distance.toFixed(1):null}];}))};}};
+     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014'),ennorDirectRoutes:ennorDoc.legs.length,newHarborAccess:Object.fromEntries(['place-060','place-306'].map(function(id){var a=traceAnchors.get(id);return [id,{linked:!!a,distancePx:a?+a.distance.toFixed(1):null}];}))};}};
      // Optional deep-link: ?naval=1 opens the maritime chart directly.
      if(new URLSearchParams(window.location.search).get('naval')==='1'){state.active=true;setVisible();ensureSeaCorridors();}
    }).catch(function(err){console.error('[Supermapa Naval]',err);window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=false;});
