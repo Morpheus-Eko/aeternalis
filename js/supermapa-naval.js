@@ -7,7 +7,7 @@
  if(window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__) return;
  window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=true;
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.5';
+ var VERSION='3.9.6';
  var MAX_WAIT=90;
  var retries=0;
  function loadJSON(file){return fetch(BASE+file+'?v='+VERSION,{credentials:'omit',mode:'cors'}).then(function(r){if(!r.ok)throw Error(file+': '+r.status);return r.json();});}
@@ -393,6 +393,24 @@
        shore.setAttribute('d',shoreD.join(''));shore.setAttribute('class','ae-naval-hex-shore');
        inland.setAttribute('d',inlandD.join(''));inland.setAttribute('class','ae-naval-hex-inland');
        svg.appendChild(sea);svg.appendChild(shore);svg.appendChild(inland);
+       // El hexágono de la nueva conexión se incorpora a la cuadrícula
+       // visible de navegación sin reclasificar la máscara general del mar.
+       if(rhorilenDock){
+         rhorilenDock.extraHexagons.filter(function(h){
+           return h.role==='hexagono_agregado_en_imagen';
+         }).forEach(function(h){
+           var v=center(h.q,h.r),parts=[];
+           for(var i=0;i<6;i++){
+             var theta=Math.PI/3*i;
+             parts.push((i?'L':'M')+(v[0]+R*Math.cos(theta)).toFixed(1)+','+
+               (v[1]+R*Math.sin(theta)).toFixed(1));
+           }
+           var p=document.createElementNS(NS,'path');
+           p.setAttribute('d',parts.join('')+'Z');
+           p.setAttribute('class','ae-naval-hex-rhorilen');
+           svg.appendChild(p);
+         });
+       }
        return L.svgOverlay(svg,L.latLngBounds([-water.source.height,0],[0,water.source.width]),{interactive:false,className:'ae-naval-hex-overlay'});
      }
      function plotZones(){
