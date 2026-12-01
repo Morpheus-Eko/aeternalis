@@ -1,0 +1,64 @@
+{
+  "schema": "aeternalis-ruta-directa-del-autor-v1",
+  "revision": "2026-12-01",
+  "source": "Mapa_Nelson_1.1(2).jpg",
+  "sourceDimensions": {
+    "width": 2048,
+    "height": 1571
+  },
+  "description": "Ramal azul corto de Eirae a Comarca Esmeralda trazado por el autor. Evita el rodeo occidental de la red náutica.",
+  "from": "place-059",
+  "to": "place-060",
+  "status": "geometria_extraida_directamente_del_trazo_azul",
+  "waypoints": [
+    [
+      1146,
+      866
+    ],
+    [
+      1139,
+      859
+    ],
+    [
+      1101,
+      895
+    ],
+    [
+      1088,
+      924
+    ],
+    [
+      1082,
+      959
+    ],
+    [
+      1052,
+      1028
+    ],
+    [
+      1051,
+      1049
+    ],
+    [
+      1043,
+      1062
+    ],
+    [
+      1049,
+      1173
+    ],
+    [
+      1032,
+      1208
+    ],
+    [
+      1035,
+      1225
+    ],
+    [
+      1040,
+      1223
+    ]
+  ],
+  "caveat": "Las escalas de navegación se estiman por longitud cartográfica; calado y navegabilidad fluvial no validados."
+}
