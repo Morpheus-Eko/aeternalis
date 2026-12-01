@@ -98,7 +98,7 @@
     "routesPreliminary": 97,
     "legacyRoutesRetained": 14,
     "accessPendingValidation": 10,
-    "notes": "Carta Náutica v3.8: río rojo Rinnos–Reddas–Faro Durgath conectado y seleccionable, con salida oceánica por desembocadura. Los demás ríos declarados se mantienen pendientes hasta contar con el trazado georreferenciado.",
+    "notes": "Carta Náutica 3.9.3: geometría de las rutas marítimas actualizada con la imagen Nelson aportada por el autor el 30-11-2026, incluidos ramales azules de Dulcesidra y Comarca Esmeralda. No trazar accesos automáticos.",
     "maskPatch": "data/atlas/naval/agua-mapa33-verdanteyl.json",
     "waterPatchHexes": 1558,
     "rivers": "Ríos y lagos se muestran como agua, pero requieren reglas de calado y navegabilidad antes de convertirse en corredores de barco.",
@@ -107,19 +107,26 @@
     "localConnections": "La cifra de corredores marítimos de cercanía se calcula en runtime al abrir la Carta Náutica; no debe copiarse el recuento 111 de las rutas históricas.",
     "fluvialVerified": "Rinnos (place-305) ↔ Reddas (place-012) ↔ Faro Durgath (place-014): 2 tramos georreferenciados sobre río rojo de Mapa Nelson 1.1. Desde place-014 existe desembocadura cartografiada en el mar. El falso registro sin coordenadas poi-faro-dugarth fue eliminado.",
     "cyanTrace": {
-      "source": "Mapa_Nelson_1.1.jpg",
+      "source": "Mapa_Nelson_1.1(1).jpg",
       "newPath": "data/atlas/naval/corredores-manuales-cian-nelson-1-1.json",
-      "topologicalEdges": 91,
-      "disconnectedGroups": 3,
-      "status": "actualización de motor y sintaxis comprobada, navegador externo pendiente",
-      "runtimeVersion": "3.9.1",
+      "topologicalEdges": 100,
+      "disconnectedGroups": 2,
+      "status": "geometria reconstruida e incorporada a GitHub; validacion visual de pagina Foroactivo pendiente",
+      "runtimeVersion": "3.9.3",
       "authorTracedRoutes": true,
       "connectedPortsNearTrace": 51,
       "loopIslaReina": "integrado como circuito completo",
       "maxRegisteredAccessOffsetPx": 150,
       "autoAccessNearbyPx": 48,
       "riverSpeedEqualsSea": true,
-      "noUnmarkedAutomaticSeaRoutes": true
+      "noUnmarkedAutomaticSeaRoutes": true,
+      "sourceSha256": "8433aec0273662fd1b08455b6f751fdc476fe2e02602302ea195c4f27f6aa56e",
+      "topologicalNodes": 90,
+      "newPorts": [
+        "place-060",
+        "place-306"
+      ],
+      "newPortDetails": "Comarca Esmeralda y Dulcesidra conectadas directamente a la traza azul/cian del autor, con distancias cartográficas de 5.3px y 6.7px"
     }
   },
   "mapPinCalibration": {
