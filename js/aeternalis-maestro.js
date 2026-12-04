@@ -26,7 +26,7 @@
   function publicProfile(){
     var path=window.location.pathname||'';
     var query=new URLSearchParams(window.location.search||'');
-    return /^\/u\d+\/?$/.test(path)||(/\/profile(?:\.forum)?\/?$/.test(path)&&query.get('mode')==='viewprofile');
+    return /^\/u\d+\/?$/.test(path)||(/^\/profile(?:\.forum)?\/?$/.test(path)&&query.get('mode')==='viewprofile');
   }
   function status(name,value,detail){
     statuses[name]={state:value,detail:detail||'',at:new Date().toISOString()};
