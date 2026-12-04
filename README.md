@@ -6,6 +6,16 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Registro de Armas y Dignidades · folio heráldico
+Nuevo módulo RPG de identidad, atributos y equipamiento, con **cuatro páginas ceremoniales** en un libro de cancillería. Reutiliza las imágenes del Códice, la Brújula Arcana y el Grimorio; **no introduce vida, defensa ni mecánicas nuevas**.
+
+- [Vista previa del folio](https://morpheus-eko.github.io/aeternalis/folio-registro-preview.html) — personaje y datos **ficticios**, marcados como demostración.
+- [Guía de instalación y adaptador para Foroactivo](docs/FOLIO_REGISTRO_FOROACTIVO.md).
+- [Contenedor para tema o página](foroactivo/HTML_FOLIO_REGISTRO_PEGAR.html) y [botón para perfil](foroactivo/BOTON_FOLIO_PERFIL.html).
+- [Visor JS](js/folio/registro.js) y [estilo artístico](css/folio-registro.css).
+
+**Integración:** el maestro carga el visor solo si encuentra el contenedor o botón. Es **solo lectura** con datos reales; el repositorio no almacena ni modifica fichas de usuarios en Foroactivo. La instalación del botón en la plantilla de perfil es un paso independiente de GitHub.
+
 ## El Medallero · Salón de las Distinciones
 Catálogo interactivo con las **90 distinciones** originales del Excel, ocho capítulos editoriales, búsqueda, premios y requisitos.
 
