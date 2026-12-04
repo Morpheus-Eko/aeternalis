@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Aeternalis · Registro de Armas y Dignidades</title>
+  <link rel="stylesheet" href="css/folio-registro.css?v=1.0.0">
+  <style>
+    body{margin:0;background:#141411;color:#d6bd92;font-family:Georgia,serif}
+    .preview-note{max-width:1220px;margin:20px auto 0;padding:11px 20px;border-left:3px solid #ac8856;
+      background:#211e19;font:13px/1.5 Georgia,serif}
+    .preview-note b{color:#ebcc9d}
+    .preview-note a{color:#d1ae74}
+  </style>
+</head>
+<body>
+  <div class="preview-note">
+    <b>Vista previa artística · Datos ficticios.</b>
+    Este personaje y sus pertenencias son ejemplos para comprobar la presentación; no se han creado fichas de usuarios ni se han alterado las reglas de Aeternalis.
+    En el folio IV puedes seleccionar un objeto de armamento y probar su equipamiento <em>solo durante esta sesión</em>.
+  </div>
+  <div id="ae-folio-registro" aria-label="Registro heráldico de Aeternalis"></div>
+  <script>
+    window.AeternalisFolioData = {
+      demo:true,
+      identidad:{
+        nombre:"Ser Valen de Ardis",
+        titulo:"Capitán de una guardia de campaña",
+        raza:"Humano",
+        casa:"Casa de Ardis (ejemplo)",
+        origen:"Marcas occidentales",
+        reino:"No declarado",
+        orden:"Guardia de campaña",
+        oficio:"Espadachín",
+        lema:"Por la palabra y por el hierro",
+        retrato:"assets/codex/esculturas/busto_guerrero_humano_01.webp",
+        blason:"assets/codex/armamento/escudos/escudo_heraldico_leon_coronado_01.webp"
+      },
+      stats:{FUE:17,VIT:19,AGI:14,DES:22,SIG:8,PER:13,CAR:21,INT:16,MAG:11,SUE:4,VOL:18,LOC:7},
+      equipo:{
+        arma_principal:{id:"espada",nombre:"Espada de ceremonia",categoria:"armas",cantidad:1,ranura:"arma_principal",
+          descripcion:"Hoja adornada con motivos dorados. Pieza ficticia para la demostración.",
+          imagen:"assets/codex/armamento/espadas/espada_larga_guarda_dorada_01.webp"},
+        arma_secundaria:{id:"escudo",nombre:"Escudo de blasón",categoria:"armas",cantidad:1,ranura:"arma_secundaria",
+          descripcion:"Escudo de exhibición heráldica para la maqueta.",
+          imagen:"assets/codex/armamento/escudos/escudo_heraldico_leon_coronado_01.webp"},
+        amuleto:{id:"amuleto",nombre:"Sello de la cancillería",categoria:"reliquias",cantidad:1,ranura:"amuleto",
+          descripcion:"Distintivo ceremonial sin efectos mecánicos atribuidos.",
+          imagen:"assets/codex/sellos/lacre_rojo_fenix_01.webp"}
+      },
+      inventario:[
+        {id:"espada",nombre:"Espada de ceremonia",categoria:"armas",cantidad:1,ranura:"arma_principal",descripcion:"Hoja con guarda dorada para una escena nobiliaria.",
+          imagen:"assets/codex/armamento/espadas/espada_larga_guarda_dorada_01.webp"},
+        {id:"escudo",nombre:"Escudo de blasón",categoria:"armas",cantidad:1,ranura:"arma_secundaria",descripcion:"Escudo heráldico con león coronado.",
+          imagen:"assets/codex/armamento/escudos/escudo_heraldico_leon_coronado_01.webp"},
+        {id:"daga",nombre:"Daga de escolta",categoria:"armas",cantidad:1,ranura:"arma_secundaria",descripcion:"Pieza corta para comitiva.",
+          imagen:"assets/codex/armamento/espadas/daga_curva_ornamental_01.webp"},
+        {id:"grimorio",nombre:"Libro del escribano",categoria:"arcanos",cantidad:1,descripcion:"Libro encuadernado en cuero.",
+          imagen:"assets/codex/objetos/libro_grimorio_01.webp"},
+        {id:"lacre",nombre:"Sello de la cancillería",categoria:"reliquias",cantidad:1,ranura:"amuleto",descripcion:"Distintivo para el registro.",
+          imagen:"assets/codex/sellos/lacre_rojo_fenix_01.webp"},
+        {id:"linterna",nombre:"Linterna viajera",categoria:"otros",cantidad:1,descripcion:"Objeto de viaje.",
+          imagen:"assets/codex/objetos/linterna_magica_01.webp"},
+        {id:"reloj",nombre:"Reloj de arena",categoria:"materiales",cantidad:1,descripcion:"Instrumento para llevar cuentas.",
+          imagen:"assets/codex/objetos/reloj_arena_01.webp"},
+        {id:"pergamino",nombre:"Cartas selladas",categoria:"documentos",cantidad:3,descripcion:"Correspondencia de campaña.",
+          imagen:"assets/codex/cartelas/rollo_pergamino_01.webp"},
+        {id:"coraza",nombre:"Arnés de viaje",categoria:"vestiduras",cantidad:1,ranura:"torso",descripcion:"Armadura sin estadísticas definidas."}
+      ],
+      honores:[],
+      montura:{nombre:"Corcel de campaña",categoria:"otros",descripcion:"Montura de ejemplo."}
+    };
+  </script>
+  <script src="js/folio/registro.js?v=1.0.0"></script>
+</body>
+</html>
