@@ -167,8 +167,7 @@
       '#profile-advanced-details .avatar img',
       '#profile-advanced-layout .avatar img',
       '.userprofile .avatar img','.profile-avatar img',
-      '.profile-view .avatar img','#profile .avatar img',
-      '.avatar img'
+      '.profile-view .avatar img','#profile .avatar img'
     ];
     for(var i=0;i<selectors.length;i++){
       var img=document.querySelector(selectors[i]);
