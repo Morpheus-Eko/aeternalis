@@ -156,6 +156,13 @@
   border:2px solid #9c7043;box-shadow:0 0 0 2px #ecddbd,0 2px 6px #50301b88;
   display:flex;flex-direction:column;align-items:center;justify-content:center
 }
+#ae-folio-registro .aefr-stat-node:hover,#ae-folio-registro .aefr-stat-node.is-selected{
+  box-shadow:0 0 0 2px #e6d3ac,0 0 0 5px #783b2b,0 4px 12px #63462d99
+}
+#ae-folio-registro .aefr-stat-node:focus-visible{outline:3px solid #733c30;outline-offset:4px}
+#ae-folio-registro .aefr-stat-description{text-align:center;border-top:1px solid #a67d4e7c;
+  margin:0 0 8px!important;padding:6px 0 3px;color:#704b33;font:italic 12px Georgia,serif}
+#ae-folio-registro .aefr-stat-description strong{font-style:normal;color:#65362b}
 #ae-folio-registro .aefr-stat-node--mag{width:83px;height:83px;border-color:#72392c;
   background:radial-gradient(circle at 35% 20%,#f1dfae,#c3a269 55%,#875333);z-index:1}
 #ae-folio-registro .aefr-stat-icon{width:24px;height:23px;object-fit:contain;mix-blend-mode:multiply;opacity:.91}
