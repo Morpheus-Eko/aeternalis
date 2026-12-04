@@ -56,7 +56,8 @@
     norin:'norin',amarant:'amarant',hobbit:'hobbit',hobbits:'hobbit'
   };
   var root = document.getElementById(ROOT);
-  var state = {spread:0,category:'todos',inventoryPage:0,detail:null};
+  var state = {spread:0,mobileSide:0,category:'todos',inventoryPage:0,detail:null};
+  function isMobile(){return !!(window.matchMedia&&window.matchMedia('(max-width:700px)').matches);}
   var model = null, modal = false, lastFocus = null, oldOverflow = '';
   var PREVIEW_ONLY = false;
 
@@ -268,12 +269,13 @@
       '<button type="button" data-aefr-spread="1" aria-current="'+(active===1?'page':'false')+'" class="'+(active===1?'is-active':'')+'">⚔ <span>Armería y pertrechos</span><small>Folios III—IV</small></button>'+
       '</nav>'+
       '<div class="aefr-book">'+
-      '<button type="button" class="aefr-turn aefr-turn--prev" data-aefr-action="prev" '+(active===0?'disabled':'')+' aria-label="Pasar al folio anterior">‹</button>'+
+      '<button type="button" class="aefr-turn aefr-turn--prev" data-aefr-action="prev" '+((isMobile()?active*2+state.mobileSide===0:active===0)?'disabled':'')+' aria-label="Pasar al folio anterior">‹</button>'+
       '<div class="aefr-spread" aria-live="polite">'+(active===0?identity()+statsPage():equipmentPage()+inventoryPage())+'</div>'+
-      '<button type="button" class="aefr-turn aefr-turn--next" data-aefr-action="next" '+(active===1?'disabled':'')+' aria-label="Pasar al folio siguiente">›</button></div>'+
+      '<button type="button" class="aefr-turn aefr-turn--next" data-aefr-action="next" '+((isMobile()?active*2+state.mobileSide===3:active===1)?'disabled':'')+' aria-label="Pasar al folio siguiente">›</button></div>'+
       '<footer class="aefr-footer"><span>✦ REPERTORIO DE LOS NOBLES, VIAJEROS Y GUERREROS ✦</span>'+
       '<small>'+(model.demo?'Demostración artística · Datos ficticios':'Datos consignados por el perfil · Solo lectura')+'</small></footer>'+
       '</div><div class="aefr-detail-backdrop" hidden></div>';
+    root.querySelectorAll('.aefr-page').forEach(function(page,i){page.classList.toggle('is-mobile-active',!isMobile()||i===state.mobileSide);});
     root.dataset.aefrBoot='ready';
   }
   function findItem(id) {
@@ -335,10 +337,14 @@
       }return;
     }
     if(button.hasAttribute('data-aefr-spread')){
-      state.spread=Number(button.dataset.aefrSpread)?1:0;render();return;
+      state.spread=Number(button.dataset.aefrSpread)?1:0;state.mobileSide=0;render();return;
     }
     if(action==='next'||action==='prev'){
-      state.spread=action==='next'?1:0;render();return;
+      if(isMobile()){
+        var p=Math.max(0,Math.min(3,state.spread*2+state.mobileSide+(action==='next'?1:-1)));
+        state.spread=Math.floor(p/2);state.mobileSide=p%2;
+      }else {state.spread=action==='next'?1:0;state.mobileSide=0;}
+      render();return;
     }
     if(button.hasAttribute('data-aefr-category')){
       state.category=button.dataset.aefrCategory;state.inventoryPage=0;render();return;
@@ -370,6 +376,12 @@
     PREVIEW_ONLY=model.demo===true && window.location.pathname.indexOf('folio-registro-preview.html')>=0;
     render();
     root.addEventListener('click',onRootClick);
+    if(window.matchMedia){
+      var media=window.matchMedia('(max-width:700px)');
+      var changed=function(){state.mobileSide=0;render();};
+      if(media.addEventListener)media.addEventListener('change',changed);
+      else if(media.addListener)media.addListener(changed);
+    }
     root.addEventListener('click',function(e){
       if(modal&&e.target===root)hide();
       if(e.target.classList&&e.target.classList.contains('aefr-detail-backdrop'))closeDetail();
@@ -399,7 +411,7 @@
     open:show,
     close:hide,
     update:function(data){
-      model=normalize(data||readSource());state.spread=0;state.inventoryPage=0;
+      model=normalize(data||readSource());state.spread=0;state.mobileSide=0;state.inventoryPage=0;
       state.category='todos';render();
     }
   };
