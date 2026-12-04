@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-maestro-v1",
-  "release": "1.10.2",
+  "release": "1.10.3",
   "description": "Activar o desactivar módulos cambiando solo este JSON. El maestro detecta los contenedores HTML y descarga exclusivamente los scripts necesarios para cada publicación.",
   "modules": {
     "atlas": true,
@@ -43,6 +43,7 @@
     "Cronología v3.3: todos los rótulos de Génesis–Tercera Era en Aen-Vahr; la Cuarta Era continúa legible. Versión de caché renovada.",
     "Cronología v3.4: el nombre público de la quinta etapa histórica pasa de 'Cuarta Era' a 'Era actual'; se mantienen id interno 'cuarta' y desbloqueos existentes.",
     "Primeros Pasos v1.3: aviso inicial destacado; basta normativa, ambientación general y zona escogida para empezar a rolear; el resto del lore sirve para inmersión progresiva.",
-    "folio: el Registro de Armas y Dignidades se monta con #ae-folio-registro o un botón [data-ae-folio-open]. El visor es de solo lectura; necesita un adaptador explícito para los campos RPG y no escribe automáticamente en Foroactivo."
+    "folio: el Registro de Armas y Dignidades se monta con #ae-folio-registro o un botón [data-ae-folio-open]. El visor es de solo lectura; necesita un adaptador explícito para los campos RPG y no escribe automáticamente en Foroactivo.",
+    "folio v1.1: en rutas públicas de perfil /u123 y profile?mode=viewprofile&u=123, el maestro inserta un botón de acceso y carga un adaptador de solo lectura que extrae campos RPG visibles. La detección depende de la plantilla real de Foroactivo; no se escriben datos de usuarios ni se alteran hojas de personaje."
   ]
 }
