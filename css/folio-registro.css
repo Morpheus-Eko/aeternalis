@@ -9,7 +9,7 @@
   -webkit-font-smoothing:antialiased;isolation:isolate
 }
 #ae-folio-registro *,#ae-folio-registro *::before,#ae-folio-registro *::after{box-sizing:border-box}
-#ae-folio-registro [hidden]{display:none!important}
+#ae-folio-registro[hidden],#ae-folio-registro [hidden]{display:none!important}
 #ae-folio-registro button{font:inherit;cursor:pointer}
 #ae-folio-registro button:focus-visible{outline:3px solid #2d5a68;outline-offset:3px}
 #ae-folio-registro img{max-width:100%;display:block}
@@ -351,3 +351,17 @@
 @media(prefers-reduced-motion:reduce){
   #ae-folio-registro *,#ae-folio-registro *::before,#ae-folio-registro *::after{transition:none!important;scroll-behavior:auto!important}
 }
+/* Botón autónomo para la plantilla de perfil: solo la clase nueva, nunca botones globales. */
+.aefr-profile-trigger{
+  position:relative;display:inline-flex;gap:10px;align-items:center;justify-content:center;
+  max-width:100%;min-height:43px;padding:8px 17px;border:1px solid #b18b56;outline:1px solid #59402c;
+  outline-offset:-5px;border-radius:4px;background:
+    linear-gradient(180deg,rgba(125,78,43,.08),rgba(0,0,0,.30)),
+    url('../assets/codex/texturas/cuero_oscuro_01.webp') center/cover,#31231d;
+  color:#f2ddb2;font:14px/1.2 Georgia,serif;letter-spacing:.5px;
+  text-shadow:0 2px 2px #0009;box-shadow:0 3px 9px #0006,inset 0 1px 0 #e6c38b66;
+  cursor:pointer;transition:filter .15s,transform .15s
+}
+.aefr-profile-trigger>span:first-child{font-size:23px;color:#d7b277}
+.aefr-profile-trigger:hover{filter:brightness(1.2);transform:translateY(-1px)}
+.aefr-profile-trigger:focus-visible{outline:2px solid #e8c383;outline-offset:3px}
