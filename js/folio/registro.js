@@ -56,7 +56,7 @@
     norin:'norin',amarant:'amarant',hobbit:'hobbit',hobbits:'hobbit'
   };
   var root = document.getElementById(ROOT);
-  var state = {spread:0,mobileSide:0,category:'todos',inventoryPage:0,detail:null};
+  var state = {spread:0,mobileSide:0,selectedStat:'FUE',category:'todos',inventoryPage:0,detail:null};
   function isMobile(){return !!(window.matchMedia&&window.matchMedia('(max-width:700px)').matches);}
   var model = null, modal = false, lastFocus = null, oldOverflow = '';
   var PREVIEW_ONLY = false;
@@ -184,9 +184,9 @@
   }
   function statNode(s) {
     var n=model.stats[s.id];
-    return '<div class="aefr-stat-node'+(s.id==='MAG'?' aefr-stat-node--mag':'')+'" style="--x:'+s.x+'%;--y:'+s.y+'%;" title="'+esc(s.name+' · '+rank(n))+'">'+
+    return '<button type="button" data-aefr-stat="'+s.id+'" class="aefr-stat-node'+(s.id==='MAG'?' aefr-stat-node--mag':'')+(state.selectedStat===s.id?' is-selected':'')+'" style="--x:'+s.x+'%;--y:'+s.y+'%;" title="'+esc(s.name+' · '+rank(n))+'" aria-label="'+esc(s.name+' · '+(n===null?'sin registrar':n)+' · '+rank(n))+'">'+
       image(attrImage(s.file),'aefr-stat-icon','')+'<span class="aefr-stat-code">'+s.id+'</span>'+
-      '<strong class="aefr-stat-value">'+(n===null?'—':n)+'</strong></div>';
+      '<strong class="aefr-stat-value">'+(n===null?'—':n)+'</strong></button>';
   }
   function statsPage() {
     var side=SECONDARY.map(function(s){
@@ -198,6 +198,11 @@
       '<p class="aefr-copy">Nueve capacidades consignadas en el círculo de la Brújula Arcana.</p>'+
       '<div class="aefr-compass">'+image('assets/brujula/01-brujula/02-brujula-arcana-transparente-1200.webp','aefr-compass-art','')+
       STATS.map(statNode).join('')+'</div>'+
+      '<p class="aefr-stat-description" aria-live="polite">'+(function(){
+        var selected=STATS.find(function(s){return s.id===state.selectedStat;})||STATS[0];
+        var value=model.stats[selected.id];
+        return '<strong>'+esc(selected.name)+'</strong> · '+(value===null?'—':value)+' · '+rank(value);
+      })()+'</p>'+
       '<div class="aefr-secondary">'+side+'</div>'+
       '<p class="aefr-rank-note">Rangos: Mediocre · Normal · Sobresaliente · Prodigioso · Legendario</p>',
       'INSTRUMENTO DE CAPACIDADES · II',2,'aefr-page--stats');
@@ -327,6 +332,15 @@
     var button=e.target.closest('button');
     if(!button||!root.contains(button))return;
     var action=button.dataset.aefrAction;
+    if(button.hasAttribute('data-aefr-stat')){
+      state.selectedStat=button.dataset.aefrStat;
+      var s=STATS.find(function(x){return x.id===state.selectedStat;});
+      var number=s&&model.stats[s.id];
+      var panel=root.querySelector('.aefr-stat-description');
+      if(panel&&s)panel.textContent=s.name+' · '+(number===null?'—':number)+' · '+rank(number);
+      root.querySelectorAll('.aefr-stat-node').forEach(function(node){node.classList.toggle('is-selected',node.dataset.aefrStat===state.selectedStat);});
+      return;
+    }
     if(action==='close'){hide();return;}
     if(action==='detail-close'){closeDetail();return;}
     if(action==='equip-demo'){
