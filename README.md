@@ -14,7 +14,7 @@ Nuevo módulo RPG de identidad, atributos y equipamiento, con **cuatro páginas 
 - [Contenedor para tema o página](foroactivo/HTML_FOLIO_REGISTRO_PEGAR.html) y [botón para perfil](foroactivo/BOTON_FOLIO_PERFIL.html).
 - [Visor JS](js/folio/registro.js) y [estilo artístico](css/folio-registro.css).
 
-**Integración:** el maestro carga el visor solo si encuentra el contenedor o botón. Es **solo lectura** con datos reales; el repositorio no almacena ni modifica fichas de usuarios en Foroactivo. La instalación del botón en la plantilla de perfil es un paso independiente de GitHub.
+**Integración v1.1:** si el maestro ya está instalado en Foroactivo, los perfiles públicos `/u123` o `profile?mode=viewprofile&u=123` reciben el botón heráldico automáticamente, sin modificar plantillas. El adaptador lee atributos visibles del DOM, deja los ausentes en blanco y **nunca escribe fichas**. La integración visual depende de la plantilla real del foro; [diagnóstico e instrucciones](docs/FOLIO_REGISTRO_FOROACTIVO.md).
 
 ## El Medallero · Salón de las Distinciones
 Catálogo interactivo con las **90 distinciones** originales del Excel, ocho capítulos editoriales, búsqueda, premios y requisitos.

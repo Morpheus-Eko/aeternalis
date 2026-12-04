@@ -372,3 +372,24 @@
 .aefr-profile-trigger>span:first-child{font-size:23px;color:#d7b277}
 .aefr-profile-trigger:hover{filter:brightness(1.2);transform:translateY(-1px)}
 .aefr-profile-trigger:focus-visible{outline:2px solid #e8c383;outline-offset:3px}
+
+
+/* Portal de acceso al folio colocado únicamente en páginas de perfil públicas. */
+.aefr-profile-placement{
+  display:flex;justify-content:center;align-items:center;clear:both;
+  margin:16px 0 20px;padding:11px 13px;
+  border-top:1px solid rgba(167,123,68,.38);
+  border-bottom:1px solid rgba(167,123,68,.38);
+  background:linear-gradient(90deg,transparent,rgba(89,55,32,.12) 30%,rgba(89,55,32,.12) 70%,transparent)
+}
+.aefr-profile-placement .aefr-profile-trigger{max-width:min(100%,470px)}
+.aefr-profile-placement--floating{
+  position:fixed;z-index:2147481999;right:18px;bottom:18px;
+  margin:0;padding:4px;max-width:min(calc(100vw - 36px),380px);
+  border:1px solid #917048;background:rgba(20,16,14,.9);
+  box-shadow:0 7px 28px #0008;border-radius:4px
+}
+@media(max-width:600px){
+  .aefr-profile-placement--floating{bottom:10px;right:9px;max-width:calc(100vw - 18px)}
+  .aefr-profile-placement .aefr-profile-trigger{font-size:12px;min-height:40px}
+}

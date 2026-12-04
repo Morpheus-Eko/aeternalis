@@ -16,6 +16,40 @@ Folio de estilo **heráldico, militar y nobiliario** que reutiliza los recursos 
 
 El módulo se activa **solo** cuando detecta `#ae-folio-registro` o `[data-ae-folio-open]`. El JavaScript maestro debe estar ya instalado en Foroactivo. No instalar otros cargadores para esta funcionalidad.
 
+## Integración automática en perfiles (v1.1)
+
+Si el **cargador maestro de Aeternalis** ya está instalado en Foroactivo para todas las páginas, el módulo reconoce exclusivamente las páginas de **perfil público**:
+
+- `/u123` (perfil corto de Foroactivo).
+- `/profile?mode=viewprofile&u=123` y `/profile.forum?mode=viewprofile&u=123`.
+
+Al visitar cualquiera de ellas, el maestro carga `js/folio/perfil-foroactivo.js` antes del visor, coloca un botón ornamentado «Registro de Armas y Dignidades» en el contenedor del perfil y abre el libro como ventana modal al pulsarlo. Si la plantilla es muy personalizada, el botón aparece fijo en una esquina, sin modificar el resto del perfil.
+
+**No hay que modificar las plantillas ni volver a pegar un cargador para habilitar el botón, siempre que el maestro ya esté activo**. Si no está instalado el maestro, se deben seguir las instrucciones de [INSTALACION_MAESTRO_AETERNALIS.md](INSTALACION_MAESTRO_AETERNALIS.md); editar GitHub no instala nada por sí solo en el foro.
+
+### Lectura de estadísticas reales
+
+El adaptador busca exclusivamente campos **visibles** de los perfiles públicos, con etiquetas exactas: FUE/Fuerza, VIT/Vitalidad, AGI/Agilidad, DES/Destreza, SIG/Sigilio, PER/Percepción, CAR/Carisma, INT/Inteligencia, MAG/Magia, SUE/Suerte, VOL/Voluntad y LOC/Locura.
+
+Admite registros `<dl><dt>Etiqueta</dt><dd>Valor</dd></dl>`, tablas de dos columnas y campos de plantilla con clases habituales de Foroactivo. Lee además nombre, raza, casa, origen, reino, orden, profesión, título, lema y avatar cuando estén expuestos por el perfil. Equipamiento declarado en campos con etiquetas como «Arma principal» se incorpora en modo descriptivo. Las distinciones se dejan vacías salvo que otro adaptador entregue únicamente las obtenidas.
+
+**Importante:** se trata de un puente conservador basado en el DOM público: puede que una skin personalizada utilice otros selectores o nombres de campo. Si un valor no se encuentra, se mantiene como «—», **no se inventa** ni se interpreta como cero. Tampoco se leen pestañas no cargadas mediante peticiones especiales. El adaptador se podrá afinar una vez se inspeccione la plantilla en el foro.
+
+### Verificación en una cuenta de prueba
+
+1. Abrir la URL de un usuario público, por ejemplo `https://aeternalis.foroactivo.com/u1` si ese ID existe.
+2. Comprobar que aparece el botón y que se abre el folio.
+3. Revisar en la pestaña de atributos que coincidan los números visibles de la hoja de personaje. Las ausencias deben salir como «—».
+4. Comprobar que la ventana se cierra con Escape, que el botón devuelve el foco y que el perfil normal permanece intacto.
+5. Comprobar el mismo perfil en móvil y confirmar que se ve un único folio con paginación.
+6. Si el botón no aparece, verificar en consola `window.AeternalisMaestro?.getStatus()` y confirmar que el JS maestro está cargado.
+
+**Sin acceso de edición al panel de Foroactivo, ni comprobación de su DOM final, no puede considerarse validado el funcionamiento en producción.** La integración desde GitHub es funcional en perfiles únicamente si el maestro está instalado y no existe bloqueo de carga por la plantilla.
+
+### Desactivación rápida
+
+Para desactivar completamente el acceso automático, cambiar `modules.folio` a `false` en `data/sistemas/maestro.json`; tras recargar, el maestro ya no mostrará ni cargará el folio. Los perfiles, su contenido y las fichas RPG permanecen intactos.
+
 ## Montaje
 
 ### Opción A: página independiente (sin alterar plantillas)

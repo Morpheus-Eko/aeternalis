@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.2';
+  var RELEASE='1.10.3';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -23,6 +23,11 @@
   function url(path,revision){return BASE+path+'?v='+encodeURIComponent(revision||config.release||RELEASE);}
   function enabled(key){return config.enabled[key]!==false;}
   function hasRoot(css){return !!doc.querySelector(css);}
+  function publicProfile(){
+    var path=window.location.pathname||'';
+    var query=new URLSearchParams(window.location.search||'');
+    return /^\/u\d+\/?$/.test(path)||(/^\/profile(?:\.forum)?\/?$/.test(path)&&query.get('mode')==='viewprofile');
+  }
   function status(name,value,detail){
     statuses[name]={state:value,detail:detail||'',at:new Date().toISOString()};
     if(value==='error')console.error(logPrefix,name,detail);
@@ -46,7 +51,7 @@
   }
   function run(name){
     var m=modules[name];
-    if(!ready||!m||!enabled(name)||statuses[name]||!hasRoot(m.root))return;
+    if(!ready||!m||!enabled(name)||statuses[name]||(!hasRoot(m.root)&&!(name==='folio'&&publicProfile())))return;
     if(name==='cartografo'&&!hasEditor)return;
     if(m.guard&&m.guard()){status(name,'existing','Se detectó una versión cargada previamente; evita duplicarla.');return;}
     status(name,'loading');
@@ -126,12 +131,18 @@
     guard:function(){var r=doc.getElementById('ae-medallero-app');return !!(r&&r.dataset.amLoaded&&r.dataset.amLoaded!=='error');},
     start:function(){return withStyles('css/medallero.css','ae-medallero-css-v11','js/medallero/visor.js','ae-medallero-js-v11','1.1.0');}
   };
-  // Folio heráldico del perfil: página independiente o botón con data-ae-folio-open.
-  // El módulo se mantiene aislado y NO escribe los campos RPG de Foroactivo.
+  // Folio heráldico: perfil público de Foroactivo, página con contenedor o botón.
+  // Un adaptador lee solo campos públicos e inserta el acceso si el maestro está activo.
   modules.folio={
     root:'#ae-folio-registro, [data-ae-folio-open]',
     guard:function(){var r=doc.getElementById('ae-folio-registro');return !!window.AeternalisRegistroArmasV1||!!(r&&r.dataset.aefrBoot==='ready');},
-    start:function(){return withStyles('css/folio-registro.css','ae-folio-css-v1','js/folio/registro.js','ae-folio-js-v1','1.0.0');}
+    start:function(){
+      return css('css/folio-registro.css','ae-folio-css-v11','1.1.0')
+        .then(function(){
+          return publicProfile() ? js('js/folio/perfil-foroactivo.js','ae-folio-perfil-v11','1.1.0') : undefined;
+        })
+        .then(function(){return js('js/folio/registro.js','ae-folio-js-v11','1.0.0');});
+    }
   };
   // Manual de bienvenida: sólo se activa en la publicación de Primeros Pasos.
   modules.primerosPasos={
