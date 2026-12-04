@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.1';
+  var RELEASE='1.10.2';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -125,6 +125,13 @@
     root:'#ae-medallero-app',
     guard:function(){var r=doc.getElementById('ae-medallero-app');return !!(r&&r.dataset.amLoaded&&r.dataset.amLoaded!=='error');},
     start:function(){return withStyles('css/medallero.css','ae-medallero-css-v11','js/medallero/visor.js','ae-medallero-js-v11','1.1.0');}
+  };
+  // Folio heráldico del perfil: página independiente o botón con data-ae-folio-open.
+  // El módulo se mantiene aislado y NO escribe los campos RPG de Foroactivo.
+  modules.folio={
+    root:'#ae-folio-registro, [data-ae-folio-open]',
+    guard:function(){var r=doc.getElementById('ae-folio-registro');return !!window.AeternalisRegistroArmasV1||!!(r&&r.dataset.aefrBoot==='ready');},
+    start:function(){return withStyles('css/folio-registro.css','ae-folio-css-v1','js/folio/registro.js','ae-folio-js-v1','1.0.0');}
   };
   // Manual de bienvenida: sólo se activa en la publicación de Primeros Pasos.
   modules.primerosPasos={
