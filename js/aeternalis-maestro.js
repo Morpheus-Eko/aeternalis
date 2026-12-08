@@ -77,6 +77,11 @@
     guard:function(){return !!window.AeternalisTablillasNarrativas;},
     start:function(){return withStyles('css/tablillas-rol-narrativas.css','ae-rp-narrativas-css-v10','js/tablillas-rol-narrativas.js','ae-rp-narrativas-js-v10','1.0.0');}
   };
+  // Tablillas especiales: CSS independiente, cargado solo donde aparece .aet-special.
+  modules.tablillasEspeciales={
+    root:'.aet-special',
+    start:function(){return css('css/tablillas-rol-especiales.css','ae-rp-especiales-css-v10','1.0.0');}
+  };
   modules.tablillasRol={
     root:'.ae-tablilla',
     guard:function(){return !!window.AeternalisTablillasRol;},
