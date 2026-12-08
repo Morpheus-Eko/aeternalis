@@ -527,5 +527,18 @@
     ],
     "excludedDrafts": "El apartado VIEJO ESQUEMA y los marcadores A/B/XXX no se consideran canon vigente; su contenido se conserva solo como evidencia histórica en el archivo de contextos.",
     "editorialNote": "Los detalles, PNJ, instituciones y porcentajes inferidos se identifican por su procedencia en las fichas, distinguidos de las crónicas."
+  },
+  "navalZafiroUpdate": {
+    "revision": "2026-12-08-marina-guardiavieja",
+    "document": "data/atlas/naval/accesos-marina-guardiavieja-v01.json",
+    "harbors": [
+      "place-055",
+      "place-057"
+    ],
+    "destinationToMarina": "place-054",
+    "marinaToLunaSeaHexes": 2,
+    "cianGraphUnchanged": true,
+    "existingMapPinsUnchanged": true,
+    "status": "incorporado"
   }
 }
