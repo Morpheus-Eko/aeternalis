@@ -624,7 +624,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-064",
           "title": "Ruinas de Latherion",
-          "description": "Ruinas de Latherion aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Las Ruinas de Latherion recuerdan un puerto que llegó a reunir mercancías de pueblos lejanos antes de ser arrasado por una coalición de piratas. Sus antiguos muelles, hoy quebrados, desaparecen entre raíces costeras, piedra caída y las mareas que avanzan sobre los almacenes.",
           "keywords": "Ruinas de Latherion · elenya-surkei · Ruinas / lugar histórico · Amarant",
           "links": [
             "razas:amarant",
@@ -637,8 +637,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Ruinas de Latherion aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Ruinas de Latherion, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Las Ruinas de Latherion recuerdan un puerto que llegó a reunir mercancías de pueblos lejanos antes de ser arrasado por una coalición de piratas. Sus antiguos muelles, hoy quebrados, desaparecen entre raíces costeras, piedra caída y las mareas que avanzan sobre los almacenes.",
+            "La llamada Masacre del Mar Rojo terminó con la vida mercantil del enclave. Los supervivientes lo abandonaron y desde entonces las guardianas Amarant vigilan su perímetro, impidiendo saqueos y expediciones imprudentes. No existe una población civil estable registrada.",
+            "Las patrullas conservan caminos de ronda junto a los restos de los embarcaderos y advierten de estructuras inestables y posibles peligros de la costa. La función histórica y la custodia proceden del lore nórin previo; los detalles de ruina y vigilancia son inferencias descriptivas."
           ],
           "meta": [
             [
@@ -718,7 +719,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-065",
           "title": "Fuerte Azgereth",
-          "description": "Fuerte Azgereth aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Fuerte Azgereth ocupa una elevación de la selva de los dominios Surkei, con murallas de piedra húmeda, escalones anchos y torres de observación abiertas sobre el follaje. Sus patios interiores permiten entrenar lanzas, arcos y formaciones en terrenos embarrados.",
           "keywords": "Fuerte Azgereth · elenya-surkei · Fortaleza / puesto de vigilancia · Amarant",
           "links": [
             "razas:amarant",
@@ -731,8 +732,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Fuerte Azgereth aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Fuerte Azgereth, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Fuerte Azgereth ocupa una elevación de la selva de los dominios Surkei, con murallas de piedra húmeda, escalones anchos y torres de observación abiertas sobre el follaje. Sus patios interiores permiten entrenar lanzas, arcos y formaciones en terrenos embarrados.",
+            "La guarnición almacena agua de lluvia, alimentos secos y armas preparadas contra la humedad. Los puestos exteriores se comunican mediante corredores vegetales y señales discretas; las instructoras reservan una parte de la jornada al reconocimiento de rutas que desaparecen bajo las crecidas.",
+            "Azgereth custodia el tránsito hacia territorios poco visitados y debe distribuir recursos entre guardias móviles y defensas permanentes. La forma arquitectónica y la rutina militar aquí descritas constituyen inferencia editorial."
           ],
           "meta": [
             [
@@ -769,7 +771,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -812,7 +814,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-066",
           "title": "Ruinas de las Lágrimas",
-          "description": "Ruinas de las Lágrimas aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Las Ruinas de las Lágrimas ocupan el lugar de la antigua Farathia, capital nórin famosa por sus riquezas y por la diversidad de quienes recorrían sus calles. Grandes construcciones derrumbadas sobresalen bajo una vegetación que ha cubierto avenidas y patios ceremoniales.",
           "keywords": "Ruinas de las Lágrimas · elenya-surkei · Ruinas / lugar histórico · Amarant",
           "links": [
             "razas:amarant",
@@ -824,8 +826,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Ruinas de las Lágrimas aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Ruinas de las Lágrimas, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Las Ruinas de las Lágrimas ocupan el lugar de la antigua Farathia, capital nórin famosa por sus riquezas y por la diversidad de quienes recorrían sus calles. Grandes construcciones derrumbadas sobresalen bajo una vegetación que ha cubierto avenidas y patios ceremoniales.",
+            "Las crónicas hablan de una catástrofe surgida dentro de la propia ciudad. Una miasma de procedencia desconocida hace peligroso penetrar en la zona y las Amarant mantienen un perímetro de exclusión para impedir el ingreso de curiosos y saqueadores.",
+            "No existe vida urbana organizada en las ruinas. Los nombres de plazas, reconstrucciones y rutas interiores serían necesariamente conjeturales; se conservan las referencias a Farathia y a la zona de exclusión del lore nórin existente."
           ],
           "meta": [
             [
@@ -899,7 +902,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-067",
           "title": "Bastión Heidrun",
-          "description": "Bastión Heidrun aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Bastión Heidrun protege uno de los corredores de riberas en el extremo de Punta Veneno. Sus muros de piedra y madera resistente se abren en terrazas de guardia, viviendas sobrias y embarcaderos capaces de atender pequeñas naves de patrulla.",
           "keywords": "Bastión Heidrun · elenya-surkei · Fortaleza / puesto de vigilancia · Amarant",
           "links": [
             "razas:amarant",
@@ -912,8 +915,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Bastión Heidrun aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Bastión Heidrun, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Bastión Heidrun protege uno de los corredores de riberas en el extremo de Punta Veneno. Sus muros de piedra y madera resistente se abren en terrazas de guardia, viviendas sobrias y embarcaderos capaces de atender pequeñas naves de patrulla.",
+            "Las compañías Surkei se relevan entre el bastión y los puestos del bosque, mientras armeros y carpinteras reparan protecciones, puentes y embarcaciones de río. Los desplazamientos requieren conocer los cambios de corriente y las rutas inundadas.",
+            "El enclave sostiene una defensa común con las comunidades de Veridia. Las posiciones de sus talleres y la distribución de sus dependencias son una ampliación editorial del bastión cartografiado."
           ],
           "meta": [
             [
@@ -954,7 +958,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -998,7 +1002,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-068",
           "title": "Guardia Zytheria",
-          "description": "Guardia Zytheria aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Guardia Zytheria se levanta como un recinto de vigilancia y reposo en uno de los pasos selváticos de Punta Veneno. Sus empalizadas cubiertas de musgo protegen almacenes secos, puestos de señales y un patio donde se comprueban el estado de los equipos antes de entrar en el bosque.",
           "keywords": "Guardia Zytheria · elenya-surkei · Fortaleza / puesto de vigilancia · Amarant",
           "links": [
             "razas:amarant",
@@ -1011,8 +1015,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Guardia Zytheria aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Guardia Zytheria, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Guardia Zytheria se levanta como un recinto de vigilancia y reposo en uno de los pasos selváticos de Punta Veneno. Sus empalizadas cubiertas de musgo protegen almacenes secos, puestos de señales y un patio donde se comprueban el estado de los equipos antes de entrar en el bosque.",
+            "Las guardianas Surkei patrullan sendas estrechas y riberas, acompañadas por rastreadoras que conocen los ciclos de lluvia y el comportamiento de los animales. Los viajeros dejan sus armas en registro cuando solicitan alojamiento y escuchan las advertencias de las centinelas antes de partir.",
+            "El puesto vive pendiente de los avisos que llegan desde Fohn’Veridan y Fuerte Azgereth; perder una señal durante una tormenta puede dejar aislada a una columna. Los detalles de funcionamiento y construcción son desarrollo editorial."
           ],
           "meta": [
             [
@@ -1049,7 +1054,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1092,7 +1097,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-069",
           "title": "Fohn’Veridan",
-          "description": "Fohn’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "Fohn’Veridan domina uno de los corredores fluviales de Punta Veneno. La capital de las Surkei está organizada mediante patios de armas, muelles ligeros y grandes salones de instrucción rodeados por jardines de vegetación densa. Las barcazas que suben el río abastecen los talleres y los destacamentos que parten hacia los fuertes del dominio.",
           "keywords": "Fohn’Veridan · elenya-surkei · Villa o pueblo · Amarant",
           "links": [
             "razas:amarant",
@@ -1105,8 +1110,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Fohn’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Fohn’Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Fohn’Veridan domina uno de los corredores fluviales de Punta Veneno. La capital de las Surkei está organizada mediante patios de armas, muelles ligeros y grandes salones de instrucción rodeados por jardines de vegetación densa. Las barcazas que suben el río abastecen los talleres y los destacamentos que parten hacia los fuertes del dominio.",
+            "La disciplina marca el ritmo de la ciudad: guardias en los embarcaderos, instructoras en los patios de lanza y escribas que ordenan turnos de relevo. Las familias de guerreras conservan estandartes y listas de servicio, mientras las artesanas producen protecciones, arcos y utensilios apropiados para la humedad del bosque.",
+            "Fohn’Veridan debe coordinar una red de puestos dispersos y sostener la defensa común con las Avari. Cada temporada de crecidas obliga a decidir entre mantener patrullas en los caminos o enviar tropas a proteger las caravanas. Sus instituciones y arquitectura son ampliaciones editoriales de la capital Surkei mencionada en el esquema."
           ],
           "meta": [
             [
@@ -1147,7 +1153,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1191,7 +1197,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-070",
           "title": "Torreón Ásdris",
-          "description": "Torreón Ásdris aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
+          "description": "El Torreón Ásdris emerge por encima de las copas de los árboles y utiliza varias plataformas escalonadas para observar los caminos de Punta Veneno. Su interior combina salas de señales, depósitos de flechas y una pequeña residencia de guardia.",
           "keywords": "Torreón Ásdris · elenya-surkei · Fortaleza / puesto de vigilancia · Amarant",
           "links": [
             "razas:amarant",
@@ -1204,8 +1210,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-surkei",
           "group": "Elenya",
           "paragraphs": [
-            "Torreón Ásdris aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).",
-            "En Torreón Ásdris, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "El Torreón Ásdris emerge por encima de las copas de los árboles y utiliza varias plataformas escalonadas para observar los caminos de Punta Veneno. Su interior combina salas de señales, depósitos de flechas y una pequeña residencia de guardia.",
+            "Las exploradoras Surkei practican la lectura de humo, aves y corrientes de viento antes de transmitir avisos hacia los fuertes cercanos. La torre sirve como escala para mensajeros que llevan órdenes entre Fohn’Veridan y las patrullas de la costa.",
+            "La vegetación que crece alrededor de sus cimientos requiere mantenimiento constante. Los edificios, puestos de señales y servicios son detalles editoriales aún pendientes de canon."
           ],
           "meta": [
             [
@@ -1242,7 +1249,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1285,7 +1292,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-071",
           "title": "Loth’Veridan",
-          "description": "Loth’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
+          "description": "Loth’Veridan se oculta entre arroyos y arboledas del dominio Avari, con viviendas elevadas sobre plataformas de madera y pequeños pasos de piedra que evitan los cauces temporales. El asentamiento recibe exploradoras que recorren la selva antes de regresar con noticias de animales y cambios de vegetación.",
           "keywords": "Loth’Veridan · elenya-avari · Villa o pueblo · Amarant",
           "links": [
             "razas:amarant",
@@ -1298,8 +1305,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-avari",
           "group": "Elenya",
           "paragraphs": [
-            "Loth’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
-            "En Loth’Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Loth’Veridan se oculta entre arroyos y arboledas del dominio Avari, con viviendas elevadas sobre plataformas de madera y pequeños pasos de piedra que evitan los cauces temporales. El asentamiento recibe exploradoras que recorren la selva antes de regresar con noticias de animales y cambios de vegetación.",
+            "Las cuidadoras almacenan hierbas, herramientas de herbolaria y alimento para las bestias que acompañan a los grupos de reconocimiento. Los patios de reunión sirven para revisar rutas y repartir tareas entre familias y aprendices.",
+            "Los habitantes deben decidir hasta dónde permitir el tránsito de forasteros sin alterar las zonas de crianza. La organización local y las edificaciones son una propuesta editorial."
           ],
           "meta": [
             [
@@ -1340,7 +1348,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1384,7 +1392,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-072",
           "title": "Alandra",
-          "description": "Alandra aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su acceso a la red fluvial de Verdanteyl está documentado en las cartas de navegación del Atlas.",
+          "description": "Alandra es el centro político de la Estratocracia de Elenya y punto de encuentro entre las tradiciones Surkei y Avari. La ciudad combina salas de asamblea, patios de entrenamiento y jardines donde se reúnen comitivas llegadas de ambos dominios.",
           "keywords": "Alandra · elenya-avari · Ciudad · Amarant",
           "links": [
             "razas:amarant",
@@ -1397,8 +1405,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-avari",
           "group": "Elenya",
           "paragraphs": [
-            "Alandra aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su acceso a la red fluvial de Verdanteyl está documentado en las cartas de navegación del Atlas.",
-            "En Alandra, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Alandra es el centro político de la Estratocracia de Elenya y punto de encuentro entre las tradiciones Surkei y Avari. La ciudad combina salas de asamblea, patios de entrenamiento y jardines donde se reúnen comitivas llegadas de ambos dominios.",
+            "El mando de las Akari se refleja en la coordinación de guardias, domadoras, exploradoras y equipos de aprovisionamiento. Los caminos hacia Punta Veneno y el Infierno Verde llegan a sus depósitos, donde se intercambian herramientas, alimento y noticias de las patrullas.",
+            "En la capital se negocian los turnos de defensa y el cuidado de los santuarios compartidos. La distribución de sus instalaciones es una inferencia artística a partir de la condición de capital y del doble origen cultural Amarant."
           ],
           "meta": [
             [
@@ -1439,7 +1448,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1483,7 +1492,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-073",
           "title": "Ris'Veridan",
-          "description": "Ris'Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
+          "description": "Ris’Veridan es uno de los principales centros Avari del Infierno Verde. Sus plazas se abren entre árboles enormes, con corrales sombreados, recintos de observación y embarcaderos ligeros donde llegan equipos de rastreo y provisiones.",
           "keywords": "Ris'Veridan · elenya-avari · Villa o pueblo · Amarant",
           "links": [
             "razas:amarant",
@@ -1496,8 +1505,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-avari",
           "group": "Elenya",
           "paragraphs": [
-            "Ris'Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
-            "En Ris'Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Ris’Veridan es uno de los principales centros Avari del Infierno Verde. Sus plazas se abren entre árboles enormes, con corrales sombreados, recintos de observación y embarcaderos ligeros donde llegan equipos de rastreo y provisiones.",
+            "Las domadoras instruyen a sus aprendices en el conocimiento de las especies del bosque, sus ciclos de crianza y los límites de los hábitats. Las asambleas de clan reúnen a encargadas de cuidados, caminos y santuarios, cada una con registros de animales y recorridos.",
+            "La ciudad protege los senderos que comunican con Loth’Veridan y Alandra. La distribución de instalaciones, las costumbres y los trabajos descritos son desarrollo editorial a partir de la identidad Avari."
           ],
           "meta": [
             [
@@ -1538,7 +1548,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -1582,7 +1592,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "elenya-place-078",
           "title": "Atalaya Éyniri",
-          "description": "Atalaya Éyniri aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
+          "description": "Atalaya Éyniri domina un espacio despejado por encima de una red de senderos Avari. Varias pasarelas de madera enlazan el torreón de observación con pequeños almacenes y refugios de exploradoras.",
           "keywords": "Atalaya Éyniri · elenya-avari · Fortaleza / puesto de vigilancia · Amarant",
           "links": [
             "razas:amarant",
@@ -1594,8 +1604,9 @@ window.AET_CODEX_DATA = {
           "regionId": "elenya-avari",
           "group": "Elenya",
           "paragraphs": [
-            "Atalaya Éyniri aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).",
-            "En Atalaya Éyniri, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras."
+            "Atalaya Éyniri domina un espacio despejado por encima de una red de senderos Avari. Varias pasarelas de madera enlazan el torreón de observación con pequeños almacenes y refugios de exploradoras.",
+            "Su guarnición combina vigías, domadoras y conocedoras de la fauna local. Las señales se transmiten hacia las comunidades del Infierno Verde cuando alguna manada se aproxima a los cultivos o cuando el tránsito por un paso resulta inseguro.",
+            "La atalaya proporciona avisos tempranos y hospedaje breve a quienes patrullan lejos de casa. Los detalles arquitectónicos, señales y autoridades son propuestas editoriales."
           ],
           "meta": [
             [
@@ -1628,7 +1639,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -2145,7 +2156,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "bergheim-place-011",
           "title": "Paso de Lory’ell",
-          "description": "Paso de Lory’ell pertenece a Bergheim · Montañas Guardianas. En su entorno de desfiladeros, roquedos y túneles conviven refugios de paso y portones vigilados, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condicion",
+          "description": "Paso de Lory’ell pertenece a Bergheim · Montañas Guardianas. En su entorno de desfiladeros, roquedos y túneles conviven refugios de paso y portones vigilados, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el",
           "keywords": "Paso de Lory’ell · bergheim-guardianas · Fortaleza / puesto de vigilancia · Montaraces",
           "paragraphs": [
             "Paso de Lory’ell pertenece a Bergheim · Montañas Guardianas. En su entorno de desfiladeros, roquedos y túneles conviven refugios de paso y portones vigilados, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
@@ -2195,7 +2206,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9600 habitantes (estimación editorial)"
+              "≈ 9.600 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3081,7 +3092,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "bergheim-place-024",
           "title": "Rhunorat",
-          "description": "Rhunorat pertenece a Bergheim · Montañas de las Bestias. En su entorno de cumbres nevadas, cotos de caza y mesetas conviven senderos de caza y refugios entre los clanes del sur, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida c",
+          "description": "Rhunorat pertenece a Bergheim · Montañas de las Bestias. En su entorno de cumbres nevadas, cotos de caza y mesetas conviven senderos de caza y refugios entre los clanes del sur, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana m",
           "keywords": "Rhunorat · bergheim-bestias · Villa o pueblo · Montaraces",
           "paragraphs": [
             "Rhunorat pertenece a Bergheim · Montañas de las Bestias. En su entorno de cumbres nevadas, cotos de caza y mesetas conviven senderos de caza y refugios entre los clanes del sur, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -3131,7 +3142,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3610,7 +3621,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-025",
           "title": "Salones Dorados",
-          "description": "Salones Dorados pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven arquitectura ceremonial y accesos de alta montaña, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida c",
+          "description": "Salones Dorados pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven arquitectura ceremonial y accesos de alta montaña, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana m",
           "keywords": "Salones Dorados · isilme-fallenor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Salones Dorados pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven arquitectura ceremonial y accesos de alta montaña, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -3660,7 +3671,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3696,7 +3707,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-079",
           "title": "Aurelith",
-          "description": "Aurelith pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sender",
+          "description": "Aurelith pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labo",
           "keywords": "Aurelith · isilme-fallenor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Aurelith pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -3746,7 +3757,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3782,7 +3793,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-080",
           "title": "Ifnolir",
-          "description": "Si Rhori’len es la joya, Ifnolir es el escudo. Lo primero que cualquier viajero avista, sin importar su procedencia, es una imponente muralla que sella por completo el paso. Erigida tras la cuarta era gracias a las huestes de esclavos capturados en la guerra, domina el horizonte. Afirmar que el paso es impenetrable sería mentir, pues cruzar a travé",
+          "description": "Si Rhori’len es la joya, Ifnolir es el escudo. Lo primero que cualquier viajero avista, sin importar su procedencia, es una imponente muralla que sella por completo el paso. Erigida tras la cuarta era gracias a las huestes de esclavos capturados en la guerra, domina el horizonte. Afirmar que el paso es impenetrable sería mentir, pues cruzar a través de las m",
           "keywords": "Ifnolir · isilme-galanor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Si Rhori’len es la joya, Ifnolir es el escudo. Lo primero que cualquier viajero avista, sin importar su procedencia, es una imponente muralla que sella por completo el paso. Erigida tras la cuarta era gracias a las huestes de esclavos capturados en la guerra, domina el horizonte. Afirmar que el paso es impenetrable sería mentir, pues cruzar a través de las montañas es posible; no obstante, la travesía es sumamente peligrosa, ya que un clima inclemente y una fauna despiadada actúan como un filtro natural para los pusilánimes.",
@@ -3832,7 +3843,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3929,7 +3940,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -3970,7 +3981,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-083",
           "title": "Essëa",
-          "description": "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de ",
+          "description": "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de Essëa más ",
           "keywords": "Essëa · isilme-galanor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de Essëa más allá de esos dominios, aunque eso no significa que carezcan de presencia en el reino.",
@@ -4020,7 +4031,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4060,7 +4071,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-084",
           "title": "Kale",
-          "description": "Kale es un enclave relativamente pequeño, fundado siglos atrás por mestizos que cruzaron el mar rumbo a Verdanteyl. Aquellos que decidieron quedarse fueron, en su mayoría, altos elfos que ansiaban la paz por encima de la guerra; por ende, hoy en día Kale se erige como uno de los rincones más pacíficos de todo el reino de Isilme. Sus habitantes se d",
+          "description": "Kale es un enclave relativamente pequeño, fundado siglos atrás por mestizos que cruzaron el mar rumbo a Verdanteyl. Aquellos que decidieron quedarse fueron, en su mayoría, altos elfos que ansiaban la paz por encima de la guerra; por ende, hoy en día Kale se erige como uno de los rincones más pacíficos de todo el reino de Isilme. Sus habitantes se dedican hab",
           "keywords": "Kale · isilme-galanor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Kale es un enclave relativamente pequeño, fundado siglos atrás por mestizos que cruzaron el mar rumbo a Verdanteyl. Aquellos que decidieron quedarse fueron, en su mayoría, altos elfos que ansiaban la paz por encima de la guerra; por ende, hoy en día Kale se erige como uno de los rincones más pacíficos de todo el reino de Isilme. Sus habitantes se dedican habitualmente a labores esenciales que abastecen las necesidades del reino, destacando sobre todo la caza en sus frondosos bosques y la generosa pesca que brindan las aguas del lago."
@@ -4115,7 +4126,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4156,7 +4167,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-085",
           "title": "Rhori’len",
-          "description": "La capital de Rhori’len resplandece como la llama eterna de la orgullosa raza élfica, reflejando en cada fachada esa devoción inquebrantable por la belleza que define a su gente. Dominando la ciudad se alza el castillo de Itharion: antaño, las leyendas cuentan que sus muros derramaban cascadas cristalinas en honor a Nyeru, su creadora; hoy, en camb",
+          "description": "La capital de Rhori’len resplandece como la llama eterna de la orgullosa raza élfica, reflejando en cada fachada esa devoción inquebrantable por la belleza que define a su gente. Dominando la ciudad se alza el castillo de Itharion: antaño, las leyendas cuentan que sus muros derramaban cascadas cristalinas en honor a Nyeru, su creadora; hoy, en cambio, los ca",
           "keywords": "Rhori’len · isilme-galanor · Ciudad · Altos elfos",
           "paragraphs": [
             "La capital de Rhori’len resplandece como la llama eterna de la orgullosa raza élfica, reflejando en cada fachada esa devoción inquebrantable por la belleza que define a su gente. Dominando la ciudad se alza el castillo de Itharion: antaño, las leyendas cuentan que sus muros derramaban cascadas cristalinas en honor a Nyeru, su creadora; hoy, en cambio, los cauces están secos, devorados por un manto de enredaderas que se aferran a la piedra año tras año. Coronando la fortaleza, la Llama de Anue brilla como un faro inalterable, ardiendo desde los albores mismos del culto de los altos elfos a su divinidad.",
@@ -4215,7 +4226,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4256,7 +4267,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-087",
           "title": "Syrann",
-          "description": "Syrann pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos",
+          "description": "Syrann pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor;",
           "keywords": "Syrann · isilme-fallenor · Villa o pueblo · Elfos",
           "paragraphs": [
             "Syrann pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -4306,7 +4317,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4342,7 +4353,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-088",
           "title": "Galathir",
-          "description": "Galathir pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sender",
+          "description": "Galathir pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labo",
           "keywords": "Galathir · isilme-fallenor · Villa o pueblo · Elfos",
           "paragraphs": [
             "Galathir pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -4392,7 +4403,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4428,7 +4439,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-089",
           "title": "Elv’Thilion",
-          "description": "Elv’Thilion pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sen",
+          "description": "Elv’Thilion pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de l",
           "keywords": "Elv’Thilion · isilme-fallenor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Elv’Thilion pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -4485,7 +4496,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4522,7 +4533,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-092",
           "title": "Ithar'iamil",
-          "description": "Datos o curiosidades: - Una enorme cantidad de personas (estimadas en algunos cientos de miles) viven como indígenas cobijados bajo el bosque lluvioso. Estos se dividen en tres tribus principales, los Konawe (hostiles y distribuidos principalmente al sureste del bosque), los Cozari (neutrales y distribuidos principalmente al noreste del bosque), y ",
+          "description": "Datos o curiosidades: - Una enorme cantidad de personas (estimadas en algunos cientos de miles) viven como indígenas cobijados bajo el bosque lluvioso. Estos se dividen en tres tribus principales, los Konawe (hostiles y distribuidos principalmente al sureste del bosque), los Cozari (neutrales y distribuidos principalmente al noreste del bosque), y los Nakozi",
           "keywords": "Ithar'iamil · isilme-ithariamil · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Datos o curiosidades: - Una enorme cantidad de personas (estimadas en algunos cientos de miles) viven como indígenas cobijados bajo el bosque lluvioso. Estos se dividen en tres tribus principales, los Konawe (hostiles y distribuidos principalmente al sureste del bosque), los Cozari (neutrales y distribuidos principalmente al noreste del bosque), y los Nakozi (pacíficos y distribuidos principalmente al noroeste del bosque). - En el Ducado de Reeve si bien la población predominante, por lejos, sigue siendo la humana, es el distrito con mayor porcentaje de habitantes de otras razas (sólo por debajo del sur del Ducado Zafiro). Esto ha conllevado a problemas con múltiples casas nobles (incluso de otros condados) y el miedo de muchos ciudadanos a que la situación atraiga a inquisidores.",
@@ -4579,7 +4590,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4300 habitantes (estimación editorial)"
+              "≈ 4.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4620,7 +4631,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-093",
           "title": "Bahía Calad",
-          "description": "Bahía Calad pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se desca",
+          "description": "Bahía Calad pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan biene",
           "keywords": "Bahía Calad · isilme-ithariamil · Puerto / localidad costera · Altos elfos",
           "paragraphs": [
             "Bahía Calad pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
@@ -4681,7 +4692,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17500 habitantes (estimación editorial)"
+              "≈ 17.500 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4719,7 +4730,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-094",
           "title": "Bahía Hirion",
-          "description": "Bahía Hirion pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se desc",
+          "description": "Bahía Hirion pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bien",
           "keywords": "Bahía Hirion · isilme-ithariamil · Lugar geográfico especial · Altos elfos",
           "paragraphs": [
             "Bahía Hirion pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
@@ -4776,7 +4787,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17500 habitantes (estimación editorial)"
+              "≈ 17.500 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4813,7 +4824,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-307",
           "title": "Aethelas",
-          "description": "Aethelas pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos d",
+          "description": "Aethelas pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; l",
           "keywords": "Aethelas · isilme-ithariamil · Asentamiento · Altos elfos",
           "paragraphs": [
             "Aethelas pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -4869,7 +4880,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4906,7 +4917,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-308",
           "title": "Baelwyn",
-          "description": "Baelwyn pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de",
+          "description": "Baelwyn pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la",
           "keywords": "Baelwyn · isilme-ithariamil · Asentamiento · Altos elfos",
           "paragraphs": [
             "Baelwyn pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -4962,7 +4973,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -4999,7 +5010,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-309",
           "title": "Sylvanis",
-          "description": "Sylvanis pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos d",
+          "description": "Sylvanis pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; l",
           "keywords": "Sylvanis · isilme-ithariamil · Asentamiento · Altos elfos",
           "paragraphs": [
             "Sylvanis pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5049,7 +5060,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5085,7 +5096,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-310",
           "title": "Elorian",
-          "description": "Elorian pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sendero",
+          "description": "Elorian pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor",
           "keywords": "Elorian · isilme-fallenor · Asentamiento · Altos elfos",
           "paragraphs": [
             "Elorian pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5141,7 +5152,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5178,7 +5189,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-311",
           "title": "Khal’doril",
-          "description": "Khal’doril pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y send",
+          "description": "Khal’doril pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de la",
           "keywords": "Khal’doril · isilme-fallenor · Asentamiento · Altos elfos",
           "paragraphs": [
             "Khal’doril pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5228,7 +5239,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5264,7 +5275,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-312",
           "title": "Eledhyn",
-          "description": "Eledhyn pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sendero",
+          "description": "Eledhyn pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor",
           "keywords": "Eledhyn · isilme-fallenor · Asentamiento · Altos elfos",
           "paragraphs": [
             "Eledhyn pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5314,7 +5325,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5350,7 +5361,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-313",
           "title": "Sytenth",
-          "description": "Sytenth pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sendero",
+          "description": "Sytenth pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor",
           "keywords": "Sytenth · isilme-fallenor · Asentamiento · Altos elfos",
           "paragraphs": [
             "Sytenth pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5400,7 +5411,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5436,7 +5447,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-314",
           "title": "Cyn’dorei",
-          "description": "Cyn’dorei pertenece a Reino de Isilme · Praderas de Galanor. En su entorno de praderas, bosques y pasos montañosos conviven posadas mercantiles, tala y el conflicto con Kale, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida coti",
+          "description": "Cyn’dorei pertenece a Reino de Isilme · Praderas de Galanor. En su entorno de praderas, bosques y pasos montañosos conviven posadas mercantiles, tala y el conflicto con Kale, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mant",
           "keywords": "Cyn’dorei · isilme-galanor · Asentamiento · Altos elfos",
           "paragraphs": [
             "Cyn’dorei pertenece a Reino de Isilme · Praderas de Galanor. En su entorno de praderas, bosques y pasos montañosos conviven posadas mercantiles, tala y el conflicto con Kale, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5497,7 +5508,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5539,7 +5550,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-315",
           "title": "Er’yelia",
-          "description": "Er’yelia pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos d",
+          "description": "Er’yelia pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; l",
           "keywords": "Er’yelia · isilme-ithariamil · Asentamiento · Altos elfos",
           "paragraphs": [
             "Er’yelia pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5599,7 +5610,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5637,7 +5648,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-319",
           "title": "Ouriler",
-          "description": "Ouriler pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de",
+          "description": "Ouriler pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la",
           "keywords": "Ouriler · isilme-ithariamil · Pueblo · Altos elfos",
           "paragraphs": [
             "Ouriler pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -5687,7 +5698,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5723,7 +5734,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-320",
           "title": "Bastión Fael’nir",
-          "description": "Bastión Fael’nir es una fortificación situada en las Praderas de Galanor, al este de las Cumbres de Thalindor y junto a los caminos que descienden hacia Ouriler y Er’yelia. El mapa 3.31 muestra su ubicación y los trazados terrestres que permiten alcanzar Rhori’len, Essëa, Ouriler y Er’yelia. Sus antecedentes históricos, habitantes y funciones milit",
+          "description": "Bastión Fael’nir es una fortificación situada en las Praderas de Galanor, al este de las Cumbres de Thalindor y junto a los caminos que descienden hacia Ouriler y Er’yelia. El mapa 3.31 muestra su ubicación y los trazados terrestres que permiten alcanzar Rhori’len, Essëa, Ouriler y Er’yelia. Sus antecedentes históricos, habitantes y funciones militares espec",
           "keywords": "Bastión Fael’nir · isilme-galanor · Bastión fortificado · Altos elfos",
           "paragraphs": [
             "Bastión Fael’nir es una fortificación situada en las Praderas de Galanor, al este de las Cumbres de Thalindor y junto a los caminos que descienden hacia Ouriler y Er’yelia. El mapa 3.31 muestra su ubicación y los trazados terrestres que permiten alcanzar Rhori’len, Essëa, Ouriler y Er’yelia. Sus antecedentes históricos, habitantes y funciones militares específicas quedan pendientes de desarrollo."
@@ -5771,7 +5782,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3800 habitantes (estimación editorial)"
+              "≈ 3.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -5922,7 +5933,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-001",
           "title": "Neithem",
-          "description": "Neithem pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven un Consejo de Sabios, exploraciones de Nox y el Lagoespejo, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a ",
+          "description": "Neithem pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven un Consejo de Sabios, exploraciones de Nox y el Lagoespejo, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos",
           "keywords": "Neithem · kargast-sierras · Ciudad · Enanos",
           "paragraphs": [
             "Neithem pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven un Consejo de Sabios, exploraciones de Nox y el Lagoespejo, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
@@ -5973,7 +5984,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6013,7 +6024,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-002",
           "title": "Vruhm",
-          "description": "Vruhm pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven túneles comerciales e intercambios vigilados con Ávalon, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pac",
+          "description": "Vruhm pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven túneles comerciales e intercambios vigilados con Ávalon, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el co",
           "keywords": "Vruhm · kargast-rocas · Ciudad · Enanos",
           "paragraphs": [
             "Vruhm pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven túneles comerciales e intercambios vigilados con Ávalon, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
@@ -6064,7 +6075,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6100,7 +6111,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-003",
           "title": "Dhalgrim",
-          "description": "Dhalgrim pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven pasos de gran altitud y galerías profundas, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el ",
+          "description": "Dhalgrim pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven pasos de gran altitud y galerías profundas, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y",
           "keywords": "Dhalgrim · kargast-sierras · Ciudad · Enanos",
           "paragraphs": [
             "Dhalgrim pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven pasos de gran altitud y galerías profundas, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
@@ -6151,7 +6162,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6191,7 +6202,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-004",
           "title": "La Torre Blanca",
-          "description": "La Torre Blanca pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de l",
+          "description": "La Torre Blanca pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la v",
           "keywords": "La Torre Blanca · kargast-sierras · Villa o pueblo · Enanos",
           "paragraphs": [
             "La Torre Blanca pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -6241,7 +6252,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6277,7 +6288,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-006",
           "title": "Colina Vorhel",
-          "description": "Colina Vorhel pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven escalones de piedra y fortines en un paso montañoso, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida coti",
+          "description": "Colina Vorhel pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven escalones de piedra y fortines en un paso montañoso, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mant",
           "keywords": "Colina Vorhel · kargast-rocas · Villa o pueblo · Enanos",
           "paragraphs": [
             "Colina Vorhel pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven escalones de piedra y fortines en un paso montañoso, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -6328,7 +6339,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6364,7 +6375,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-012",
           "title": "Reddas",
-          "description": "Reddas pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven valle fértil, orfebres y galerías de montaña, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los ",
+          "description": "Reddas pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven valle fértil, orfebres y galerías de montaña, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el",
           "keywords": "Reddas · kargast-valle · Ciudad · Enanos",
           "paragraphs": [
             "Reddas pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven valle fértil, orfebres y galerías de montaña, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
@@ -6425,7 +6436,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6463,7 +6474,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-014",
           "title": "Faro Durgath",
-          "description": "Faro Durgath pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven luz costera y embarcaciones que cruzan el comercio de los enanos, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se desc",
+          "description": "Faro Durgath pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven luz costera y embarcaciones que cruzan el comercio de los enanos, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bien",
           "keywords": "Faro Durgath · kargast-valle · Puerto / localidad costera · Enanos",
           "paragraphs": [
             "Faro Durgath pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven luz costera y embarcaciones que cruzan el comercio de los enanos, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
@@ -6524,7 +6535,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17200 habitantes (estimación editorial)"
+              "≈ 17.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6562,7 +6573,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-038",
           "title": "Fortaleza Vorhel",
-          "description": "Fortaleza Vorhel pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven bastiones de roca ante un acceso estratégico, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la def",
+          "description": "Fortaleza Vorhel pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven bastiones de roca ante un acceso estratégico, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condi",
           "keywords": "Fortaleza Vorhel · kargast-sierras · Fortaleza / puesto de vigilancia · Enanos",
           "paragraphs": [
             "Fortaleza Vorhel pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven bastiones de roca ante un acceso estratégico, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
@@ -6613,7 +6624,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6649,7 +6660,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-299",
           "title": "Ventia",
-          "description": "Ventia pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven hielo eterno y un monolito oscuro en sus minas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mant",
+          "description": "Ventia pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven hielo eterno y un monolito oscuro en sus minas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una r",
           "keywords": "Ventia · kargast-sierras · Asentamiento · Enanos",
           "paragraphs": [
             "Ventia pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven hielo eterno y un monolito oscuro en sus minas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -6700,7 +6711,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6200 habitantes (estimación editorial)"
+              "≈ 6.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6740,7 +6751,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-300",
           "title": "Minas de Rhoslekk",
-          "description": "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasific",
+          "description": "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del ",
           "keywords": "Minas de Rhoslekk · kargast-sierras · Complejo minero · Enanos",
           "paragraphs": [
             "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del mineral; el tránsito se ordena alrededor de pozos y pasajes fortificados.",
@@ -6791,7 +6802,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3900 habitantes (estimación editorial)"
+              "≈ 3.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6827,7 +6838,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-301",
           "title": "Minas de Dürnag",
-          "description": "Minas de Dürnag pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de",
+          "description": "Minas de Dürnag pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasifica",
           "keywords": "Minas de Dürnag · kargast-sierras · Complejo minero · Enanos",
           "paragraphs": [
             "Minas de Dürnag pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del mineral; el tránsito se ordena alrededor de pozos y pasajes fortificados.",
@@ -6878,7 +6889,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3900 habitantes (estimación editorial)"
+              "≈ 3.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -6914,7 +6925,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-302",
           "title": "Viejo Gündhor",
-          "description": "Viejo Gündhor pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y sendero",
+          "description": "Viejo Gündhor pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor",
           "keywords": "Viejo Gündhor · kargast-rocas · Asentamiento · Enanos",
           "paragraphs": [
             "Viejo Gündhor pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -6965,7 +6976,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7001,7 +7012,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-303",
           "title": "Vallepiedra",
-          "description": "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos ",
+          "description": "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; ",
           "keywords": "Vallepiedra · kargast-rocas · Asentamiento · Enanos",
           "paragraphs": [
             "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -7052,7 +7063,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7088,7 +7099,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-304",
           "title": "Kinnor",
-          "description": "Kinnor pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la ",
+          "description": "Kinnor pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotid",
           "keywords": "Kinnor · kargast-sierras · Asentamiento · Enanos",
           "paragraphs": [
             "Kinnor pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -7138,7 +7149,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7174,7 +7185,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "kargast-place-305",
           "title": "Rinnos",
-          "description": "Rinnos pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven cría de Craneopiedras y los concursos de la Gran Barba, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la ",
+          "description": "Rinnos pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven cría de Craneopiedras y los concursos de la Gran Barba, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotid",
           "keywords": "Rinnos · kargast-valle · Asentamiento · Enanos",
           "paragraphs": [
             "Rinnos pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven cría de Craneopiedras y los concursos de la Gran Barba, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -7235,7 +7246,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7504,7 +7515,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-026",
           "title": "Colinabruma",
-          "description": "En lo alto de una colina y cerca de donde nace el río Kyder se asienta un modesto pueblo fluvial, oculto entre la niebla septentrional. Colinabruma es conocido por ser receloso y misterioso, albergando distintas creencias que suelen alejarse de la vista de la iglesia. Sus habitantes llevan linternas de cristal ahumado atadas al cinturón y suelen ha",
+          "description": "En lo alto de una colina y cerca de donde nace el río Kyder se asienta un modesto pueblo fluvial, oculto entre la niebla septentrional. Colinabruma es conocido por ser receloso y misterioso, albergando distintas creencias que suelen alejarse de la vista de la iglesia. Sus habitantes llevan linternas de cristal ahumado atadas al cinturón y suelen hablar en vo",
           "keywords": "Colinabruma · avalon-bosqueniebla · Villa o pueblo · Humanos",
           "paragraphs": [
             "En lo alto de una colina y cerca de donde nace el río Kyder se asienta un modesto pueblo fluvial, oculto entre la niebla septentrional. Colinabruma es conocido por ser receloso y misterioso, albergando distintas creencias que suelen alejarse de la vista de la iglesia. Sus habitantes llevan linternas de cristal ahumado atadas al cinturón y suelen hablar en voz muy baja, utilizando silbatos de hueso para llamarse a distancia."
@@ -7553,7 +7564,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7593,7 +7604,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-027",
           "title": "Engerfrost",
-          "description": "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesi",
+          "description": "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido ",
           "keywords": "Engerfrost · avalon-bosqueniebla · Villa o pueblo · Humanos",
           "paragraphs": [
             "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido al hallazgo de una pequeña mina de Piedra Umbra, escondida entre sus clásicas minas de carbón."
@@ -7642,7 +7653,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7733,7 +7744,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7773,7 +7784,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-029",
           "title": "Atanner",
-          "description": "Atanner pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven minas y deslizamientos de rocas en los accesos, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor;",
+          "description": "Atanner pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven minas y deslizamientos de rocas en los accesos, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida c",
           "keywords": "Atanner · avalon-llanuras · Villa o pueblo · Humanos",
           "paragraphs": [
             "Atanner pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven minas y deslizamientos de rocas en los accesos, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -7824,7 +7835,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7916,7 +7927,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -7956,7 +7967,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-031",
           "title": "Nyde",
-          "description": "Nyde pertenece a Teocracia de Ávalon · Sacro Imperio de Arcadia. En su entorno de bosque lluvioso, montes y valles conviven bosques explotados por gremios rivales y cargas tributarias, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la",
+          "description": "Nyde pertenece a Teocracia de Ávalon · Sacro Imperio de Arcadia. En su entorno de bosque lluvioso, montes y valles conviven bosques explotados por gremios rivales y cargas tributarias, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida coti",
           "keywords": "Nyde · avalon-reeve · Villa o pueblo · Humanos",
           "paragraphs": [
             "Nyde pertenece a Teocracia de Ávalon · Sacro Imperio de Arcadia. En su entorno de bosque lluvioso, montes y valles conviven bosques explotados por gremios rivales y cargas tributarias, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -8007,7 +8018,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8099,7 +8110,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8139,7 +8150,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-033",
           "title": "Alto Reeve",
-          "description": "Erigida sobre una meseta rocosa que domina el nacimiento del Río Reeve y los confines del Bosque Lluvioso, Alto Reeve es una ciudad de elegancia aristocrática y arquitectura refinada por su marcada influencia élfica (Sinhair & Altos Elfos). Sus edificaciones combinan muros de piedra clara con techos empinados de trabajada madera oscura. Rodeada de ",
+          "description": "Erigida sobre una meseta rocosa que domina el nacimiento del Río Reeve y los confines del Bosque Lluvioso, Alto Reeve es una ciudad de elegancia aristocrática y arquitectura refinada por su marcada influencia élfica (Sinhair & Altos Elfos). Sus edificaciones combinan muros de piedra clara con techos empinados de trabajada madera oscura. Rodeada de jardines c",
           "keywords": "Alto Reeve · avalon-reeve · Ciudad · Humanos",
           "paragraphs": [
             "Erigida sobre una meseta rocosa que domina el nacimiento del Río Reeve y los confines del Bosque Lluvioso, Alto Reeve es una ciudad de elegancia aristocrática y arquitectura refinada por su marcada influencia élfica (Sinhair & Altos Elfos). Sus edificaciones combinan muros de piedra clara con techos empinados de trabajada madera oscura. Rodeada de jardines colgantes y arboledas domesticadas, proyecta una imagen de riqueza, orden y sofisticación cortesana, que la posiciona como la ciudad mas bella del reino, sólo por detrás de Puerto del Sol."
@@ -8188,7 +8199,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94300 habitantes (estimación editorial)"
+              "≈ 94.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8278,7 +8289,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 27300 habitantes (estimación editorial)"
+              "≈ 27.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8318,7 +8329,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-035",
           "title": "Bajo Reeve",
-          "description": "Es, con diferencia, el pueblo con más habitantes de Ávalon, lo cual ha sido posible gracias a su beneficiosa conexión y posición en el corazón del ducado. Esta localidad fluvial también es conocida por sus enormes molinos de agua y sus talleres de carpintería pesada, así como por ser un gran corazón económico del reino gracias a las constantes cara",
+          "description": "Es, con diferencia, el pueblo con más habitantes de Ávalon, lo cual ha sido posible gracias a su beneficiosa conexión y posición en el corazón del ducado. Esta localidad fluvial también es conocida por sus enormes molinos de agua y sus talleres de carpintería pesada, así como por ser un gran corazón económico del reino gracias a las constantes caravanas merc",
           "keywords": "Bajo Reeve · avalon-reeve · Villa o pueblo · Humanos",
           "paragraphs": [
             "Es, con diferencia, el pueblo con más habitantes de Ávalon, lo cual ha sido posible gracias a su beneficiosa conexión y posición en el corazón del ducado. Esta localidad fluvial también es conocida por sus enormes molinos de agua y sus talleres de carpintería pesada, así como por ser un gran corazón económico del reino gracias a las constantes caravanas mercantes que cruzan por sus caminos, haciendo parecer que se trate de un pueblo que nunca duerme."
@@ -8373,7 +8384,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8414,7 +8425,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-036",
           "title": "Fuerte Hydell",
-          "description": "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, ",
+          "description": "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos ",
           "keywords": "Fuerte Hydell · avalon-llanuras · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
@@ -8471,7 +8482,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8512,7 +8523,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-037",
           "title": "Archlond",
-          "description": "Archlond pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven caballeros, cuadras, campos de cereal y convoyes del Hylain, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que ",
+          "description": "Archlond pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven caballeros, cuadras, campos de cereal y convoyes del Hylain, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territo",
           "keywords": "Archlond · avalon-llanuras · Ciudad · Humanos",
           "paragraphs": [
             "Archlond pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven caballeros, cuadras, campos de cereal y convoyes del Hylain, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
@@ -8563,7 +8574,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94300 habitantes (estimación editorial)"
+              "≈ 94.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8603,7 +8614,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-039",
           "title": "Puerto Volker",
-          "description": "La enorme capital de las tierras de la niebla se levanta sobre un enorme acantilado, en forma de cuña, siendo el Castillo de la Bruma quien corona tal formación. El pueblo y sus habitantes se desarrollan hacia abajo hasta llegar a la costa, donde el gran puerto recibe un sin número de barcos mercantes, militares, y otros de dudosa procedencia. El e",
+          "description": "La enorme capital de las tierras de la niebla se levanta sobre un enorme acantilado, en forma de cuña, siendo el Castillo de la Bruma quien corona tal formación. El pueblo y sus habitantes se desarrollan hacia abajo hasta llegar a la costa, donde el gran puerto recibe un sin número de barcos mercantes, militares, y otros de dudosa procedencia. El estilo de l",
           "keywords": "Puerto Volker · avalon-isla-reina · Puerto / localidad costera · Humanos",
           "paragraphs": [
             "La enorme capital de las tierras de la niebla se levanta sobre un enorme acantilado, en forma de cuña, siendo el Castillo de la Bruma quien corona tal formación. El pueblo y sus habitantes se desarrollan hacia abajo hasta llegar a la costa, donde el gran puerto recibe un sin número de barcos mercantes, militares, y otros de dudosa procedencia. El estilo de la capital destaca de sobremanera por sobre el resto de localidades del ducado principalmente por su aspecto elegante, frío y oscuro, el cual se realza por sobre la oscuridad que lo envuelve todo., y del reino en sí; sus construcciones más importantes están hechas de a partir de piedra negra, adornada con gárgolas de hierro fundido, incluso las más altas normalmente están unidas por pasadizos cubiertos que comunican los pisos superiores, con el supuesto objetivo de evitar la bruma. No es infrecuente ver a sus nobles cerca del castillo de los duques, vestidos con sus largos abrigos oscuros y siempre, o con un bastón de madera tallado como muestra de status, o una sombrilla reforzada para protegerse en caso de lluvia."
@@ -8658,7 +8669,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8756,7 +8767,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8797,7 +8808,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-041",
           "title": "Lothom",
-          "description": "A pesar de ser una localidad relativamente humilde, Lothom es el pueblo más grande y más habitado del ducado, gracias a su posición estratégica y su puerto que funciona como lugar de reposo para los barcos que navegan buscando la seguridad del Estrecho Brumoso. Está construido casi enteramente con troncos sin descortezar, lo que hace que el pueblo ",
+          "description": "A pesar de ser una localidad relativamente humilde, Lothom es el pueblo más grande y más habitado del ducado, gracias a su posición estratégica y su puerto que funciona como lugar de reposo para los barcos que navegan buscando la seguridad del Estrecho Brumoso. Está construido casi enteramente con troncos sin descortezar, lo que hace que el pueblo parezca fu",
           "keywords": "Lothom · avalon-bosqueniebla · Villa o pueblo · Humanos",
           "paragraphs": [
             "A pesar de ser una localidad relativamente humilde, Lothom es el pueblo más grande y más habitado del ducado, gracias a su posición estratégica y su puerto que funciona como lugar de reposo para los barcos que navegan buscando la seguridad del Estrecho Brumoso. Está construido casi enteramente con troncos sin descortezar, lo que hace que el pueblo parezca fundirse con la espesura del Bosqueniebla."
@@ -8846,7 +8857,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8886,7 +8897,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-042",
           "title": "Faro Crepuscular",
-          "description": "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia,",
+          "description": "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de ",
           "keywords": "Faro Crepuscular · avalon-bosqueniebla · Puerto / localidad costera · Humanos",
           "paragraphs": [
             "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de importación como de exportación. Así mismo, esto no los protege de los granujas en altamar, puesto que es sabido que las embarcaciones cuando cometen el error de adentrarse en el mar demasiado hacia el sur, se exponen al asalto de piratas una vez que pierden de vista las costas."
@@ -8941,7 +8952,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -8978,7 +8989,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-043",
           "title": "Puerto del Ahogado",
-          "description": "Es un pueblo decadente que funciona como puerto de entrada a las tierras de la niebla. Sus muelles están sostenidos por pilares de piedra y madera, cubiertos de percebes, y sus casas suelen tener balcones de hierro forjado oxidado, pero su posición estratégica para caravanas mercantes hizo que su la localidad creciese de sobremanera, hasta que hace",
+          "description": "Es un pueblo decadente que funciona como puerto de entrada a las tierras de la niebla. Sus muelles están sostenidos por pilares de piedra y madera, cubiertos de percebes, y sus casas suelen tener balcones de hierro forjado oxidado, pero su posición estratégica para caravanas mercantes hizo que su la localidad creciese de sobremanera, hasta que hace dosciento",
           "keywords": "Puerto del Ahogado · avalon-bosqueniebla · Puerto / localidad costera · Humanos",
           "paragraphs": [
             "Es un pueblo decadente que funciona como puerto de entrada a las tierras de la niebla. Sus muelles están sostenidos por pilares de piedra y madera, cubiertos de percebes, y sus casas suelen tener balcones de hierro forjado oxidado, pero su posición estratégica para caravanas mercantes hizo que su la localidad creciese de sobremanera, hasta que hace doscientos años la familia de los actuales barones, para proteger sus dominios ante una treta de piratas, derribaron decenas de barcos antes de que estos tocasen tierra, sin discriminar entre mercantes o piratas. El sin número de cuerpos que ese día quedaron flotando en el mar, fue lo que le dió el nombre al poblado."
@@ -9033,7 +9044,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9074,7 +9085,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-044",
           "title": "Fuerte Elyssfor",
-          "description": "Se trata de un pequeña pero robusta fortaleza gobernada por el mismo linaje que rige sobre Puerto del Ahogado. Posee una serie de torres con una ligera inclinación hacia adelante, hechas de piedra, madera y basalto negro. Tras la batalla de los mil ahogados, la influencia y el poder de los nobles de la zona creció tanto que levantaron un fuerte en ",
+          "description": "Se trata de un pequeña pero robusta fortaleza gobernada por el mismo linaje que rige sobre Puerto del Ahogado. Posee una serie de torres con una ligera inclinación hacia adelante, hechas de piedra, madera y basalto negro. Tras la batalla de los mil ahogados, la influencia y el poder de los nobles de la zona creció tanto que levantaron un fuerte en Isla Negra",
           "keywords": "Fuerte Elyssfor · avalon-isla-negra · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Se trata de un pequeña pero robusta fortaleza gobernada por el mismo linaje que rige sobre Puerto del Ahogado. Posee una serie de torres con una ligera inclinación hacia adelante, hechas de piedra, madera y basalto negro. Tras la batalla de los mil ahogados, la influencia y el poder de los nobles de la zona creció tanto que levantaron un fuerte en Isla Negra para controlar estratégicamente el estrecho que llevaba hacia la capital. El pueblo y sus habitantes llegaron años después, ampliando el reconocimiento terrestre y encontrando importantes yacimientos de cobre y estaño."
@@ -9129,7 +9140,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9170,7 +9181,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-045",
           "title": "Monasterio Celendyr",
-          "description": "Monasterio Celendyr pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven su clausura religiosa y el tránsito de peregrinos por las Llanuras, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hor",
+          "description": "Monasterio Celendyr pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven su clausura religiosa y el tránsito de peregrinos por las Llanuras, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comune",
           "keywords": "Monasterio Celendyr · avalon-llanuras · Villa o pueblo · Humanos",
           "paragraphs": [
             "Monasterio Celendyr pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven su clausura religiosa y el tránsito de peregrinos por las Llanuras, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -9227,7 +9238,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9315,7 +9326,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9351,7 +9362,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-047",
           "title": "Cyder",
-          "description": "Cyder pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven los grandes huertos de verduras y una rivalidad conocida con Kyder, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y ",
+          "description": "Cyder pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven los grandes huertos de verduras y una rivalidad conocida con Kyder, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos d",
           "keywords": "Cyder · avalon-llanuras · Villa o pueblo · Humanos",
           "paragraphs": [
             "Cyder pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven los grandes huertos de verduras y una rivalidad conocida con Kyder, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
@@ -9408,7 +9419,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9445,7 +9456,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-048",
           "title": "Atalaya del Búho",
-          "description": "Se trata de un pequeño fuerte con una característica torre de gran altura, sobre la cual descansa una estatua grande de madera negra con forma de búho. Su creación estuvo a cargo de una antigua familia de linaje noble que gobernaba en Belluart, y se construyó para poseer un puesto de avanzada que permitiese tener cierto control sobre los ataques y ",
+          "description": "Se trata de un pequeño fuerte con una característica torre de gran altura, sobre la cual descansa una estatua grande de madera negra con forma de búho. Su creación estuvo a cargo de una antigua familia de linaje noble que gobernaba en Belluart, y se construyó para poseer un puesto de avanzada que permitiese tener cierto control sobre los ataques y movimiento",
           "keywords": "Atalaya del Búho · avalon-reeve · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Se trata de un pequeño fuerte con una característica torre de gran altura, sobre la cual descansa una estatua grande de madera negra con forma de búho. Su creación estuvo a cargo de una antigua familia de linaje noble que gobernaba en Belluart, y se construyó para poseer un puesto de avanzada que permitiese tener cierto control sobre los ataques y movimientos de los Konawe. Actualmente la Atalaya del Búho cuenta con un pequeño pueblo adherido (principalmente familias de soldados y guardabosques) con murallas fortificadas; y su propósito, ahora a manos de nuevos Barones, se mantiene."
@@ -9494,7 +9505,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9534,7 +9545,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-049",
           "title": "Fortaleza del Alba",
-          "description": "Se trata de una titánica ciudad protegida por tres colosales murallas que forman los tres distritos de la ciudad. En el centro convive la alta nobleza junto al castillo del emperador, el cual inspira el nombre de la ciudad. Después del primer muro se encuentra un gran territorio compartido por la baja nobleza y los trabajadores de mas alto nivel, c",
+          "description": "Se trata de una titánica ciudad protegida por tres colosales murallas que forman los tres distritos de la ciudad. En el centro convive la alta nobleza junto al castillo del emperador, el cual inspira el nombre de la ciudad. Después del primer muro se encuentra un gran territorio compartido por la baja nobleza y los trabajadores de mas alto nivel, como artesa",
           "keywords": "Fortaleza del Alba · avalon-llanuras · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Se trata de una titánica ciudad protegida por tres colosales murallas que forman los tres distritos de la ciudad. En el centro convive la alta nobleza junto al castillo del emperador, el cual inspira el nombre de la ciudad. Después del primer muro se encuentra un gran territorio compartido por la baja nobleza y los trabajadores de mas alto nivel, como artesanos, escribas, galenos, mercantes y otros; mientras que en el círculo más exterior se acumulan los más pobres, los abandonados, los enfermos y endeudados, los delincuentes y estafadores, básicamente lo que muchos consideran la escoria de la humanidad."
@@ -9589,7 +9600,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9684,7 +9695,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9782,7 +9793,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9880,7 +9891,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -9921,7 +9932,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-053",
           "title": "Decamino",
-          "description": "Se trata de un asentamiento interior en la isla, rodeado de colinas ondulantes cultivadas con viñedos y plantaciones de cítricos que aprovechan el clima templado. En su borde más occidental se encuentra un enorme faro que ayuda a guiar a los barcos que se aventuran por los mares cercanos al archipiélago, y en la base de la gran torre se encuentra u",
+          "description": "Se trata de un asentamiento interior en la isla, rodeado de colinas ondulantes cultivadas con viñedos y plantaciones de cítricos que aprovechan el clima templado. En su borde más occidental se encuentra un enorme faro que ayuda a guiar a los barcos que se aventuran por los mares cercanos al archipiélago, y en la base de la gran torre se encuentra un gran pal",
           "keywords": "Decamino · avalon-zafiro-norte · Villa o pueblo · Humanos",
           "paragraphs": [
             "Se trata de un asentamiento interior en la isla, rodeado de colinas ondulantes cultivadas con viñedos y plantaciones de cítricos que aprovechan el clima templado. En su borde más occidental se encuentra un enorme faro que ayuda a guiar a los barcos que se aventuran por los mares cercanos al archipiélago, y en la base de la gran torre se encuentra un gran palomar, utilizado para informar a la capital, y con máxima eficiencia, cualquier avistamientos sospechoso."
@@ -9970,7 +9981,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10067,7 +10078,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10108,7 +10119,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-055",
           "title": "Marina",
-          "description": "Así como Reeve tiene la ciudad más bella del reino, la isla Zafiro cuenta, según muchos artistas y músicos, con el pueblo más bello de Ávalon: Marina (y el más poblado de todos, superado solamente por Bajo Reeve), pero la belleza no es su único atractivo, pues el pueblo cuenta con un comercio que poco envidia al de las grandes capitales, esto graci",
+          "description": "Así como Reeve tiene la ciudad más bella del reino, la isla Zafiro cuenta, según muchos artistas y músicos, con el pueblo más bello de Ávalon: Marina (y el más poblado de todos, superado solamente por Bajo Reeve), pero la belleza no es su único atractivo, pues el pueblo cuenta con un comercio que poco envidia al de las grandes capitales, esto gracias a su pr",
           "keywords": "Marina · avalon-zafiro-sur · Puerto / localidad costera · Humanos",
           "paragraphs": [
             "Así como Reeve tiene la ciudad más bella del reino, la isla Zafiro cuenta, según muchos artistas y músicos, con el pueblo más bello de Ávalon: Marina (y el más poblado de todos, superado solamente por Bajo Reeve), pero la belleza no es su único atractivo, pues el pueblo cuenta con un comercio que poco envidia al de las grandes capitales, esto gracias a su privilegiada posición entre dos titanes del comercio marítimo."
@@ -10163,7 +10174,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10204,7 +10215,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-056",
           "title": "Bosquemiel",
-          "description": "Bosquemiel pertenece a Teocracia de Ávalon · Ducado Zafiro. En su entorno de costa templada, bosques y terrenos de cultivo conviven bosques de floración abundante y colmenares, con edificaciones adaptadas al clima y a la actividad de la región. No se trata de una sola plaza urbana: los lugares de residencia y trabajo se dispersan entre caminos, cam",
+          "description": "Bosquemiel pertenece a Teocracia de Ávalon · Ducado Zafiro. En su entorno de costa templada, bosques y terrenos de cultivo conviven bosques de floración abundante y colmenares, con edificaciones adaptadas al clima y a la actividad de la región. No se trata de una sola plaza urbana: los lugares de residencia y trabajo se dispersan entre caminos, campos y encl",
           "keywords": "Bosquemiel · avalon-zafiro-sur · Comarca o región habitada · Humanos",
           "paragraphs": [
             "Bosquemiel pertenece a Teocracia de Ávalon · Ducado Zafiro. En su entorno de costa templada, bosques y terrenos de cultivo conviven bosques de floración abundante y colmenares, con edificaciones adaptadas al clima y a la actividad de la región. No se trata de una sola plaza urbana: los lugares de residencia y trabajo se dispersan entre caminos, campos y enclaves donde las comunidades intercambian recursos.",
@@ -10254,7 +10265,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 27300 habitantes (estimación editorial)"
+              "≈ 27.300 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10290,7 +10301,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-057",
           "title": "Guardiavieja",
-          "description": "Se trata de un viejo fortín pensado para proteger la entrada del Estrecho Almíbar frente a los ataques piratas. Actualmente cuenta con un pueblo adosado en el que residen tanto soldados como granjeros y apicultores. Cuenta con su propia flota pequeña y se encarga de proteger tanto el mar como a las comunidades que viven en el noroeste del Bosquemie",
+          "description": "Se trata de un viejo fortín pensado para proteger la entrada del Estrecho Almíbar frente a los ataques piratas. Actualmente cuenta con un pueblo adosado en el que residen tanto soldados como granjeros y apicultores. Cuenta con su propia flota pequeña y se encarga de proteger tanto el mar como a las comunidades que viven en el noroeste del Bosquemiel.",
           "keywords": "Guardiavieja · avalon-zafiro-sur · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Se trata de un viejo fortín pensado para proteger la entrada del Estrecho Almíbar frente a los ataques piratas. Actualmente cuenta con un pueblo adosado en el que residen tanto soldados como granjeros y apicultores. Cuenta con su propia flota pequeña y se encarga de proteger tanto el mar como a las comunidades que viven en el noroeste del Bosquemiel."
@@ -10345,7 +10356,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10386,7 +10397,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-058",
           "title": "Torres Viejas",
-          "description": "Inicialmente creado como un puesto de avanzada para defender la eventual entrada marítima del este de Engerlass, se volvió rápidamente inutil con los años, no sólo por el frío extremo, sino porque los piratas casi nunca frecuentaron rutas tan hostiles, ni siquiera por la preciada Piedra Umbra de la mina norteña. Es por ello que se transformó en un ",
+          "description": "Inicialmente creado como un puesto de avanzada para defender la eventual entrada marítima del este de Engerlass, se volvió rápidamente inutil con los años, no sólo por el frío extremo, sino porque los piratas casi nunca frecuentaron rutas tan hostiles, ni siquiera por la preciada Piedra Umbra de la mina norteña. Es por ello que se transformó en un recinto ca",
           "keywords": "Torres Viejas · avalon-isla-reina · Villa o pueblo · Humanos",
           "paragraphs": [
             "Inicialmente creado como un puesto de avanzada para defender la eventual entrada marítima del este de Engerlass, se volvió rápidamente inutil con los años, no sólo por el frío extremo, sino porque los piratas casi nunca frecuentaron rutas tan hostiles, ni siquiera por la preciada Piedra Umbra de la mina norteña. Es por ello que se transformó en un recinto carcelario de renombre por su dureza y el pueblo que se formó alrededor se terminó quedando para dar origen a un lugar lleno de leyendas y secretos resguardados por extraños habitantes de miradas esquivas y piel cetrina"
@@ -10441,7 +10452,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -10482,7 +10493,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-103",
           "title": "Belluart",
-          "description": "Además de ser la localidad más meridional del Ducado de Reeve, Belluart es conocido por ser el único puerto del bosque lluvioso. A pesar de su modestia, este pueblo mantiene una importancia estratégica enorme dentro del comercio del reino y principalmente del ducado, teniendo constantes llegadas de mercancías tanto de Faro Durgath (enanos del Reino",
+          "description": "Además de ser la localidad más meridional del Ducado de Reeve, Belluart es conocido por ser el único puerto del bosque lluvioso. A pesar de su modestia, este pueblo mantiene una importancia estratégica enorme dentro del comercio del reino y principalmente del ducado, teniendo constantes llegadas de mercancías tanto de Faro Durgath (enanos del Reino de Kargas",
           "keywords": "Belluart · avalon-reeve · Puerto y localidad · Humanos",
           "paragraphs": [
             "Además de ser la localidad más meridional del Ducado de Reeve, Belluart es conocido por ser el único puerto del bosque lluvioso. A pesar de su modestia, este pueblo mantiene una importancia estratégica enorme dentro del comercio del reino y principalmente del ducado, teniendo constantes llegadas de mercancías tanto de Faro Durgath (enanos del Reino de Kargast) y de Vatnar (montaraces del Reino de Bergheim), además de los barcos que vienen de Puerto del Sol y Fortaleza del Alba, con mercantes que prefieren evitar el paso del bosque para evitar a los Konawe que Atalaya del Búho no ha podido controlar."
@@ -10537,7 +10548,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 18100 habitantes (estimación editorial)"
+              "≈ 18.100 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11155,11 +11166,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-074",
           "title": "Fedethrill",
-          "description": "Fedethrill figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una po",
+          "description": "Fedethrill es una de las principales sedes Vah’Irak, situada en rutas de bosque donde convergen partidas de caza, arqueras y rastreadores. Sus grandes árboles sostienen plataformas de reunión, depósitos de presas conservadas y caminos elevados que permiten observar sin destruir el sotobosque.",
           "keywords": "Fedethrill · seriasak-vahirak · Villa o pueblo · Sinhair",
           "paragraphs": [
-            "Fedethrill figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Fedethrill, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Fedethrill es una de las principales sedes Vah’Irak, situada en rutas de bosque donde convergen partidas de caza, arqueras y rastreadores. Sus grandes árboles sostienen plataformas de reunión, depósitos de presas conservadas y caminos elevados que permiten observar sin destruir el sotobosque.",
+            "El clan celebra asambleas para delimitar terrenos de caza, enviar exploradores y mantener la red de pasos. Los talleres se especializan en arcos, fibras, cuero y herramientas ligeras que permiten largas travesías entre árboles.",
+            "La protección del bosque exige negociar con otros pueblos de la Confederación el tránsito de mercancías y la extracción de corteza negra. Los detalles urbanísticos proceden de una ampliación editorial del papel Vah’Irak."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11206,7 +11218,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11242,11 +11254,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-075",
           "title": "Driadem",
-          "description": "Driadem figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una pobla",
+          "description": "Driadem es la gran sede de las comunidades Vah’Amay en el bosque profundo. Los recintos de culto se ordenan alrededor de arboledas antiguas, con salas de enseñanza, jardines de plantas curativas y pasos de madera sobre los arroyos.",
           "keywords": "Driadem · seriasak-vahamay · Villa o pueblo · Sinhair",
           "paragraphs": [
-            "Driadem figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Driadem, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Driadem es la gran sede de las comunidades Vah’Amay en el bosque profundo. Los recintos de culto se ordenan alrededor de arboledas antiguas, con salas de enseñanza, jardines de plantas curativas y pasos de madera sobre los arroyos.",
+            "La Bara’Ay y las maestras druídicas reciben a quienes solicitan mediación sobre santuarios, rutas de herbolaria y conflictos de conservación. Sus aprendices aprenden el cuidado de especies, el uso prudente de la magia y los acuerdos entre comunidades.",
+            "Las lluvias alteran los senderos y obligan a disponer refugios para viajeros y equipos de vigilancia. La arquitectura y las prácticas específicas son desarrollo editorial."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11293,7 +11306,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11329,11 +11342,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-076",
           "title": "Ianelya",
-          "description": "Ianelya figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una pobla",
+          "description": "Ianelya, capital de la Unión Vah, se desarrolla entre grandes árboles y puentes de sombra, con espacios de asamblea donde las delegaciones Vah’Irak y Vah’Amay discuten acuerdos sobre protección del bosque, comercio y caminos.",
           "keywords": "Ianelya · seriasak-vahirak · Ciudad · Sinhair",
           "paragraphs": [
-            "Ianelya figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Ianelya, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Ianelya, capital de la Unión Vah, se desarrolla entre grandes árboles y puentes de sombra, con espacios de asamblea donde las delegaciones Vah’Irak y Vah’Amay discuten acuerdos sobre protección del bosque, comercio y caminos.",
+            "Los cazadores traen noticias de las fronteras y las druidas llevan registros de plantas y santuarios. La ciudad recibe comitivas de Ennor y Elenya y coordina el tránsito de maderas nobles y corteza negra bajo los acuerdos confederales.",
+            "La capital conserva la autoridad de los clanes y requiere pactar la defensa común sin reemplazar sus instituciones propias. La disposición artística de la ciudad es inferida a partir de sus funciones."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11380,7 +11394,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11416,11 +11430,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-077",
           "title": "Coriel",
-          "description": "Coriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una poblac",
+          "description": "Coriel se encuentra en una zona de bosque húmedo atravesada por pequeños cursos de agua. Sus casas se agrupan cerca de un patio de intercambio y de espacios reservados a plantas y ceremonias de las comunidades Vah’Amay.",
           "keywords": "Coriel · seriasak-vahamay · Villa o pueblo · Sinhair",
           "paragraphs": [
-            "Coriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Coriel, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Coriel se encuentra en una zona de bosque húmedo atravesada por pequeños cursos de agua. Sus casas se agrupan cerca de un patio de intercambio y de espacios reservados a plantas y ceremonias de las comunidades Vah’Amay.",
+            "Las druidas y guardianes de senderos inspeccionan las arboledas, mantienen caminos transitables y reciben noticias de exploradores que viajan hacia Driadem. La protección de los recursos depende de turnos y pactos entre familias.",
+            "El asentamiento conserva una relación estrecha con el bosque y con los cultos del clan. Los nombres de recintos y su funcionamiento detallado son desarrollo editorial."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11467,7 +11482,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11503,11 +11518,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-104",
           "title": "Thyriel",
-          "description": "Thyriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una pobla",
+          "description": "Thyriel se asienta en un claro de bosque antiguo, comunicado por senderos de cazadores y pequeños puentes de madera entre raíces. Sus casas se confunden con las arboledas y los espacios de intercambio se mantienen despejados solo lo imprescindible.",
           "keywords": "Thyriel · seriasak-vahirak · Localidad · Sinhair",
           "paragraphs": [
-            "Thyriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Thyriel, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Thyriel se asienta en un claro de bosque antiguo, comunicado por senderos de cazadores y pequeños puentes de madera entre raíces. Sus casas se confunden con las arboledas y los espacios de intercambio se mantienen despejados solo lo imprescindible.",
+            "Las familias Vah’Irak organizan la llegada de presas, las reparaciones de arcos y las expediciones de reconocimiento. Los ancianos de ruta enseñan a los jóvenes a reconocer señales de otros clanes y a evitar las zonas donde los animales crían.",
+            "Los desacuerdos por los cotos y los pasos comerciales forman parte de la vida colectiva. Se trata de una ampliación editorial sin instituciones propias definidas previamente."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11554,7 +11570,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11590,11 +11606,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-105",
           "title": "Dael’enor",
-          "description": "Dael’enor figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una pob",
+          "description": "Dael’enor custodia uno de los corredores boscosos de la Unión Vah, donde antiguas sendas y arroyos conectan los asentamientos de cazadores. Las viviendas se agrupan en torno a patios de entrenamiento bajo las ramas.",
           "keywords": "Dael’enor · seriasak-vahirak · Localidad · Sinhair",
           "paragraphs": [
-            "Dael’enor figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Dael’enor, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Dael’enor custodia uno de los corredores boscosos de la Unión Vah, donde antiguas sendas y arroyos conectan los asentamientos de cazadores. Las viviendas se agrupan en torno a patios de entrenamiento bajo las ramas.",
+            "Los exploradores Vah’Irak conservan registros de huellas, rutas de manadas y temporadas de recolección. Cerca de los accesos se dispone de albergues para emisarios de las otras hojas de la Confederación.",
+            "Los jefes de partida deben conciliar las necesidades de caza con la protección de los caminos comunales. La distribución de sus recintos es desarrollo editorial."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11641,7 +11658,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11677,11 +11694,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "seriasak-place-106",
           "title": "Lothien",
-          "description": "Lothien figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una pobla",
+          "description": "Lothien es un asentamiento de arboledas sombreadas en las tierras Vah’Amay, donde los pequeños recintos de enseñanza se confunden con las raíces y los jardines rituales. Los habitantes conservan semillas, herramientas de herbolaria y archivos de estaciones.",
           "keywords": "Lothien · seriasak-vahamay · Localidad · Sinhair",
           "paragraphs": [
-            "Lothien figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.",
-            "En Lothien, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras."
+            "Lothien es un asentamiento de arboledas sombreadas en las tierras Vah’Amay, donde los pequeños recintos de enseñanza se confunden con las raíces y los jardines rituales. Los habitantes conservan semillas, herramientas de herbolaria y archivos de estaciones.",
+            "Las maestras de plantas enseñan a reconocer especies medicinales y registran los cambios de los manantiales. La vida del pueblo gira alrededor del cuidado de senderos y de la transmisión de saberes entre generaciones.",
+            "Las reuniones de vecinos tratan los límites de las zonas protegidas y el paso de caravanas. Sus detalles cotidianos son inferencias editoriales."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11728,7 +11746,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes (estimación editorial)"
             ],
             [
               "Gobierno",
@@ -11792,7 +11810,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "piratas-place-061",
           "title": "Puerto Ramera",
-          "description": "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comer",
+          "description": "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.",
           "keywords": "Puerto Ramera archipiélago piratas",
           "paragraphs": [
             "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.",
@@ -11825,7 +11843,7 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Región",
-              "Archipiélago de los Esclavos"
+              "piratas"
             ],
             [
               "Tipo",
@@ -11834,13 +11852,33 @@ window.AET_CODEX_DATA = {
             [
               "Población",
               "100.000 habitantes (estimación editorial)"
+            ],
+            [
+              "Tipo de asentamiento",
+              "Ciudad portuaria"
+            ],
+            [
+              "Clima",
+              "Marítimo cálido y ventoso"
+            ],
+            [
+              "Raza dominante",
+              "Mixta"
+            ],
+            [
+              "Gobierno",
+              "Terreno neutral de negociación entre piratas, mercaderes y contrabandistas; sus líderes imponen la Ley del Terciopelo y reconocen sellos de protección."
+            ],
+            [
+              "Instituciones",
+              "3"
             ]
           ]
         },
         {
           "id": "piratas-place-062",
           "title": "Costa Sangrienta",
-          "description": "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde rete",
+          "description": "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del a",
           "keywords": "Costa Sangrienta archipiélago piratas",
           "paragraphs": [
             "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.",
@@ -11873,7 +11911,7 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Región",
-              "Archipiélago de los Esclavos"
+              "piratas"
             ],
             [
               "Tipo",
@@ -11882,13 +11920,33 @@ window.AET_CODEX_DATA = {
             [
               "Población",
               "75.000 habitantes (estimación editorial)"
+            ],
+            [
+              "Tipo de asentamiento",
+              "Ciudad fortaleza"
+            ],
+            [
+              "Clima",
+              "Marítimo cálido y ventoso"
+            ],
+            [
+              "Raza dominante",
+              "Mixta"
+            ],
+            [
+              "Gobierno",
+              "Capital militar del archipiélago; liderazgo portuario sometido a desafíos a muerte; organización formal pendiente de definir."
+            ],
+            [
+              "Instituciones",
+              "3"
             ]
           ]
         },
         {
           "id": "piratas-place-063",
           "title": "Bahía Kraken",
-          "description": "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jur",
+          "description": "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.",
           "keywords": "Bahía Kraken archipiélago piratas",
           "paragraphs": [
             "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.",
@@ -11921,7 +11979,7 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Región",
-              "Archipiélago de los Esclavos"
+              "piratas"
             ],
             [
               "Tipo",
@@ -11930,6 +11988,26 @@ window.AET_CODEX_DATA = {
             [
               "Población",
               "50.000 habitantes (estimación editorial)"
+            ],
+            [
+              "Tipo de asentamiento",
+              "Puerto astillero"
+            ],
+            [
+              "Clima",
+              "Marítimo cálido y ventoso"
+            ],
+            [
+              "Raza dominante",
+              "Mixta"
+            ],
+            [
+              "Gobierno",
+              "Astillero fuera de la jurisdicción de los gremios imperiales; autoridades navales locales pendientes de individualización."
+            ],
+            [
+              "Instituciones",
+              "3"
             ]
           ]
         },
