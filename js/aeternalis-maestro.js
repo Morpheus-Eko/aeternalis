@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.4';
+  var RELEASE='1.10.5';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -72,9 +72,9 @@
 
   // Tablillas de rol: estilos y botón YouTube por ID, solo si existen tablillas en la página.
   modules.tablillasRol={
-    root:'.ae-tablilla, .trolus, .tama',
+    root:'.ae-tablilla',
     guard:function(){return !!window.AeternalisTablillasRol;},
-    start:function(){return withStyles('css/tablillas-rol.css','ae-tablillas-rol-css-v10','js/tablillas-rol.js','ae-tablillas-rol-js-v10','1.0.0');}
+    start:function(){return withStyles('css/tablillas-rol.css','ae-tablillas-rol-css-v11','js/tablillas-rol.js','ae-tablillas-rol-js-v11','1.1.0');}
   };
   modules.atlas={
     root:'#aeternalis-atlas',
