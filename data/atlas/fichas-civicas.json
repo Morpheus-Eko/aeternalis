@@ -3987,7 +3987,7 @@
               "name": "Zapadores, transporte y auxiliares"
             }
           ],
-          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+          "note": "Dotación permanente destinada a la defensa local. Las tripulaciones corsarias itinerantes, mercenarios independientes y contingentes movilizables se contabilizan aparte."
         }
       },
       "threats": {
@@ -4151,7 +4151,7 @@
               "name": "Ingenieros, sanidad y auxiliares"
             }
           ],
-          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+          "note": "Dotación permanente destinada a la defensa local. Las tripulaciones corsarias itinerantes, mercenarios independientes y contingentes movilizables se contabilizan aparte."
         }
       },
       "threats": {
@@ -4314,7 +4314,7 @@
               "name": "Servicios auxiliares y apoyo logístico"
             }
           ],
-          "note": "Estimación editorial de efectivos permanentes adscritos a la defensa local. No incluye todas las tripulaciones corsarias itinerantes, mercenarios independientes ni contingentes de flota movilizables. Pendiente de canon."
+          "note": "Dotación permanente destinada a la defensa local. Las tripulaciones corsarias itinerantes, mercenarios independientes y contingentes movilizables se contabilizan aparte."
         }
       },
       "threats": {
@@ -4526,7 +4526,7 @@
       {
         "id": "place-060-institucion-4",
         "title": "Casa de Semillas de la Comarca",
-        "description": "Almacén común para simientes, herramientas y reparación de carros; instalación editorial no identificada en la fuente."
+        "description": "Almacén común para simientes, herramientas y reparación de carros."
       }
     ],
     "ordinances": [
@@ -4558,7 +4558,7 @@
   "place-097": {
     "basic": {
       "capital": "Aldea rural; no capital",
-      "government": "Consejo de molineros y enlace de la Alianza de la Llanura (editorial)",
+      "government": "Consejo de molineros y enlace de la Alianza de la Llanura",
       "religion": "Senda Antigua; Rhoroe",
       "language": "Lengua común y Nóren",
       "nation": "República Democrática de Ennor",
@@ -4677,7 +4677,7 @@
   "place-306": {
     "basic": {
       "capital": "Villa agrícola; no capital",
-      "government": "Asamblea de productores y delegados vecinales (editorial)",
+      "government": "Asamblea de productores y delegados vecinales",
       "religion": "Senda Antigua y cultos rurales",
       "language": "Lengua común y Nóren",
       "nation": "República Democrática de Ennor",
@@ -7890,7 +7890,7 @@
         "Nórin": 0,
         "Otros": 6
       },
-      "note": "El esquema señala 92 % humanos, 2 % enanos, 5 % personas esclavizadas (condición social, no raza) y 1 % otras. El 6 % de otras razas es un agregado editorial por falta de desglose; no se atribuye raza específica a la población esclavizada."
+      "note": "El esquema registra 92 % humanos, 2 % enanos, 5 % de población esclavizada (condición social, no raza) y 1 % de otras comunidades. Las razas no individualizadas se agrupan en «Otras» sin atribuir una etnia a la población esclavizada."
     },
     "strategic": {
       "resources": {
