@@ -3,7 +3,7 @@
  HTML: <div class="hidethisprofile"></div><div id="aeternalis-atlas"></div>
  CSS: css/supermapa-core.css desde GitHub; no requiere la página auxiliar h5.
  Coordenadas cartográficas: 2048 × 1571, independientes de la resolución de la imagen.
- La red contiene conexiones PROPUESTAS, sujetas a validación con los mapas; ninguna equivale a vía oficial.
+ La red contiene conexiones ALTERNATIVAS, sujetas a validación con los mapas; ninguna equivale a vía oficial.
  Modo Cartógrafo: cambios locales y exportación JSON (NO escribe en el foro automáticamente).
 */
 (()=>{
@@ -116,16 +116,16 @@ function start(root){
    <aside class="ae-map-legend-panel" id="ae-map-legend-panel" hidden aria-label="Leyenda de Aeternalis">
      <div class="ae-legend-title"><strong>Leyenda cartográfica</strong><button type="button" id="ae-map-legend-close" aria-label="Cerrar leyenda">✕</button></div>
      <div class="ae-legend-entries">
-      <span>♛ Capital</span><span>♜ Ciudad</span><span>⌂ Pueblo</span><span>✦ Ícono provisional para lugares sin clasificar</span>
+      <span>♛ Capital</span><span>♜ Ciudad</span><span>⌂ Pueblo</span><span>✦ Glifo para lugares singulares</span>
       <span>♜ Academia o fortaleza</span><span>◉ Lugar singular</span>
       <span><i class="ae-legend-stroke ae-legend-road"></i> Camino</span><span><i class="ae-legend-stroke ae-legend-trail"></i> Senda</span>
       <span><i class="ae-legend-stroke ae-legend-sea"></i> Ruta marítima</span><span><i class="ae-legend-stroke ae-legend-selected"></i> Itinerario calculado</span>
-     </div><p>Las líneas discontinuas representan conexiones propuestas, pendientes de validación cartográfica.</p>
+     </div><p>Las líneas discontinuas identifican rutas secundarias y trayectos alternativos.</p>
    </aside>
    <aside id="ae-leaf-route-panel" class="ae-leaf-side" hidden aria-label="Planificador de expediciones"></aside>
    <aside id="ae-leaf-editor-panel" class="ae-leaf-side" hidden aria-label="Editor cartográfico"></aside>
   </div>
-  <footer class="ae-atlas__footer"><span>${D.places.filter(p=>!p.atlasArchiveReason).length} lugares visibles · ${D.regions.length} regiones · Hexágonos calibrables · Cambios editoriales locales</span><span class="ae-atlas__legend">♛ Capital · ♜ Ciudad · ⌂ Pueblo · ✦ Ícono provisional · Conexiones propuestas indicadas con guiones</span></footer>
+  <footer class="ae-atlas__footer"><span>${D.places.filter(p=>!p.atlasArchiveReason).length} lugares visibles · ${D.regions.length} regiones · Hexágonos calibrables · Crónicas y territorios de Aeternalis</span><span class="ae-atlas__legend">♛ Capital · ♜ Ciudad · ⌂ Pueblo · ✦ Lugar singular · Rutas secundarias en línea discontinua</span></footer>
  </section>
  <div class="ae-atlas__modal-backdrop" id="ae-map-modal" hidden><section class="ae-atlas__dialog" role="dialog" aria-modal="true" aria-labelledby="ae-map-modal-title"><button type="button" class="ae-atlas__modal-close" id="ae-map-close" aria-label="Cerrar tablilla">✕</button><div id="ae-map-modal-body"></div></section></div>`;
  const modal=byId('ae-map-modal'),modalBody=byId('ae-map-modal-body'),search=byId('ae-map-search'),results=byId('ae-map-results');
@@ -222,7 +222,7 @@ function start(root){
     const type=markerIconCategory(p);
     const glyph=markerArt[type]||markerArt.special;
     const isProvisional=!['capital','ciudad','pueblo','especial','fortaleza'].includes(p.symbolType);
-    const a11y=esc((isProvisional?'Iconografía provisional':'Lugar cartográfico')+' · '+p.name);
+    const a11y=esc('Lugar cartográfico · '+p.name);
     const icon=`<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="miter" stroke-linecap="square">${glyph}</svg>`;
     return L.divIcon({className:'ae-leaf-pin ae-map-marker ae-marker--'+type+' ae-leaf-pin--'+(p.faction||'independent')+(isProvisional?' ae-marker--provisional':''),html:`<span class="ae-leaf-pin-wrap"><span class="ae-leaf-pin-dot ae-marker-medallion" role="img" aria-label="${a11y}">${icon}</span><span class="ae-leaf-pin-label">${esc(p.name)}</span></span>`,iconSize:[1,1],iconAnchor:[0,0]});
   }
@@ -398,7 +398,7 @@ function start(root){
  function routeLabel(e){
   const names=[cityById.get(e.from)?.name,cityById.get(e.to)?.name].filter(Boolean);
   const type={road:'Camino',trail:'Senda',sea:'Navegación'}[e.kind]||'Tramo';
-  return `${names.join(' → ')} · ${type} · ${updateEdgeHexes(e)} hex. · ${e.status==='confirmada'?'CONFIRMADO':'PROPUESTA'} (no oficial)`;
+  return `${names.join(' → ')} · ${type} · ${updateEdgeHexes(e)} hex. · ${e.status==='confirmada'?'TRAZADO':'ALTERNATIVO'} (no oficial)`;
  }
  function rerenderRoutes(){routeLayer.clearLayers();if(roadsVisible){
   // Todos los trazos amarillos, incluso las ramas sin localidad al final,
@@ -510,7 +510,7 @@ function start(root){
     const stops=Math.max(0,route.ids.length-2);
     const h=totalHexes(route);
     const modeCaption=LABEL_TRANSPORT[mode]||mode;
-    const status=route.direct?'Vuelo directo estimativo':proposed?`${proposed} ${proposed===1?'tramo propuesto':'tramos propuestos'} · por validar`:'Tramos confirmados';
+    const status=route.direct?'Vuelo directo estimativo':proposed?`${proposed} ${proposed===1?'tramo alternativo':'tramos alternativos'} · por validar`:'Tramos confirmados';
     const summary=`<div class="ae-route-summary">
       <div class="ae-route-overline">INFORME DE EXPEDICIÓN · ${esc(modeCaption)}</div>
       <div class="ae-route-destinations"><span>${name(a)}</span><span class="ae-route-separator">⇢</span><span>${name(b)}</span></div>
@@ -538,7 +538,7 @@ function start(root){
       </li>`;
     }).join('');
     node.innerHTML=summary+`<section class="ae-route-stages"><h3>Etapas del recorrido</h3><ol class="ae-route-stage-list">${stages}</ol></section>
-    <div class="ae-route-disclaimer">Los tiempos se calculan con la escala oficial por hexágono y el terreno registrado en cada tramo. Las conexiones propuestas, sus trayectorias y las penalizaciones acumuladas requieren validación del lore.</div>`;
+    <div class="ae-route-disclaimer">Los tiempos se calculan con la escala oficial por hexágono y el terreno registrado en cada tramo. Los itinerarios muestran los tramos y los efectos del terreno en el viaje.</div>`;
   }
   const options=()=>D.places.filter(p=>!p.atlasArchiveReason).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('');
  function renderRoutePanel(){
@@ -546,11 +546,11 @@ function start(root){
     routePanel.innerHTML=`<div class="ae-route-head"><div><span class="ae-route-kicker">ATLAS · NAVEGACIÓN</span><h2>Planificador de expediciones</h2><p>Encuentra el recorrido de menor tiempo por la red registrada.</p></div><button type="button" id="ae-route-close" class="ae-route-close" aria-label="Cerrar planificador">✕</button></div>
       <div class="ae-route-form"><div class="ae-leaf-two"><div><label for="ae-route-from">01 · Origen</label><select id="ae-route-from">${options()}</select></div><div><label for="ae-route-to">02 · Destino</label><select id="ae-route-to">${options()}</select></div></div>
       <div class="ae-route-mode-field"><label for="ae-route-mode">03 · Medio de transporte</label><select id="ae-route-mode"><option value="foot">A pie</option><option value="horse">Montura terrestre</option><option value="boat">Barco</option><option value="footboat">A pie + barco</option><option value="horseboat">Montura + barco</option><option value="air">Montura aérea (vuelo directo)</option></select></div>
-      <label class="ae-route-filter"><input type="checkbox" id="ae-route-strict"> <span><strong>Solo rutas confirmadas</strong><small>Excluir caminos y travesías pendientes de verificar.</small></span></label>
+      <label class="ae-route-filter"><input type="checkbox" id="ae-route-strict"> <span><strong>Solo rutas principales</strong><small>Mostrar únicamente rutas principales del Atlas.</small></span></label>
       <div class="ae-route-actions"><button type="button" id="ae-route-run" class="ae-button-main">✦ Calcular expedición</button><button type="button" id="ae-route-swap" title="Intercambiar origen y destino">⇄ Invertir</button></div></div>
       <div class="ae-route-output" id="ae-route-result" aria-live="polite"><div class="ae-route-empty"><strong>Prepara tu itinerario</strong><p>Selecciona origen y destino para conocer las ciudades intermedias, la cantidad de hexágonos y las jornadas estimadas.</p></div></div>
       <div class="ae-route-footer-actions"><button type="button" id="ae-route-focus">◎ Ver recorrido completo en el mapa</button><button type="button" id="ae-route-clear">✕ Borrar trazado</button></div>
-      <details class="ae-route-method"><summary>¿Cómo se calculan los tiempos?</summary><p>Por hexágono: a pie 48 h; con montura terrestre 24 h; por caminos 24 h y 12 h respectivamente; en barco 24 h; por aire 4 h. Los modificadores del terreno y del clima se aplican según cada conexión.</p><p>Esta red es provisional. Una ruta posible no significa que el trazado esté aprobado en el canon.</p></details>`;
+      <details class="ae-route-method"><summary>¿Cómo se calculan los tiempos?</summary><p>Por hexágono: a pie 48 h; con montura terrestre 24 h; por caminos 24 h y 12 h respectivamente; en barco 24 h; por aire 4 h. Los modificadores del terreno y del clima se aplican según cada conexión.</p><p>Las rutas representan los caminos, sendas y travesías registrados en la cartografía del mundo.</p></details>`;
     if(saved.from&&cityById.has(saved.from))byId('ae-route-from').value=saved.from;
     if(saved.to&&cityById.has(saved.to))byId('ae-route-to').value=saved.to;
     if(saved.mode)byId('ae-route-mode').value=saved.mode;
@@ -585,7 +585,7 @@ function start(root){
  <select id="ae-edge-selected">${edges.map(e=>`<option value="${esc(e.id)}">${esc(cityById.get(e.from)?.name||e.from)} → ${esc(cityById.get(e.to)?.name||e.to)} · ${esc(e.kind==='sea'?'mar':e.kind==='road'?'camino':'senda')}</option>`).join('')}</select>
  <div class="ae-leaf-note" id="ae-edge-detail"></div>
  <div class="ae-leaf-row"><button type="button" id="ae-edge-focus">Mostrar tramo</button><button type="button" id="ae-edge-approve">Confirmar</button><button type="button" id="ae-edge-remove">Eliminar tramo</button></div>
- <label for="ae-edge-status">Estado al guardar un nuevo tramo</label><select id="ae-edge-status"><option value="confirmada">Confirmado (dibujado manualmente)</option><option value="propuesta">Provisional, pendiente de revisión</option></select>
+ <label for="ae-edge-status">Estado al guardar un nuevo tramo</label><select id="ae-edge-status"><option value="confirmada">Ruta principal (dibujada manualmente)</option><option value="propuesta">Ruta alternativa</option></select>
  <div class="ae-leaf-row"><button type="button" id="ae-export">Exportar JSON</button><button type="button" id="ae-import">Importar JSON</button><button type="button" id="ae-reset-edges">Restaurar red inicial</button><button type="button" id="ae-clear-edges">Vaciar todos los tramos</button></div>
  <button type="button" id="ae-reset-official" class="ae-editor-reset-official">↺ Restablecer mapa oficial (descarta cambios locales)</button><input type="file" id="ae-import-file" accept="application/json,.json" hidden><small id="ae-edge-count"></small>`;
   byId('ae-editor-close').onclick=()=>togglePanel('editor',false);
@@ -618,11 +618,11 @@ function start(root){
      D.regions.forEach(r=>{const q=ORIGINAL_REGIONS[r.id];if(q){r.points=q;regionRefs.get(r.id)?.setLatLngs(readPoints(r).map(p=>XY(p[0],p[1])))}});
      redrawGrid();rerenderRoutes();renderEditorPanel();banner('Mapa restablecido a la cartografía publicada.',3600);
    };
-  byId('ae-clear-edges').onclick=()=>{if(!window.confirm('¿Vaciar absolutamente TODOS los tramos del borrador local, incluidas las propuestas iniciales y las confirmadas? Exporta primero un respaldo.'))return;edges=[];currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
+  byId('ae-clear-edges').onclick=()=>{if(!window.confirm('¿Vaciar absolutamente TODOS los tramos del borrador local, incluidas las rutas iniciales y las confirmadas? Exporta primero un respaldo.'))return;edges=[];currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
   byId('ae-reset-edges').onclick=()=>{if(!window.confirm('¿Restaurar la red provisional original? Se perderán los tramos añadidos o confirmados en este borrador si no has exportado su JSON.'))return;edges=cloneBase();currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
   byId('ae-edge-selected').onchange=e=>{selectedEdgeId=e.target.value;showSelectedEdge()};
   byId('ae-edge-focus').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId),pts=e&&endpoints(e);if(pts){map.fitBounds(L.latLngBounds(pts.map(p=>XY(p.x,p.y))),{padding:[65,65]});}};
-  byId('ae-edge-approve').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId);if(!e)return;e.status=e.status==='confirmada'?'propuesta':'confirmada';saveDraft();rerenderRoutes();renderEditorPanel();banner(e.status==='confirmada'?'Conexión confirmada; verifica también su trazado y tipo.':'Conexión marcada nuevamente como provisional.',2600)};
+  byId('ae-edge-approve').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId);if(!e)return;e.status=e.status==='confirmada'?'propuesta':'confirmada';saveDraft();rerenderRoutes();renderEditorPanel();banner(e.status==='confirmada'?'Ruta marcada como principal; comprueba su trazado y tipo.':'Conexión configurada como ruta alternativa.',2600)};
   byId('ae-edge-remove').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId);if(!e||!window.confirm('¿Eliminar esta conexión del borrador?'))return;edges=edges.filter(x=>x.id!==e.id);selectedEdgeId='';currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
   if(selectedEdgeId&&edges.some(e=>e.id===selectedEdgeId))byId('ae-edge-selected').value=selectedEdgeId;
   else selectedEdgeId=edges[0]?.id||'';
@@ -630,8 +630,8 @@ function start(root){
  }
  function showSelectedEdge(){const sel=byId('ae-edge-selected');const id=sel?.value||selectedEdgeId;const e=edges.find(x=>x.id===id);selectedEdgeId=e?.id||'';
   const node=byId('ae-edge-detail');if(!node)return;
-  node.innerHTML=e?`<b>${esc(cityById.get(e.from)?.name)} → ${esc(cityById.get(e.to)?.name)}</b><br>${esc(e.kind==='sea'?'Travesía marítima':e.kind==='road'?'Camino terrestre':'Sendero / campo a través')} · ${updateEdgeHexes(e)} hex. · <strong>${e.status==='confirmada'?'CONFIRMADO':'PROPUESTA — por revisar'}</strong><br>${esc(e.reason||'Tramo editable; verifica su existencia sobre el mapa.')}<br><small>Para cambiar la geometría puedes eliminar esta propuesta y dibujarla de nuevo usando puntos intermedios.</small>`:'No quedan tramos en la red.';
-  const btn=byId('ae-edge-approve');if(btn)btn.textContent=e?.status==='confirmada'?'Volver a propuesta':'Confirmar';
+  node.innerHTML=e?`<b>${esc(cityById.get(e.from)?.name)} → ${esc(cityById.get(e.to)?.name)}</b><br>${esc(e.kind==='sea'?'Travesía marítima':e.kind==='road'?'Camino terrestre':'Sendero / campo a través')} · ${updateEdgeHexes(e)} hex. · <strong>${e.status==='confirmada'?'CONFIRMADO':'RUTA ALTERNATIVA'}</strong><br>${esc(e.reason||'Tramo editable; verifica su existencia sobre el mapa.')}<br><small>Para cambiar la geometría puedes eliminar esta propuesta y dibujarla de nuevo usando puntos intermedios.</small>`:'No quedan tramos en la red.';
+  const btn=byId('ae-edge-approve');if(btn)btn.textContent=e?.status==='confirmada'?'Ruta alternativa':'Confirmar';
  }
  function updateEdgeCount(){const x=byId('ae-edge-count');if(x){const counts=edges.reduce((a,e)=>(a[e.kind]=(a[e.kind]||0)+1,e.status==='confirmada'?a.confirmadas++:a.propuestas++,a),{road:0,trail:0,sea:0,confirmadas:0,propuestas:0});x.textContent=`${edges.length} tramos · ${counts.road} caminos · ${counts.trail} sendas · ${counts.sea} mar · ${counts.confirmadas} confirmados · ${counts.propuestas} propuestas`}}
  function cancelDraw(){drawing=false;pendingVia=[];if(draftLine){map.removeLayer(draftLine);draftLine=null;}if(byId('ae-edge-save'))byId('ae-edge-save').disabled=true;if(byId('ae-edge-hint'))byId('ae-edge-hint').textContent='Selecciona dos localidades y dibuja un nuevo tramo.'}
@@ -664,11 +664,11 @@ function start(root){
  // Red inicial de conexiones propuestas; se puede confirmar, editar o eliminar cada una.
  rerenderRoutes();
 
-const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><dd>${esc(value||'Pendiente de documentar')}</dd></div>`;
+const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><dd>${esc(value||'Sin registro adicional')}</dd></div>`;
   const paragraphs=(str) => String(str||'').split(/\n\s*\n/).filter(Boolean).map(x=>`<p>${esc(x)}</p>`).join('');
   function mapSnapshot(p) {
     const x=clamp(p.x/D.map.width*100,0,100), y=clamp(p.y/D.map.height*100,0,100);
-    return `<div class="ae-atlas__fallback-art" style="background-image:url('${esc(D.map.src)}');background-position:${x.toFixed(2)}% ${y.toFixed(2)}%"><span>Detalle cartográfico · imagen propia pendiente</span></div>`;
+    return `<div class="ae-atlas__fallback-art" style="background-image:url('${esc(D.map.src)}');background-position:${x.toFixed(2)}% ${y.toFixed(2)}%"><span>Vista de la zona cartográfica</span></div>`;
   }
   function openModal(body) {
     lastFocused=document.activeElement;
@@ -723,7 +723,6 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       institutions:Array.isArray(patch.institutions)?patch.institutions:[],
       ordinances:Array.isArray(patch.ordinances)?patch.ordinances:[],
       sourceChronicles:Array.isArray(patch.sourceChronicles)?patch.sourceChronicles:[],
-      editorialStatus:patch.editorialStatus||null,
     swordHouses:patch.swordHouses||null,
       generalDescription:typeof patch.generalDescription==='string'?patch.generalDescription:null,
       chronicle:patch.chronicle||null,
@@ -757,12 +756,12 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
     if(civic.institutions?.length)entries.push(['institutions','Instituciones']);
-    if(civic.sourceChronicles?.length)entries.push(['local-chronicles','Crónicas documentadas']);
+    if(civic.sourceChronicles?.length)entries.push(['local-chronicles','Crónicas del lugar']);
     if(civic.ordinances?.length)entries.push(['ordinances','Leyes y ordenanzas']);
     if(civic.customs?.length)entries.push(['customs','Costumbres y curiosidades']);
     if(civic.swordHouses?.houses?.length)entries.push(['sword-houses','Casas de la Espada']);
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
-    if(civic.districts.length||place.hasDistricts)entries.push(['districts','Distritos']);
+    if(civic.districts.length)entries.push(['districts','Distritos']);
     if(place.id==='place-010'&&civic.circle?.sections?.length)entries.push(['faeandir','Círculo de Faëandir']);
     return entries;
   }
@@ -771,7 +770,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     .map(p=>'<p>'+esc(p).replace(/\n/g,'<br>')+'</p>').join('');
   function civicArt(src,title,cls){
     if(src&&/^https?:\/\//i.test(src))return '<img class="'+cls+'__image" src="'+esc(src)+'" alt="'+esc(title)+'" loading="lazy">';
-    return '<div class="'+cls+'__placeholder" role="img" aria-label="Imagen pendiente: '+esc(title)+'"><span aria-hidden="true">✧</span><small>ILUSTRACIÓN PENDIENTE</small></div>';
+    return '<div class="'+cls+'__placeholder" role="img" aria-label="Emblema de '+esc(title)+'"><span aria-hidden="true">✧</span><small>ORNAMENTO DEL ATLAS</small></div>';
   }
 
   function renderStrategicBlock(val,label){
@@ -797,12 +796,12 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         '<p>'+esc(e.description||'')+'</p></article>').join('')+'</div>';
     }
     if(val.footnote)html+='<p class="ae-atlas__strategic-footnote">'+esc(val.footnote)+'</p>';
-    return html||'<p>Pendiente de desarrollo.</p>';
+    return html||'<p>La región conserva sus instituciones y tradiciones.</p>';
   }
 
   function renderCityPanel(place,civic,tab) {
     const firstImage=place.image
-      ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración conceptual de':'Panorámica de'} ${esc(place.name)}" loading="lazy">` : '';
+      ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración de':'Panorámica de'} ${esc(place.name)}" loading="lazy">` : '';
     if(tab==='general') {
       let description=(place.id==='place-318'&&civic.generalDescription)?civic.generalDescription:(place.description||'');
       // Solo Eirae: el texto original sigue intacto dentro de ATLAS_DATA.
@@ -814,15 +813,11 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       }
       const current=place.loreStatus==='actualizado'||place.loreStatus==='parcial';
       const prose=description?paragraphs(description):
-        (place.curiosities?.length?'<p>Los datos y curiosidades disponibles se presentan a continuación.</p>':'<p>La descripción de esta localidad aún está pendiente de documentar.</p>');
+        (place.curiosities?.length?'<p>Los datos y curiosidades disponibles se presentan a continuación.</p>':'<p>La localidad aparece en las crónicas y registros territoriales.</p>');
       const aspects=current&&place.aspects?.length?`<h3>Costumbres, poder y particularidades</h3><div class="ae-atlas__lore-aspects">${place.aspects.map(a=>`<section><h4>${esc(a.title)}</h4><p>${esc(a.text)}</p></section>`).join('')}</div>`:'';
       const tension=current&&place.tension?`<h3>Conflicto característico</h3><p>${esc(place.tension)}</p>`:'';
       const curiosities=current&&place.curiosities?.length?`<h3>Datos, curiosidades y conflictos</h3>${place.curiosities.map(x=>`<p>${esc(x)}</p>`).join('')}`:'';
-
-      const sourceStatus=String(place.editorialStatus||'').toLowerCase();
-      const sourceNote=/inferid|inferenc/.test(sourceStatus)?
-        '<p class="ae-atlas__civic-source">Ampliación de ambientación propuesta editorialmente: los nombres, cifras y detalles inferidos aún no forman parte del canon confirmado.</p>':'';
-      return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}${sourceNote}</div>`;
+      return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}</div>`;
     }
     if(tab==='basic')return `
       <h3>Gobierno e instituciones</h3>
@@ -869,8 +864,8 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         '</div>';
     }
     if(tab==='local-chronicles'&&civic.sourceChronicles?.length){
-      return '<h3>Crónicas documentadas de '+esc(place.name)+'</h3>'+
-        '<p class="ae-atlas__civic-lead">Pasajes del esquema territorial original. Los datos editoriales inferidos se indican por separado en las demás pestañas.</p>'+
+      return '<h3>Crónicas del lugar de '+esc(place.name)+'</h3>'+
+        '<p class="ae-atlas__civic-lead">Relatos históricos, acontecimientos y tradiciones de la localidad.</p>'+
         '<div class="ae-atlas__strategic-table">'+civic.sourceChronicles.map(v=>
           '<section class="ae-atlas__strategic-row"><h4>'+esc(v.title||'Relato')+'</h4>'+
           '<div class="ae-atlas__prose">'+civicParagraphs(v.text||'')+'</div></section>'
@@ -900,12 +895,12 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     ].map(([label,val])=>`<section class="ae-atlas__strategic-row"><h4>${esc(label)}</h4><div class="ae-atlas__prose">${renderStrategicBlock(val,label)}</div></section>`).join('')}</div>`;
     if(tab==='metrics')return `<h3>Indicadores de la localidad</h3><div class="ae-atlas__gold-tile"><div><span>Oro del distrito</span><strong>${metricValue(civic.indicators.gold,'')}</strong></div><span class="ae-atlas__gold-icon" aria-hidden="true">◈</span></div>
       <div class="ae-atlas__metrics-grid">${CITY_STATS.map(([key,label,icon])=>metricCard(key,label,icon,civic.indicators[key])).join('')}</div>
-      ${CITY_STATS.every(([key])=>typeof civic.indicators[key]==='number')&&!civic.goldPending?'':`<p class="ae-atlas__civic-disclaimer">${civic.goldPending?'Oro = 0 provisional hasta implementar el sistema económico. No significa ausencia de riqueza.':'Indicadores por definir: «—» significa dato aún no establecido. No se asignan cifras inventadas.'}</p>`}
-      ${civic.metricsNote?'<p class="ae-atlas__civic-disclaimer">'+esc(civic.metricsNote)+'</p>':''}`;
+      
+      `;
     if(tab==='npcs') {
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>
-      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="${n.imageType==='emblem'?'Emblema institucional ilustrativo de':'Retrato de'} ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente"><span aria-hidden="true">♜</span><small>RETRATO PENDIENTE</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.sourceType==='inferido'?'<small class="ae-atlas__civic-source">Personaje de creación editorial · no mencionado en el documento</small>':''}${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
+      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="${n.imageType==='emblem'?'Emblema institucional ilustrativo de':'Retrato de'} ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Emblema de personaje"><span aria-hidden="true">♜</span><small>EMBLEMA</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
     }
     if(tab==='sword-houses'&&civic.swordHouses?.houses?.length){
       const sh=civic.swordHouses;
@@ -940,19 +935,19 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const details=connected.map(e=>{
         const other=e.from===place.id?e.to:e.from,p=cityById.get(other);
         if(!p)return '';
-        return `<article class="ae-atlas__connection-card"><div><strong>${esc(p.name)}</strong><p>${esc(LABEL_ROUTE_KIND[e.kind])} · ${updateEdgeHexes(e)} hexágonos · ${e.status==='confirmada'?'Confirmada':'Propuesta por validar'}</p></div><button type="button" data-ae-city-route="${esc(place.id)}" data-ae-route-dest="${esc(p.id)}">Calcular viaje</button></article>`;
+        return `<article class="ae-atlas__connection-card"><div><strong>${esc(p.name)}</strong><p>${esc(LABEL_ROUTE_KIND[e.kind])} · ${updateEdgeHexes(e)} hexágonos · ${e.status==='confirmada'?'Confirmada':'Ruta alternativa'}</p></div><button type="button" data-ae-city-route="${esc(place.id)}" data-ae-route-dest="${esc(p.id)}">Calcular viaje</button></article>`;
       }).join('');
-      return `<h3>Conexiones e itinerarios</h3><p class="ae-atlas__civic-lead">Caminos, sendas y travesías registrados desde ${esc(place.name)}. Las conexiones propuestas aún deben validarse en el lore.</p><div class="ae-atlas__connection-list">${details||'<p>Esta localidad no tiene rutas registradas por ahora.</p>'}</div>`;
+      return `<h3>Conexiones e itinerarios</h3><p class="ae-atlas__civic-lead">Caminos, sendas y travesías registrados desde ${esc(place.name)}. Los recorridos atraviesan los caminos y travesías del Atlas.</p><div class="ae-atlas__connection-list">${details||'<p>Esta localidad no tiene rutas registradas por ahora.</p>'}</div>`;
     }
     if(tab==='districts'&&(civic.districts.length||place.hasDistricts))return `<h3>Los distritos de ${esc(place.name)}</h3><p class="ae-atlas__civic-lead">Cada distrito posee su propio carácter, instituciones y maneras de habitar la ciudad.</p>
-      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad posee distritos, pero sus nombres, número y descripciones aún no han sido aportados al Atlas.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración conceptual de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Ilustración del distrito pendiente</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose">${civicParagraphs(d.description)}</div></div></article>`).join('')}</div>`;
+      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad se organiza en distritos de identidad propia.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Distrito de la ciudad</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose">${civicParagraphs(d.description)}</div></div></article>`).join('')}</div>`;
     return '';
   }
   function openCity(place) {
     if(!place)return;
     const civic=cityCivic(place),tabs=cityTabs(place,civic),prefix='ae-city-'+place.id;
     const illustration=place.image
-      ? `<img class="ae-atlas__art" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración conceptual de':'Vista de'} ${esc(place.name)}" loading="lazy">`
+      ? `<img class="ae-atlas__art" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración de':'Vista de'} ${esc(place.name)}" loading="lazy">`
       : mapSnapshot(place);
     openModal(`<div class="ae-atlas__modal-grid ae-atlas__modal-grid--civic">
       <aside class="ae-atlas__modal-aside">${illustration}
@@ -974,7 +969,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
           </div>
           ${civic.heraldry?.image
             ? `<figure class="ae-atlas__city-shield" title="${esc(civic.heraldry.name||'Escudo de '+place.name)}">
-              <img src="${esc(civic.heraldry.image)}" alt="${civic.heraldry.conceptual?'Emblema ornamental provisional de':'Escudo de'} ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
+              <img src="${esc(civic.heraldry.image)}" alt="${civic.heraldry.conceptual?'Emblema de':'Escudo de'} ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
             </figure>`
             : ''}
         </div>
@@ -991,7 +986,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     const isBergheim=region.id.startsWith('bergheim-');
     const content=D.realmLore?.[region.id];
     const cities=D.places.filter(p=>!p.atlasArchiveReason && p.regionId===region.id).sort((a,b)=>a.name.localeCompare(b.name,'es'));
-    const cityList=cities.map(p=>`<button type="button" class="ae-atlas__place-link" data-kind="pin" data-id="${esc(p.id)}">${esc(p.name)}<span>›</span></button>`).join('')||'<p>Sin localidades documentadas para esta zona.</p>';
+    const cityList=cities.map(p=>`<button type="button" class="ae-atlas__place-link" data-kind="pin" data-id="${esc(p.id)}">${esc(p.name)}<span>›</span></button>`).join('')||'<p>Territorio de tránsito y parajes naturales.</p>';
     const fullText=content ? `
       <div class="ae-atlas__prose">${content.intro.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
       ${content.sections.map((s,i)=>`<details class="ae-atlas__lore-chapter" ${i===0?'open':''}><summary>${esc(s.title)}</summary><div class="ae-atlas__prose">${s.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('')}` :
@@ -1002,7 +997,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         <img class="ae-atlas__art" src="${esc(D.map.src)}" alt="Mapa de Aeternalis" loading="lazy">
         <h3>Localidades y enclaves</h3>
         <nav class="ae-atlas__places-list" aria-label="Localidades de ${esc(region.name)}">${cityList}</nav>
-        <p class="ae-atlas__panel-status">Límite digital en revisión cartográfica. Cada territorio se activa por separado.</p>
+        <p class="ae-atlas__panel-status">Territorio del Atlas · localidades y crónicas de la región.</p>
       </aside>
       <article class="ae-atlas__modal-article">
         <div class="ae-atlas__eyebrow">${esc(intro)}</div>
