@@ -6,6 +6,18 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Nueva colección: tablillas narrativas especializadas para rol
+
+Tres nuevos modelos completamente aislados del resto de tablillas de Foroactivo: **Crónica ilustrada**, **Folio heráldico** y **Relato de personaje**. Fondos de fantasía oscura translúcidos, cabeceras ilustradas, emblemas, retratos y composiciones de alto contraste. Ocho variantes por facción, música opcional mediante ID corto de YouTube.
+
+- [Ver la galería de los tres modelos](https://morpheus-eko.github.io/aeternalis/tablillas-rol-narrativas-preview.html)
+- [HTML · Crónica ilustrada](foroactivo/TABLILLA_ROL_CRONICA_ILUSTRADA.html)
+- [HTML · Folio heráldico](foroactivo/TABLILLA_ROL_FOLIO_HERALDICO.html)
+- [HTML · Relato de personaje](foroactivo/TABLILLA_ROL_RELATO_PERSONAJE.html)
+- [Instrucciones y variantes por facción](docs/TABLILLAS_ROL_NARRATIVAS.md)
+
+Estos modelos usan exclusivamente las clases `aet-rp` y archivos CSS/JS propios. **No cambian los estilos ni los archivos de las tablillas normales.**
+
 ## Tablillas de rol · Folios por facción
 
 Modelos de rol **nuevos y aislados**: folios blancos semitransparentes con motivos de cada cultura. Runas para Bergheim, sakura para Yūgen, raíces para Sin’hair y variantes élficas, enanas, Nórin, Amarant y humanas. El cuero se conserva solo como veladura opcional muy tenue. **No se modifica el aspecto de las antiguas tablillas** `.trolus` y `.tama`.

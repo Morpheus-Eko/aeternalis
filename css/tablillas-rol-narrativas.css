@@ -1,0 +1,464 @@
+@charset "UTF-8";
+/* AETERNALIS — TABLILLAS NARRATIVAS, v1.0
+ * COLECCIÓN EXCLUSIVA PARA ROL. Namespace: .aet-rp
+ * No altera .trolus, .tama ni la colección anterior .ae-tablilla.
+ * Tres composiciones: Crónica ilustrada, Folio heráldico y Relato de personaje.
+ * El fondo del foro queda visible; los grabados y las filigranas nunca cubren el texto.
+ */
+.aet-rp{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/bergheim/pagina_01.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/filigrana_dorada_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/arbol_01.webp");
+  --aet-rp-accent:#c6a77e;
+  --aet-rp-accent-soft:#9a805f;
+  --aet-rp-ink:#e9e1d3;
+  --aet-rp-secondary:#c7bbab;
+  --aet-rp-border:rgba(194,162,119,.35);
+  --aet-rp-surface:rgba(22,22,21,.77);
+  --aet-rp-surface-lighter:rgba(38,35,31,.72);
+  position:relative;
+  isolation:isolate;
+  box-sizing:border-box;
+  width:min(100%,840px);
+  margin:24px auto 34px;
+  color:var(--aet-rp-ink);
+  font:16px/1.84 Georgia,"Palatino Linotype","Book Antiqua",serif;
+  text-align:left;
+  overflow:visible;
+  -webkit-font-smoothing:antialiased;
+}
+.aet-rp *, .aet-rp *::before, .aet-rp *::after{box-sizing:border-box}
+.aet-rp [hidden]{display:none!important}
+.aet-rp .aet-rp__frame{
+  position:relative;
+  min-width:0;
+  padding:0;
+  background:var(--aet-rp-surface);
+  border:1px solid var(--aet-rp-border);
+  box-shadow:0 18px 42px rgba(0,0,0,.26),inset 0 0 36px rgba(6,6,6,.18);
+}
+.aet-rp .aet-rp__head{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-end;
+  min-height:196px;
+  padding:40px 42px 30px;
+  text-align:center;
+  overflow:hidden;
+  color:var(--aet-rp-ink);
+  background:linear-gradient(180deg,rgba(5,8,9,.30),rgba(19,20,20,.8));
+}
+.aet-rp .aet-rp__head::before{
+  content:"";
+  position:absolute;
+  z-index:-2;
+  inset:0;
+  background:var(--aet-rp-art) center 42% / cover no-repeat;
+  opacity:.34;
+  filter:grayscale(.2) sepia(.22) saturate(.6);
+  pointer-events:none;
+}
+.aet-rp .aet-rp__head::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:linear-gradient(180deg,rgba(16,17,18,.08) 0%,rgba(18,17,15,.54) 58%,rgba(19,18,17,.95) 100%);
+  pointer-events:none;
+}
+.aet-rp .aet-rp__kicker{
+  display:block;
+  margin:0 0 13px;
+  padding:0 12px;
+  color:var(--aet-rp-accent);
+  font:700 10px/1.4 Georgia,serif;
+  letter-spacing:2.4px;
+  text-transform:uppercase;
+  text-align:center;
+}
+.aet-rp .aet-rp__title{
+  display:block;
+  margin:0!important;
+  padding:0!important;
+  color:var(--aet-rp-ink)!important;
+  font:normal clamp(26px,4.1vw,43px)/1.16 Georgia,"Palatino Linotype",serif!important;
+  text-align:center!important;
+  letter-spacing:.3px;
+  text-transform:none!important;
+  text-shadow:0 2px 13px rgba(0,0,0,.38);
+  overflow-wrap:anywhere;
+}
+.aet-rp .aet-rp__subtitle{
+  display:block;
+  margin:10px 0 0!important;
+  color:var(--aet-rp-secondary);
+  font:italic 13px/1.5 Georgia,serif;
+  text-align:center;
+  letter-spacing:.2px;
+}
+.aet-rp .aet-rp__main{
+  position:relative;
+  min-width:0;
+  padding:23px clamp(28px,6.6%,60px) 28px;
+  border-top:1px solid rgba(206,177,138,.2);
+  background:
+    radial-gradient(ellipse at 85% 5%,rgba(193,156,102,.055),transparent 48%),
+    linear-gradient(180deg,rgba(28,27,25,.52),var(--aet-rp-surface));
+}
+.aet-rp .aet-rp__ornament{
+  display:block;
+  height:19px;
+  width:min(56%,300px);
+  margin:0 auto 20px;
+  background:var(--aet-rp-ornament) center/contain no-repeat;
+  opacity:.48;
+  filter:sepia(.2);
+  pointer-events:none;
+}
+.aet-rp .aet-rp__story{
+  position:relative;
+  min-width:0;
+  margin:0;
+  padding:0 0 22px;
+  color:var(--aet-rp-ink);
+  font:inherit;
+  line-height:1.9;
+  letter-spacing:.02px;
+  text-align:left;
+  overflow-wrap:anywhere;
+  white-space:normal;
+}
+.aet-rp .aet-rp__story p{
+  margin:0 0 1.2em;
+  padding:0;
+  color:inherit;
+  font:inherit;
+  line-height:1.9;
+}
+.aet-rp .aet-rp__story p:last-child{margin-bottom:0}
+.aet-rp .aet-rp__story img{max-width:100%;height:auto;display:inline-block}
+.aet-rp .aet-rp__story blockquote{
+  display:block;
+  margin:15px 0;
+  padding:7px 17px;
+  color:var(--aet-rp-secondary);
+  border-left:2px solid var(--aet-rp-accent-soft);
+  background:rgba(220,199,163,.04);
+  font-style:italic;
+}
+.aet-rp .aet-rp__story a{color:var(--aet-rp-accent)!important;text-decoration:underline}
+.aet-rp .aet-rp__facts{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+  margin:0;
+  padding:16px 0 0;
+  border-top:1px solid var(--aet-rp-border);
+}
+.aet-rp .aet-rp__fact{
+  min-width:0;
+  padding:3px 5px;
+  color:var(--aet-rp-secondary);
+  font:italic 11.5px/1.5 Georgia,serif;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.aet-rp .aet-rp__fact-label{
+  display:block;
+  margin-bottom:4px;
+  color:var(--aet-rp-accent);
+  font:700 9px/1.4 Georgia,serif;
+  letter-spacing:1.25px;
+  text-transform:uppercase;
+  font-style:normal;
+}
+.aet-rp .aet-rp__closing{
+  display:block;
+  margin:20px 0 0;
+  color:var(--aet-rp-accent);
+  text-align:center;
+  font:18px/1 Georgia,serif;
+  letter-spacing:7px;
+  opacity:.75;
+}
+
+/* 01 · CRÓNICA ILUSTRADA
+   Una cabecera de lugar/cultura; texto sobre veladura legible.
+   El grabado nunca se pinta debajo de los párrafos. */
+.aet-rp--chronicle .aet-rp__frame{
+  border-color:var(--aet-rp-border);
+  outline:1px solid rgba(215,181,132,.09);
+  outline-offset:5px;
+}
+.aet-rp--chronicle .aet-rp__head{
+  min-height:226px;
+  padding-bottom:39px;
+}
+.aet-rp--chronicle .aet-rp__head::before{opacity:.49;filter:grayscale(.3) sepia(.22) saturate(.55)}
+.aet-rp--chronicle .aet-rp__main{margin:0}
+.aet-rp--chronicle .aet-rp__main::before{
+  content:"";
+  position:absolute;
+  top:0;left:50%;width:95px;height:1px;
+  transform:translateX(-50%);
+  background:var(--aet-rp-accent);
+  opacity:.62;
+}
+
+/* 02 · FOLIO HERÁLDICO
+   La iluminación está en los bordes del documento, con sello y orla.
+   Nada de papel blanco sólido ni miniaturas rectangulares dentro del texto. */
+.aet-rp--heraldic .aet-rp__frame{
+  padding:9px;
+  border:1px solid var(--aet-rp-border);
+  background:
+    linear-gradient(90deg,rgba(188,146,92,.11),transparent 13%,transparent 87%,rgba(188,146,92,.11)),
+    rgba(31,26,24,.82);
+}
+.aet-rp--heraldic .aet-rp__frame::before,
+.aet-rp--heraldic .aet-rp__frame::after{
+  content:"✥";
+  position:absolute;
+  z-index:3;
+  width:34px;height:34px;
+  color:var(--aet-rp-accent);
+  font:26px/34px Georgia,serif;
+  text-align:center;
+  opacity:.55;
+  pointer-events:none;
+}
+.aet-rp--heraldic .aet-rp__frame::before{left:4px;top:1px}
+.aet-rp--heraldic .aet-rp__frame::after{right:4px;bottom:1px}
+.aet-rp--heraldic .aet-rp__head{
+  min-height:166px;
+  padding:28px 45px 20px;
+  border:1px solid rgba(200,171,129,.16);
+  border-bottom:0;
+  background:radial-gradient(ellipse at 50% -40%,rgba(180,133,86,.22),transparent 75%);
+}
+.aet-rp--heraldic .aet-rp__head::before{
+  inset:2px;
+  background-size:cover;
+  opacity:.105;
+  filter:sepia(.6) saturate(.36);
+}
+.aet-rp--heraldic .aet-rp__head::after{background:linear-gradient(180deg,rgba(32,29,26,.48),rgba(28,24,22,.78))}
+.aet-rp--heraldic .aet-rp__seal{
+  display:block;
+  width:65px;height:65px;
+  margin:0 auto 10px;
+  background:var(--aet-rp-emblem) center/contain no-repeat;
+  opacity:.83;
+  filter:drop-shadow(0 4px 7px rgba(0,0,0,.3));
+}
+.aet-rp--heraldic .aet-rp__main{
+  margin:0;
+  padding:24px clamp(36px,7.5%,68px) 31px;
+  border:1px solid rgba(200,171,129,.16);
+  border-top:0;
+  background:linear-gradient(160deg,rgba(53,44,37,.36),rgba(24,23,20,.55));
+}
+.aet-rp--heraldic .aet-rp__main::before,
+.aet-rp--heraldic .aet-rp__main::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  top:17%;bottom:21%;
+  width:20px;
+  opacity:.19;
+  pointer-events:none;
+  background:var(--aet-rp-ornament) center/contain repeat-y;
+}
+.aet-rp--heraldic .aet-rp__main::before{left:7px}
+.aet-rp--heraldic .aet-rp__main::after{right:7px;transform:rotate(180deg)}
+.aet-rp--heraldic .aet-rp__main>*{position:relative;z-index:1}
+.aet-rp--heraldic .aet-rp__story{color:var(--aet-rp-ink)}
+.aet-rp--heraldic .aet-rp__title{font-size:clamp(26px,3.7vw,37px)!important}
+
+/* 03 · RELATO DE PERSONAJE
+   El retrato es una pieza lateral de la cabecera; los párrafos ocupan ancho completo. */
+.aet-rp--portrait .aet-rp__frame{
+  background:linear-gradient(120deg,rgba(46,34,29,.66),rgba(19,20,20,.77));
+  border-top:3px solid var(--aet-rp-accent-soft);
+}
+.aet-rp--portrait .aet-rp__head{
+  min-height:185px;
+  display:grid;
+  grid-template-columns:137px minmax(0,1fr);
+  gap:24px;
+  padding:27px 39px 20px;
+  align-items:center;
+  text-align:left;
+}
+.aet-rp--portrait .aet-rp__head::before{opacity:.13;background-position:80% 35%;filter:sepia(.46)}
+.aet-rp--portrait .aet-rp__head::after{background:linear-gradient(90deg,rgba(24,23,23,.82),rgba(24,22,22,.65))}
+.aet-rp--portrait .aet-rp__portrait{
+  position:relative;
+  width:137px;height:160px;
+  margin:0;
+  border:1px solid var(--aet-rp-border);
+  background:linear-gradient(130deg,rgba(184,156,117,.17),rgba(21,21,20,.72));
+  padding:6px;
+  box-shadow:0 6px 12px rgba(0,0,0,.22);
+}
+.aet-rp--portrait .aet-rp__portrait img{
+  display:block;
+  width:100%;height:100%;
+  max-width:100%;
+  object-fit:cover;
+  filter:grayscale(.20) sepia(.15) saturate(.65);
+}
+.aet-rp--portrait .aet-rp__portrait figcaption{display:none}
+.aet-rp--portrait .aet-rp__portrait-head{min-width:0}
+.aet-rp--portrait .aet-rp__title,
+.aet-rp--portrait .aet-rp__subtitle,
+.aet-rp--portrait .aet-rp__kicker{text-align:left!important;padding:0!important}
+.aet-rp--portrait .aet-rp__title{font-size:clamp(25px,3.7vw,37px)!important}
+.aet-rp--portrait .aet-rp__main{padding-top:24px}
+.aet-rp--portrait .aet-rp__ornament{margin-left:0;width:220px;max-width:65%;opacity:.34}
+
+/* Variantes por facción, independientes de la composición.
+   Solo recursos artísticos ya existentes en GitHub; ningún asset del juego Kraken. */
+.aet-rp--bergheim{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/bergheim/pagina_01.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/runas_gema_central_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/arbol_01.webp");
+  --aet-rp-accent:#cbb591;--aet-rp-accent-soft:#8e8172;
+  --aet-rp-border:rgba(183,168,139,.37);
+}
+.aet-rp--yugen{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/yugen/lamina_42_01.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/silvestre_flor_blanca_01.webp");
+  --aet-rp-emblem:url("../assets/codex/separadores/flor_lirio_01.webp");
+  --aet-rp-accent:#d2a0aa;--aet-rp-accent-soft:#a67483;
+  --aet-rp-border:rgba(204,150,160,.37);
+}
+.aet-rp--sinhair{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/sinhair/pagina_49.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/silvestre_hojas_jade_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/arbol_01.webp");
+  --aet-rp-accent:#acc8a6;--aet-rp-accent-soft:#788c74;
+  --aet-rp-border:rgba(157,184,147,.38);
+}
+.aet-rp--elfos{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/elfos/pagina_04.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/estrella_azul_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/estrella_01.webp");
+  --aet-rp-accent:#a4c5cf;--aet-rp-accent-soft:#78949d;
+  --aet-rp-border:rgba(146,189,201,.39);
+}
+.aet-rp--enanos{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/enanos/pagina_44.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/gema_azul_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/castillo_01.webp");
+  --aet-rp-accent:#ceb392;--aet-rp-accent-soft:#968064;
+  --aet-rp-border:rgba(204,177,144,.36);
+}
+.aet-rp--norin{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/norin/pagina_45.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/silvestre_flor_blanca_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/arbol_01.webp");
+  --aet-rp-accent:#c9c89b;--aet-rp-accent-soft:#8f9374;
+  --aet-rp-border:rgba(178,185,139,.37);
+}
+.aet-rp--amarant{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/amarant/pagina_17.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/flor_lirio_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/estrella_01.webp");
+  --aet-rp-accent:#d5a5a0;--aet-rp-accent-soft:#9b7776;
+  --aet-rp-border:rgba(194,145,137,.37);
+}
+.aet-rp--avalon{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/humanos/pagina_20.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/flor_lirio_01.webp");
+  --aet-rp-emblem:url("../assets/codex/estandartes/castillo_01.webp");
+  --aet-rp-accent:#d7bb96;--aet-rp-accent-soft:#977d5d;
+  --aet-rp-border:rgba(199,167,120,.38);
+}
+
+/* Runas, sakura y raíces: detalles marginales, legibles sin depender de fuentes especiales */
+.aet-rp--heraldic.aet-rp--bergheim .aet-rp__main::before,
+.aet-rp--heraldic.aet-rp--bergheim .aet-rp__main::after{
+  content:"ᚠ\Aᚢ\Aᚦ\Aᚱ\Aᛟ";
+  white-space:pre;
+  font:17px/3 Georgia,serif;
+  color:var(--aet-rp-accent);
+  background:none;
+  text-align:center;
+  opacity:.17;
+}
+.aet-rp--heraldic.aet-rp--yugen .aet-rp__main::before,
+.aet-rp--heraldic.aet-rp--yugen .aet-rp__main::after{
+  content:"✿\A❀\A✿\A❀";
+  white-space:pre;
+  font:21px/3 Georgia,serif;
+  color:var(--aet-rp-accent);
+  background:none;
+  text-align:center;
+  opacity:.18;
+}
+.aet-rp--heraldic.aet-rp--sinhair .aet-rp__main::before,
+.aet-rp--heraldic.aet-rp--sinhair .aet-rp__main::after{
+  background:var(--aet-rp-ornament) center/18px auto repeat-y;
+  opacity:.16;
+}
+
+/* Música: pestillo delicado que solo existe en .aet-rp con ID válido. */
+.aet-rp .aet-rp__music{
+  display:flex;
+  position:absolute;
+  z-index:20;
+  top:64px;
+  right:-17px;
+  width:47px;
+  min-height:55px;
+  padding:6px 3px;
+  margin:0;
+  flex-direction:column;
+  gap:4px;
+  align-items:center;
+  justify-content:center;
+  border:1px solid var(--aet-rp-border);
+  border-radius:3px;
+  background:rgba(34,31,28,.92);
+  color:var(--aet-rp-ink)!important;
+  box-shadow:2px 4px 13px rgba(0,0,0,.3);
+  font:inherit;
+  text-decoration:none!important;
+  cursor:pointer;
+  transition:background .16s,border-color .16s;
+}
+.aet-rp .aet-rp__music:hover{background:rgba(56,47,39,.96);border-color:var(--aet-rp-accent-soft)}
+.aet-rp .aet-rp__music:focus-visible{outline:2px solid var(--aet-rp-accent);outline-offset:3px}
+.aet-rp .aet-rp__music-icon{display:block;color:var(--aet-rp-accent);font:22px/1 Arial,sans-serif}
+.aet-rp .aet-rp__music-label{display:block;color:var(--aet-rp-secondary);font:700 8px/1.2 Georgia,serif;letter-spacing:.5px;text-transform:uppercase}
+.aet-rp .aet-rp__music[data-state="playing"]{border-color:var(--aet-rp-accent)}
+.aet-rp .aet-rp__music[data-state="loading"]{cursor:progress}
+
+/* Adaptación al foro: el contenido no crea scroll interior ni alturas forzadas. */
+@media(max-width:680px){
+  .aet-rp{width:100%;margin:18px auto 26px;font-size:15.5px;line-height:1.78}
+  .aet-rp .aet-rp__head{min-height:155px;padding:39px 27px 24px}
+  .aet-rp--chronicle .aet-rp__head{min-height:184px}
+  .aet-rp .aet-rp__title{font-size:clamp(24px,6vw,33px)!important}
+  .aet-rp .aet-rp__main{padding:21px 24px 24px}
+  .aet-rp--heraldic .aet-rp__main{padding:19px 30px 23px}
+  .aet-rp .aet-rp__story,.aet-rp .aet-rp__story p{line-height:1.78}
+  .aet-rp .aet-rp__facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 4px}
+  .aet-rp--portrait .aet-rp__head{grid-template-columns:94px minmax(0,1fr);gap:15px;padding:24px 24px 21px}
+  .aet-rp--portrait .aet-rp__portrait{width:94px;height:113px;padding:4px}
+  .aet-rp--portrait .aet-rp__title{font-size:clamp(22px,5.4vw,30px)!important}
+  .aet-rp .aet-rp__music{right:7px;top:8px;min-height:43px;width:37px;padding:5px 2px}
+  .aet-rp .aet-rp__music-icon{font-size:16px}
+  .aet-rp .aet-rp__music-label{font-size:7px}
+}
+@media(max-width:420px){
+  .aet-rp--portrait .aet-rp__head{grid-template-columns:77px minmax(0,1fr);gap:12px}
+  .aet-rp--portrait .aet-rp__portrait{width:77px;height:100px}
+  .aet-rp--heraldic .aet-rp__main{padding-left:27px;padding-right:27px}
+  .aet-rp .aet-rp__kicker{font-size:9px;letter-spacing:1.5px}
+}
+@media(prefers-reduced-motion:reduce){.aet-rp .aet-rp__music{transition:none}}

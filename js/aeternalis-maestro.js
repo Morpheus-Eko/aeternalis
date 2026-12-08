@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.7';
+  var RELEASE='1.10.8';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -71,6 +71,12 @@
   }
 
   // Tablillas de rol: estilos y botón YouTube por ID, solo si existen tablillas en la página.
+  // NUEVA colección de rol: clases aet-rp exclusivas. No toca tablillas normales.
+  modules.relatosRol={
+    root:'.aet-rp',
+    guard:function(){return !!window.AeternalisTablillasNarrativas;},
+    start:function(){return withStyles('css/tablillas-rol-narrativas.css','ae-rp-narrativas-css-v10','js/tablillas-rol-narrativas.js','ae-rp-narrativas-js-v10','1.0.0');}
+  };
   modules.tablillasRol={
     root:'.ae-tablilla',
     guard:function(){return !!window.AeternalisTablillasRol;},
