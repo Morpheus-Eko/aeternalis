@@ -918,7 +918,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -1103,7 +1103,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -1288,7 +1288,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -1383,7 +1383,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -1478,7 +1478,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -4467,7 +4467,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -5238,7 +5238,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -5335,7 +5335,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -6121,7 +6121,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -6215,7 +6215,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -6886,7 +6886,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Conexión fluvial",
-              "Declarada en la carta náutica; geometría en revisión"
+              "Conexión fluvial consignada en la Carta Náutica"
             ],
             [
               "Tipo de asentamiento",
@@ -10332,10 +10332,6 @@ window.AET_CODEX_DATA = {
               "Nórin"
             ],
             [
-              "Estatus",
-              "Ampliación editorial estimadas"
-            ],
-            [
               "Tipo de asentamiento",
               "Comarca agrícola y núcleo de pueblos"
             ],
@@ -10418,10 +10414,6 @@ window.AET_CODEX_DATA = {
               "Nórin"
             ],
             [
-              "Estatus",
-              "Ampliación editorial estimadas"
-            ],
-            [
               "Tipo de asentamiento",
               "Aldea molinera"
             ],
@@ -10431,7 +10423,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Gobierno",
-              "Consejo de molineros y enlace de la Alianza de la Llanura (editorial)"
+              "Consejo de molineros y enlace de la Alianza de la Llanura"
             ],
             [
               "Cultos",
@@ -10509,10 +10501,6 @@ window.AET_CODEX_DATA = {
               "Nórin"
             ],
             [
-              "Estatus",
-              "Ampliación editorial estimadas"
-            ],
-            [
               "Tipo de asentamiento",
               "Villa agrícola y de elaboración"
             ],
@@ -10522,7 +10510,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Gobierno",
-              "Asamblea de productores y delegados vecinales (editorial)"
+              "Asamblea de productores y delegados vecinales"
             ],
             [
               "Cultos",
@@ -10641,7 +10629,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Fedethrill es una de las principales sedes Vah’Irak, situada en rutas de bosque donde convergen partidas de caza, arqueras y rastreadores. Sus grandes árboles sostienen plataformas de reunión, depósitos de presas conservadas y caminos elevados que permiten observar sin destruir el sotobosque.",
             "El clan celebra asambleas para delimitar terrenos de caza, enviar exploradores y mantener la red de pasos. Los talleres se especializan en arcos, fibras, cuero y herramientas ligeras que permiten largas travesías entre árboles.",
-            "La protección del bosque exige negociar con otros pueblos de la Confederación el tránsito de mercancías y la extracción de corteza negra. Los detalles urbanísticos proceden de una ampliación editorial del papel Vah’Irak."
+            "La protección del bosque exige negociar con otros pueblos de la Confederación el tránsito de mercancías y la extracción de corteza negra. Las plataformas, pasos elevados y espacios de encuentro expresan las costumbres de los clanes Vah’Irak."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -10973,7 +10961,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Thyriel se asienta en un claro de bosque antiguo, comunicado por senderos de cazadores y pequeños puentes de madera entre raíces. Sus casas se confunden con las arboledas y los espacios de intercambio se mantienen despejados solo lo imprescindible.",
             "Las familias Vah’Irak organizan la llegada de presas, las reparaciones de arcos y las expediciones de reconocimiento. Los ancianos de ruta enseñan a los jóvenes a reconocer señales de otros clanes y a evitar las zonas donde los animales crían.",
-            "Los desacuerdos por los cotos y los pasos comerciales forman parte de la vida colectiva. Se trata de una ampliación editorial sin instituciones propias definidas previamente."
+            "Los desacuerdos por los cotos y los pasos comerciales forman parte de la vida colectiva. Las decisiones comunitarias se adoptan en las asambleas de clan y las reuniones de sus familias."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11370,7 +11358,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Gobierno",
-              "Capital militar del archipiélago; liderazgo portuario sometido a desafíos a muerte; organización formal pendiente de definir."
+              "Capital militar del archipiélago; liderazgo portuario sometido a desafíos a muerte; administración por capitanías y jefaturas portuarias."
             ],
             [
               "Instituciones",
@@ -11473,10 +11461,6 @@ window.AET_CODEX_DATA = {
             [
               "Cartografía",
               "No georreferenciado"
-            ],
-            [
-              "Procedencia",
-              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -11507,10 +11491,6 @@ window.AET_CODEX_DATA = {
             [
               "Cartografía",
               "No georreferenciado"
-            ],
-            [
-              "Procedencia",
-              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -11541,10 +11521,6 @@ window.AET_CODEX_DATA = {
             [
               "Cartografía",
               "No georreferenciado"
-            ],
-            [
-              "Procedencia",
-              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -11575,10 +11551,6 @@ window.AET_CODEX_DATA = {
             [
               "Cartografía",
               "No georreferenciado"
-            ],
-            [
-              "Procedencia",
-              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         }
