@@ -1,14 +1,53 @@
 {
   "kargast-sierras": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Grandes corredores de nieve, hielo y roca, con ciudades parcialmente excavadas en la montaña, minas de metal y pasos que solo los guías enanos conocen con seguridad.",
+      "Los Gran Martillos y capataces organizan caminos y trabajo de cantera; los rumores sobre Nox, monolitos y galerías profundas mantienen a estudiosos y guardias en alerta."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Grandes corredores de nieve, hielo y roca, con ciudades parcialmente excavadas en la montaña, minas de metal y pasos que solo los guías enanos conocen con seguridad.",
+          "Los recursos predominantes comprenden minería, forja y galerías. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Los Gran Martillos y capataces organizan caminos y trabajo de cantera; los rumores sobre Nox, monolitos y galerías profundas mantienen a estudiosos y guardias en alerta.",
+          "En la región persisten riesgos relacionados con frío extremo, derrumbes y exploraciones subterráneas. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "kargast-rocas": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Macizos rocosos y tramas de túneles con fortalezas, puestos de tránsito y centros de comercio mineral. Los pasos elevados conectan escarpes y asentamientos dispersos.",
+      "En Vruhm y sus vecindades la circulación de mercancías requiere guías experimentados. Las autoridades del Gran Martillo vigilan entradas no autorizadas a la red de galerías."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Macizos rocosos y tramas de túneles con fortalezas, puestos de tránsito y centros de comercio mineral. Los pasos elevados conectan escarpes y asentamientos dispersos.",
+          "Los recursos predominantes comprenden comercio de minerales, hierro y canteras. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "En Vruhm y sus vecindades la circulación de mercancías requiere guías experimentados. Las autoridades del Gran Martillo vigilan entradas no autorizadas a la red de galerías.",
+          "En la región persisten riesgos relacionados con contrabando y rutas de túneles sin registrar. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "kargast-valle": {
-    "intro": [],
+    "intro": [
+      "Un amplio corredor montañoso con terrenos de cultivo, riberas y pasos comerciales hacia Ávalon. Las viviendas y galerías enanas conviven con pequeñas explotaciones agrícolas.",
+      "La orfebrería, la cría de bestias de carga y el intercambio con poblaciones humanas hacen del valle la zona más abierta de Kargast."
+    ],
     "sections": [
       {
         "title": "Datos, particularidades y curiosidades",
@@ -81,16 +120,70 @@
     ]
   },
   "isilme-fallenor": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Meseta arbolada y elevada con ciudades élficas, caminos ceremoniales y fortalezas que conectan el territorio con los pasos del norte.",
+      "Las Casas de Isilme, la figura de la Voz y los grandes archivos de linaje ordenan las relaciones entre ciudades y custodian los saberes de su pueblo."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Meseta arbolada y elevada con ciudades élficas, caminos ceremoniales y fortalezas que conectan el territorio con los pasos del norte.",
+          "Los recursos predominantes comprenden oficios refinados, rutas y erudición. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Las Casas de Isilme, la figura de la Voz y los grandes archivos de linaje ordenan las relaciones entre ciudades y custodian los saberes de su pueblo.",
+          "En la región persisten riesgos relacionados con intrigas dinásticas y protección de pasos. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "isilme-galanor": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Praderas abiertas, bosques y murallas monumentales componen una región de defensa y comercio. En Ifnolir se encuentra uno de los bastiones más militarizados de todo Isilme.",
+      "Los caminos entre Rhori’len, Kale, Cyn’dorei y las ciudades de montaña reúnen viajeros, comerciantes y custodios de rutas. Persisten tensiones por la caza y los movimientos antiesclavistas."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Praderas abiertas, bosques y murallas monumentales componen una región de defensa y comercio. En Ifnolir se encuentra uno de los bastiones más militarizados de todo Isilme.",
+          "Los recursos predominantes comprenden caza, ferias y guardia fronteriza. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Los caminos entre Rhori’len, Kale, Cyn’dorei y las ciudades de montaña reúnen viajeros, comerciantes y custodios de rutas. Persisten tensiones por la caza y los movimientos antiesclavistas.",
+          "En la región persisten riesgos relacionados con conflictos de cotos, esclavitud y rutas fortificadas. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "isilme-ithariamil": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "El valle sigue un sistema de ríos, litorales y bosques antiguos, con bahías que permiten transportar provisiones y conectar poblaciones de Isilme.",
+      "Las comunidades mantienen jardines, rutas acuáticas, puentes y caminos arbolados. Los registros de navegación y de los pasos terrestres se custodian en casas de la Voz."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "El valle sigue un sistema de ríos, litorales y bosques antiguos, con bahías que permiten transportar provisiones y conectar poblaciones de Isilme.",
+          "Los recursos predominantes comprenden silvicultura, navegación y oficios élficos. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Las comunidades mantienen jardines, rutas acuáticas, puentes y caminos arbolados. Los registros de navegación y de los pasos terrestres se custodian en casas de la Voz.",
+          "En la región persisten riesgos relacionados con crecidas y control del tránsito marítimo. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "ennor": {
     "intro": [
@@ -140,20 +233,92 @@
     ]
   },
   "elenya-surkei": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Territorio selvático y costero ocupado por las casas militares Surkei, marcado por fuertes, atalayas y antiguas ciudades en ruinas.",
+      "Su Akari dirige la tradición marcial de las Amarant, con guardianas entrenadas para el combate, la vigilancia de senderos y la protección de las fronteras del Verdanteyl."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Territorio selvático y costero ocupado por las casas militares Surkei, marcado por fuertes, atalayas y antiguas ciudades en ruinas.",
+          "Los recursos predominantes comprenden escuelas guerreras, guardias y rutas selváticas. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Su Akari dirige la tradición marcial de las Amarant, con guardianas entrenadas para el combate, la vigilancia de senderos y la protección de las fronteras del Verdanteyl.",
+          "En la región persisten riesgos relacionados con ruinas peligrosas e incursiones en los pasos. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "elenya-avari": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Región de bosques densos, ríos y claros rituales donde las Avari conocen la crianza y el comportamiento de bestias.",
+      "Los santuarios y caminos exigen destreza de exploradoras y domadoras. La alianza con las Surkei y con la Confederación de las Tres Hojas permite proteger este interior selvático."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Región de bosques densos, ríos y claros rituales donde las Avari conocen la crianza y el comportamiento de bestias.",
+          "Los recursos predominantes comprenden cuidado de bestias, herbolaria y exploración. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Los santuarios y caminos exigen destreza de exploradoras y domadoras. La alianza con las Surkei y con la Confederación de las Tres Hojas permite proteger este interior selvático.",
+          "En la región persisten riesgos relacionados con criaturas, sendas cambiantes y disputas de custodia. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "seriasak-vahirak": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Cotos de caza y senderos boscosos custodiados por el clan Sin’Hair Vah’Irak, célebre por sus rastreadores y cazadores.",
+      "El Bara’Ak dirige la rama patriarcal, cuyos exploradores negocian con los otros pueblos de la Confederación mientras protegen las zonas de corteza negra."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Cotos de caza y senderos boscosos custodiados por el clan Sin’Hair Vah’Irak, célebre por sus rastreadores y cazadores.",
+          "Los recursos predominantes comprenden caza, rastreo y corteza negra. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "El Bara’Ak dirige la rama patriarcal, cuyos exploradores negocian con los otros pueblos de la Confederación mientras protegen las zonas de corteza negra.",
+          "En la región persisten riesgos relacionados con talas no autorizadas y conflictos de senderos. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "seriasak-vahamay": {
-    "intro": [],
-    "sections": []
+    "intro": [
+      "Arboledas profundas y santuarios protegidos por hechiceras, sanadoras y druidas Sin’Hair.",
+      "Bajo la autoridad matriarcal de la Bara’Ay, las comunidades preservan la memoria del bosque y colaboran con sus aliados de la Confederación de las Tres Hojas."
+    ],
+    "sections": [
+      {
+        "title": "Territorio, oficios y comunicación",
+        "paragraphs": [
+          "Arboledas profundas y santuarios protegidos por hechiceras, sanadoras y druidas Sin’Hair.",
+          "Los recursos predominantes comprenden herbolaria, druidismo y custodia del bosque. Los asentamientos se relacionan mediante caminos y rutas que siguen siendo comprobados por el Atlas."
+        ]
+      },
+      {
+        "title": "Custodia y conflictos del territorio",
+        "paragraphs": [
+          "Bajo la autoridad matriarcal de la Bara’Ay, las comunidades preservan la memoria del bosque y colaboran con sus aliados de la Confederación de las Tres Hojas.",
+          "En la región persisten riesgos relacionados con intrusiones y daño de lugares sagrados. Las descripciones locales amplían estas circunstancias de manera editorial."
+        ]
+      }
+    ]
   },
   "piratas": {
     "intro": [
