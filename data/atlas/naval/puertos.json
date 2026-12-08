@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-puertos-atlas-v1",
-  "version": "3.9.2",
+  "version": "3.9.7",
   "source": "data/atlas/manifest.json",
   "description": "Escalas costeras y fluviales del Atlas. Los accesos confirmados por el autor aparecen en la Carta Náutica aunque todavía falte verificar el curso exacto del agua. Ninguna escala supone automáticamente infraestructura portuaria, calado apto para grandes buques ni puente entre hexágonos terrestres.",
   "ports": [
@@ -71,8 +71,9 @@
       "id": "place-055",
       "role": "puerto",
       "endpoint": true,
-      "note": "Marina, sur de las Islas Zafiro.",
-      "accessBasis": "indicacion_cartografica_del_autor_2026_11_27"
+      "note": "Marina, puerto comercial del sur de Isla Zafiro, enlazado por mar con Puerto de la Luna y por acceso costero a los corredores cian de la Carta Náutica.",
+      "accessBasis": "accesos_marina_guardiavieja_2026_12_08",
+      "accessGeometry": "data/atlas/naval/accesos-marina-guardiavieja-v01.json"
     },
     {
       "id": "place-061",
@@ -372,10 +373,11 @@
     },
     {
       "id": "place-057",
-      "role": "costa",
+      "role": "puerto_militar",
       "endpoint": true,
-      "accessBasis": "indicacion_cartografica_del_autor_2026_11_27",
-      "note": "Acceso al litoral o río declarado por el autor. No confirma infraestructura portuaria ni navegabilidad del cauce."
+      "accessBasis": "accesos_marina_guardiavieja_2026_12_08",
+      "note": "Guardiavieja, fortín que custodia el Estrecho Almíbar y dispone de una pequeña flota; unido mediante ramal corto a la red marítima cian.",
+      "accessGeometry": "data/atlas/naval/accesos-marina-guardiavieja-v01.json"
     },
     {
       "id": "place-050",
