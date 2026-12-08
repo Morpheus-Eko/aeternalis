@@ -3721,6 +3721,61 @@
     "editorialStatus": {
       "status": "inferido",
       "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-060-institucion-1",
+        "title": "Delegación comarcal de la Alianza de la Llanura",
+        "description": "Organiza suministros de grano, ganado y hortalizas hacia Eirae y conserva los turnos de feria y convoy. Funciones locales desarrolladas editorialmente a partir de la institución republicana.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-2",
+        "title": "Asamblea de los pueblos y oficina de representación",
+        "description": "Recoge peticiones rurales que Breina Groenvel presenta ante el Consejo de los Diez. Organización municipal interna inferida.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-3",
+        "title": "Postas rurales de la Guardia Esmeralda",
+        "description": "Destacamentos de la Orden de Veridia que inspeccionan caminos, protegen caravanas y asisten en inundaciones. Disposición local inferida.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-4",
+        "title": "Casa de Semillas de la Comarca",
+        "description": "Almacén común para simientes, herramientas y reparación de carros; instalación editorial no identificada en la fuente.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Árbol de los sembradores · símbolo provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
+      "conceptual": true
     }
   },
   "place-097": {
@@ -3802,6 +3857,55 @@
     "editorialStatus": {
       "status": "inferido",
       "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-097-institucion-1",
+        "title": "Asamblea de Molineros",
+        "description": "Coordina turnos de las ruedas, reparaciones de compuertas y prioridades de harina para los pueblos cercanos. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-097-institucion-2",
+        "title": "Almacén de la Alianza de la Llanura",
+        "description": "Recibe cereales y distribuye sacos molidos a los convoyes que marchan hacia Eirae. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-097-institucion-3",
+        "title": "Puesto de caminos de la Guardia Esmeralda",
+        "description": "Un enlace itinerante vigila puentes, canales y graneros compartidos. Desarrollo editorial.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Arcada de piedra de los molinos · representación provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arcada_gotica_01.webp",
+      "conceptual": true
     }
   },
   "place-306": {
@@ -3884,6 +3988,55 @@
     "editorialStatus": {
       "status": "inferido",
       "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-306-institucion-1",
+        "title": "Asamblea de Lagares y Huertos",
+        "description": "Agrupa los productores frutales, regula turnos de prensa y mantiene bodegas de uso compartido. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-306-institucion-2",
+        "title": "Lonja de Carreteros y Toneleros",
+        "description": "Organiza envíos de bebidas y conservas hacia la Comarca Esmeralda y los bazares de Eirae. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-306-institucion-3",
+        "title": "Enlace de la Guardia Esmeralda",
+        "description": "Patrullas y mensajeros asisten a los convoyes de frutos y vigilan los caminos durante los temporales. Desarrollo editorial.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Flor de la cosecha · motivo provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/silvestre_flor_cristal_01.webp",
+      "conceptual": true
     }
   }
 }
