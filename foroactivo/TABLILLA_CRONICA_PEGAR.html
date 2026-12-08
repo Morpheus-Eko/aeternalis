@@ -1,23 +1,26 @@
-<!-- AETERNALIS · TABLILLA I: CRÓNICA EN PERGAMINO
-     Cambia el ID que aparece después de v= en un enlace de YouTube:
-     https://www.youtube.com/watch?v=XXXXXXXXXXX -> data-yt="XXXXXXXXXXX"
-     No necesitas instalar HTML adicional. -->
-<div class="ae-tablilla ae-tablilla--cronica" data-yt="ID_DEL_VIDEO">
+<!-- AETERNALIS | TABLILLA DE ROL BERGHEIM
+  Componente independiente: NO afecta los mensajes ni tablillas anteriores.
+  Para música, reemplaza ID_DEL_VIDEO con los 11 caracteres del enlace YouTube.
+  Para una tablilla sin música, elimina únicamente data-yt="ID_DEL_VIDEO".
+  Otros estilos claros disponibles: ae-tablilla--elfos, --enanos, --norin, --amarant, --avalon.
+-->
+<div class="ae-tablilla ae-tablilla--bergheim" data-yt="ID_DEL_VIDEO">
   <div class="ae-rol-sheet">
-    <div class="ae-rol-kicker">✦ Crónicas de Aeternalis ✦</div>
-    <div class="ae-rol-title">Título de la historia</div>
-    <div class="ae-rol-subtitle">Una página más en las crónicas del mundo</div>
-    <div class="ae-rol-ornament"></div>
+    <span class="ae-rol-margins" aria-hidden="true"></span>
+    <div class="ae-rol-kicker">ᛟ Anales de Bergheim ᛟ</div>
+    <div class="ae-rol-title">Crónica de las tierras del norte</div>
+    <div class="ae-rol-subtitle">Bajo los pinos, la nieve y la piedra</div>
+    <div class="ae-rol-ornament" aria-hidden="true"></div>
     <div class="ae-rol-body">
-      <p>Escribe aquí el primer párrafo de tu rol.</p>
-      <p>Continúa aquí tu narración. Puedes añadir tantos párrafos como necesites.</p>
+      <p>Comienza aquí la narración de tu personaje, conservando párrafos y diálogos.</p>
+      <p>Puedes continuar tanto como necesites. Los adornos quedan detrás del texto y no interfieren con su lectura.</p>
     </div>
     <div class="ae-rol-facts">
       <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
-      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Estación, día y mes</div>
-      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Localidad o región</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Estación y fecha</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Ciudad o territorio</div>
       <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Nombre del personaje</div>
     </div>
-    <div class="ae-rol-endmark">❧</div>
+    <div class="ae-rol-endmark">ᛟ</div>
   </div>
 </div>

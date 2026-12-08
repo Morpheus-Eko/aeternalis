@@ -1,49 +1,62 @@
-# Aeternalis · Tablillas de rol v1.0 (8 de diciembre de 2026)
+# Tablillas de rol Aeternalis · v1.1
 
-## Alcance
-Se incorporan dos estilos de publicación de rol en el **foro Aeternalis**, sin tocar Kraken. Todo el CSS y JS se descarga de GitHub Pages a través del maestro. Los autores solo pegan HTML en los mensajes.
+**Objetivo:** publicar plantillas narrativas nuevas, completamente independientes de los mensajes y tablillas antiguas. Las clases históricas `.trolus` y `.tama` quedan intactas: el CSS no las selecciona y el reproductor no las analiza.
 
-| Modelo | Archivo HTML | Estética |
-| --- | --- | --- |
-| Crónica en pergamino | [TOMAR HTML](../foroactivo/TABLILLA_CRONICA_PEGAR.html) | Papel antiguo, encuadernación en cuero, florituras |
-| Saga del Norte | [TOMAR HTML](../foroactivo/TABLILLA_SAGA_PEGAR.html) | Tablones, piedra, runas y bronce |
+## Modelos listos para copiar
 
-[Vista previa de ambas tablillas](../tablillas-rol-preview.html).
+- [Bergheim · folio blanco con runas](../foroactivo/TABLILLA_BERGHEIM_PEGAR.html)
+- [Yūgen / Amatsura · folio blanco con sakura](../foroactivo/TABLILLA_YUGEN_PEGAR.html)
+- [Sin’hair / Seri’asak · folio blanco con raíces y vegetación](../foroactivo/TABLILLA_SINHAIR_PEGAR.html)
+- [Saga del Norte · cuero convertido en veladura muy tenue](../foroactivo/TABLILLA_SAGA_PEGAR.html)
+- [Crónica · el antiguo archivo sustituido por el nuevo modelo de Bergheim](../foroactivo/TABLILLA_CRONICA_PEGAR.html)
 
-## Música como en The Dead Line: solo parte del enlace
-Al principio de la tablilla, escribe un atributo con **el ID de 11 caracteres de YouTube**:
+[**Ver los cuatro modelos juntos**](https://morpheus-eko.github.io/aeternalis/tablillas-rol-preview.html).
+
+Las tablillas usan un fondo blanco semitransparente (83–84 %) y láminas existentes del Códice como marca de agua al 7,5–10,5 %. Los adornos ocupan los márgenes, nunca se superponen al texto. El texto conserva un color oscuro de alto contraste y puede extenderse tantos párrafos como necesite el autor. Los datos de era, fecha, lugar y personaje se muestran al pie.
+
+## Variar la facción
+
+La apariencia depende de **una clase del contenedor exterior**. Por ejemplo:
 
 ```html
-<div class="ae-tablilla ae-tablilla--cronica" data-yt="M7lc1UVf-VE">
+<div class="ae-tablilla ae-tablilla--bergheim" data-yt="ID_DEL_VIDEO">
 ```
 
-De `https://www.youtube.com/watch?v=M7lc1UVf-VE`, copia únicamente `M7lc1UVf-VE`. No pegues `iframe`, script, reproductor, CSS o enlaces adicionales. También acepta el URL completo por compatibilidad, pero no es necesario. Sin atributo `data-yt` no aparece el botón.
+Puedes sustituir `ae-tablilla--bergheim` por:
 
-**Funcionamiento:** un botón estrecho decorativo se coloca automáticamente junto a la tablilla; Play inicia y Pausa interrumpe; al cambiar de tablilla se detiene la anterior. No hay autoplay inicial. Solo se procesa el ID; no se descarga ni separa el audio del vídeo.
+| Clase | Apariencia |
+| --- | --- |
+| `ae-tablilla--bergheim` | Runas de los clanes, lámina de Bergheim |
+| `ae-tablilla--yugen` | Flor de sakura, lámina Yūgen |
+| `ae-tablilla--sinhair` | Raíces y motivos vegetales, lámina Sin’hair |
+| `ae-tablilla--enanos` | Geometría rúnica y plata, lámina enana |
+| `ae-tablilla--elfos` | Estrellas azules, lámina de los elfos |
+| `ae-tablilla--norin` | Flores suaves, lámina Nórin |
+| `ae-tablilla--amarant` | Lirios y ornamentos, lámina Amarant |
+| `ae-tablilla--avalon` | Flor de lis, lámina de los humanos |
 
-**Limitación técnica importante:** YouTube no ofrece un reproductor incrustado oficial de «solo audio», exige un viewport mínimo de 200 × 200 px y puede bloquear incrustaciones ocultas o reproducción programática según vídeo/navegador. Este diseño conserva la interfaz de audio sin mostrar la ventana de vídeo, pero **no puede garantizar que se oiga**. Ante bloqueo, el control pasa a «Abrir» para permitir reproducirlo directamente en YouTube. Los navegadores pueden bloquear el inicio de audio incluso tras un clic si la API termina de cargarse después.
+Para una veladura de cuero casi invisible, **añade** `ae-tablilla--veladura` sin quitar la clase de facción. No es un fondo de cuero oscuro.
 
-## Compatibilidad con HTML previo
-Las tablillas existentes:
-- `.trolus > .trolust + .troltx + .trdts1`
-- `.tama > .tamab > .tatt + .tact + .dtstbr`
+## Música
 
-reciben nuevos estilos con el CSS, sin obligar a reescribir sus mensajes. Si quieres añadir música a una tablilla antigua, introduce **solo** `data-yt="ID_DEL_VIDEO"` en el contenedor exterior. En el resto de mensajes no se crea el pestillo.
+Del enlace `https://www.youtube.com/watch?v=M7lc1UVf-VE`, escribe únicamente `M7lc1UVf-VE` en `data-yt`; no pegues un reproductor ni CSS en el cuerpo del rol. Un botón Play/Pausa aparece únicamente en una tablilla con `ae-tablilla` y un ID válido. Sin música, elimina el atributo `data-yt` por completo.
 
-## Publicación / despliegue
-1. Verificar que el **cargador maestro único** ya se encuentra activo en todas las páginas de Foroactivo según [su manual](INSTALACION_MAESTRO_AETERNALIS.md).
-2. Subir estos cambios a `main`. El maestro detecta automáticamente `.ae-tablilla`, `.trolus` y `.tama` y carga `css/tablillas-rol.css` y `js/tablillas-rol.js` (módulo `tablillasRol` activado en `data/sistemas/maestro.json`).
-3. Publicar los dos ejemplos HTML como temas de tablillas para que los usuarios copien y editen su contenido.
-4. Comprobar el aspecto en la vista previa pública y después en una publicación real de Foroactivo con HTML permitido.
-5. Probar play/pausa en Chrome y en móvil con un vídeo que permita incrustación; que el icono aparezca no garantiza que el navegador permita audio oculto.
+YouTube no tiene un modo oficial de incrustación «solo audio» y puede bloquear un vídeo oculto. La interfaz de música discreta funciona como control experimental, no como garantía de reproducción. Si falla, el botón permite abrir el enlace en YouTube. No se descarga ni separa el audio.
 
-## Archivos
-- `css/tablillas-rol.css`
-- `js/tablillas-rol.js`
-- `foroactivo/TABLILLA_CRONICA_PEGAR.html`
-- `foroactivo/TABLILLA_SAGA_PEGAR.html`
-- `tablillas-rol-preview.html`
-- `js/aeternalis-maestro.js`
-- `data/sistemas/maestro.json`
+## Cómo instalar y por qué no modifica el foro anterior
 
-Se mantienen los sistemas existentes del Atlas, Biblioteca, Folio y demás. No hay modificaciones de coordenadas, mecánicas RPG, contenido de personajes ni rutas.
+El cargador maestro de Aeternalis, versión `1.10.5`, únicamente busca `.ae-tablilla` y descarga bajo demanda `css/tablillas-rol.css` y `js/tablillas-rol.js`. El CSS está completamente encapsulado en `.ae-tablilla`.
+
+- **No** se seleccionan, reformatean ni modernizan automáticamente los mensajes antiguos.
+- **No** se añaden botones musicales a `.trolus` o `.tama`.
+- **No** se cambian las plantillas globales de Foroactivo, el mapa, la Biblioteca o las páginas RPG.
+- **Sí** se puede publicar el HTML en un tema de instrucciones para que los jugadores lo copien voluntariamente.
+
+El HTML de los modelos está en `foroactivo/`; todo CSS y JS permanece en GitHub. Los cambios llegan al foro al publicarse GitHub Pages y al cargar la nueva versión del maestro.
+
+## Consideraciones
+
+- Se mantienen el carácter y la codificación UTF-8 para runas, pétalos y nombres.
+- El adorno de cada facción conserva la transparencia y cede prioridad de lectura al contenido.
+- La visualización real depende de que Foroactivo permita HTML y que el cargador maestro único esté instalado.
+- El botón de YouTube requiere permiso del navegador y del vídeo para reproducir incrustaciones.

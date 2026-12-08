@@ -1,4 +1,4 @@
-/* AETERNALIS · Tablillas de rol v1.0
+/* AETERNALIS · Tablillas de rol v1.1 (solo componentes .ae-tablilla)
  * data-yt="ID_DE_11_CARACTERES" => pestillo musical lateral.
  * La reproducción solo comienza mediante clic; no se extraen pistas ni se descarga audio.
  * IMPORTANTE: YouTube no garantiza la reproducción de vídeos incrustados ocultos:
@@ -10,7 +10,7 @@
     window.AeternalisTablillasRol.scan();
     return;
   }
-  var ROOT='.ae-tablilla[data-yt],.ae-tablilla[data-youtube],.trolus[data-yt],.trolus[data-youtube],.tama[data-yt],.tama[data-youtube]';
+  var ROOT='.ae-tablilla[data-yt],.ae-tablilla[data-youtube]';
   var idPattern=/^[A-Za-z0-9_-]{11}$/;
   var built=new WeakSet();
   var records=new WeakMap();
@@ -188,5 +188,5 @@
     if(mutations.some(function(m){return m.addedNodes&&m.addedNodes.length>0;}))schedule();
   });
   observer.observe(document.documentElement,{childList:true,subtree:true});
-  window.AeternalisTablillasRol={version:'1.0.0',scan:scan};
+  window.AeternalisTablillasRol={version:'1.1.0',scan:scan};
 })();
