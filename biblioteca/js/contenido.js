@@ -530,10 +530,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -543,7 +539,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-mar",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -697,10 +692,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -711,7 +702,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Ruinas / lugar histórico",
           "accessRole": "costa"
@@ -734,7 +724,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Fuerte Azgereth ocupa una elevación de la selva de los dominios Surkei, con murallas de piedra húmeda, escalones anchos y torres de observación abiertas sobre el follaje. Sus patios interiores permiten entrenar lanzas, arcos y formaciones en terrenos embarrados.",
             "La guarnición almacena agua de lluvia, alimentos secos y armas preparadas contra la humedad. Los puestos exteriores se comunican mediante corredores vegetales y señales discretas; las instructoras reservan una parte de la jornada al reconocimiento de rutas que desaparecen bajo las crecidas.",
-            "Azgereth custodia el tránsito hacia territorios poco visitados y debe distribuir recursos entre guardias móviles y defensas permanentes. La forma arquitectónica y la rutina militar aquí descritas constituyen inferencia editorial."
+            "Azgereth custodia el tránsito hacia territorios poco visitados y debe distribuir recursos entre guardias móviles y defensas permanentes."
           ],
           "meta": [
             [
@@ -771,7 +761,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes"
             ],
             [
               "Gobierno",
@@ -792,10 +782,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -806,7 +792,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "costa"
@@ -882,10 +867,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -895,7 +876,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Ruinas / lugar histórico"
         },
@@ -917,7 +897,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Bastión Heidrun protege uno de los corredores de riberas en el extremo de Punta Veneno. Sus muros de piedra y madera resistente se abren en terrazas de guardia, viviendas sobrias y embarcaderos capaces de atender pequeñas naves de patrulla.",
             "Las compañías Surkei se relevan entre el bastión y los puestos del bosque, mientras armeros y carpinteras reparan protecciones, puentes y embarcaciones de río. Los desplazamientos requieren conocer los cambios de corriente y las rutas inundadas.",
-            "El enclave sostiene una defensa común con las comunidades de Veridia. Las posiciones de sus talleres y la distribución de sus dependencias son una ampliación editorial del bastión cartografiado."
+            "El enclave sostiene una defensa común con las comunidades de Veridia."
           ],
           "meta": [
             [
@@ -958,7 +938,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes"
             ],
             [
               "Gobierno",
@@ -979,10 +959,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -993,7 +969,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "costa",
@@ -1017,7 +992,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Guardia Zytheria se levanta como un recinto de vigilancia y reposo en uno de los pasos selváticos de Punta Veneno. Sus empalizadas cubiertas de musgo protegen almacenes secos, puestos de señales y un patio donde se comprueban el estado de los equipos antes de entrar en el bosque.",
             "Las guardianas Surkei patrullan sendas estrechas y riberas, acompañadas por rastreadoras que conocen los ciclos de lluvia y el comportamiento de los animales. Los viajeros dejan sus armas en registro cuando solicitan alojamiento y escuchan las advertencias de las centinelas antes de partir.",
-            "El puesto vive pendiente de los avisos que llegan desde Fohn’Veridan y Fuerte Azgereth; perder una señal durante una tormenta puede dejar aislada a una columna. Los detalles de funcionamiento y construcción son desarrollo editorial."
+            "El puesto vive pendiente de los avisos que llegan desde Fohn’Veridan y Fuerte Azgereth; perder una señal durante una tormenta puede dejar aislada a una columna. Los detalles de funcionamiento y construcción son"
           ],
           "meta": [
             [
@@ -1054,7 +1029,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes"
             ],
             [
               "Gobierno",
@@ -1075,10 +1050,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1089,7 +1060,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "costa"
@@ -1112,7 +1082,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Fohn’Veridan domina uno de los corredores fluviales de Punta Veneno. La capital de las Surkei está organizada mediante patios de armas, muelles ligeros y grandes salones de instrucción rodeados por jardines de vegetación densa. Las barcazas que suben el río abastecen los talleres y los destacamentos que parten hacia los fuertes del dominio.",
             "La disciplina marca el ritmo de la ciudad: guardias en los embarcaderos, instructoras en los patios de lanza y escribas que ordenan turnos de relevo. Las familias de guerreras conservan estandartes y listas de servicio, mientras las artesanas producen protecciones, arcos y utensilios apropiados para la humedad del bosque.",
-            "Fohn’Veridan debe coordinar una red de puestos dispersos y sostener la defensa común con las Avari. Cada temporada de crecidas obliga a decidir entre mantener patrullas en los caminos o enviar tropas a proteger las caravanas. Sus instituciones y arquitectura son ampliaciones editoriales de la capital Surkei mencionada en el esquema."
+            "Fohn’Veridan debe coordinar una red de puestos dispersos y sostener la defensa común con las Avari. Cada temporada de crecidas obliga a decidir entre mantener patrullas en los caminos o enviar tropas a proteger las caravanas. Sus instituciones y arquitectura son ampliaciones de la capital Surkei mencionada en el esquema."
           ],
           "meta": [
             [
@@ -1153,7 +1123,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14.000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes"
             ],
             [
               "Gobierno",
@@ -1174,10 +1144,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1188,7 +1154,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "ribera",
@@ -1212,7 +1177,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "El Torreón Ásdris emerge por encima de las copas de los árboles y utiliza varias plataformas escalonadas para observar los caminos de Punta Veneno. Su interior combina salas de señales, depósitos de flechas y una pequeña residencia de guardia.",
             "Las exploradoras Surkei practican la lectura de humo, aves y corrientes de viento antes de transmitir avisos hacia los fuertes cercanos. La torre sirve como escala para mensajeros que llevan órdenes entre Fohn’Veridan y las patrullas de la costa.",
-            "La vegetación que crece alrededor de sus cimientos requiere mantenimiento constante. Los edificios, puestos de señales y servicios son detalles editoriales aún pendientes de canon."
+            "La vegetación que crece alrededor de sus cimientos requiere mantenimiento constante."
           ],
           "meta": [
             [
@@ -1249,7 +1214,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes"
             ],
             [
               "Gobierno",
@@ -1270,10 +1235,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1284,7 +1245,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-surkei",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "costa"
@@ -1307,7 +1267,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Loth’Veridan se oculta entre arroyos y arboledas del dominio Avari, con viviendas elevadas sobre plataformas de madera y pequeños pasos de piedra que evitan los cauces temporales. El asentamiento recibe exploradoras que recorren la selva antes de regresar con noticias de animales y cambios de vegetación.",
             "Las cuidadoras almacenan hierbas, herramientas de herbolaria y alimento para las bestias que acompañan a los grupos de reconocimiento. Los patios de reunión sirven para revisar rutas y repartir tareas entre familias y aprendices.",
-            "Los habitantes deben decidir hasta dónde permitir el tránsito de forasteros sin alterar las zonas de crianza. La organización local y las edificaciones son una propuesta editorial."
+            "Los habitantes deben decidir hasta dónde permitir el tránsito de forasteros sin alterar las zonas de crianza."
           ],
           "meta": [
             [
@@ -1348,7 +1308,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14.000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes"
             ],
             [
               "Gobierno",
@@ -1369,10 +1329,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1383,7 +1339,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-avari",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "ribera",
@@ -1448,7 +1403,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes"
             ],
             [
               "Gobierno",
@@ -1469,10 +1424,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1483,7 +1434,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-avari",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "ribera",
@@ -1507,7 +1457,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Ris’Veridan es uno de los principales centros Avari del Infierno Verde. Sus plazas se abren entre árboles enormes, con corrales sombreados, recintos de observación y embarcaderos ligeros donde llegan equipos de rastreo y provisiones.",
             "Las domadoras instruyen a sus aprendices en el conocimiento de las especies del bosque, sus ciclos de crianza y los límites de los hábitats. Las asambleas de clan reúnen a encargadas de cuidados, caminos y santuarios, cada una con registros de animales y recorridos.",
-            "La ciudad protege los senderos que comunican con Loth’Veridan y Alandra. La distribución de instalaciones, las costumbres y los trabajos descritos son desarrollo editorial a partir de la identidad Avari."
+            "La ciudad protege los senderos que comunican con Loth’Veridan y Alandra."
           ],
           "meta": [
             [
@@ -1548,7 +1498,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14.000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes"
             ],
             [
               "Gobierno",
@@ -1569,10 +1519,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1583,7 +1529,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-avari",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave",
           "accessRole": "ribera",
@@ -1606,7 +1551,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Atalaya Éyniri domina un espacio despejado por encima de una red de senderos Avari. Varias pasarelas de madera enlazan el torreón de observación con pequeños almacenes y refugios de exploradoras.",
             "Su guarnición combina vigías, domadoras y conocedoras de la fauna local. Las señales se transmiten hacia las comunidades del Infierno Verde cuando alguna manada se aproxima a los cultivos o cuando el tránsito por un paso resulta inseguro.",
-            "La atalaya proporciona avisos tempranos y hospedaje breve a quienes patrullan lejos de casa. Los detalles arquitectónicos, señales y autoridades son propuestas editoriales."
+            "La atalaya proporciona avisos tempranos y hospedaje breve a quienes patrullan lejos de casa. Los detalles arquitectónicos, señales y autoridades son propuestas."
           ],
           "meta": [
             [
@@ -1639,7 +1584,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.800 habitantes (estimación editorial)"
+              "≈ 9.800 habitantes"
             ],
             [
               "Gobierno",
@@ -1660,10 +1605,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "sources": [
@@ -1673,7 +1614,6 @@ window.AET_CODEX_DATA = {
           ],
           "atlasRealm": "elenya",
           "atlasRegion": "elenya-avari",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad o enclave"
         },
@@ -1866,15 +1806,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-ventisca",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -1957,15 +1892,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2047,15 +1977,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2141,15 +2066,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2161,7 +2081,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Paso de Lory’ell pertenece a Bergheim · Montañas Guardianas. En su entorno de desfiladeros, roquedos y túneles conviven refugios de paso y portones vigilados, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
             "La subsistencia local depende de protección y cartografía de rutas, además de forjas y enseñanza militar. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardapasos, exploradores y Hersir, particularmente cuando se aproxima los aludes, el bloqueo de pasos y la competencia por recursos.",
-            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Paso de Lory’ell se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Paso de Lory’ell se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:bergheim-guardianas",
@@ -2206,7 +2126,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.600 habitantes (estimación editorial)"
+              "≈ 9.600 habitantes"
             ],
             [
               "Gobierno",
@@ -2227,15 +2147,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2317,15 +2232,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2412,15 +2322,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-mar",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -2433,7 +2338,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Vatnar se aferra a una costa de acantilados y ensenadas profundas, donde el viento salado golpea murallas de piedra y largas hileras de embarcaderos. Sus astilleros trabajan bajo torres de vigilancia y enormes hogueras que orientan a las naves en la niebla. Sobre los grandes salones cuelgan proas tomadas al enemigo, escudos astillados y cadenas arrancadas de puertos extranjeros. Aquí el mar no es una frontera, sino el camino por el que llegan el sustento, la riqueza y la guerra.",
             "Los vatnar son marinos, comerciantes y saqueadores. Sus stýrimenn conducen naves largas capaces de irrumpir en costas lejanas, mientras los hersir dirigen compañías acostumbradas al abordaje, al combate sobre cubiertas resbaladizas y a desembarcar antes del amanecer. Hachas, lanzas, escudos reforzados y ballestas forman parte de sus arsenales. Los botines de las expediciones alimentan sus graneros y sostienen a sus familias, pero también enriquecen a caudillos que compiten por embarcaciones, tripulaciones y rutas marítimas. La esclavitud por sometimiento es habitual; los cautivos extranjeros sirven en hogares, muelles, talleres y embarcaciones.",
-            "En Vatnar, la Hetjublóð está dominada por antiguos linajes de capitanes y señores de las naves, que eligen a sus autoridades en el Hetjuþing y miden el prestigio por las travesías, el botín y las victorias. Sus mujeres vatnar ocupan el lugar de esposas legítimas y su descendencia es la que conserva los derechos del linaje. Entre determinados caudillos se ha arraigado, sin embargo, una costumbre particularmente curiosa.  mantener concubinas élficas cautivas como trofeos de guerra y demostración de riqueza. No son alianzas matrimoniales, sino signos de sometimiento que los vencedores exhiben ante sus iguales.",
+            "En Vatnar, la Hetjublóð está dominada por antiguos linajes de capitanes y señores de las naves, que eligen a sus autoridades en el Hetjuþing y miden el prestigio por las travesías, el botín y las victorias. Sus mujeres vatnar ocupan el lugar de esposas legítimas y su descendencia es la que conserva los derechos del linaje. Entre determinados caudillos se ha arraigado, sin embargo, una costumbre particularmente curiosa. mantener concubinas élficas cautivas como trofeos de guerra y demostración de riqueza. No son alianzas matrimoniales, sino signos de sometimiento que los vencedores exhiben ante sus iguales.",
             "Los hijos nacidos de esas concubinas son, conforme a las reglas raciales de Aeternalis, elfos y no montaraces. Se los considera bastardos, sin derecho a suceder en los títulos o patrimonios de sus padres. Generación tras generación, su número ha crecido en los barrios portuarios y entre los trabajadores del mar. Muchos conocen las corrientes, los arrecifes y las rutas de Vatnar tan bien como cualquier capitán; otros han combatido en sus barcos sin que ello altere su exclusión del linaje legítimo. Las demás Montañas observan esta concentración con recelo y algunos caudillos la denuncian como fruto antinatural de una costumbre que amenaza la estabilidad futura de la ciudad.",
             "Los vatnar celebran el Juramento de la Última Marea, antes de una campaña, cada capitán promete conducir de regreso a cuantos miembros de su tripulación pueda salvar y no abandonar sus naves por codicia. Aun entre saqueadores, dejar morir a los propios para conservar un botín constituye una deshonra grave ante el Lífsátt. Los nombres de quienes se pierden en el mar se graban en vigas de los salones, y una proa vacía se enciende sobre el agua cuando una nave entera no regresa.",
             "La mayor inquietud de Vatnar nació tras la Tormenta de las Proas Rotas, cuando varias naves consiguieron volver a puerto guiadas por marineros bastardos de ascendencia élfica. Aquella hazaña salvó guerreros, cautivos y provisiones, pero los capitanes legítimos se negaron a reconocerles derecho a mandar barcos propios. Desde entonces, algunas familias quieren aprovechar su talento como tripulantes de guerra; otras temen que la ciudad esté formando una población numerosa, marinera, longeva y armada, pero sin sitio en el orden político. Los jóvenes de los muelles recuerdan la tormenta de otra manera, donde fueron ellos quienes condujeron las naves a casa y, aun así, siguen sin tener voz en el salón.",
@@ -2510,15 +2415,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-mar",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -2617,15 +2517,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-mar",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "astillero"
@@ -2712,15 +2607,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-bestias",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2802,15 +2692,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-bestias",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2892,15 +2777,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-bestias",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -2982,15 +2862,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3077,15 +2952,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3097,7 +2967,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Rhunorat pertenece a Bergheim · Montañas de las Bestias. En su entorno de cumbres nevadas, cotos de caza y mesetas conviven senderos de caza y refugios entre los clanes del sur, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de caza mayor y curtidos, además de cría de huargos, alces y lobos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guerreros de clan y maestros de caza, particularmente cuando se aproxima las bestias salvajes y las disputas sobre territorios de caza.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Rhunorat se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Rhunorat se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:bergheim-bestias",
@@ -3142,7 +3012,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -3163,15 +3033,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-bestias",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3252,15 +3117,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-ventisca",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3345,15 +3205,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-ventisca",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3435,15 +3290,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "bergheim",
           "atlasRegion": "bergheim-guardianas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3626,7 +3476,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Salones Dorados pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven arquitectura ceremonial y accesos de alta montaña, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Salones Dorados se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Salones Dorados se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -3671,7 +3521,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -3692,15 +3542,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3712,7 +3557,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Aurelith pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Aurelith se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Aurelith se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -3757,7 +3602,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -3778,15 +3623,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3843,7 +3683,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -3868,15 +3708,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -3940,7 +3775,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -3965,15 +3800,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -3981,7 +3811,7 @@ window.AET_CODEX_DATA = {
         {
           "id": "isilme-place-083",
           "title": "Essëa",
-          "description": "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de Essëa más ",
+          "description": "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de Essëa más",
           "keywords": "Essëa · isilme-galanor · Villa o pueblo · Altos elfos",
           "paragraphs": [
             "Essëa aporta un matiz singular al variopinto tapiz de Isilme, pues no se parece a ninguna otra ciudad élfica: lo primero que recibe al viajero al llegar son sus enormes puertas y nada más. Su gente difiere profundamente del resto de su raza, ya que hace siglos eligió la protección de las Cumbres de Thalindor como hogar. Rara vez se ve a un elfo de Essëa más allá de esos dominios, aunque eso no significa que carezcan de presencia en el reino.",
@@ -4031,7 +3861,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -4056,15 +3886,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -4126,7 +3951,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -4151,15 +3976,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -4226,7 +4046,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes"
             ],
             [
               "Gobierno",
@@ -4251,15 +4071,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -4272,7 +4087,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Syrann pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Syrann se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Syrann se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -4317,7 +4132,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -4338,15 +4153,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -4358,7 +4168,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Galathir pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Galathir se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Galathir se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -4403,7 +4213,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -4424,15 +4234,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -4444,7 +4249,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Elv’Thilion pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Elv’Thilion se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Elv’Thilion se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -4496,7 +4301,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -4517,15 +4322,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -4538,7 +4338,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Datos o curiosidades: - Una enorme cantidad de personas (estimadas en algunos cientos de miles) viven como indígenas cobijados bajo el bosque lluvioso. Estos se dividen en tres tribus principales, los Konawe (hostiles y distribuidos principalmente al sureste del bosque), los Cozari (neutrales y distribuidos principalmente al noreste del bosque), y los Nakozi (pacíficos y distribuidos principalmente al noroeste del bosque). - En el Ducado de Reeve si bien la población predominante, por lejos, sigue siendo la humana, es el distrito con mayor porcentaje de habitantes de otras razas (sólo por debajo del sur del Ducado Zafiro). Esto ha conllevado a problemas con múltiples casas nobles (incluso de otros condados) y el miedo de muchos ciudadanos a que la situación atraiga a inquisidores.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ithar'iamil se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ithar'iamil se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -4590,7 +4390,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.300 habitantes (estimación editorial)"
+              "≈ 4.300 habitantes"
             ],
             [
               "Gobierno",
@@ -4615,15 +4415,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "5"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -4636,7 +4431,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Bahía Calad pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Calad se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Calad se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -4692,7 +4487,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.500 habitantes (estimación editorial)"
+              "≈ 17.500 habitantes"
             ],
             [
               "Gobierno",
@@ -4713,15 +4508,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "bahia",
@@ -4735,7 +4525,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Bahía Hirion pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Hirion se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Hirion se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -4787,7 +4577,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.500 habitantes (estimación editorial)"
+              "≈ 17.500 habitantes"
             ],
             [
               "Gobierno",
@@ -4808,15 +4598,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "bahia"
@@ -4829,7 +4614,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Aethelas pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Aethelas se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Aethelas se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -4880,7 +4665,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -4901,15 +4686,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -4922,7 +4702,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Baelwyn pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Baelwyn se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Baelwyn se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -4973,7 +4753,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -4994,15 +4774,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -5015,7 +4790,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Sylvanis pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Sylvanis se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Sylvanis se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -5060,7 +4835,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5081,15 +4856,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5101,7 +4871,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Elorian pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Elorian se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Elorian se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -5152,7 +4922,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5173,15 +4943,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -5194,7 +4959,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Khal’doril pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Khal’doril se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Khal’doril se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -5239,7 +5004,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5260,15 +5025,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5280,7 +5040,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Eledhyn pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Eledhyn se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Eledhyn se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -5325,7 +5085,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5346,15 +5106,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5366,7 +5121,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Sytenth pertenece a Reino de Isilme · Meseta Fallenor. En su entorno de mesetas arboladas, colinas y terrazas conviven artes élficas, jardines y oficios y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de artes élficas, jardines y oficios, además de archivos, comercio y rutas de altura. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas élficas, particularmente cuando se aproxima las intrigas del poder y la fragilidad de las rutas altas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Sytenth se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Sytenth se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-fallenor",
@@ -5411,7 +5166,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5432,15 +5187,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-fallenor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5452,7 +5202,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Cyn’dorei pertenece a Reino de Isilme · Praderas de Galanor. En su entorno de praderas, bosques y pasos montañosos conviven posadas mercantiles, tala y el conflicto con Kale, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de caza y silvicultura, además de comercio y defensa de fronteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de las ciudades de Galanor y escoltas élficas, particularmente cuando se aproxima las rutas de contrabando y los conflictos por la esclavitud y la caza.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Cyn’dorei se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Cyn’dorei se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-galanor",
@@ -5508,7 +5258,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5533,15 +5283,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera",
@@ -5555,7 +5300,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Er’yelia pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Er’yelia se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Er’yelia se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -5610,7 +5355,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5631,15 +5376,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera",
@@ -5653,7 +5393,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Ouriler pertenece a Reino de Isilme · Valle de Ithar’iamil. En su entorno de bosques antiguos, ríos y litoral conviven navegación y artesanía élfica y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de navegación y artesanía élfica, además de agricultura forestal y herbolaria. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de la Voz regional y patrullas de río, particularmente cuando se aproxima las crecidas, los accesos marinos y el control de rutas forestales.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ouriler se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ouriler se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:isilme-ithariamil",
@@ -5698,7 +5438,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -5719,15 +5459,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-ithariamil",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5782,7 +5517,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3.800 habitantes (estimación editorial)"
+              "≈ 3.800 habitantes"
             ],
             [
               "Gobierno",
@@ -5803,15 +5538,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "isilme",
           "atlasRegion": "isilme-galanor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -5938,7 +5668,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Neithem pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven un Consejo de Sabios, exploraciones de Nox y el Lagoespejo, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Neithem se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Neithem se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -5984,7 +5714,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6009,15 +5739,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6029,7 +5754,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Vruhm pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven túneles comerciales e intercambios vigilados con Ávalon, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
             "La subsistencia local depende de explotación de vetas minerales, además de herrería, lapidarios y cantería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de galería y capitanes del Gran Martillo, particularmente cuando se aproxima las rutas subterráneas clandestinas y las fallas de roca.",
-            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Vruhm se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Vruhm se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-rocas",
@@ -6075,7 +5800,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6096,15 +5821,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-rocas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6116,7 +5836,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Dhalgrim pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven pasos de gran altitud y galerías profundas, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Dhalgrim se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Dhalgrim se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6162,7 +5882,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6187,15 +5907,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6207,7 +5922,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "La Torre Blanca pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de La Torre Blanca se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de La Torre Blanca se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6252,7 +5967,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -6273,15 +5988,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6293,7 +6003,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Colina Vorhel pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven escalones de piedra y fortines en un paso montañoso, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de explotación de vetas minerales, además de herrería, lapidarios y cantería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de galería y capitanes del Gran Martillo, particularmente cuando se aproxima las rutas subterráneas clandestinas y las fallas de roca.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Colina Vorhel se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Colina Vorhel se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-rocas",
@@ -6339,7 +6049,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -6360,15 +6070,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-rocas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6380,7 +6085,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Reddas pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven valle fértil, orfebres y galerías de montaña, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
             "La subsistencia local depende de minería y orfebrería, además de huertos y comercio con Ávalon. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en milicias del Valle y guardias enanas, particularmente cuando se aproxima el aislamiento de pasos y los túneles antiguos.",
-            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Reddas se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Reddas se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-valle",
@@ -6436,7 +6141,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.200 habitantes (estimación editorial)"
+              "≈ 94.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6457,15 +6162,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-valle",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera",
@@ -6479,7 +6179,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Faro Durgath pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven luz costera y embarcaciones que cruzan el comercio de los enanos, con edificaciones adaptadas al clima y a la actividad de la región. Las embarcaciones buscan abrigo en sus muelles, donde se reparan jarcias y se descargan bienes bajo la vigilancia de los responsables de la costa.",
             "La subsistencia local depende de minería y orfebrería, además de huertos y comercio con Ávalon. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en milicias del Valle y guardias enanas, particularmente cuando se aproxima el aislamiento de pasos y los túneles antiguos.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Faro Durgath se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Faro Durgath se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-valle",
@@ -6535,7 +6235,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.200 habitantes (estimación editorial)"
+              "≈ 17.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6556,15 +6256,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-valle",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "faro_y_ribera",
@@ -6578,7 +6273,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Fortaleza Vorhel pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven bastiones de roca ante un acceso estratégico, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fortaleza Vorhel se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fortaleza Vorhel se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6624,7 +6319,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -6645,15 +6340,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6665,7 +6355,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Ventia pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven hielo eterno y un monolito oscuro en sus minas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ventia se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Ventia se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6711,7 +6401,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.200 habitantes (estimación editorial)"
+              "≈ 6.200 habitantes"
             ],
             [
               "Gobierno",
@@ -6736,27 +6426,22 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
         {
           "id": "kargast-place-300",
           "title": "Minas de Rhoslekk",
-          "description": "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del ",
+          "description": "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del",
           "keywords": "Minas de Rhoslekk · kargast-sierras · Complejo minero · Enanos",
           "paragraphs": [
             "Minas de Rhoslekk pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven galerías extensas, extraños silencios y desapariciones, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del mineral; el tránsito se ordena alrededor de pozos y pasajes fortificados.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Los capataces mantienen registros de pozos y turnos; al bajar al subsuelo importan tanto la experiencia de los trabajadores como el estado de las estructuras de sostén. Esta ampliación de Minas de Rhoslekk se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Los capataces mantienen registros de pozos y turnos; al bajar al subsuelo importan tanto la experiencia de los trabajadores como el estado de las estructuras de sostén. Esta ampliación de Minas de Rhoslekk se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6802,7 +6487,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3.900 habitantes (estimación editorial)"
+              "≈ 3.900 habitantes"
             ],
             [
               "Gobierno",
@@ -6823,15 +6508,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6843,7 +6523,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Minas de Dürnag pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. La actividad se concentra en entradas de galería, depósitos de herramientas y talleres de clasificación del mineral; el tránsito se ordena alrededor de pozos y pasajes fortificados.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Los capataces mantienen registros de pozos y turnos; al bajar al subsuelo importan tanto la experiencia de los trabajadores como el estado de las estructuras de sostén. Esta ampliación de Minas de Dürnag se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Los capataces mantienen registros de pozos y turnos; al bajar al subsuelo importan tanto la experiencia de los trabajadores como el estado de las estructuras de sostén. Esta ampliación de Minas de Dürnag se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -6889,7 +6569,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3.900 habitantes (estimación editorial)"
+              "≈ 3.900 habitantes"
             ],
             [
               "Gobierno",
@@ -6910,15 +6590,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -6930,7 +6605,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Viejo Gündhor pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de explotación de vetas minerales, además de herrería, lapidarios y cantería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de galería y capitanes del Gran Martillo, particularmente cuando se aproxima las rutas subterráneas clandestinas y las fallas de roca.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Viejo Gündhor se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Viejo Gündhor se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-rocas",
@@ -6976,7 +6651,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -6997,27 +6672,22 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-rocas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
         {
           "id": "kargast-place-303",
           "title": "Vallepiedra",
-          "description": "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; ",
+          "description": "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor;",
           "keywords": "Vallepiedra · kargast-rocas · Asentamiento · Enanos",
           "paragraphs": [
             "Vallepiedra pertenece a Reino de Kargast · Las Rocas. En su entorno de macizos montañosos y galerías profundas conviven explotación de vetas minerales y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de explotación de vetas minerales, además de herrería, lapidarios y cantería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias de galería y capitanes del Gran Martillo, particularmente cuando se aproxima las rutas subterráneas clandestinas y las fallas de roca.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Vallepiedra se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Vallepiedra se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-rocas",
@@ -7063,7 +6733,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -7084,15 +6754,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-rocas",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7104,7 +6769,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Kinnor pertenece a Reino de Kargast · Las Sierras. En su entorno de altas montañas, valles fríos y cavernas conviven minería y metalurgia y las costumbres de las comunidades cercanas, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de minería y metalurgia, además de forjas y canteras. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guarniciones del Gran Martillo y guardianes de galerías, particularmente cuando se aproxima los derrumbes, el frío y los secretos de las minas profundas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Kinnor se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Kinnor se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-sierras",
@@ -7149,7 +6814,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -7170,15 +6835,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-sierras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7190,7 +6850,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Rinnos pertenece a Reino de Kargast · Valle de Reddas. En su entorno de valle montañoso, riberas y terrazas de cultivo conviven cría de Craneopiedras y los concursos de la Gran Barba, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de minería y orfebrería, además de huertos y comercio con Ávalon. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en milicias del Valle y guardias enanas, particularmente cuando se aproxima el aislamiento de pasos y los túneles antiguos.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Rinnos se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Rinnos se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:kargast-valle",
@@ -7246,7 +6906,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 6.900 habitantes (estimación editorial)"
+              "≈ 6.900 habitantes"
             ],
             [
               "Gobierno",
@@ -7267,15 +6927,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "kargast",
           "atlasRegion": "kargast-valle",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera",
@@ -7564,7 +7219,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -7589,22 +7244,17 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
         {
           "id": "avalon-place-027",
           "title": "Engerfrost",
-          "description": "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido ",
+          "description": "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido",
           "keywords": "Engerfrost · avalon-bosqueniebla · Villa o pueblo · Humanos",
           "paragraphs": [
             "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido al hallazgo de una pequeña mina de Piedra Umbra, escondida entre sus clásicas minas de carbón."
@@ -7653,7 +7303,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -7678,15 +7328,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7698,7 +7343,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Es un pueblo minero de alta montaña, semi-congelado la mayor parte del año, que se ha vuelto estratégicamente fundamental, tanto económica como militarmente gracias a sus minas de Piedra Umbra.",
             "La subsistencia local depende de madera negra y oficios portuarios, además de minerales, pieles y comercio marítimo. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia ducal de la Niebla y destacamentos de puerto, particularmente cuando se aproxima la niebla, el contrabando y las tensiones con la Iglesia de las Cuatro Luces.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Engerlass se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Engerlass se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-bosqueniebla",
@@ -7744,7 +7389,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -7769,15 +7414,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7789,7 +7429,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Atanner pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven minas y deslizamientos de rocas en los accesos, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Atanner se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Atanner se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -7835,7 +7475,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.800 habitantes (estimación editorial)"
+              "≈ 13.800 habitantes"
             ],
             [
               "Gobierno",
@@ -7860,15 +7500,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7878,10 +7513,10 @@ window.AET_CODEX_DATA = {
           "description": "Se trata de un frío y pequeño pueblo fluvial junto al río mas grande del reino. Algunos aseguran que el río realmente parte mucho más al norte, a donde nadie ha podido llegar jamás por la eterna tundra.",
           "keywords": "Riwer · avalon-llanuras · Villa o pueblo · Humanos",
           "paragraphs": [
-            "Se trata de un frío y pequeño pueblo fluvial junto al río mas grande del reino. Algunos aseguran  que el río realmente parte mucho más al norte, a donde nadie ha podido llegar jamás por la eterna tundra.",
+            "Se trata de un frío y pequeño pueblo fluvial junto al río mas grande del reino. Algunos aseguran que el río realmente parte mucho más al norte, a donde nadie ha podido llegar jamás por la eterna tundra.",
             "Su paisaje se reconoce por una ribera fría y antiguas monedas de origen incierto. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Riwer se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Riwer se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -7927,7 +7562,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -7952,15 +7587,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -7972,7 +7602,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Nyde pertenece a Teocracia de Ávalon · Sacro Imperio de Arcadia. En su entorno de bosque lluvioso, montes y valles conviven bosques explotados por gremios rivales y cargas tributarias, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de maderas nobles y carpintería, además de herbolaria, comercio de caravanas y cultivos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias ducales y patrullas de Reeve, particularmente cuando se aproxima la disputa por la explotación forestal y los pasos de La Cicatriz.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Nyde se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Nyde se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-reeve",
@@ -8018,7 +7648,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -8043,15 +7673,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -8064,7 +7689,7 @@ window.AET_CODEX_DATA = {
             "Es el pueblo más cercano a Alto Reeve, y es conocido por su actividad agrícola y recolección de hierbas medicinales, pero principalmente por su apicultura.",
             "Su paisaje se reconoce por colmenares, herbolaria y flores que brotan fuera de estación. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de maderas nobles y carpintería, además de herbolaria, comercio de caravanas y cultivos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias ducales y patrullas de Reeve, particularmente cuando se aproxima la disputa por la explotación forestal y los pasos de La Cicatriz.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Liff se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Liff se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-reeve",
@@ -8110,7 +7735,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -8135,15 +7760,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -8199,7 +7819,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.300 habitantes (estimación editorial)"
+              "≈ 94.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8224,15 +7844,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -8289,7 +7904,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 27.300 habitantes (estimación editorial)"
+              "≈ 27.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8314,15 +7929,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -8384,7 +7994,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -8409,15 +8019,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -8425,12 +8030,12 @@ window.AET_CODEX_DATA = {
         {
           "id": "avalon-place-036",
           "title": "Fuerte Hydell",
-          "description": "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos ",
+          "description": "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos",
           "keywords": "Fuerte Hydell · avalon-llanuras · Fortaleza / puesto de vigilancia · Humanos",
           "paragraphs": [
             "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Hydell se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Hydell se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -8482,7 +8087,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -8507,15 +8112,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -8528,7 +8128,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Archlond pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven caballeros, cuadras, campos de cereal y convoyes del Hylain, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Archlond se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "En sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Archlond se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -8574,7 +8174,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.300 habitantes (estimación editorial)"
+              "≈ 94.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8599,15 +8199,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -8669,7 +8264,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8694,15 +8289,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "4"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-isla-reina",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -8715,7 +8305,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Localidad de gran tamaño para el común de los pueblos. Se construyó hace cientos de años en honor a la descubridora de la isla, la Reina Elizabeth, quien se asentó aquí por casi un año antes de perderse en el mar del oeste para no volver jamás.",
             "La subsistencia local depende de puertos y abastecimiento de navíos, además de pesca, almacenes y rutas de vela. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia costera y capitanías de la Niebla, particularmente cuando se aproxima las corrientes marítimas, la piratería y el aislamiento político.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto Elizabeth se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto Elizabeth se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-isla-reina",
@@ -8767,7 +8357,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8792,15 +8382,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-isla-reina",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -8857,7 +8442,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -8882,22 +8467,17 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
         {
           "id": "avalon-place-042",
           "title": "Faro Crepuscular",
-          "description": "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de ",
+          "description": "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de",
           "keywords": "Faro Crepuscular · avalon-bosqueniebla · Puerto / localidad costera · Humanos",
           "paragraphs": [
             "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de importación como de exportación. Así mismo, esto no los protege de los granujas en altamar, puesto que es sabido que las embarcaciones cuando cometen el error de adentrarse en el mar demasiado hacia el sur, se exponen al asalto de piratas una vez que pierden de vista las costas."
@@ -8952,7 +8532,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -8973,15 +8553,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "faro"
@@ -9044,7 +8619,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -9069,15 +8644,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-bosqueniebla",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -9140,7 +8710,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -9165,15 +8735,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-isla-negra",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -9186,7 +8751,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Monasterio Celendyr pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven su clausura religiosa y el tránsito de peregrinos por las Llanuras, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Monasterio Celendyr se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Monasterio Celendyr se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -9238,7 +8803,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -9259,15 +8824,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -9280,7 +8840,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Es un asentamiento de gran tamaño, dedicado fuertemente a la producción de alimentos, tanto a través de la pesca como de la agricultura y la ganadería. Este pueblo es conocido por sus interminables viñedos y campos de manzanos.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Kyder se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Kyder se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -9326,7 +8886,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -9347,15 +8907,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -9367,7 +8922,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Cyder pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven los grandes huertos de verduras y una rivalidad conocida con Kyder, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.",
             "La subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.",
-            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Cyder se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Entre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Cyder se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-llanuras",
@@ -9419,7 +8974,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -9440,15 +8995,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -9505,7 +9055,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -9530,15 +9080,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -9600,7 +9145,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -9621,15 +9166,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-llanuras",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -9643,7 +9183,7 @@ window.AET_CODEX_DATA = {
             "Es un bastión militar costero que no sólo vigila el Estrecho de Kárdalos, sino que además asegura la tranquilidad del viaje marítimo entre Puerto del Sol y la capital imperial.",
             "Su paisaje se reconoce por baterías del estrecho de Kárdalos y depósitos subterráneos. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.",
             "La subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.",
-            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Nurtac se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Sus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Nurtac se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-zafiro-norte",
@@ -9695,7 +9235,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -9720,15 +9260,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-norte",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -9741,7 +9276,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "La radiante ciudad blanca conocida como Puerto del Sol, se encuentra enclavada en el extremo noroeste de la Isla Zafiro, y es famosa por su prosperidad, su arquitectura abierta, sus plazas soleadas y su poderosa armada.",
             "La subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto del Sol se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto del Sol se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-zafiro-norte",
@@ -9793,7 +9328,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -9818,15 +9353,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-norte",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -9839,7 +9369,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Es un pueblo costero de aguas turquesas donde las casas están pintadas con tonos pasteles. Su economía además de la pesca, gira en torno a la extracción de arrecifes y joyería marina.",
             "La subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Coral se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Coral se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-zafiro-norte",
@@ -9891,7 +9421,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -9916,15 +9446,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-norte",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "bahia"
@@ -9981,7 +9506,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -10006,15 +9531,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-norte",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -10026,7 +9546,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Es la segunda gran ciudad capital del ducado, funcionado como gran pulmón comercial y pesquero de la isla, orientado hacia el sur, famoso por sus muelles iluminados por faroles de aceite de ballena y su bulliciosa vida nocturna. Es la ciudad que, por lejos, cuenta con una mayor diversidad de razas entre sus habitantes.",
             "La subsistencia local depende de pesca y comercio entre Ennor y Ávalon, además de apicultura, huertos y carpintería naval. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia de Isla Zafiro y patrullas de puerto, particularmente cuando se aproxima la piratería y las fricciones entre las disposiciones imperiales y los puertos cosmopolitas.",
-            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto de la Luna se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto de la Luna se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-zafiro-sur",
@@ -10078,7 +9598,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -10103,15 +9623,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-sur",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -10174,7 +9689,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 17.300 habitantes (estimación editorial)"
+              "≈ 17.300 habitantes"
             ],
             [
               "Gobierno",
@@ -10199,15 +9714,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-sur",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "puerto"
@@ -10220,7 +9730,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Bosquemiel pertenece a Teocracia de Ávalon · Ducado Zafiro. En su entorno de costa templada, bosques y terrenos de cultivo conviven bosques de floración abundante y colmenares, con edificaciones adaptadas al clima y a la actividad de la región. No se trata de una sola plaza urbana: los lugares de residencia y trabajo se dispersan entre caminos, campos y enclaves donde las comunidades intercambian recursos.",
             "La subsistencia local depende de pesca y comercio entre Ennor y Ávalon, además de apicultura, huertos y carpintería naval. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia de Isla Zafiro y patrullas de puerto, particularmente cuando se aproxima la piratería y las fricciones entre las disposiciones imperiales y los puertos cosmopolitas.",
-            "Las comunidades sostienen sus vínculos por ferias y promesas de auxilio, mientras las cosechas y la seguridad de los caminos marcan los asuntos colectivos. Esta ampliación de Bosquemiel se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
+            "Las comunidades sostienen sus vínculos por ferias y promesas de auxilio, mientras las cosechas y la seguridad de los caminos marcan los asuntos colectivos. Esta ampliación de Bosquemiel se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon."
           ],
           "links": [
             "atlas:avalon-zafiro-sur",
@@ -10265,7 +9775,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 27.300 habitantes (estimación editorial)"
+              "≈ 27.300 habitantes"
             ],
             [
               "Gobierno",
@@ -10286,15 +9796,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-sur",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -10356,7 +9861,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 9.700 habitantes (estimación editorial)"
+              "≈ 9.700 habitantes"
             ],
             [
               "Gobierno",
@@ -10381,15 +9886,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-zafiro-sur",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -10452,7 +9952,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 13.900 habitantes (estimación editorial)"
+              "≈ 13.900 habitantes"
             ],
             [
               "Gobierno",
@@ -10477,15 +9977,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-isla-reina",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "costa"
@@ -10548,7 +10043,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 18.100 habitantes (estimación editorial)"
+              "≈ 18.100 habitantes"
             ],
             [
               "Gobierno",
@@ -10573,15 +10068,10 @@ window.AET_CODEX_DATA = {
             [
               "Crónicas originales",
               "1"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "avalon",
           "atlasRegion": "avalon-reeve",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -10705,7 +10195,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 1.200.000 residentes (estimación editorial heredada del Atlas; documento sin cifra)"
+              "≈ 1.200.000 residentes"
             ],
             [
               "Demografía documentada",
@@ -10774,15 +10264,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "11"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "ennor",
           "atlasRegion": "ennor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada",
           "accessRole": "ribera"
@@ -10795,7 +10280,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "La Comarca Esmeralda se extiende por las tierras de cultivo y las pequeñas aldeas que abastecen Eirae. Sus huertos, campos de grano y pastizales se conectan mediante caminos de carretas por los que circulan cosechas, semillas, animales y herramientas.",
             "La Alianza de la Llanura coordina las rutas de aprovisionamiento y los intercambios entre comunidades. La República le reserva un asiento de representación civil en el Consejo de los Diez, ocupado por Breina Groenvel, mientras la Guardia Esmeralda patrulla las vías hacia la capital.",
-            "La distribución de pueblos, población aproximada y prácticas de cooperación aquí descritas amplían editorialmente el marco agrícola y político documentado para Ennor."
+            "La distribución de pueblos, población aproximada y prácticas de cooperación aquí descritas amplían el marco agrícola y político documentado para Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -10813,7 +10298,6 @@ window.AET_CODEX_DATA = {
           "regionId": "ennor",
           "placeId": "place-060",
           "group": "Ennor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "meta": [
             [
               "Territorio",
@@ -10837,7 +10321,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 180.000 habitantes (estimación editorial)"
+              "≈ 180.000 habitantes"
             ],
             [
               "Clima",
@@ -10849,7 +10333,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Estatus",
-              "Ampliación editorial inferida"
+              "Ampliación editorial estimadas"
             ],
             [
               "Tipo de asentamiento",
@@ -10861,7 +10345,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Gobierno",
-              "Representación civil ante el Consejo de los Diez y delegados vecinales (organización local inferida)"
+              "Representación civil ante el Consejo de los Diez y delegados vecinales"
             ],
             [
               "Cultos",
@@ -10878,10 +10362,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "4"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "ennor",
@@ -10898,7 +10378,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Molino Blanco se agrupa alrededor de canales de molienda, ruedas de madera y depósitos de harina. Los sacos de cereal procedentes de las aldeas vecinas se convierten en alimento para los mercados de la Comarca Esmeralda y las caravanas que parten hacia Eirae.",
             "La vida se organiza entre turnos de los molineros, reparaciones de compuertas y comidas compartidas tras la cosecha. La Alianza de la Llanura y la Unión de los Oficios coordinan los pedidos, mientras los patrulleros de la Guardia Esmeralda recorren los caminos.",
-            "Topónimo y ubicación conservados del Atlas. La población, el funcionamiento local y las tradiciones son inferencias editoriales, no datos censales previos."
+            "Topónimo y ubicación conservados del Atlas. La población, el funcionamiento local y las tradiciones son inferencias, no datos censales previos."
           ],
           "links": [
             "atlas:ennor",
@@ -10912,7 +10392,6 @@ window.AET_CODEX_DATA = {
           "regionId": "ennor",
           "placeId": "place-097",
           "group": "Ennor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "meta": [
             [
               "Territorio",
@@ -10928,7 +10407,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 3.600 habitantes (estimación editorial)"
+              "≈ 3.600 habitantes"
             ],
             [
               "Clima",
@@ -10940,7 +10419,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Estatus",
-              "Ampliación editorial inferida"
+              "Ampliación editorial estimadas"
             ],
             [
               "Tipo de asentamiento",
@@ -10969,10 +10448,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "ennor",
@@ -10988,7 +10463,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Dulcesidra reúne huertos frutales, bodegas ventiladas y pequeños lagares. Sus familias transforman las cosechas en bebidas, dulces y conservas que viajan por los caminos de Ennor hacia los bazares de Eirae y los mercados de la comarca.",
             "Los patios sombreados y las ferias de la primera prensa ofrecen encuentros entre cosechadores, toneleros y carreteros. Las cooperativas locales colaboran con la Alianza de la Llanura y recurren a patrullas de la Guardia Esmeralda cuando las cargas atraviesan largos trayectos.",
-            "Se mantienen el nombre y la ubicación originales del Atlas. El perfil económico detallado y la población son desarrollo editorial inferido del carácter agrícola de Ennor."
+            "Se mantienen el nombre y la ubicación originales del Atlas. El perfil económico detallado y la población son desarrollo territorial estimados del carácter agrícola de Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -11004,7 +10479,6 @@ window.AET_CODEX_DATA = {
           "regionId": "ennor",
           "placeId": "place-306",
           "group": "Ennor",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "meta": [
             [
               "Territorio",
@@ -11024,7 +10498,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.800 habitantes (estimación editorial)"
+              "≈ 4.800 habitantes"
             ],
             [
               "Clima",
@@ -11036,7 +10510,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Estatus",
-              "Ampliación editorial inferida"
+              "Ampliación editorial estimadas"
             ],
             [
               "Tipo de asentamiento",
@@ -11065,10 +10539,6 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "ennor",
@@ -11218,7 +10688,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 14.000 habitantes (estimación editorial)"
+              "≈ 14.000 habitantes"
             ],
             [
               "Gobierno",
@@ -11239,15 +10709,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahirak",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11259,7 +10724,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Driadem es la gran sede de las comunidades Vah’Amay en el bosque profundo. Los recintos de culto se ordenan alrededor de arboledas antiguas, con salas de enseñanza, jardines de plantas curativas y pasos de madera sobre los arroyos.",
             "La Bara’Ay y las maestras druídicas reciben a quienes solicitan mediación sobre santuarios, rutas de herbolaria y conflictos de conservación. Sus aprendices aprenden el cuidado de especies, el uso prudente de la magia y los acuerdos entre comunidades.",
-            "Las lluvias alteran los senderos y obligan a disponer refugios para viajeros y equipos de vigilancia. La arquitectura y las prácticas específicas son desarrollo editorial."
+            "Las lluvias alteran los senderos y obligan a disponer refugios para viajeros y equipos de vigilancia. La arquitectura y las prácticas específicas son"
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11306,7 +10771,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -11327,15 +10792,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahamay",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11347,7 +10807,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Ianelya, capital de la Unión Vah, se desarrolla entre grandes árboles y puentes de sombra, con espacios de asamblea donde las delegaciones Vah’Irak y Vah’Amay discuten acuerdos sobre protección del bosque, comercio y caminos.",
             "Los cazadores traen noticias de las fronteras y las druidas llevan registros de plantas y santuarios. La ciudad recibe comitivas de Ennor y Elenya y coordina el tránsito de maderas nobles y corteza negra bajo los acuerdos confederales.",
-            "La capital conserva la autoridad de los clanes y requiere pactar la defensa común sin reemplazar sus instituciones propias. La disposición artística de la ciudad es inferida a partir de sus funciones."
+            "La capital conserva la autoridad de los clanes y requiere pactar la defensa común sin reemplazar sus instituciones propias. La disposición artística de la ciudad es estimadas a partir de sus funciones."
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11394,7 +10854,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 94.400 habitantes (estimación editorial)"
+              "≈ 94.400 habitantes"
             ],
             [
               "Gobierno",
@@ -11415,15 +10875,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahirak",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11435,7 +10890,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Coriel se encuentra en una zona de bosque húmedo atravesada por pequeños cursos de agua. Sus casas se agrupan cerca de un patio de intercambio y de espacios reservados a plantas y ceremonias de las comunidades Vah’Amay.",
             "Las druidas y guardianes de senderos inspeccionan las arboledas, mantienen caminos transitables y reciben noticias de exploradores que viajan hacia Driadem. La protección de los recursos depende de turnos y pactos entre familias.",
-            "El asentamiento conserva una relación estrecha con el bosque y con los cultos del clan. Los nombres de recintos y su funcionamiento detallado son desarrollo editorial."
+            "El asentamiento conserva una relación estrecha con el bosque y con los cultos del clan. Los nombres de recintos y su funcionamiento detallado son"
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11482,7 +10937,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.200 habitantes (estimación editorial)"
+              "≈ 4.200 habitantes"
             ],
             [
               "Gobierno",
@@ -11503,15 +10958,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahamay",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11570,7 +11020,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes"
             ],
             [
               "Gobierno",
@@ -11591,15 +11041,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahirak",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11611,7 +11056,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Dael’enor custodia uno de los corredores boscosos de la Unión Vah, donde antiguas sendas y arroyos conectan los asentamientos de cazadores. Las viviendas se agrupan en torno a patios de entrenamiento bajo las ramas.",
             "Los exploradores Vah’Irak conservan registros de huellas, rutas de manadas y temporadas de recolección. Cerca de los accesos se dispone de albergues para emisarios de las otras hojas de la Confederación.",
-            "Los jefes de partida deben conciliar las necesidades de caza con la protección de los caminos comunales. La distribución de sus recintos es desarrollo editorial."
+            "Los jefes de partida deben conciliar las necesidades de caza con la protección de los caminos comunales. La distribución de sus recintos es"
           ],
           "links": [
             "atlas:seriasak-vahirak",
@@ -11658,7 +11103,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes"
             ],
             [
               "Gobierno",
@@ -11679,15 +11124,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahirak",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11699,7 +11139,7 @@ window.AET_CODEX_DATA = {
           "paragraphs": [
             "Lothien es un asentamiento de arboledas sombreadas en las tierras Vah’Amay, donde los pequeños recintos de enseñanza se confunden con las raíces y los jardines rituales. Los habitantes conservan semillas, herramientas de herbolaria y archivos de estaciones.",
             "Las maestras de plantas enseñan a reconocer especies medicinales y registran los cambios de los manantiales. La vida del pueblo gira alrededor del cuidado de senderos y de la transmisión de saberes entre generaciones.",
-            "Las reuniones de vecinos tratan los límites de las zonas protegidas y el paso de caravanas. Sus detalles cotidianos son inferencias editoriales."
+            "Las reuniones de vecinos tratan los límites de las zonas protegidas y el paso de caravanas. Sus detalles cotidianos son inferencias."
           ],
           "links": [
             "atlas:seriasak-vahamay",
@@ -11746,7 +11186,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "≈ 4.900 habitantes (estimación editorial)"
+              "≈ 4.900 habitantes"
             ],
             [
               "Gobierno",
@@ -11767,15 +11207,10 @@ window.AET_CODEX_DATA = {
             [
               "Instituciones",
               "3"
-            ],
-            [
-              "Estado editorial",
-              "Contiene desarrollos inferidos; consultar Atlas"
             ]
           ],
           "atlasRealm": "seriasak",
           "atlasRegion": "seriasak-vahamay",
-          "editorialNote": "Algunos datos y personajes se han ampliado de forma inferida, diferenciados en el Atlas.",
           "atlasType": "localidad",
           "atlasLabel": "Localidad cartografiada"
         },
@@ -11833,7 +11268,7 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documentado-con-ampliacion-editorial",
+          "status": "vigente",
           "atlasType": "localidad",
           "atlasRealm": "piratas",
           "atlasLabel": "Localidad cartografiada",
@@ -11851,7 +11286,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "100.000 habitantes (estimación editorial)"
+              "100.000 habitantes"
             ],
             [
               "Tipo de asentamiento",
@@ -11901,7 +11336,7 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documentado-con-ampliacion-editorial",
+          "status": "vigente",
           "atlasType": "localidad",
           "atlasRealm": "piratas",
           "atlasLabel": "Localidad cartografiada",
@@ -11919,7 +11354,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "75.000 habitantes (estimación editorial)"
+              "75.000 habitantes"
             ],
             [
               "Tipo de asentamiento",
@@ -11969,7 +11404,7 @@ window.AET_CODEX_DATA = {
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documentado-con-ampliacion-editorial",
+          "status": "vigente",
           "atlasType": "localidad",
           "atlasRealm": "piratas",
           "atlasLabel": "Localidad cartografiada",
@@ -11987,7 +11422,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "50.000 habitantes (estimación editorial)"
+              "50.000 habitantes"
             ],
             [
               "Tipo de asentamiento",
@@ -12017,7 +11452,7 @@ window.AET_CODEX_DATA = {
           "description": "Santuario forestal de la Confederación de las Tres Hojas, donde se celebran ceremonias de unión y conmemoración.",
           "keywords": "Santuario Erendil Sin coordenadas elenya",
           "paragraphs": [
-            "El Santuario Erendil recibe emisarios y miembros de las comunidades de Verdanteyl para celebraciones de recuerdo y unidad. Las Avari custodian los senderos que se internan en sus arboledas y organizan las visitas de comitivas. La descripción de sus instalaciones concretas es inferida: el documento acredita su nombre y vinculación ritual, pero no ofrece una ficha arquitectónica completa."
+            "El Santuario Erendil recibe emisarios y miembros de las comunidades de Verdanteyl para celebraciones de recuerdo y unidad. Las Avari custodian los senderos que se internan en sus arboledas y organizan las visitas de comitivas. La descripción de sus instalaciones concretas es estimadas: el documento acredita su nombre y vinculación ritual, pero no ofrece una ficha arquitectónica completa."
           ],
           "links": [
             "atlas:elenya"
@@ -12025,7 +11460,7 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documental-sin-pin-editorial",
+          "status": "vigente",
           "atlasType": "enclave-sin-pin",
           "atlasRealm": "elenya",
           "atlasLabel": "Localidad documental sin coordenadas",
@@ -12041,7 +11476,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Procedencia",
-              "Topónimo documentado; descripción editorial inferida"
+              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -12059,7 +11494,7 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documental-sin-pin-editorial",
+          "status": "vigente",
           "atlasType": "enclave-sin-pin",
           "atlasRealm": "seriasak",
           "atlasLabel": "Localidad documental sin coordenadas",
@@ -12075,7 +11510,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Procedencia",
-              "Topónimo documentado; descripción editorial inferida"
+              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -12085,7 +11520,7 @@ window.AET_CODEX_DATA = {
           "description": "Relieve septentrional de los dominios Vah’Irak; localización cartográfica sin verificar.",
           "keywords": "Cumbres de Gath (Norte) Sin coordenadas seriasak",
           "paragraphs": [
-            "Las Cumbres de Gath del Norte aparecen nombradas en el esquema territorial Sin’Hair. Se propone que los rastreadores Vah’Irak utilicen sus pasos de altura para observar las rutas de caza y los límites del bosque. No se registra ni inventa una coordenada y la propuesta queda como desarrollo editorial."
+            "Las Cumbres de Gath del Norte aparecen nombradas en el esquema territorial Sin’Hair. Se propone que los rastreadores Vah’Irak utilicen sus pasos de altura para observar las rutas de caza y los límites del bosque. No se registra ni inventa una coordenada y la propuesta queda como"
           ],
           "links": [
             "atlas:seriasak"
@@ -12093,7 +11528,7 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documental-sin-pin-editorial",
+          "status": "vigente",
           "atlasType": "enclave-sin-pin",
           "atlasRealm": "seriasak",
           "atlasLabel": "Localidad documental sin coordenadas",
@@ -12109,7 +11544,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Procedencia",
-              "Topónimo documentado; descripción editorial inferida"
+              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         },
@@ -12127,7 +11562,7 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
           ],
-          "status": "documental-sin-pin-editorial",
+          "status": "vigente",
           "atlasType": "enclave-sin-pin",
           "atlasRealm": "seriasak",
           "atlasLabel": "Localidad documental sin coordenadas",
@@ -12143,7 +11578,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Procedencia",
-              "Topónimo documentado; descripción editorial inferida"
+              "Topónimo documentado; descripción editorial estimadas"
             ]
           ]
         }
