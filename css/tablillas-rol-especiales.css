@@ -1,32 +1,32 @@
 @charset "UTF-8";
-/* Aeternalis · Tablillas especiales de rol v1.0.
+/* Aeternalis · Tablillas especiales de rol v1.1.
    Namespace EXCLUSIVO .aet-special. No altera .aet-rp ni .ae-tablilla. */
-.aet-special{box-sizing:border-box;width:min(100%,760px);margin:20px auto;clear:both;isolation:isolate;font-family:Georgia,"Palatino Linotype",serif}
+.aet-special{box-sizing:border-box;width:min(100%,760px);margin:20px auto;clear:both;isolation:isolate;min-width:0;overflow-wrap:anywhere;font-family:Georgia,"Palatino Linotype",serif}
 .aet-special *,.aet-special *::before,.aet-special *::after{box-sizing:border-box}
 .aet-special .aet-special__paper{position:relative;overflow:hidden;padding:48px clamp(22px,6%,55px)}
 .aet-special .aet-special__eyebrow{text-align:center;font-size:12px;letter-spacing:2px;text-transform:uppercase}
 .aet-special .aet-special__heading{text-align:center;font-size:clamp(26px,5vw,38px);line-height:1.3;margin:18px 0}
 .aet-special .aet-special__subheading{text-align:center;font-size:14px;font-style:italic;margin:0 0 26px}
 .aet-special .aet-special__content{font-size:16px;line-height:1.9;text-align:justify;overflow-wrap:anywhere}
-.aet-special .aet-special__content p{margin:0 0 18px}
+.aet-special .aet-special__content p{margin:0 0 18px;color:inherit;font:inherit}
 .aet-special .aet-special__meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:28px 0;padding:13px 0;border-top:1px solid;border-bottom:1px solid;font-size:13px}
 .aet-special .aet-special__signature{margin:36px 0 20px;text-align:right;font-style:italic}
 .aet-special .aet-special__signature strong{display:block;font-size:20px;margin-top:8px}
 .aet-special .aet-special__footer{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center;font-size:12px;letter-spacing:1px;margin-top:25px}
 .aet-special .aet-special__divider{text-align:center;margin:25px 0;letter-spacing:5px}
 .aet-special .aet-special__seal{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:26px auto 0;font-size:29px}
-.aet-special--letter .aet-special__paper{color:#463322;background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(97,69,38,.035) 35px 36px),linear-gradient(135deg,#c9aa77 0%,#f2dfb7 12%,#ead3a7 80%,#c8a474 100%);border:1px solid #9e7848;box-shadow:0 8px 30px rgba(0,0,0,.25),inset 0 0 45px rgba(96,57,23,.2)}
-.aet-special--letter .aet-special__heading{font-family:Georgia,serif;color:#623821}
-.aet-special--letter .aet-special__eyebrow{color:#80532f}
-.aet-special--letter .aet-special__meta{border-color:rgba(92,58,29,.35)}
-.aet-special--letter .aet-special__seal{background:radial-gradient(circle at 32% 27%,#c65a50,#7d171b 74%);border:4px double #e4a79a;color:#efccac;box-shadow:2px 5px 9px rgba(57,24,16,.4)}
-.aet-special--shadow .aet-special__paper{color:#d9cbb5;background:radial-gradient(ellipse at 50% 0%,rgba(110,83,51,.2),transparent 57%),linear-gradient(145deg,#272522,#121314 70%,#211d1a);border:1px solid #756144;outline:1px solid rgba(168,139,83,.35);outline-offset:-12px;box-shadow:0 12px 32px rgba(0,0,0,.4),inset 0 0 50px rgba(0,0,0,.4)}
-.aet-special--shadow .aet-special__paper::before,.aet-special--shadow .aet-special__paper::after{content:"❧";position:absolute;color:#9e8454;font-size:36px;line-height:1;opacity:.55}
-.aet-special--shadow .aet-special__paper::before{top:19px;left:23px}
-.aet-special--shadow .aet-special__paper::after{bottom:19px;right:23px;transform:rotate(180deg)}
-.aet-special--shadow .aet-special__eyebrow{color:#b79a67}
-.aet-special--shadow .aet-special__heading{font-family:Georgia,serif;color:#ead5a5}
-.aet-special--shadow .aet-special__subheading{color:#a99c87}
-.aet-special--shadow .aet-special__divider{color:#b59a63}
-.aet-special--shadow .aet-special__footer{color:#bdab89;border-top:1px solid #61533b;padding-top:18px}
-@media(max-width:600px){.aet-special .aet-special__paper{padding:35px 23px}.aet-special .aet-special__content{font-size:15px}.aet-special .aet-special__meta{display:block}.aet-special .aet-special__meta span{display:block;margin:5px 0}}
+.aet-special.aet-special--letter .aet-special__paper{color:#463322;background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(97,69,38,.035) 35px 36px),linear-gradient(135deg,#c9aa77 0%,#f2dfb7 12%,#ead3a7 80%,#c8a474 100%);border:1px solid #9e7848;box-shadow:0 8px 30px rgba(0,0,0,.25),inset 0 0 45px rgba(96,57,23,.2)}
+.aet-special.aet-special--letter .aet-special__heading{font-family:Georgia,serif;color:#623821}
+.aet-special.aet-special--letter .aet-special__eyebrow{color:#80532f}
+.aet-special.aet-special--letter .aet-special__meta{border-color:rgba(92,58,29,.35)}
+.aet-special.aet-special--letter .aet-special__seal{background:radial-gradient(circle at 32% 27%,#c65a50,#7d171b 74%);border:4px double #e4a79a;color:#efccac;box-shadow:2px 5px 9px rgba(57,24,16,.4)}
+.aet-special.aet-special--shadow .aet-special__paper{color:#d9cbb5;background:radial-gradient(ellipse at 50% 0%,rgba(110,83,51,.2),transparent 57%),linear-gradient(145deg,#272522,#121314 70%,#211d1a);border:1px solid #756144;outline:1px solid rgba(168,139,83,.35);outline-offset:-12px;box-shadow:0 12px 32px rgba(0,0,0,.4),inset 0 0 50px rgba(0,0,0,.4)}
+.aet-special.aet-special--shadow .aet-special__paper::before,.aet-special.aet-special--shadow .aet-special__paper::after{content:"❧";position:absolute;color:#9e8454;font-size:36px;line-height:1;opacity:.55}
+.aet-special.aet-special--shadow .aet-special__paper::before{top:19px;left:23px}
+.aet-special.aet-special--shadow .aet-special__paper::after{bottom:19px;right:23px;transform:rotate(180deg)}
+.aet-special.aet-special--shadow .aet-special__eyebrow{color:#b79a67}
+.aet-special.aet-special--shadow .aet-special__heading{font-family:Georgia,serif;color:#ead5a5}
+.aet-special.aet-special--shadow .aet-special__subheading{color:#a99c87}
+.aet-special.aet-special--shadow .aet-special__divider{color:#b59a63}
+.aet-special.aet-special--shadow .aet-special__footer{color:#bdab89;border-top:1px solid #61533b;padding-top:18px}
+@media(max-width:600px){.aet-special .aet-special__paper{padding:35px 23px}.aet-special .aet-special__content{font-size:15px;text-align:left}.aet-special .aet-special__meta{display:block}.aet-special .aet-special__meta span{display:block;margin:5px 0}}

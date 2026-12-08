@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-maestro-v1",
-  "release": "1.10.8",
+  "release": "1.10.9",
   "description": "Activar o desactivar módulos cambiando solo este JSON. El maestro detecta los contenedores HTML y descarga exclusivamente los scripts necesarios para cada publicación.",
   "modules": {
     "tablillasRol": true,
@@ -24,7 +24,8 @@
     "medallero": true,
     "primerosPasos": true,
     "folio": true,
-    "relatosRol": true
+    "relatosRol": true,
+    "tablillasEspeciales": true
   },
   "notes": [
     "cartografo solo se inicia cuando URL incluye ?cartografo=1, ?dibujar=1 o ?caminos=1",
@@ -50,6 +51,7 @@
     "tablillasRol: solo detecta publicaciones NUEVAS con .ae-tablilla. No afecta ni modifica .trolus, .tama ni tablillas anteriores. Variantes claras y transparentes de Bergheim, Yūgen, Sin’hair y otras facciones. El botón de YouTube requiere data-yt con ID de 11 caracteres.",
     "navalAtlas v3.9.7: Marina y Guardiavieja (place-055/place-057) enlazados a la Carta Náutica por ramales cian; Marina se comunica con Puerto de la Luna en dos hexágonos marítimos.",
     "Atlas territorial definitivo: todas las fichas y la Biblioteca se sirven desde la revisión 2026-12-08-atlas-unificado-canon-v2; el antiguo contenido editorial se conserva solo en historial Git.",
-    "relatosRol: colección nueva especializada para el rol; módulos css/tablillas-rol-narrativas.css y js/tablillas-rol-narrativas.js solo cargados si hay .aet-rp. No modifica .trolus, .tama ni .ae-tablilla."
+    "relatosRol: colección nueva especializada para el rol; módulos css/tablillas-rol-narrativas.css y js/tablillas-rol-narrativas.js solo cargados si hay .aet-rp. No modifica .trolus, .tama ni .ae-tablilla.",
+    "tablillasEspeciales v1.1: Pergamino sellado y Folio de las sombras. CSS exclusivo de .aet-special, cargado bajo demanda; no necesita JS propio ni modifica las demás tablillas."
   ]
 }

@@ -6,6 +6,13 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Tablillas especiales de rol · Pergamino sellado y Folio de las sombras
+
+Dos composiciones adicionales para correspondencia e intrigas, con el namespace exclusivo `.aet-special` y CSS cargado bajo demanda. No sustituyen las colecciones anteriores.
+
+- [Vista comparativa y botones para copiar HTML](https://morpheus-eko.github.io/aeternalis/tablillas-rol-especiales-preview.html)
+- [Manual de uso e integración](docs/TABLILLAS_ROL_ESPECIALES.md)
+
 ## Nueva colección: tablillas narrativas especializadas para rol
 
 Tres nuevos modelos completamente aislados del resto de tablillas de Foroactivo: **Crónica ilustrada**, **Folio heráldico** y **Relato de personaje**. Fondos de fantasía oscura translúcidos, cabeceras ilustradas, emblemas, retratos y composiciones de alto contraste. Ocho variantes por facción, música opcional mediante ID corto de YouTube.
