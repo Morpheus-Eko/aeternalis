@@ -6,6 +6,17 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Tablillas de rol · Crónica y Saga
+
+Dos modelos renovados para mensajes narrativos: pergamino ceremonial y saga nórdica en cuero oscuro. El usuario pega únicamente el HTML y puede añadir la música escribiendo `data-yt="ID_DEL_VIDEO"`: el botón lateral Play/Pausa se genera desde GitHub, sin mostrar un vídeo.
+
+- [Vista previa de ambos diseños](https://morpheus-eko.github.io/aeternalis/tablillas-rol-preview.html)
+- [HTML para Crónica en Pergamino](foroactivo/TABLILLA_CRONICA_PEGAR.html)
+- [HTML para Saga del Norte](foroactivo/TABLILLA_SAGA_PEGAR.html)
+- [Guía e integración en Foroactivo](docs/TABLILLAS_ROL.md)
+
+La reproducción de YouTube en un reproductor oculto es una modalidad no garantizada por la plataforma: ante bloqueo se puede abrir el enlace original. El resto de módulos del foro permanece intacto.
+
 ## Atlas general: ciudades y conflictos · 122 páginas
 
 Revisión integral del **foro Aeternalis** basada en el «Esquema Personalizacion Ciudades y Conflicto»: 116 localidades, 92 fichas cívicas nuevas, 22 regiones, gobiernos, instituciones, leyes, PNJ, historias y costumbres. Las áreas ya desarrolladas no se han sustituido por formularios antiguos. Se preservan geometría y rutas existentes.
