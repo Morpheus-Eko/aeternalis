@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-12-08-ennor-confederacion-eirae-fichas-v1",
+  "revision": "2026-12-08-esquema-ciudades-122-paginas-v1",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -505,5 +505,27 @@
     "districts": 5,
     "governance": "República Democrática de Ennor · Confederación de las Tres Hojas",
     "note": "Eirae reconstruida en paneles y cuatro localidades enriquecidas; cifras censales previas y ampliaciones secundarias marcadas como estimación editorial. Coordenadas, rutas y polígonos sin cambios."
+  },
+  "citiesGlobalUpdate": {
+    "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+    "sourcePages": 122,
+    "atlasPlacesReviewed": 116,
+    "placesWithDocumentSegments": 93,
+    "civicCardsCreated": 92,
+    "civicCardsExpanded": 24,
+    "regionsDescribed": 22,
+    "urbanDistrictsDocumentedAndCompleted": 9,
+    "significantSourceNotes": 46,
+    "noCoordinatesAssigned": true,
+    "roadsChanged": false,
+    "regionsGeometryChanged": false,
+    "unpinnedTextOnly": [
+      "Santuario Erendil",
+      "Lagoluna",
+      "Cumbres de Gath (Norte)",
+      "Cumbres de Gath (Sur)"
+    ],
+    "excludedDrafts": "El apartado VIEJO ESQUEMA y los marcadores A/B/XXX no se consideran canon vigente; su contenido se conserva solo como evidencia histórica en el archivo de contextos.",
+    "editorialNote": "Los detalles, PNJ, instituciones y porcentajes inferidos se identifican por su procedencia en las fichas, distinguidos de las crónicas."
   }
 }
