@@ -1,48 +1,367 @@
 {
   "place-059": {
     "basic": {
-      "capital": "Capital de la República",
-      "government": "Consejo de los Diez y Altos Consejeros",
-      "religion": null,
-      "language": null
+      "capital": "Capital de la República Democrática de Ennor",
+      "government": "Altos Consejeros (gobierno republicano) · Consejo de los Diez · Cabildo de los Cinco Distritos (municipal)",
+      "religion": "Estado laico y libertad de culto; Senda Antigua, Rhoroe, Nyeru e Istak",
+      "language": "Lengua común; Nóren, Elenyi y Vah’lin",
+      "nation": "República Democrática de Ennor · Confederación de las Tres Hojas",
+      "localGovernment": "Consejero de Eirae y Cabildo de los Cinco Distritos",
+      "authority": "Bramel y Elke Brinsol, Altos Consejeros; Consejo de los Diez"
     },
     "strategic": {
-      "resources": "La ciudad mantiene una fuerte alianza naval y comercial con Isla Zafiro, sobre todo con Marina y Puerto de la Luna. Aparte de los tratados comerciales y de la defensa conjunta del estrecho xxxxxxxxx, es normal que haya presencia civil y diplomática entre ambos territorios, así como un programa de entrenamiento y capacitación en conjunto tanto de las fuerzas terrestres como navales.",
-      "defenses": "La seguridad en tierra de la ciudad está bajo la jurisdicción de la Guardia Esmeralda, quienes patrullan las calles de los distritos y mantienen el orden. Sin embargo, en el Distrito de Plata suele haber presencia de guardias privadas o mercenarios que fungen como guardaespaldas de los comerciantes o banqueros más acaudalados.\n\nLa seguridad en el mar es llevada por el Mando Noroeste de la Compañía Obsidiana; su barco insignia, “El Escudo de los Inocentes”, se encuentra normalmente anclado o patrullando las aguas circundantes de la ciudad. Este coloso negro, hecho en su totalidad por corteza oscura, es único en su especie. Lento y falto de maniobrabilidad, su tamaño, resistencia y sobre todo armamento es suficiente para destruir cualquier barco que se le ponga enfrente; su sola presencia es disuasoria. Es llamado “El Muro Negro” de forma coloquial.",
-      "threats": "La alta multiculturalidad ha supuesto un reto para las fuerzas del orden, ya que las diferencias culturales y religiosas son la pólvora perfecta para el conflicto. Si bien las leyes son claras en cuanto a la protección de la cultura local y el resto a las creencias extranjeras, cada vez son más los descontentos locales ante las culturas ajenas que han ido echando raíces en la capital.\n\nSi bien el gobierno mantiene un sistema de salud y educación pública gracias a los impuestos, estos sistemas están al borde de verse sobrepasados por la demanda. Así mismo, las instituciones privadas monopolizan a los mejores especialistas y maestros, así como los insumos de mejor calidad."
+      "resources": {
+        "intro": "La fortuna de Eirae nace de su bahía en forma de media luna, el único puerto viable de todo el Verdanteyl y aduana obligatoria hacia Northia. Bajo las grúas incesantes y los almacenes de piedra del Distrito del Mar convergen los bienes más codiciados del continente: la valiosa corteza negra (cuyo comercio abierto obtuvieron los Nórin gracias a su pacto de libre tránsito con los Sin’Hair), las maderas nobles del bosque Veridia y las abundantes cosechas, ganado e hierbas medicinales que abastecen a la capital desde la fértil Gran Llanura.\n\nSin embargo, el oro más rentable de la ciudad no huele a sal ni a madera recién cortada, sino a tinta, moneda contada y conocimiento. Bajo la cúpula del Gran Bazar, el instinto financiero del Consorcio de la Balanza y los contratos minuciosos del Cónclave del Sello transforman la diplomacia en prosperidad estable, respaldada por el prestigio secular de la Academia de Aurelia y un sistema sanitario donde la medicina privada de élite financia las clínicas gratuitas y los refugios de toda la urbe.",
+        "items": [
+          "Consorcio de la Balanza, Gran Bazar y Cónclave del Sello articulan los intercambios.",
+          "Entran corteza negra, maderas nobles, cereales, ganado y hierbas de la Gran Llanura.",
+          "La Capitanía y Aduana de la Media Luna registra cargas, regula turnos y controla almacenes."
+        ]
+      },
+      "defenses": {
+        "intro": "Aunque los Nórin carecen de fuerza física para el combate, Eirae descansa sobre el escudo vivo de la Confederación de las Tres Hojas. Sobre el mar patrulla el Mando Noroeste de la Compañía Obsidiana bajo la silueta pesada y silenciosa del “Escudo de los Inocentes”, comunmente conocido como el “Muro Negro”, un coloso naval de casco resistente y arsenal abrumador anclado frente a la bahía como disuasión permanente; tierra adentro, el recinto amurallado del Distrito del Acero alberga a las fuerzas Amarant y Sin’Hair de la Guardia Esmeralda, que custodian tanto las calles urbanas como los caminos abiertos de la Gran Llanura junto a ágiles exploradores Nórin.\n\nA esta muralla de acero se suma una defensa más silenciosa, tejida con leyes y conveniencia. En el Distrito de Plata, discretos guardaespaldas privados complementan la vigilancia pública para proteger los caudales de banqueros y mercaderes, mientras que en los muelles el orden se sostiene casi sin derramar sangre gracias a una sanción implacable: ser expulsado del único puerto digno del continente equivale a una condena comparable a la prisión, respaldada por los sellos del Cónclave y el peso conjunto de tres naciones.",
+        "items": [
+          "Guardia Esmeralda: patrullaje urbano y rutas terrestres de Ennor.",
+          "Mando Noroeste de la Compañía Obsidiana: patrulla y mantenimiento naval.",
+          "«Escudo de los Inocentes» o «Muro Negro»: defensa disuasoria de la bahía."
+        ]
+      },
+      "threats": {
+        "intro": "Una metrópoli marítima y multicultural expuesta a presión exterior y disputas internas.",
+        "entries": [
+          {
+            "title": "Riesgos exteriores y vulnerabilidad portuaria",
+            "description": "Pese a su serenidad aparente, Eirae prospera en la frontera de un mundo que la observa con recelo. Al otro lado del mar se alza el poder de la Teocracia humana, cuya Iglesia de las Cuatro Luces predica la supremacía de su especie y condena cualquier magia ajena a su credo, mientras sus mercaderes suelen ocultar estafas o cláusulas abusivas en cerca de la mitad de sus tratos. A ello se suman el rencor silencioso de los Altos Elfos (que no perdonan el refugio brindado a los exiliados Amarant y Sin’Hair tras la guerra de separación) y el riesgo estratégico de concentrar toda la salida marítima del Verdanteyl en una sola bahía, cuyos depósitos de inflamable corteza negra serían vulnerables ante un sabotaje interno o un bloqueo desde Northia."
+          },
+          {
+            "title": "Tensiones entre comunidades y servicios urbanos",
+            "description": "Sin embargo, las grietas más delicadas comienzan a abrirse dentro de sus propias murallas. La intensa multiculturalidad que dio fama y riqueza a Eirae supone hoy un desafío constante para las fuerzas del orden, pues el choque de costumbres y credos distintos actúa como pólvora seca lista para encender el conflicto; aunque las leyes son claras al proteger las tradiciones locales y exigir respeto hacia las creencias extranjeras, crece entre los habitantes originarios un sordo descontento al ver cómo las culturas foráneas echan raíces cada vez más profundas en la capital. Al mismo tiempo, la desigualdad en el acceso a los servicios amenaza con quebrar su armonía cívica: los sistemas públicos de salud y educación, sostenidos mediante impuestos, tambalean al borde de verse sobrepasados por una demanda creciente, mientras las instituciones privadas monopolizan a los mejores especialistas, a los maestros más prestigiosos y los insumos de mayor calidad."
+          }
+        ]
+      }
     },
     "districts": [
       {
         "id": "eirae-1",
         "name": "Distrito del Mar",
-        "image": "",
-        "description": "Al norte de la ciudad se encuentran los muelles y el distrito adyacente; es el punto más caótico de la ciudad. En sus aguas se pueden ver tanto naves mercantes y civiles como navíos del Mando Noroeste de la Compañía Obsidiana. Los muelles nunca descansan: grúas de madera y metal levantan fardos, barriles y cajas mientras los cargadores  se mueven entre ellos con la precisión de quien conoce cada rincón del laberinto. Más allá de la línea de agua se extiende un entramado denso de almacenes de piedra y ladrillo, el aire está impregnado del olor a sal, a alquitrán y a mercancía almacenada. Entre los almacenes y cerca de los muelles se concentra la mayor cantidad de posadas económicas y tabernas de la ciudad. Son establecimientos ruidosos, de techos bajos y mesas gastadas, donde marineros de todas las razas beben, negocian y a veces se pelean."
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/recortes_nuevos/puertos/a_detailed_fantasy_fantasy_medieval_harbor_town_il_01.png",
+        "conceptualImage": true,
+        "description": "Abrazando la costa norte de Eirae en una amplia bahía en forma de media luna, late como la verdadera puerta de entrada al Verdanteyl y el rostro más vibrante de la capital. En sus muelles incesantes, grúas de madera y metal alzan fardos y barriles sobre un entramado denso de almacenes de piedra y ladrillo, donde depósitos centenarios marcados con viejos blasones comerciales conviven con construcciones recientes que aún huelen a mortero fresco. Tras sus muros ignífugos se resguardan las riquezas que van y vienen de Northia (maderas nobles, corteza negra, especias, metales y grano), impregnando el aire con una mezcla espesa de sal, alquitrán y mercancía almacenada. Entre los callejones portuarios y los pequeños altares costeros dedicados a Nyeru y Rhodas se apiñan posadas modestas y tabernas ruidosas de techos bajos, donde marineros de todas las razas beben y negocian sin que las disputas lleguen a mayores, frenados por las rondas constantes de la Guardia Esmeralda y por el temor a ser expulsados del único puerto viable del continente.\n\nMás allá del bullicio de los embarcaderos, el horizonte marino impone una calma vigilante dictada por la Compañía Obsidiana. Sus embarcaciones ligeras surcan sin descanso las aguas cercanas, pero es la silueta oscura e inmóvil del Muro Negro, fondeada a cierta distancia de la bahía, la que define el carácter del distrito. Lento y pesado, desprovisto de la elegancia de los navíos de patrulla, este coloso naval compensa su falta de agilidad con un casco formidable hecho por completo de corteza negra y un arsenal abrumador que se alza sobre el oleaje como una fortaleza flotante. Mientras su sombra silenciosa permanezca anclada frente a la costa, los muelles de Eirae trabajan con la certeza de que su umbral hacia el mundo permanece inviolable."
       },
       {
         "id": "eirae-2",
         "name": "Distrito de Plata",
-        "image": "",
-        "description": "El verdadero corazón económico de la ciudad. Situado al este de la ciudad, aquí el dinero no descansa: bancos, casas de cambio, prestamistas y comercios de toda clase se apiñan en calles estrechas y bien pavimentadas donde el ruido de monedas, negociaciones y pasos apenas cesa al anochecer. El aire huele a tinta de contratos, a metal recién contado y a las especias que se venden en los puestos más cercanos al bazar. Aunque algunos banqueros, prestamistas y comerciantes prósperos viven encima de sus propios negocios o a pocas calles de distancia; la mayor parte del distrito está dedicada exclusivamente a la actividad económica."
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/reloj_arena_01.webp",
+        "conceptualImage": true,
+        "description": "Al este de la capital, donde el tintineo de las monedas y el rumor de las negociaciones apenas conceden tregua al caer la noche, el Distrito de Plata concentra el motor financiero de la República. Bancos, casas de cambio, prestamistas y comercios de toda índole se apiñan a lo largo de calles estrechas y pulcramente pavimentadas (pensadas para el paso descalzo habitual de los Nórin), impregnando el aire de tinta fresca, metal recién contado y especias. En el centro del barrio se alza su mayor orgullo, el Gran Bazar: una colosal edificación circular y completamente techada, abierta a los cuatro puntos cardinales mediante amplios pórticos que resguardan de la lluvia un laberinto rebosante de puestos y pasillos. En su interior, mercaderes y compradores de todas las razas se abren paso entre el bullicio casi sofocante de las horas punta para intercambiar desde enseres cotidianos hasta mercancías de altísimo valor.\n\nConsagrado casi por entero a los negocios, este sector mantiene el ajetreo apartado de la vida doméstica, pues apenas unos pocos banqueros y comerciantes prósperos habitan sobre sus propios locales o en las callejuelas inmediatas. Bajo los pequeños nichos votivos dedicados a Neoh y Rhoroe que flanquean los accesos del bazar, la elocuencia negociadora de los Nórin y el respaldo del Consorcio de la Balanza convierten cada trato en un acuerdo minucioso que sostiene la prosperidad de Ennor. Para proteger semejante acumulación de riqueza sin entorpecer el flujo mercantil, el orden descansa sobre una vigilancia compartida: los destacamentos de la Guardia Esmeralda que supervisan las arterias principales y las puertas del mercado se complementan con escoltas y mercenarios discretos a sueldo de los grandes financistas, demostrando que en estas calles la paz se resguarda tanto por el deber público como por el interés de quienes más tienen que perder."
       },
       {
         "id": "eirae-3",
         "name": "Distrito de Piedra",
-        "image": "",
-        "description": "El sector más antiguo y el centro político de Eirae. Sus calles, más anchas y mejor trazadas que las de otros barrios, están flanqueadas por edificios de piedra clara y tejados de teja rojiza que conservan la sobriedad característica de los Nórin. Aquí no se oye el bullicio del puerto ni el tintineo constante del bazar; el ritmo es más pausado, marcado por el paso de funcionarios, mensajeros y la ocasional escolta. En el centro del distrito se alza la sede de los Altos Consejeros y la Sala del Consejo de los Diez, un edificio sobrio pero imponente. A su alrededor se agrupan las principales instituciones gubernamentales. También se encuentra en este distrito el sanatorio “Gracia de los Prósperos” y la Academia de Aurelia, así como algunas residencias personales de los miembros del gobierno."
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
+        "conceptualImage": true,
+        "description": "En el núcleo fundacional de Eirae, lejos del estrépito de los muelles y del murmullo febril de los mercados, el Distrito de Piedra se despliega a través de avenidas anchas y trazadas con rigor. Sus edificios de piedra clara y tejados rojizos encarnan la sobriedad natural de los Nórin, marcando un compás pausado que apenas alteran el paso de funcionarios, mensajeros y alguna escolta discreta. En el centro se alza la sede del gobierno republicano; la Sala del Consejo, una construcción austera de líneas rectas y amplios ventanales abiertos a la luz difusa del norte, donde los propios mandatarios residen sin lujos durante su mandato. A su alrededor se agrupan los archivos y escribanías del Cónclave del Sello (acompañados de capillas sobrias consagradas a Rhoroe y Adros), las viviendas de los demás miembros del gobierno y modestas oficinas de enlace desde las cuales la Guardia Esmeralda y la Compañía Obsidiana coordinan los asuntos internos sin trasladar aquí el ajetreo de sus cuarteles.\n\nHacia los bordes más apacibles del barrio, la actividad institucional cede espacio al cuidado del cuerpo y al cultivo del intelecto secular. Tras muros altos y jardines meticulosamente atendidos se resguarda el sanatorio «Gracia de los Prósperos», una institución privada que concentra la excelencia médica de la capital mientras destina generosamente parte de sus beneficios a sostener clínicas y templos gratuitos para los más humildes. A poca distancia, la Academia de Aurelia eleva sus pabellones de elegancia contenida entre patios arbolados donde maestros y estudiantes debaten a la sombra, consolidándose como la cumbre del saber no mágico en todo Aeternalis. Esta zona perimetral del distrito es también donde se encuentran las residencias de los miembros más acaudalados de la sociedad, manteniendo la línea discreta de sus edificios y la tranquilidad del ambiente. Es en este rincón sereno donde se redactan las leyes, se custodia la memoria documental y se conduce, con la calma metódica de los Nórin, el destino de Ennor."
       },
       {
         "id": "eirae-4",
         "name": "Distrito del Acero",
-        "image": "",
-        "description": "Este distrito amurallado se alza en el flanco occidental de Eirae como un pequeño fuerte militar incrustado en la ciudad. Sus calles son más amplias y rectas que las del resto de la capital, pensadas para el paso de tropas y carros, y el sonido de las armas de entrenamiento y de los martillos de herrería se escucha desde varios bloques de distancia. Aquí viven, se entrenan y trabajan principalmente Amarant y Sin’Hair, las dos razas que conforman el grueso de las fuerzas de defensa de la República. El ambiente es disciplinario y práctico: las calles se mantienen limpias, los horarios son estrictos y la presencia de civiles ajenos al servicio es limitada."
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
+        "conceptualImage": true,
+        "description": "Tras las murallas que se alzan en el flanco occidental de Eirae, el Distrito del Acero opera casi como una ciudad independiente incrustada dentro de la capital. Sus avenidas anchas y trazadas a escuadra (concebidas para el paso fluido de carros de suministro y columnas en formación) se mantienen impecables bajo el rigor de campanas y horarios estrictos donde los civiles ajenos al servicio apenas tienen cabida. Desde varias calles a la redonda se distingue la cadencia metálica del barrio: el golpe constante de los martillos en las herrerías asociadas a la guarnición, el marchar de los reclutas destinados a las patrullas y el entrechocar seco de lanzas y escudos en los campos de entrenamiento. Aquí residen y sirven mayoritariamente las Amarant y los Sin’Hair, uniendo la disciplina táctica de las primeras con la serenidad ancestral de sus antiguos tutores élficos en una rutina austera marcada por el deber.\n\nEn el interior de este recinto fortificado se agrupan los cuarteles en la capital de la Guardia Esmeralda y el mando Noroeste de la Compañía Obsidiana, flanqueados por barracones sobrios, depósitos de armamento y altares discretos consagrados a Anue, Tyrian, Annian y Gea. Hacia el extremo que toca las aguas del mar, una serie de diques secos aprovecha el abrigo natural del litoral para construir y reparar embarcaciones medianas y ligeras destinadas a la vigilancia costera. De este modo, el Distrito del Acero vuelve tangible el pacto que resguarda a la República: un bastión práctico y eficaz donde se forja y mantiene el escudo vivo que permite al resto de la urbe prosperar en calma."
       },
       {
         "id": "eirae-5",
         "name": "Distrito de Madera",
-        "image": "",
-        "description": "El más reciente de Eirae y también el más apacible. Aún en constante expansión, se extiende hacia el interior del continente como el principal barrio residencial de la capital. Por ley, todo nuevo edificio debe respetar un equilibrio cuidadoso con la naturaleza: está prohibido levantar construcciones demasiado altas u ostentosas, de modo que a simple vista la diferencia entre los más acomodados y los menos afortunados, no se encuentra en la altura o el lujo de las fachadas, sino en el tamaño del terreno que rodea cada casa. Las viviendas, grandes o modestas, suelen estar rodeadas de jardines bien cuidados. Entre las calles se intercalan parques y plazas comunitarias, así como sanatorios de bajo costo y santuarios dedicados a los dioses mayores y menores."
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
+        "conceptualImage": true,
+        "description": "Conforme Eirae se extiende hacia el interior del continente y deja atrás el rumor del puerto y los mercados, sus calles se abren paso entre la vegetación del Distrito de Madera, el barrio más joven y apacible de la capital. Concebido como el gran núcleo residencial donde el pueblo descansa, este entorno en constante expansión se rige por ordenanzas estrictas que impiden levantar construcciones altas u ostentosas para preservar la armonía con la tierra. Aquí la prosperidad no se mide en fachadas lujosas ni en torres de piedra, sino en la amplitud de los jardines que abrazan cada vivienda; casas grandes y modestas conviven rodeadas de setos cuidados y pequeñas parcelas familiares donde los vecinos cultivan hortalizas y hierbas aromáticas, prolongando en plena urbe las costumbres agrícolas de la Comarca Esmeralda.\n\nEntre las hileras de tejados bajos se intercalan parques sombreados y plazas comunitarias donde la tarde transcurre sin prisas, impregnada del aroma a tierra húmeda, leña y flores de huerto. En estas calles arboladas se alzan sanatorios de bajo costo y templos ecuménicos abiertos a cualquier deidad (donde los altares dedicados a Rhoroe, Aysu, Rowan y Gea conviven con nichos para credos foráneos), ofreciendo alimento, cobijo y cuidados médicos gratuitos a los más desamparados. Sostenidos tanto por las arcas de la República como por donaciones voluntarias de los ciudadanos, estos refugios encarnan el espíritu hospitalario y comunitario de los Nórin, haciendo de este distrito el remanso donde la capital recobra el aliento."
       }
-    ]
+    ],
+    "demographic": {
+      "distribution": {
+        "Nórin": 60,
+        "Amarant": 16,
+        "Sin’Hair": 14,
+        "Humanos": 8,
+        "Enanos": 1.15,
+        "Montaraces": 0.82,
+        "Yūgen": 0.014,
+        "Elfos": 0.009,
+        "Otros": 0.007
+      },
+      "urban": 1200000,
+      "rural": 0,
+      "enslaved": 0,
+      "shareSlavery": 0,
+      "note": "Porcentajes tomados del documento; el 0,007 % de Otros compensa el redondeo. Los 1.200.000 residentes y 18.000 transeúntes estacionales son cifras editoriales del Atlas anterior: el nuevo documento no fija censo. La esclavitud está prohibida; la servidumbre por deuda se regula por ley como figura distinta."
+    },
+    "institutions": [
+      {
+        "id": "eirae-institucion-1",
+        "title": "Sala del Consejo (Distrito de Piedra)",
+        "description": "Es el corazón ejecutivo y legislativo de Ennor. En este edificio sobrio de ventanales orientados al norte residen los dos Altos Consejeros y sesiona el Consejo de los Diez, donde convergen los principales estamentos económicos, gremiales, académicos, militares y territoriales de la República.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-2",
+        "title": "El Cabildo de los Cinco Distritos (Distrito de Piedra)",
+        "description": "Es el gobierno municipal de Eirae, presidido por el Consejero de Eirae e integrado por delegados vecinales de los distritos civiles (Mar, Plata, Piedra y Madera) más un enlace del Distrito del Acero. Administra las arcas urbanas, las obras públicas, las licencias comerciales y el cumplimiento de ordenanzas locales como la ley anti-ostentación del Distrito de Madera.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-3",
+        "title": "El Cónclave del Sello (Distrito de Piedra, con notarías en Plata y Mar)",
+        "description": "Representa el poder judicial, el archivo histórico y el cuerpo oficial de escribas y notarios. En una capital que negocia a diario con mercaderes humanos propensos a cláusulas abusivas, el Cónclave funciona como el escudo legal de la ciudad: redacta, valida con sellos oficiales y custodia los contratos que respaldan cada transacción importante.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-4",
+        "title": "El Consorcio de la Balanza y el Gran Bazar (Distrito de Plata)",
+        "description": "El Consorcio agrupa a los banqueros, casas de cambio, prestamistas y grandes mercaderes que sostienen la prosperidad financiera de la República. Su eje físico es el monumental Gran Bazar techado, donde regulan el cambio de divisas, arbitran disputas de precios y coordinan las cadenas de crédito entre Verdanteyl y ultramar.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-5",
+        "title": "La Capitanía y Aduana de la Media Luna (Distrito del Mar)",
+        "description": "Órgano técnico subordinado al Consorcio y al Cabildo que gestiona el tráfico del único puerto viable de todo Verdanteyl. Controla el turno de las grúas, el aforo de los almacenes ignífugos de piedra y ladrillo (especialmente los depósitos de corteza negra), el cobro de aranceles y el registro de sanciones que puede vetar de por vida a los infractores de los muelles.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-6",
+        "title": "Lonjas de la Unión de los Oficios y la Alianza de la Llanura (Distritos de Plata, Madera y Mar)",
+        "description": "Sedes gremiales donde se coordinan los dos motores productivos internos de Ennor: los artesanos, constructores y herreros urbanos por un lado, y los convoyes de grano, hortalizas y ganado que llegan desde el granero de la Gran Llanura por otro.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-7",
+        "title": "La Academia de Aurelia (Distrito de Piedra)",
+        "description": "Es la institución no mágica de conocimiento más prestigiosa de todo Aeternalis. Sus edificios de elegancia contenida y patios arbolados forman a juristas, contadores, agrónomos, botánicos, sanadores, artesanos, alquimistas y diplomáticos, proyectando su influencia directamente en el gobierno a través de la Voz de Aurelia.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-8",
+        "title": "El Sanatorio \"Gracia de los Prósperos\" y la Cofradía del Mortero (Distrito de Piedra y Madera)",
+        "description": "Articulan un sistema sanitario mixto respaldado por el saber herbolario ancestral de los Nórin. Gracia de los Prósperos ofrece la mejor atención médica de la ciudad a clientes adinerados y transfiere parte de sus ganancias a las arcas municipales para financiar sanatorios gratuitos o de bajo costo en el Distrito de Madera.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-9",
+        "title": "Los Templos Ecuménicos y Casas de Acogida (Distrito de Madera)",
+        "description": "Red de templos abiertos a cualquier deidad que operan como albergues, comedores y centros de socorro para viajeros sin recursos o ciudadanos desamparados, sostenidos mediante fondos públicos de la República y donaciones voluntarias y discretas de los vecinos.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-10",
+        "title": "Cuartel del Mando Noroeste de la Compañía Obsidiana (Distrito del Acero, con enlace en Piedra)",
+        "description": "Mando naval de la Confederación encargado de patrullar las costas norte y oeste de Ennor. Opera los diques secos donde se construyen y reparan embarcaciones medianas y ligeras, y sostiene la logística y relevos del coloso naval “Escudo de los Inocentes”, anclado frente a la bahía como principal elemento disuasorio de la capital.",
+        "sourceType": "documentado"
+      },
+      {
+        "id": "eirae-institucion-11",
+        "title": "Cuartel General de la Guardia Esmeralda en Eirae (Distrito del Acero, con enlace en Piedra)",
+        "description": "Rama territorial de la Orden de Veridia (compuesta mayoritariamente por Amarant y Sin’Hair, junto con exploradores y mensajeros Nórin) responsable de mantener el orden en las calles de los cinco distritos y custodiar las rutas comerciales terrestres hacia la Gran Llanura y la Comarca Esmeralda.",
+        "sourceType": "documentado"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo.\n\nDado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "Ley de sobriedad y armonía urbana",
+        "description": "En toda la ciudad de Eirae, cualquier edificación privada o nueva construcción debe respetar un equilibrio estricto con la naturaleza y la estética sobria de la República. Queda prohibido levantar viviendas o edificios particulares ostentosos o de altura desmedida; la prosperidad de un ciudadano puede reflejarse en la amplitud de sus jardines y huertos, nunca en el lujo excesivo ni en la imponencia de sus fachadas. Toda obra urbana (incluidas las instalaciones cívicas o comerciales autorizadas por el Cabildo de los Cinco Distritos) deberá integrar arbolado, patios abiertos o áreas verdes que preserven la armonía del entorno.",
+        "level": "Municipal",
+        "sourceType": "documentado"
+      }
+    ],
+    "customs": [
+      {
+        "title": "La Celebración de la Unión",
+        "description": "Celebrada durante los primeros meses del año, conmemora la llegada de los exiliados Sin’Hair y Amarant en el Verdanteyl, así como la fundación oficial de la Confederación de las Tres Hojas, pactada de forma intencional en el aniversario de aquella llegada. Aunque la ceremonia principal tiene lugar en el Santuario Erendil, quienes permanecen en Eirae celebran la hermandad entre pueblos con festivales, espectáculos y grandes cenas comunitarias en los parques y plazas del Distrito de Madera.",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "La Noche de las Lágrimas",
+        "description": "A mediados de año, la ciudad guarda luto conjunto por la caída de la antigua capital (hoy conocida como la Ruina de las Lágrimas) y por la destrucción de Latheryon. Ambas tragedias, antaño recordadas por separado, se unieron en una sola velada solemne en la que los ciudadanos caminan en procesión desde las afueras hasta los muelles del Distrito del Mar portando faroles de papel, que al final de la noche sueltan sobre las aguas de la bahía hasta verlos perderse en el horizonte.",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "El Día de la Fundación",
+        "description": "En el último día del año, Eirae celebra la transformación de la ciudad de antigua capital monárquica a capital de la República Democrática de Ennor. Durante toda la jornada se autorizan puestos comerciales y actuaciones civiles en las calles habitualmente serenas del Distrito de Piedra, culminando al atardecer con un discurso de los Altos Consejeros que emula las palabras originales del rey Ennor al proclamar el nuevo gobierno.",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "El Consejo y sus representantes no nórin",
+        "description": "Si bien el gobierno está reservado en su mayoría para los Nórin, hay asientos en el Consejo de los Diez que no obedecen del todo a esta regla: El asiento del mando noroeste de la Compañía Obsidiana y el de la Guardia Esmeralda han sido ocupados de forma histórica por Amarant y Sin’Hair. Además, si bien la voz de Aurelia suele ser Nórin, este puesto suele llevar voz a los deseos del decano de la academia Aurelia, puesto que no está restringido por raza, sino por méritos y currículum.",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "Alianza comercial y militar con Isla Zafiro",
+        "description": "La ciudad, como la República, mantiene fuertes lazos con Isla Zafiro, sobre todo con Puerto de la Luna y Marina; si bien estos siguen siendo territorio del Sacrosanto Imperio y, por ende, se rigen por sus leyes, en la práctica suele haber cierta complicidad bajo la mesa entre ambos territorios. Es tanta la familiaridad entre ambos que incluso tienen programas de entrenamiento en conjunto donde ambos territorios envían a sus soldados o marineros a entrenar a las fuerzas aliadas por un tiempo. Esta estreches de lazos no es muy bien vista por el Emperador, y los detractores de la casa Fenwin (regentes de Isla Zafiro) escandalizan a la corona con rumores y acusaciones de traición y herejía. El gobierno de Eirae suele desestimar estas acusaciones, reduciendo su hermandad a simples pactos de comercio y protección mutua ante los piratas, pero entre susurros hay quienes aseguran que la Guardia Esmeralda y la Compañía Obsidiana podrían no ser tan neutrales como predican si la isla aliada lo necesita.",
+        "sourceType": "documentado"
+      },
+      {
+        "title": "Sospechas de censura histórica",
+        "description": "Entre eruditos e historiadores, cada vez es más la sospecha de censura deliberada por parte del gobierno Nórin; Los huecos en la historia de las ruinas de las lágrimas y la aparente inexistencia de una magia divergente racial resultan cada vez más perfectos, como si se trataran de omisiones creadas a propósito y no de forma natural. Aunque el gobierno defiende la historia oficial y tacha de conspiranoicas las teorías de censura histórica, en el plano académico esta creencia cada vez atrae mas defensores e investigadores.",
+        "sourceType": "documentado"
+      }
+    ],
+    "npcs": [
+      {
+        "name": "Bramel Brinsol",
+        "role": "Alto Consejero de Ennor",
+        "description": "Alto Consejero de la República de Ennor. Es lo que te viene a la mente cuando piensas en un Nórin: amable, relajado y simpático, con una personalidad fácil de congeniar y una cercanía casi vecinal hacia su pueblo. A sus 89 años ha ostentado el puesto durante casi una década y espera tranquilamente la reelección.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Elke Brinsol",
+        "role": "Alta Consejera de Ennor",
+        "description": "Alta Consejera de la República de Ennor. Ella es la contraparte natural a su marido; una Nórin seria, tranquila y discreta, de posturas firmes y un hablar más seco y directo. Al igual que su marido, a sus 88 años lleva en el poder casi una década y está a la espera de ser reelegida.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/sellos/lacre_dorado_arbol_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Maera Veldor",
+        "role": "Consejera del Consorcio de la Balanza",
+        "description": "Consejera del Consorcio de la Balanza. Al tratar con comerciantes locales y extranjeros, ella ha aprendido que su mejor arma es la calma y una sonrisa. Es meticulosa con los detalles y justa en las negociaciones, todo aquello envuelto en una amabilidad poco relacionada con los mercaderes más ambiciosos, pero coherente con la raza Nórin, lo cual, sumado a su relativa juventud debido a sus 41 años, lleva a sus contrapartes a bajar la guardia.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/reloj_arena_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Torin Braevel",
+        "role": "Consejero de la Alianza de la Llanura",
+        "description": "Consejero de la Alianza de la Llanura. Es un Nórin tranquilo y tradicional; a sus 132 años muestra una entereza envidiable y una tranquilidad otorgada por la experiencia. Es un granjero de pura cepa, conoce mejor que nadie su profesión y por ello goza de una aprobación envidiable por parte de sus representados.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Alden Sellaer",
+        "role": "Consejero del Cónclave del Sello",
+        "description": "Consejero del Cónclave del Sello. Es un Nórin algo nervioso, quisquilloso con los detalles e hiperactivo; suele sumirse en largas jornadas laborales que nadie le pide y que claramente no son sanas, lo cual lo ha llevado a verse más envejecido de lo que debería. Solo aquellos que lo conocen saben a primera vista que realmente tiene 52 años.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/sellos/lacre_rojo_brujula_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Iria Moerdael",
+        "role": "Consejera de la Cofradía del Mortero",
+        "description": "Consejera de la Cofradía del Mortero. Es una Nórin más pequeña de lo habitual, de voz suave y trato compasivo. Su genética la hace verse más joven de lo que sus 76 años realmente le exigen. Es una sanadora dedicada, popular entre pacientes y sanadores, y una invitada regular en la Academia de Aurelia para dar clases y conferencias especiales.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/libro_grimorio_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Gaelen Steen",
+        "role": "Consejero de la Unión de los Oficios",
+        "description": "Consejero de la Unión de los Oficios. Este es un Nórin dedicado a su oficio; durante casi toda su vida se ha dedicado a la forja del acero y, a sus 115 años y con casi un siglo de experiencia, es considerado el mejor herrero de Eirae, aun por encima de artesanos enanos. Actualmente se dedica de lleno a sus labores como consejero, pero suele aceptar de forma esporádica encargos personalizados para la Guardia Esmeralda.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/mazas/maza_estrella_metal_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Jorin Daelor",
+        "role": "Voz de Aurelia",
+        "description": "Voz de Aurelia. Este Nórin de edad joven ha alcanzado un puesto demasiado importante para alguien de apenas 34 años. Al ser este su primer cargo, es posible ver su inexperiencia; sin embargo, es fuertemente respaldado por la decana de la Academia. Sumado a ello, a pesar de su nerviosismo, suele tomarse muy en serio los temas relacionados con la Academia y la educación del pueblo. Lamentablemente, hay malas lenguas que lo tachan de ser un simple títere, teorizando que es la decana quien realmente marca lo que la Voz debe decir.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/libro_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Lysandra Akraia",
+        "role": "Navarca del Mando Noroeste",
+        "description": "Navarca del Mando Noroeste. Uno de los dos asientos no Nórin en el Consejo de los Diez. Ella es una Amarant veterana que ha dedicado casi en su totalidad los 356 años de su vida a la defensa naval del Verdanteyl. Es una mujer dura, pero justa, poseedora de una voz que se hace notar sin necesidad de ser alzada, herencia de su tiempo como capitana. A pesar de su aparente dureza de carácter, es bastante cercana a quienes desean consultarla. Todo aquello esconde una forma de pensar poco rígida y bastante creativa para solucionar los problemas que tiene enfrente, y una creencia llena de supersticiones navales.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/naval/progresion/insignia_flota_legendaria.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Kassandra Kyniska",
+        "role": "Polemarca Esmeralda",
+        "description": "Polemarca Esmeralda. El segundo asiento no Nórin del Consejo de los Diez. Es una Amarant de 234 años, fiel a las leyes y al rigor militar. A diferencia de su contraparte marina, esta mujer es bastante rígida en su forma de pensar y actuar, ciñéndose con terquedad a las doctrinas militares y a las enseñanzas cívicas de su raza y de la ley Nórin. Suele inspirar respeto y temor a partes iguales, y ser bastante dura con los castigos de aquellos que fallan o rompen la ley.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Ewan Eirvael",
+        "role": "Representante de Eirae ante el Consejo de los Diez",
+        "description": "Representante de Eirae en el Consejo. Este Nórin de 73 años viene de una familia con larga historia en la política de la República, teniendo una larga tradición a través de las generaciones. Es una persona culta, astuta y claramente criada para navegar las aguas políticas con soltura. Posee un carisma claramente construido para agradar a políticos y civiles por igual, aunque suele encontrarse incómodo ante figuras más pragmáticas como la Navarca o la Polemarca, quienes lo ven como un zorro astuto y peligroso.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Breina Groenvel",
+        "role": "Representante de Comarca Esmeralda ante el Consejo de los Diez",
+        "description": "Representante de la Comarca Esmeralda en el Consejo. Esta Nórin es una anciana sabia y maternal; a pesar de su avanzada edad, se ha mantenido defendiendo los intereses de sus representados, quienes ven más allá de sus 141 años y la siguen eligiendo debido a su sabiduría y a las décadas de servicio impecable. No solo es la más anciana del Consejo, sino también la que lleva más tiempo fungiendo como consejera.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Lirien Mor’lin",
+        "role": "Decana de la Academia de Aurelia",
+        "description": "Esta Sin’Hair es la decana de la Academia de Aurelia. Una matriarca con milenios de sabiduría y experiencia a su espalda, aunque siempre suele esquivar con una broma el tema de su edad; sus más allegados teorizan que supera los 4.000 años. Es una mujer siempre curiosa, hambrienta de conocimiento y apasionada en la enseñanza de todo aquel que desee aprender. Si bien su motor es el conocimiento, sabe moverse entre altos mandos del gobierno y de las instituciones civiles de forma esquiva, ya que suele desesperarse con la politiquería. A pesar de la creencia común, ella no controla a la Voz de Aurelia; caso contrario, le deja con total confianza (y una clara falta de interés) todo lo relacionado con la política a su pequeño aliado.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/libro_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Orven Caelbrin",
+        "role": "Consejero municipal de Eirae · presidente del Cabildo",
+        "description": "Nórin de 66 años, elegido para coordinar la administración de los Cinco Distritos. Convoca a delegados civiles, supervisa presupuestos de jardines y saneamiento y dirige sesiones sobre licencias portuarias. Se crea editorialmente para dar nombre al Consejero de Eirae, figura mencionada sin identificación en la fuente.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
+        "imageType": "emblem",
+        "sourceType": "inferido"
+      }
+    ],
+    "indicators": {
+      "gold": "Tesoro municipal no cuantificado",
+      "army": 88,
+      "ships": 96,
+      "walls": 75,
+      "buildings": 89,
+      "security": 87,
+      "trade": 99,
+      "food": 82,
+      "education": 91,
+      "health": 77,
+      "mining": 18,
+      "housing": 80,
+      "popularity": 78
+    },
+    "metricsNote": "Índices cualitativos inferidos para el Atlas, no estadísticas de juego ni magnitudes oficiales. Comercio y mar destacan por la única salida portuaria del Verdanteyl; minería es marginal. La cifra de oro no está documentada.",
+    "editorialStatus": {
+      "documented": "Gobierno, leyes, demografía porcentual, instituciones, cinco distritos, seis costumbres/curiosidades y trece figuras descritas en el documento.",
+      "inferred": "Estadísticas editoriales, población heredada del Atlas y consejero municipal Orven Caelbrin.",
+      "source": "República Democrática de Ennor (1).docx"
+    },
+    "heraldry": {
+      "name": "Emblema del árbol dorado · representación provisional",
+      "blazon": "Ilustración ornamental de Ennor. No constituye un escudo republicano canónico definido en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
+      "conceptual": true
+    }
   },
   "place-316": {
     "basic": {
@@ -3313,5 +3632,411 @@
     },
     "metricsNote": "Polo principal de intercambio, información y mercado negro, con actividad portuaria intensa pero sin grandes fortificaciones ni ejército convencional. El orden interno depende de la Ley del Terciopelo y de fuerzas privadas. Índices editoriales comparativos (0–100), inferidos de la descripción de la localidad; no son cifras económicas ni militares verificadas. El oro permanece sin cuantificar hasta definir el sistema monetario.",
     "goldPending": false
+  },
+  "place-060": {
+    "basic": {
+      "capital": "Comarca agrícola; no es capital",
+      "government": "Representación civil ante el Consejo de los Diez y delegados vecinales (organización local inferida)",
+      "religion": "Senda Antigua; Rhoroe y cultos de la tierra",
+      "language": "Lengua común y Nóren",
+      "nation": "República Democrática de Ennor"
+    },
+    "demographic": {
+      "distribution": {
+        "Nórin": 92,
+        "Amarant": 3,
+        "Sin’Hair": 2,
+        "Humanos": 2,
+        "Enanos": 0.5,
+        "Montaraces": 0.4,
+        "Yūgen": 0.02,
+        "Elfos": 0.01,
+        "Otros": 0.07
+      },
+      "note": "Porcentajes y población aproximados por desarrollo editorial; sin censo comarcal documentado."
+    },
+    "strategic": {
+      "resources": {
+        "intro": "Principal núcleo de producción rural para los mercados de Eirae.",
+        "items": [
+          "Cultivos de cereal, huertos, ganado y hierbas medicinales.",
+          "Alianza de la Llanura: ferias agrícolas, almacenes y caravanas.",
+          "Mercados y rutas de aprovisionamiento hacia la costa."
+        ]
+      },
+      "defenses": "La Guardia Esmeralda mantiene patrullas rurales y protege convoyes de alimento por los caminos de Ennor.",
+      "threats": {
+        "entries": [
+          {
+            "title": "Caminos interrumpidos",
+            "description": "Las lluvias y crecidas pueden aislar granjas y retrasar los convoyes hacia Eirae."
+          },
+          {
+            "title": "Presión del mercado de la capital",
+            "description": "Los grandes pedidos de comerciantes urbanos pueden alterar precios y reservas de los poblados agrícolas."
+          }
+        ]
+      }
+    },
+    "npcs": [
+      {
+        "name": "Breina Groenvel",
+        "role": "Representante de Comarca Esmeralda ante el Consejo de los Diez",
+        "description": "Representante de la Comarca Esmeralda en el Consejo. Esta Nórin es una anciana sabia y maternal; a pesar de su avanzada edad, se ha mantenido defendiendo los intereses de sus representados, quienes ven más allá de sus 141 años y la siguen eligiendo debido a su sabiduría y a las décadas de servicio impecable. No solo es la más anciana del Consejo, sino también la que lleva más tiempo fungiendo como consejera.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
+        "imageType": "emblem",
+        "sourceType": "documentado"
+      },
+      {
+        "name": "Taren Hojaviva",
+        "role": "Coordinador de convoyes de la Alianza de la Llanura",
+        "description": "Nórin de 71 años que organiza turnos de recolección, escoltas y distribución de las caravanas. Personaje editorial, no citado en el documento.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
+        "imageType": "emblem",
+        "sourceType": "inferido"
+      }
+    ],
+    "customs": [
+      {
+        "title": "Cena de la Comunidad",
+        "description": "Finalizada la cosecha, los vecinos comparten alimentos en los patios y las plazas. Desarrollo editorial inspirado en la hospitalidad nórin."
+      }
+    ],
+    "indicators": {
+      "gold": "Sin cifra municipal publicada",
+      "army": 48,
+      "ships": 5,
+      "walls": 12,
+      "buildings": 63,
+      "security": 71,
+      "trade": 69,
+      "food": 98,
+      "education": 70,
+      "health": 68,
+      "mining": 15,
+      "housing": 84,
+      "popularity": 85
+    },
+    "metricsNote": "Indicadores editoriales de ambientación sin valor reglamentario.",
+    "editorialStatus": {
+      "status": "inferido",
+      "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-060-institucion-1",
+        "title": "Delegación comarcal de la Alianza de la Llanura",
+        "description": "Organiza suministros de grano, ganado y hortalizas hacia Eirae y conserva los turnos de feria y convoy. Funciones locales desarrolladas editorialmente a partir de la institución republicana.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-2",
+        "title": "Asamblea de los pueblos y oficina de representación",
+        "description": "Recoge peticiones rurales que Breina Groenvel presenta ante el Consejo de los Diez. Organización municipal interna inferida.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-3",
+        "title": "Postas rurales de la Guardia Esmeralda",
+        "description": "Destacamentos de la Orden de Veridia que inspeccionan caminos, protegen caravanas y asisten en inundaciones. Disposición local inferida.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-060-institucion-4",
+        "title": "Casa de Semillas de la Comarca",
+        "description": "Almacén común para simientes, herramientas y reparación de carros; instalación editorial no identificada en la fuente.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Árbol de los sembradores · símbolo provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
+      "conceptual": true
+    }
+  },
+  "place-097": {
+    "basic": {
+      "capital": "Aldea rural; no capital",
+      "government": "Consejo de molineros y enlace de la Alianza de la Llanura (editorial)",
+      "religion": "Senda Antigua; Rhoroe",
+      "language": "Lengua común y Nóren",
+      "nation": "República Democrática de Ennor"
+    },
+    "demographic": {
+      "distribution": {
+        "Nórin": 89,
+        "Amarant": 2,
+        "Sin’Hair": 2,
+        "Humanos": 6,
+        "Enanos": 1,
+        "Montaraces": 0,
+        "Yūgen": 0,
+        "Elfos": 0,
+        "Otros": 0
+      },
+      "note": "Población y porcentajes hipotéticos para ambientación; carece de censo previo."
+    },
+    "strategic": {
+      "resources": {
+        "intro": "Molienda de grano, harina y mantenimiento de ruedas hidráulicas.",
+        "items": [
+          "Molinos y depósitos que abastecen los mercados del interior.",
+          "Talleres de reparación de muelas, canales, carros y herramientas."
+        ]
+      },
+      "defenses": "Patrullas de camino de la Guardia Esmeralda y vigilancia vecinal de graneros.",
+      "threats": {
+        "entries": [
+          {
+            "title": "Crecidas",
+            "description": "Lluvias persistentes y averías en los canales paralizan la molienda."
+          },
+          {
+            "title": "Escasez de repuestos",
+            "description": "El desgaste de ruedas o muelas puede retrasar la llegada de harina a la comarca."
+          }
+        ]
+      }
+    },
+    "npcs": [
+      {
+        "name": "Rilan Hojamar",
+        "role": "Molinero mayor · representante de oficios",
+        "description": "Nórin de 83 años que organiza turnos de molienda, mantenimiento y reparto de harina. Figura editorial inferida.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/reloj_arena_01.webp",
+        "imageType": "emblem",
+        "sourceType": "inferido"
+      }
+    ],
+    "customs": [
+      {
+        "title": "La Primera Harina",
+        "description": "Los primeros sacos molidos se reservan para una mesa vecinal tras la cosecha; costumbre editorial."
+      }
+    ],
+    "indicators": {
+      "gold": "Sin cifra municipal publicada",
+      "army": 12,
+      "ships": 0,
+      "walls": 10,
+      "buildings": 51,
+      "security": 57,
+      "trade": 64,
+      "food": 88,
+      "education": 55,
+      "health": 52,
+      "mining": 5,
+      "housing": 71,
+      "popularity": 74
+    },
+    "metricsNote": "Indicadores orientativos, sin equivalencia reglamentaria.",
+    "editorialStatus": {
+      "status": "inferido",
+      "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-097-institucion-1",
+        "title": "Asamblea de Molineros",
+        "description": "Coordina turnos de las ruedas, reparaciones de compuertas y prioridades de harina para los pueblos cercanos. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-097-institucion-2",
+        "title": "Almacén de la Alianza de la Llanura",
+        "description": "Recibe cereales y distribuye sacos molidos a los convoyes que marchan hacia Eirae. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-097-institucion-3",
+        "title": "Puesto de caminos de la Guardia Esmeralda",
+        "description": "Un enlace itinerante vigila puentes, canales y graneros compartidos. Desarrollo editorial.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Arcada de piedra de los molinos · representación provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arcada_gotica_01.webp",
+      "conceptual": true
+    }
+  },
+  "place-306": {
+    "basic": {
+      "capital": "Villa agrícola; no capital",
+      "government": "Asamblea de productores y delegados vecinales (editorial)",
+      "religion": "Senda Antigua y cultos rurales",
+      "language": "Lengua común y Nóren",
+      "nation": "República Democrática de Ennor"
+    },
+    "demographic": {
+      "distribution": {
+        "Nórin": 88,
+        "Amarant": 3,
+        "Sin’Hair": 3,
+        "Humanos": 5,
+        "Enanos": 0.5,
+        "Montaraces": 0.5,
+        "Yūgen": 0,
+        "Elfos": 0,
+        "Otros": 0
+      },
+      "note": "Distribución estimativa editorial; no existe censo local disponible."
+    },
+    "strategic": {
+      "resources": {
+        "intro": "Fruticultura, lagares, conservas y transporte de alimentos.",
+        "items": [
+          "Huertos de frutales, bebidas y conservas.",
+          "Tonelería, cooperativas de prensa y secado de fruta.",
+          "Caravanas de productos hacia Eirae y Comarca Esmeralda."
+        ]
+      },
+      "defenses": "Guardia Esmeralda en las rutas comerciales y protección vecinal de las bodegas.",
+      "threats": {
+        "entries": [
+          {
+            "title": "Plagas y humedad",
+            "description": "Temporales y enfermedades vegetales afectan el rendimiento de los huertos."
+          },
+          {
+            "title": "Rutas embarradas",
+            "description": "Las cargas de la primera prensa se retrasan cuando los caminos quedan anegados."
+          }
+        ]
+      }
+    },
+    "npcs": [
+      {
+        "name": "Dalia Pielmiel",
+        "role": "Maestra del lagar y portavoz de productores",
+        "description": "Nórin de 64 años que coordina lagares y bodegas. Figura editorial creada para la ampliación de la villa.",
+        "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
+        "imageType": "emblem",
+        "sourceType": "inferido"
+      }
+    ],
+    "customs": [
+      {
+        "title": "Fiesta de la Primera Prensa",
+        "description": "Los vecinos se reúnen para compartir los primeros frutos y bebidas del año; tradición editorial."
+      }
+    ],
+    "indicators": {
+      "gold": "Sin cifra municipal publicada",
+      "army": 13,
+      "ships": 0,
+      "walls": 10,
+      "buildings": 56,
+      "security": 63,
+      "trade": 75,
+      "food": 92,
+      "education": 60,
+      "health": 61,
+      "mining": 5,
+      "housing": 79,
+      "popularity": 82
+    },
+    "metricsNote": "Indicadores cualitativos editoriales sin valor reglamentario.",
+    "editorialStatus": {
+      "status": "inferido",
+      "source": "República Democrática de Ennor (1).docx"
+    },
+    "institutions": [
+      {
+        "id": "place-306-institucion-1",
+        "title": "Asamblea de Lagares y Huertos",
+        "description": "Agrupa los productores frutales, regula turnos de prensa y mantiene bodegas de uso compartido. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-306-institucion-2",
+        "title": "Lonja de Carreteros y Toneleros",
+        "description": "Organiza envíos de bebidas y conservas hacia la Comarca Esmeralda y los bazares de Eirae. Desarrollo editorial.",
+        "sourceType": "inferido"
+      },
+      {
+        "id": "place-306-institucion-3",
+        "title": "Enlace de la Guardia Esmeralda",
+        "description": "Patrullas y mensajeros asisten a los convoyes de frutos y vigilan los caminos durante los temporales. Desarrollo editorial.",
+        "sourceType": "inferido"
+      }
+    ],
+    "ordinances": [
+      {
+        "title": "Ley de la libertad inherente",
+        "description": "La esclavitud está prohibida en el territorio de la República y toda actividad relacionada con ella está penada por la ley. Sumado a ello, el gobierno Nórin no reconoce la propiedad extranjera sobre ningún ser sapiente; si un esclavo ingresa a territorio de la República, sea bajo el cobijo de su captor o de forma independiente, recupera en automático su condición natural de alma libre, la cual será protegida por la Guardia Esmeralda y la Compañía Obsidiana sin importar qué documento o ley extranjera reclame el supuesto dueño.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley de la servidumbre por deuda",
+        "description": "Si un ser sapiente sucumbe ante las deudas de forma desastrosa, puede acogerse a un contrato de servidumbre temporal bajo dos modalidades: ante el Estado, donde la República absorbe la deuda y lo asigna a labores públicas dejando por escrito su tarea, superior y garantías; o ante el afectado, siempre que el acreedor acepte tomarlo a su servicio. Mientras el contrato siga vigente, ni el Estado ni el empleador privado tienen obligación de pagar un salario, siempre que abastezcan las necesidades mínimas del siervo. Dado que el siervo no es un esclavo, todo empleador debe asegurar su integridad física y mental, brindarle trato justo, techo, alimento y vestido digno, además de otorgarle medio día de descanso por cada cinco laborados o un día completo cada ocho. Queda penado todo castigo físico o denigrante; no obstante, ante bajo rendimiento o conducta conflictiva, el empleador puede solicitar la ampliación o rescisión del contrato, pudiendo el siervo ver extendido su servicio, pasar a disposición del Estado tras ser despedido por un particular o enfrentar un juicio de incumplimiento en casos extremos. Cabe señalar que el siervo está atado a las fronteras de la República; en caso de que el empleador desee llevarlo de viaje, solo podrá hacerlo dentro de los territorios afiliados a la Confederación de las Tres Hojas y para ello deberá solicitar un permiso especial.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      },
+      {
+        "title": "Ley del Libre Culto",
+        "description": "La República mantiene una postura laica, negando cualquier religión, dogma o creencia como oficial. En cambio, ofrece libertad de culto a cada una de las almas que habiten sus fronteras, prometiendo el mismo respeto para todas; sin embargo, este respeto no protege las posturas más extremistas o que inviten al conflicto, a la segregación o a la discriminación. Ningún dogma o religión está por encima de la ley, y la ley respalda el bienestar de todos por igual.",
+        "level": "Republicana",
+        "sourceType": "documentado",
+        "scope": "En todo Ennor"
+      }
+    ],
+    "heraldry": {
+      "name": "Flor de la cosecha · motivo provisional",
+      "blazon": "Motivo decorativo de ambientación. No existe escudo local oficial consignado en el documento.",
+      "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/silvestre_flor_cristal_01.webp",
+      "conceptual": true
+    }
   }
 }

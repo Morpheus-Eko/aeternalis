@@ -6,6 +6,14 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Atlas de Ennor y Eirae · revisión territorial de diciembre de 2026
+
+Eirae y las otras tres localidades nórin se incorporan al **Supermapa** con fichas actualizadas, gobierno de la República Democrática de Ennor, Confederación de las Tres Hojas, cinco distritos de Eirae, instituciones, leyes, PNJ y costumbres. Las zonas rurales reciben desarrollos editoriales rotulados como tales; la geometría y las rutas originales permanecen inalteradas.
+
+- [Documentación y criterio de integración](docs/ATLAS_ENNOR_EIRAE_2026_12_08.md)
+- [Fuente narrativa conservada](docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md)
+- [Abrir el mapa de Aeternalis](https://morpheus-eko.github.io/aeternalis/supermapa-rutas-preview.html)
+
 ## Registro de Armas y Dignidades · folio heráldico
 Nuevo módulo RPG de identidad, atributos y equipamiento, con **cuatro páginas ceremoniales** en un libro de cancillería. Reutiliza las imágenes del Códice, la Brújula Arcana y el Grimorio; **no introduce vida, defensa ni mecánicas nuevas**.
 

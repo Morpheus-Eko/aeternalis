@@ -5699,12 +5699,12 @@ window.AET_CODEX_DATA = {
         },
         {
           "id": "ennor",
-          "title": "Ennor",
-          "description": "Reino o territorio de referencia cartográfica para el pueblo Nórin.",
-          "keywords": "Nórin territorio reino Ennor",
+          "title": "República Democrática de Ennor",
+          "description": "República nórin integrante de la Confederación de las Tres Hojas.",
+          "keywords": "Nórin República Ennor Confederación de las Tres Hojas",
           "paragraphs": [
-            "El Atlas identifica Ennor como territorio asociado a los Nórin.",
-            "El índice agrupa sus regiones y localidades. Los lugares sin descripción canónica permanecen señalados como pendientes."
+            "La República Democrática de Ennor forma con la Estratocracia de Elenya y la Unión Vah de los Pueblos Sin’Hair la Confederación de las Tres Hojas, cuyas fuerzas comunes incluyen la Orden de Veridia y la Compañía Obsidiana.",
+            "El territorio nórin es administrado por dos Altos Consejeros elegidos cada cinco años y por el Consejo de los Diez, de renovación decenal. Su capital, Eirae, tiene un Cabildo de los Cinco Distritos."
           ],
           "links": [
             "razas:norin",
@@ -5721,18 +5721,45 @@ window.AET_CODEX_DATA = {
           "atlasRegion": "ennor",
           "meta": [
             [
-              "Territorio",
-              "Ennor"
+              "Estado",
+              "República Democrática de Ennor"
+            ],
+            [
+              "Alianza",
+              "Confederación de las Tres Hojas"
+            ],
+            [
+              "Capital",
+              "Eirae"
+            ],
+            [
+              "Gobierno",
+              "Altos Consejeros y Consejo de los Diez"
+            ],
+            [
+              "Gobierno municipal capitalino",
+              "Cabildo de los Cinco Distritos"
+            ],
+            [
+              "Defensa terrestre",
+              "Guardia Esmeralda"
+            ],
+            [
+              "Defensa marítima",
+              "Compañía Obsidiana"
             ]
           ]
         },
         {
           "id": "ennor-place-059",
           "title": "Eirae",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Eirae norin Ennor Eirae",
+          "description": "Capital de la República Democrática de Ennor · Puerto de la Media Luna",
+          "keywords": "Eirae Nórin Ennor República Ciudad capital",
           "paragraphs": [
-            "La joya más brillante de la República y la puerta principal de entrada al Verdanteyl. Su posicionamiento geográfico privilegiado y cercanía comercial con Isla Zafiro lo ha convertido en el puerto más importante del continente, así como en una ciudad tremendamente rica, bulliciosa y multicultural. A pesar de ser territorio Nórin, y que sean ellos quienes llevan las riendas del gobierno, la realidad es que hay fuerte presencia de otras razas, tanto de forma civil como en instituciones públicas, siendo las Amarant y los Sin’Hair los más vistos, seguidos por los humanos.\n\nLa ciudad está dividida en cinco distritos bien diferenciados:\n\nDistrito del Mar: Al norte de la ciudad se encuentran los muelles y el distrito adyacente; es el punto más caótico de la ciudad. En sus aguas se pueden ver tanto naves mercantes y civiles como navíos del Mando Noroeste de la Compañía Obsidiana. Los muelles nunca descansan: grúas de madera y metal levantan fardos, barriles y cajas mientras los cargadores  se mueven entre ellos con la precisión de quien conoce cada rincón del laberinto. Más allá de la línea de agua se extiende un entramado denso de almacenes de piedra y ladrillo, el aire está impregnado del olor a sal, a alquitrán y a mercancía almacenada. Entre los almacenes y cerca de los muelles se concentra la mayor cantidad de posadas económicas y tabernas de la ciudad. Son establecimientos ruidosos, de techos bajos y mesas gastadas, donde marineros de todas las razas beben, negocian y a veces se pelean.\n\nDistrito de Plata: El verdadero corazón económico de la ciudad. Situado al este de la ciudad, aquí el dinero no descansa: bancos, casas de cambio, prestamistas y comercios de toda clase se apiñan en calles estrechas y bien pavimentadas donde el ruido de monedas, negociaciones y pasos apenas cesa al anochecer. El aire huele a tinta de contratos, a metal recién contado y a las especias que se venden en los puestos más cercanos al bazar. Aunque algunos banqueros, prestamistas y comerciantes prósperos viven encima de sus propios negocios o a pocas calles de distancia; la mayor parte del distrito está dedicada exclusivamente a la actividad económica.\n\nDistrito de Piedra: El sector más antiguo y el centro político de Eirae. Sus calles, más anchas y mejor trazadas que las de otros barrios, están flanqueadas por edificios de piedra clara y tejados de teja rojiza que conservan la sobriedad característica de los Nórin. Aquí no se oye el bullicio del puerto ni el tintineo constante del bazar; el ritmo es más pausado, marcado por el paso de funcionarios, mensajeros y la ocasional escolta. En el centro del distrito se alza la sede de los Altos Consejeros y la Sala del Consejo de los Diez, un edificio sobrio pero imponente. A su alrededor se agrupan las principales instituciones gubernamentales. También se encuentra en este distrito el sanatorio “Gracia de los Prósperos” y la Academia de Aurelia, así como algunas residencias personales de los miembros del gobierno.\n\nDistrito del acero: Este distrito amurallado se alza en el flanco occidental de Eirae como un pequeño fuerte militar incrustado en la ciudad. Sus calles son más amplias y rectas que las del resto de la capital, pensadas para el paso de tropas y carros, y el sonido de las armas de entrenamiento y de los martillos de herrería se escucha desde varios bloques de distancia. Aquí viven, se entrenan y trabajan principalmente Amarant y Sin’Hair, las dos razas que conforman el grueso de las fuerzas de defensa de la República. El ambiente es disciplinario y práctico: las calles se mantienen limpias, los horarios son estrictos y la presencia de civiles ajenos al servicio es limitada.\n\nDistrito de Madera: El más reciente de Eirae y también el más apacible. Aún en constante expansión, se extiende hacia el interior del continente como el principal barrio residencial de la capital. Por ley, todo nuevo edificio debe respetar un equilibrio cuidadoso con la naturaleza: está prohibido levantar construcciones demasiado altas u ostentosas, de modo que a simple vista la diferencia entre los más acomodados y los menos afortunados, no se encuentra en la altura o el lujo de las fachadas, sino en el tamaño del terreno que rodea cada casa. Las viviendas, grandes o modestas, suelen estar rodeadas de jardines bien cuidados. Entre las calles se intercalan parques y plazas comunitarias, así como sanatorios de bajo costo y santuarios dedicados a los dioses mayores y menores.\n\nDatos extra:\n\nLa seguridad en tierra de la ciudad está bajo la jurisdicción de la Guardia Esmeralda, quienes patrullan las calles de los distritos y mantienen el orden. Sin embargo, en el Distrito de Plata suele haber presencia de guardias privadas o mercenarios que fungen como guardaespaldas de los comerciantes o banqueros más acaudalados.\n\nLa seguridad en el mar es llevada por el Mando Noroeste de la Compañía Obsidiana; su barco insignia, “El Escudo de los Inocentes”, se encuentra normalmente anclado o patrullando las aguas circundantes de la ciudad. Este coloso negro, hecho en su totalidad por corteza oscura, es único en su especie. Lento y falto de maniobrabilidad, su tamaño, resistencia y sobre todo armamento es suficiente para destruir cualquier barco que se le ponga enfrente; su sola presencia es disuasoria. Es llamado “El Muro Negro” de forma coloquial.\n\nLa ciudad mantiene una fuerte alianza naval y comercial con Isla Zafiro, sobre todo con Marina y Puerto de la Luna. Aparte de los tratados comerciales y de la defensa conjunta del estrecho xxxxxxxxx, es normal que haya presencia civil y diplomática entre ambos territorios, así como un programa de entrenamiento y capacitación en conjunto tanto de las fuerzas terrestres como navales.\n\nLa alta multiculturalidad ha supuesto un reto para las fuerzas del orden, ya que las diferencias culturales y religiosas son la pólvora perfecta para el conflicto. Si bien las leyes son claras en cuanto a la protección de la cultura local y el resto a las creencias extranjeras, cada vez son más los descontentos locales ante las culturas ajenas que han ido echando raíces en la capital.\n\nSi bien el gobierno mantiene un sistema de salud y educación pública gracias a los impuestos, estos sistemas están al borde de verse sobrepasados por la demanda. Así mismo, las instituciones privadas monopolizan a los mejores especialistas y maestros, así como los insumos de mejor calidad.\n\nLa Academia de Aurelia es la institución educativa no mágica de mayor prestigio de la República; sin embargo, hay quienes se muestran preocupados por su reciente auge en el poder político de la ciudad, así como en su creciente orgullo y elitismo.\n\n(\n\nDescripción general: Asentada en el extremo norte del Verdanteyl, donde las suaves colinas de la Gran Llanura descienden hacia una bahía natural en forma de media luna, Eirae se alza como la capital de la República Democrática de Ennor y la principal puerta de entrada al continente verde. Al contar con el único puerto viable de toda la región frente a las rutas marítimas de Northia y las tierras humanas, la urbe ha crecido de forma orgánica hasta organizarse en cinco distritos distintos que equilibran el pulso mercantil, la sobriedad cívica, la disciplina militar y la vida comunitaria. Visualmente, combina el dinamismo de sus muelles y calles bien pavimentadas con una arquitectura contenida de piedra clara, madera y tejados rojizos que rechaza la ostentación y se integra con jardines y arbolado.\n\nEn sus vías se respira la atmósfera vibrante y aromática de un auténtico crisol multicultural, donde el olor a sal, alquitrán y especias exóticas se mezcla con la tinta fresca y la tierra húmeda. Aunque los Nórin conforman la mayoría cívica (Recorriendo la ciudad descalzos, vestidos con prendas sencillas de tonos terrosos y marcando el ritmo cotidiano con su afabilidad, humor ligero y parsimonia hogareña), conviven a diario con una presencia prominente de Amarant y Sin’Hair, una nutrida comunidad de mercaderes humanos y viajeros ocasionales de pueblos lejanos. Esta diversidad se refleja también en su espiritualidad cotidiana, regida por la tolerancia de la Fe Antigua, donde el culto principal a Rhoroe convive con altares abiertos a todo el panteón.\n\nLa prosperidad de Eirae nace tanto del tránsito de los tesoros del interior (como la valiosa corteza negra, las maderas nobles y las cosechas de la llanura) como de su maquinaria financiera y diplomática, blindada por contratos minuciosos y respaldada por el prestigio de su saber secular. La vida política y urbana se administra con calma metódica desde las instituciones centrales de la República junto al gobierno local del Cabildo de los Cinco Distritos, todo ello bajo el escudo protector de la Confederación de las Tres Hojas. Mientras la Guardia Esmeralda mantiene el orden en calles y caminos, la Compañía Obsidiana vigila el horizonte marino bajo la imponente y silenciosa presencia del coloso naval Muro Negro, anclado frente a la bahía como garantía de paz.\n\nSin embargo, bajo su aparente serenidad, Eirae enfrenta tensiones tanto externas como internas. Al otro lado del mar aguarda la Teocracia humana, cuyo credo supremacista y antimagia obliga a desconfiar de sus comerciantes, mientras que el antiguo rencor de los Altos Elfos y la dependencia continental de un solo puerto mantienen a la ciudad en constante alerta. Dentro de sus propias fronteras, la intensa mezcla cultural comienza a despertar un sordo descontento entre los habitantes originarios ante el arraigo de costumbres extranjeras, al tiempo que los servicios públicos de salud y educación tambalean ante una demanda creciente frente a instituciones privadas que acaparan a los mejores especialistas y recursos.\n\nInstituciones importantes: Sala del Consejo (Distrito de Piedra) - Es el corazón ejecutivo y legislativo de Ennor. En este edificio sobrio de ventanales orientados al norte residen los dos Altos Consejeros y sesiona el Consejo de los Diez, donde convergen los principales estamentos económicos, gremiales, académicos, militares y territoriales de la República.\n\nEl Cabildo de los Cinco Distritos (Distrito de Piedra) - Es el gobierno municipal de Eirae, presidido por el Consejero de Eirae e integrado por delegados vecinales de los distritos civiles (Mar, Plata, Piedra y Madera) más un enlace del Distrito del Acero. Administra las arcas urbanas, las obras públicas, las licencias comerciales y el cumplimiento de ordenanzas locales como la ley anti-ostentación del Distrito de Madera.\n\nEl Cónclave del Sello (Distrito de Piedra, con notarías en Plata y Mar) - Representa el poder judicial, el archivo histórico y el cuerpo oficial de escribas y notarios. En una capital que negocia a diario con mercaderes humanos propensos a cláusulas abusivas, el Cónclave funciona como el escudo legal de la ciudad: redacta, valida con sellos oficiales y custodia los contratos que respaldan cada transacción importante.\n\nEl Consorcio de la Balanza y el Gran Bazar (Distrito de Plata) - El Consorcio agrupa a los banqueros, casas de cambio, prestamistas y grandes mercaderes que sostienen la prosperidad financiera de la República. Su eje físico es el monumental Gran Bazar techado, donde regulan el cambio de divisas, arbitran disputas de precios y coordinan las cadenas de crédito entre Verdanteyl y ultramar.\n\nLa Capitanía y Aduana de la Media Luna (Distrito del Mar) - Órgano técnico subordinado al Consorcio y al Cabildo que gestiona el tráfico del único puerto viable de todo Verdanteyl. Controla el turno de las grúas, el aforo de los almacenes ignífugos de piedra y ladrillo (especialmente los depósitos de corteza negra), el cobro de aranceles y el registro de sanciones que puede vetar de por vida a los infractores de los muelles.\n\nLonjas de la Unión de los Oficios y la Alianza de la Llanura (Distritos de Plata, Madera y Mar) - Sedes gremiales donde se coordinan los dos motores productivos internos de Ennor: los artesanos, constructores y herreros urbanos por un lado, y los convoyes de grano, hortalizas y ganado que llegan desde el granero de la Gran Llanura por otro.\n\nLa Academia de Aurelia (Distrito de Piedra) - Es la institución no mágica de conocimiento más prestigiosa de todo Aeternalis. Sus edificios de elegancia contenida y patios arbolados forman a juristas, contadores, agrónomos, botánicos, sanadores, artesanos, alquimistas y diplomáticos, proyectando su influencia directamente en el gobierno a través de la Voz de Aurelia.\n\nEl Sanatorio \"Gracia de los Prósperos\" y la Cofradía del Mortero (Distrito de Piedra y Madera) - Articulan un sistema sanitario mixto respaldado por el saber herbolario ancestral de los Nórin. Gracia de los Prósperos ofrece la mejor atención médica de la ciudad a clientes adinerados y transfiere parte de sus ganancias a las arcas municipales para financiar sanatorios gratuitos o de bajo costo en el Distrito de Madera.\n\nLos Templos Ecuménicos y Casas de Acogida (Distrito de Madera): Red de templos abiertos a cualquier deidad que operan como albergues, comedores y centros de socorro para viajeros sin recursos o ciudadanos desamparados, sostenidos mediante fondos públicos de la República y donaciones voluntarias y discretas de los vecinos.\n\nCuartel del Mando Noroeste de la Compañía Obsidiana (Distrito del Acero, con enlace en Piedra) - Mando naval de la Confederación encargado de patrullar las costas norte y oeste de Ennor. Opera los diques secos donde se construyen y reparan embarcaciones medianas y ligeras, y sostiene la logística y relevos del coloso naval “Escudo de los Inocentes”, anclado frente a la bahía como principal elemento disuasorio de la capital.\n\nCuartel General de la Guardia Esmeralda en Eirae (Distrito del Acero, con enlace en Piedra) - Rama territorial de la Orden de Veridia (compuesta mayoritariamente por Amarant y Sin’Hair, junto con exploradores y mensajeros Nórin) responsable de mantener el orden en las calles de los cinco distritos y custodiar las rutas comerciales terrestres hacia la Gran Llanura y la Comarca Esmeralda.\n\nRecursos: La fortuna de Eirae nace de su bahía en forma de media luna, el único puerto viable de todo el Verdanteyl y aduana obligatoria hacia Northia. Bajo las grúas incesantes y los almacenes de piedra del Distrito del Mar convergen los bienes más codiciados del continente: la valiosa corteza negra —cuyo comercio abierto obtuvieron los Nórin gracias a su pacto de libre tránsito con los Sin’Hair—, las maderas nobles del bosque Veridia y las abundantes cosechas, ganado e hierbas medicinales que abastecen a la capital desde la fértil Gran Llanura.\n\nSin embargo, el oro más rentable de la ciudad no huele a sal ni a madera recién cortada, sino a tinta, moneda contada y conocimiento. Bajo la cúpula del Gran Bazar, el instinto financiero del Consorcio de la Balanza y los contratos minuciosos del Cónclave del Sello transforman la diplomacia en prosperidad estable, respaldada por el prestigio secular de la Academia de Aurelia y un sistema sanitario donde la medicina privada de élite financia las clínicas gratuitas y los refugios de toda la urbe.\n\nDefensas: Aunque los Nórin carecen de fuerza física para el combate, Eirae descansa sobre el escudo vivo de la Confederación de las Tres Hojas. Sobre el mar patrulla el Mando Noroeste de la Compañía Obsidiana bajo la silueta pesada y silenciosa del “Escudo de los Inocentes”, comunmente conocido como el “Muro Negro”, un coloso naval de casco resistente y arsenal abrumador anclado frente a la bahía como disuasión permanente; tierra adentro, el recinto amurallado del Distrito del Acero alberga a las fuerzas Amarant y Sin’Hair de la Guardia Esmeralda, que custodian tanto las calles urbanas como los caminos abiertos de la Gran Llanura junto a ágiles exploradores Nórin.\n\nA esta muralla de acero se suma una defensa más silenciosa, tejida con leyes y conveniencia. En el Distrito de Plata, discretos guardaespaldas privados complementan la vigilancia pública para proteger los caudales de banqueros y mercaderes, mientras que en los muelles el orden se sostiene casi sin derramar sangre gracias a una sanción implacable: ser expulsado del único puerto digno del continente equivale a una condena comparable a la prisión, respaldada por los sellos del Cónclave y el peso conjunto de tres naciones.\n\nAmenazas: Pese a su serenidad aparente, Eirae prospera en la frontera de un mundo que la observa con recelo. Al otro lado del mar se alza el poder de la Teocracia humana, cuya Iglesia de las Cuatro Luces predica la supremacía de su especie y condena cualquier magia ajena a su credo, mientras sus mercaderes suelen ocultar estafas o cláusulas abusivas en cerca de la mitad de sus tratos. A ello se suman el rencor silencioso de los Altos Elfos (que no perdonan el refugio brindado a los exiliados Amarant y Sin’Hair tras la guerra de separación) y el riesgo estratégico de concentrar toda la salida marítima del Verdanteyl en una sola bahía, cuyos depósitos de inflamable corteza negra serían vulnerables ante un sabotaje interno o un bloqueo desde Northia.\n\nSin embargo, las grietas más delicadas comienzan a abrirse dentro de sus propias murallas. La intensa multiculturalidad que dio fama y riqueza a Eirae supone hoy un desafío constante para las fuerzas del orden, pues el choque de costumbres y credos distintos actúa como pólvora seca lista para encender el conflicto; aunque las leyes son claras al proteger las tradiciones locales y exigir respeto hacia las creencias extranjeras, crece entre los habitantes originarios un sordo descontento al ver cómo las culturas foráneas echan raíces cada vez más profundas en la capital. Al mismo tiempo, la desigualdad en el acceso a los servicios amenaza con quebrar su armonía cívica: los sistemas públicos de salud y educación, sostenidos mediante impuestos, tambalean al borde de verse sobrepasados por una demanda creciente, mientras las instituciones privadas monopolizan a los mejores especialistas, a los maestros más prestigiosos y los insumos de mayor calidad.\n\nDistritos: Distrito del Mar - Abrazando la costa norte de Eirae en una amplia bahía en forma de media luna, late como la verdadera puerta de entrada al Verdanteyl y el rostro más vibrante de la capital. En sus muelles incesantes, grúas de madera y metal alzan fardos y barriles sobre un entramado denso de almacenes de piedra y ladrillo, donde depósitos centenarios marcados con viejos blasones comerciales conviven con construcciones recientes que aún huelen a mortero fresco. Tras sus muros ignífugos se resguardan las riquezas que van y vienen de Northia (maderas nobles, corteza negra, especias, metales y grano), impregnando el aire con una mezcla espesa de sal, alquitrán y mercancía almacenada. Entre los callejones portuarios y los pequeños altares costeros dedicados a Nyeru y Rhodas se apiñan posadas modestas y tabernas ruidosas de techos bajos, donde marineros de todas las razas beben y negocian sin que las disputas lleguen a mayores, frenados por las rondas constantes de la Guardia Esmeralda y por el temor a ser expulsados del único puerto viable del continente.\n\nMás allá del bullicio de los embarcaderos, el horizonte marino impone una calma vigilante dictada por la Compañía Obsidiana. Sus embarcaciones ligeras surcan sin descanso las aguas cercanas, pero es la silueta oscura e inmóvil del Muro Negro, fondeada a cierta distancia de la bahía, la que define el carácter del distrito. Lento y pesado, desprovisto de la elegancia de los navíos de patrulla, este coloso naval compensa su falta de agilidad con un casco formidable hecho por completo de corteza negra y un arsenal abrumador que se alza sobre el oleaje como una fortaleza flotante. Mientras su sombra silenciosa permanezca anclada frente a la costa, los muelles de Eirae trabajan con la certeza de que su umbral hacia el mundo permanece inviolable.\n\nDistrito de Plata - Al este de la capital, donde el tintineo de las monedas y el rumor de las negociaciones apenas conceden tregua al caer la noche, el Distrito de Plata concentra el motor financiero de la República. Bancos, casas de cambio, prestamistas y comercios de toda índole se apiñan a lo largo de calles estrechas y pulcramente pavimentadas (pensadas para el paso descalzo habitual de los Nórin), impregnando el aire de tinta fresca, metal recién contado y especias. En el centro del barrio se alza su mayor orgullo, el Gran Bazar: una colosal edificación circular y completamente techada, abierta a los cuatro puntos cardinales mediante amplios pórticos que resguardan de la lluvia un laberinto rebosante de puestos y pasillos. En su interior, mercaderes y compradores de todas las razas se abren paso entre el bullicio casi sofocante de las horas punta para intercambiar desde enseres cotidianos hasta mercancías de altísimo valor.\n\nConsagrado casi por entero a los negocios, este sector mantiene el ajetreo apartado de la vida doméstica, pues apenas unos pocos banqueros y comerciantes prósperos habitan sobre sus propios locales o en las callejuelas inmediatas. Bajo los pequeños nichos votivos dedicados a Neoh y Rhoroe que flanquean los accesos del bazar, la elocuencia negociadora de los Nórin y el respaldo del Consorcio de la Balanza convierten cada trato en un acuerdo minucioso que sostiene la prosperidad de Ennor. Para proteger semejante acumulación de riqueza sin entorpecer el flujo mercantil, el orden descansa sobre una vigilancia compartida: los destacamentos de la Guardia Esmeralda que supervisan las arterias principales y las puertas del mercado se complementan con escoltas y mercenarios discretos a sueldo de los grandes financistas, demostrando que en estas calles la paz se resguarda tanto por el deber público como por el interés de quienes más tienen que perder."
+            "Asentada en el extremo norte del Verdanteyl, donde las suaves colinas de la Gran Llanura descienden hacia una bahía natural en forma de media luna, Eirae se alza como la capital de la República Democrática de Ennor y la principal puerta de entrada al continente verde. Al contar con el único puerto viable de toda la región frente a las rutas marítimas de Northia y las tierras humanas, la urbe ha crecido de forma orgánica hasta organizarse en cinco distritos distintos que equilibran el pulso mercantil, la sobriedad cívica, la disciplina militar y la vida comunitaria. Visualmente, combina el dinamismo de sus muelles y calles bien pavimentadas con una arquitectura contenida de piedra clara, madera y tejados rojizos que rechaza la ostentación y se integra con jardines y arbolado.",
+            "En sus vías se respira la atmósfera vibrante y aromática de un auténtico crisol multicultural, donde el olor a sal, alquitrán y especias exóticas se mezcla con la tinta fresca y la tierra húmeda. Aunque los Nórin conforman la mayoría cívica (Recorriendo la ciudad descalzos, vestidos con prendas sencillas de tonos terrosos y marcando el ritmo cotidiano con su afabilidad, humor ligero y parsimonia hogareña), conviven a diario con una presencia prominente de Amarant y Sin’Hair, una nutrida comunidad de mercaderes humanos y viajeros ocasionales de pueblos lejanos. Esta diversidad se refleja también en su espiritualidad cotidiana, regida por la fe en la senda antigua, donde el culto principal a Rhoroe convive con altares abiertos a todo el panteón.",
+            "La prosperidad de Eirae nace tanto del tránsito de los tesoros del interior (como la valiosa corteza negra, las maderas nobles y las cosechas de la llanura) como de su maquinaria financiera y diplomática, blindada por contratos minuciosos y respaldada por el prestigio de su saber secular. La vida política y urbana se administra con calma metódica desde las instituciones centrales de la República junto al gobierno local del Cabildo de los Cinco Distritos, todo ello bajo el escudo protector de la Confederación de las Tres Hojas. Mientras la Guardia Esmeralda mantiene el orden en calles y caminos, el mando Noroeste de la Compañía Obsidiana vigila el horizonte marino bajo la imponente y silenciosa presencia del coloso naval “Escudo de los Inocentes”, llamado comúnmente como “el Muro Negro”, que se encuentra anclado frente a la bahía como garantía de paz.",
+            "Sin embargo, bajo su aparente serenidad, Eirae enfrenta tensiones tanto externas como internas. Al otro lado del mar aguarda la Teocracia humana, cuyo credo supremacista y antimagia obliga a desconfiar de sus comerciantes, mientras que el antiguo rencor de los Altos Elfos y la dependencia continental de un solo puerto mantienen a la ciudad en constante alerta. Dentro de sus propias fronteras, la intensa mezcla cultural comienza a despertar un sordo descontento entre los habitantes originarios ante el arraigo de costumbres extranjeras, al tiempo que los servicios públicos de salud y educación tambalean ante una demanda creciente frente a instituciones privadas que acaparan a los mejores especialistas y recursos."
           ],
           "links": [
             "atlas:ennor",
@@ -5743,7 +5770,8 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
-            "Documento facilitado: República Democrática de Ennor.docx"
+            "Documento facilitado: República Democrática de Ennor.docx",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5757,15 +5785,15 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Territorio",
-              "Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Región",
-              "Reino de Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Tipo de lugar",
-              "Ciudad comercial"
+              "Ciudad capital"
             ],
             [
               "Acceso al agua",
@@ -5777,7 +5805,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Distritos",
-              "5"
+              "Cinco distritos documentados"
             ],
             [
               "Actividad",
@@ -5785,7 +5813,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Gobierno local",
-              "Cabildo de los Cinco Distritos, encabezado por el Consejero de Eirae"
+              "Cabildo de los Cinco Distritos"
             ],
             [
               "Instituciones republicanas",
@@ -5793,7 +5821,7 @@ window.AET_CODEX_DATA = {
             ],
             [
               "Población",
-              "Aproximadamente 1.200.000 residentes y unos 18.000 transeúntes por temporada"
+              "≈ 1.200.000 residentes (estimación editorial heredada del Atlas; documento sin cifra)"
             ],
             [
               "Demografía documentada",
@@ -5820,18 +5848,32 @@ window.AET_CODEX_DATA = {
               "Mando Noroeste de la Compañía Obsidiana"
             ],
             [
-              "Territorio",
-              "Reino de Ennor"
+              "Clima",
+              "Oceánico templado y lluvioso"
+            ],
+            [
+              "Raza dominante",
+              "Nórin"
+            ],
+            [
+              "Estatus",
+              "Ficha documentada de Eirae"
+            ],
+            [
+              "Capitalidad",
+              "Capital de la República Democrática de Ennor"
             ]
           ]
         },
         {
           "id": "ennor-place-060",
           "title": "Comarca Esmeralda",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Comarca Esmeralda norin Ennor Comarca Esmeralda",
+          "description": "Granero de Ennor · representación en el Consejo de los Diez",
+          "keywords": "Comarca Esmeralda Nórin Ennor República Comarca agrícola y núcleo de pueblos",
           "paragraphs": [
-            "Comarca Esmeralda es una de las localidades reconocidas del territorio de Ennor. La República reserva un asiento del Consejo de los Diez a su representación civil, junto al asiento correspondiente a Eirae. Su descripción urbanística, población y estructura administrativa local siguen pendientes de una crónica propia.\n\nLos campos de la comarca abastecen de alimentos a Eirae y sostienen mercados vecinales donde agricultores y recolectores intercambian semillas, conservas y herramientas. Sus representantes civiles participan en el Consejo de los Diez y toman parte en las celebraciones de Rhoroe, la Cena de la Comunidad y la Noche de las Almas."
+            "La Comarca Esmeralda se extiende por las tierras de cultivo y las pequeñas aldeas que abastecen Eirae. Sus huertos, campos de grano y pastizales se conectan mediante caminos de carretas por los que circulan cosechas, semillas, animales y herramientas.",
+            "La Alianza de la Llanura coordina las rutas de aprovisionamiento y los intercambios entre comunidades. La República le reserva un asiento de representación civil en el Consejo de los Diez, ocupado por Breina Groenvel, mientras la Guardia Esmeralda patrulla las vías hacia la capital.",
+            "La distribución de pueblos, población aproximada y prácticas de cooperación aquí descritas amplían editorialmente el marco agrícola y político documentado para Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -5841,7 +5883,8 @@ window.AET_CODEX_DATA = {
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
-            "Documento facilitado: República Democrática de Ennor.docx"
+            "Documento facilitado: República Democrática de Ennor.docx",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5855,15 +5898,15 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Territorio",
-              "Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Región",
-              "Reino de Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Tipo de lugar",
-              "Localidad cartografiada"
+              "Comarca agrícola y núcleo de pueblos"
             ],
             [
               "Acceso al agua",
@@ -5874,25 +5917,41 @@ window.AET_CODEX_DATA = {
               "Asiento civil en el Consejo de los Diez"
             ],
             [
-              "Territorio",
-              "Reino de Ennor"
+              "Población",
+              "≈ 180.000 habitantes (estimación editorial)"
+            ],
+            [
+              "Clima",
+              "Oceánico templado y lluvioso"
+            ],
+            [
+              "Raza dominante",
+              "Nórin"
+            ],
+            [
+              "Estatus",
+              "Ampliación editorial inferida"
             ]
-          ]
+          ],
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "ennor-place-097",
           "title": "Molino Blanco",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Molino Blanco norin Ennor Molino Blanco",
+          "description": "Molinos, graneros y rutas de abastecimiento",
+          "keywords": "Molino Blanco Nórin Ennor República Aldea molinera",
           "paragraphs": [
-            ""
+            "Molino Blanco se agrupa alrededor de canales de molienda, ruedas de madera y depósitos de harina. Los sacos de cereal procedentes de las aldeas vecinas se convierten en alimento para los mercados de la Comarca Esmeralda y las caravanas que parten hacia Eirae.",
+            "La vida se organiza entre turnos de los molineros, reparaciones de compuertas y comidas compartidas tras la cosecha. La Alianza de la Llanura y la Unión de los Oficios coordinan los pedidos, mientras los patrulleros de la Guardia Esmeralda recorren los caminos.",
+            "Topónimo y ubicación conservados del Atlas. La población, el funcionamiento local y las tradiciones son inferencias editoriales, no datos censales previos."
           ],
           "links": [
             "atlas:ennor",
             "razas:norin"
           ],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5905,25 +5964,44 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Territorio",
-              "Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Región",
-              "Reino de Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Tipo de lugar",
-              "Localidad cartografiada"
+              "Aldea molinera"
+            ],
+            [
+              "Población",
+              "≈ 3.600 habitantes (estimación editorial)"
+            ],
+            [
+              "Clima",
+              "Templado húmedo"
+            ],
+            [
+              "Raza dominante",
+              "Nórin"
+            ],
+            [
+              "Estatus",
+              "Ampliación editorial inferida"
             ]
-          ]
+          ],
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "ennor-place-306",
           "title": "Dulcesidra",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Dulcesidra norin Ennor Dulcesidra",
+          "description": "Huertos frutales, lagares y conservas",
+          "keywords": "Dulcesidra Nórin Ennor República Villa agrícola y de elaboración",
           "paragraphs": [
-            ""
+            "Dulcesidra reúne huertos frutales, bodegas ventiladas y pequeños lagares. Sus familias transforman las cosechas en bebidas, dulces y conservas que viajan por los caminos de Ennor hacia los bazares de Eirae y los mercados de la comarca.",
+            "Los patios sombreados y las ferias de la primera prensa ofrecen encuentros entre cosechadores, toneleros y carreteros. Las cooperativas locales colaboran con la Alianza de la Llanura y recurren a patrullas de la Guardia Esmeralda cuando las cargas atraviesan largos trayectos.",
+            "Se mantienen el nombre y la ubicación originales del Atlas. El perfil económico detallado y la población son desarrollo editorial inferido del carácter agrícola de Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -5932,7 +6010,8 @@ window.AET_CODEX_DATA = {
           ],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/naval/puertos.json",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ],
           "status": "cartografiado",
           "regionId": "ennor",
@@ -5946,21 +6025,38 @@ window.AET_CODEX_DATA = {
           "meta": [
             [
               "Territorio",
-              "Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Región",
-              "Reino de Ennor"
+              "República Democrática de Ennor"
             ],
             [
               "Tipo de lugar",
-              "Localidad cartografiada"
+              "Villa agrícola y de elaboración"
             ],
             [
               "Acceso al agua",
               "Acceso ribereño registrado"
+            ],
+            [
+              "Población",
+              "≈ 4.800 habitantes (estimación editorial)"
+            ],
+            [
+              "Clima",
+              "Oceánico templado, lluvioso"
+            ],
+            [
+              "Raza dominante",
+              "Nórin"
+            ],
+            [
+              "Estatus",
+              "Ampliación editorial inferida"
             ]
-          ]
+          ],
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "seriasak",
@@ -19155,7 +19251,7 @@ window.AET_CODEX_DATA = {
     },
     {
       "id": "ennor",
-      "name": "Ennor",
+      "name": "República Democrática de Ennor",
       "race": "norin"
     },
     {
@@ -23024,14 +23120,15 @@ window.AET_CODEX_DATA = {
       "schema": "aeternalis-expediente-racial-v0.5",
       "id": "norin",
       "race": "Nórin",
-      "kingdom": "Ennor",
-      "subtitle": "Aldeas de Ennor, agricultura y diplomacia",
+      "kingdom": "República Democrática de Ennor",
+      "subtitle": "Confederación de las Tres Hojas · Eirae, la Gran Llanura y las instituciones de Ennor",
       "canonPolicy": "Datos resumidos de fichas originales; localidades cartografiadas sin completar descripciones genéricas; ilustraciones conceptuales no constituyen heráldica canónica.",
       "sources": [
         "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
         "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
         "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
-        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
       ],
       "images": {
         "primary": "assets/dossiers/norin.webp"
@@ -23039,35 +23136,35 @@ window.AET_CODEX_DATA = {
       "territories": [
         {
           "id": "ennor",
-          "name": "Reino de Ennor"
+          "name": "República Democrática de Ennor"
         }
       ],
       "places": [
         {
           "id": "place-059",
           "title": "Eirae",
-          "detail": "Reino de Ennor",
+          "detail": "República Democrática de Ennor",
           "ref": "atlas:ennor-place-059",
           "regionId": "ennor"
         },
         {
           "id": "place-060",
           "title": "Comarca Esmeralda",
-          "detail": "Reino de Ennor",
+          "detail": "República Democrática de Ennor",
           "ref": "atlas:ennor-place-060",
           "regionId": "ennor"
         },
         {
           "id": "place-097",
           "title": "Molino Blanco",
-          "detail": "Reino de Ennor",
+          "detail": "República Democrática de Ennor",
           "ref": "atlas:ennor-place-097",
           "regionId": "ennor"
         },
         {
           "id": "place-306",
           "title": "Dulcesidra",
-          "detail": "Reino de Ennor",
+          "detail": "República Democrática de Ennor",
           "ref": "atlas:ennor-place-306",
           "regionId": "ennor"
         }
@@ -23095,7 +23192,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23118,7 +23216,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23141,7 +23240,8 @@ window.AET_CODEX_DATA = {
           "keywords": [],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/codice-salud/compendio.json",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23169,7 +23269,8 @@ window.AET_CODEX_DATA = {
           "keywords": [],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/regiones.json",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23177,12 +23278,13 @@ window.AET_CODEX_DATA = {
           "title": "Ciudades, aldeas y lugares",
           "icon": "♜",
           "status": "cartografiado",
-          "lead": "4 puntos de interés cartografiados en Ennor.",
+          "lead": "Eirae, Comarca Esmeralda, Molino Blanco y Dulcesidra: cuatro lugares cartografiados de Ennor.",
           "paragraphs": [
             "El Atlas contiene 4 localidades o lugares especiales asociados a Nórin.",
             "Ruinas de las lágrimas: En los días dorados de los Nórin este territorio fue conocido como la gran ciudad Farathia, una maravillosa capital repleta de riquezas, cultura y diversidad. Era célebre en todo el continente por sus opulentas fiestas y sus coloridos carnavales, así como por sus gentes, ya que las leyendas cuentan que por sus calles no solo caminaban Nórin, Sin’Hair o Amarant, sino que había hombres de tamaños y fuerza inimaginable, guerreros con pieles tan duras como el mismo metal y mujeres de apariencia tan divina que parecían ser descendientes de los mismos dioses. Su deslumbrante arquitectura podía superar incluso a Reddas y Rori’len juntas, y sus fronteras eran tan extensas que dentro de ellas podías poner Fortaleza y Yangseng, quedando incluso espacio para añadir Mossgard. Sin embargo, en su punto más álgido la gran ciudad cayó, presa de una catástrofe. Las leyendas y mitos sobre su caída son varios, pero todos ellos coinciden en que la destrucción de tan majestuosa capital vino desde dentro, condenando a sus habitantes a muertes horribles. Actualmente las ruinas se encuentran abandonadas, pues una miasma de maligna procedencia inunda todo el territorio, ocasionando terribles enfermedades y, eventualmente, la muerte a aquellos incautos que decidan entrar en ellas. Para evitar pérdidas innecesarias, el territorio fue entregado a las Amarant, quienes han creado una zona de exclusión alrededor de las ruinas, evitando que curiosos, valientes y estúpidos desperdicien sus vidas en vano.",
             "Ruinas de Latheryon: La segunda ciudad más importante en la época dorada de los Nórin, era un puerto de gran importancia, el punto comercial más importante de todo el gran bosque. Toda raza conocida, todo comerciante que se preciara, tenía negocios en dicho puerto, pues tener tus mercancías circulando por Latheryon era sinónimo de buenos negocios y riquezas abundantes. Sin embargo fueron esas mismas riquezas las que atrajeron la atención indeseada de los piratas quienes, formando una alianza de magnitud nunca antes vista, atacaron la ciudad sin piedad. Aquella aciaga noche, conocida como la masacre del mar rojo, fue una muestra de la crueldad de la que los seres pensantes eran capaces en contra de sus semejantes. Los sobrevivientes de dicha tragedia abandonaron la ciudad y desde entonces no se ha vuelto a poblar, quedando como un horrible recuerdo. Al igual que las ruinas de las lágrimas, actualmente es custodiada y patrullada por fuerzas Amarant.",
-            "Eirae: Es, actualmente, el puerto más importante tanto para el reino de Ennor como para el continente de Verdanteyl, así como la actual capital del reino. Si bien es parte del territorio Nórin y su jurisdicción, la ciudad es un vibrante crisol de culturas y razas. Cazadores y artesanos Sin’Hair, mercenarias y criadoras de bestias Amarant, una variopinta colección de comerciantes y aventureros humanos, todos viviendo en relativa armonía bajo el gobierno del Consejo Nórin, todo esto no solo ha desembocado en que la ciudad goce de riquezas, sino que también cuente con una cultura tan variada como sus habitantes. Si bien los Nórin son amos y señores del territorio, toda la guardia real y la fuerza del orden está compuesta en su mayoría por voluntarias Amarant, contando con algunos elementos Sin’Hair y, por sorprendente que suene, humanos que han decidido hacer el puerto su hogar; Sin embargo, la mayor aportación de los humanos a la sociedad de Eirae es la Fuerza Naval Voluntaria, una colección de navíos de todos los tamaños que patrullan las aguas circundantes al puerto para rechazar cualquier ataque pirata y así evitar prevenir lo sucedido en puerto Latheryon."
+            "Eirae: capital de la República Democrática de Ennor y principal puerto del Verdanteyl, asentada en una bahía de media luna. Sus cinco distritos (Mar, Plata, Piedra, Acero y Madera) concentran el comercio, el Consejo, la Academia de Aurelia, los cuarteles de la Guardia Esmeralda y los muelles de la Compañía Obsidiana.",
+            "Comarca Esmeralda abastece de alimentos a la capital y cuenta con representación civil en el Consejo de los Diez. Molino Blanco y Dulcesidra conservan sus ubicaciones cartográficas y reciben desarrollos editoriales de molinería y fruticultura, pendientes de confirmación narrativa."
           ],
           "links": [
             "atlas:ennor"
@@ -23191,28 +23293,28 @@ window.AET_CODEX_DATA = {
             {
               "id": "place-059",
               "title": "Eirae",
-              "detail": "Reino de Ennor",
+              "detail": "República Democrática de Ennor",
               "ref": "atlas:ennor-place-059",
               "regionId": "ennor"
             },
             {
               "id": "place-060",
               "title": "Comarca Esmeralda",
-              "detail": "Reino de Ennor",
+              "detail": "República Democrática de Ennor",
               "ref": "atlas:ennor-place-060",
               "regionId": "ennor"
             },
             {
               "id": "place-097",
               "title": "Molino Blanco",
-              "detail": "Reino de Ennor",
+              "detail": "República Democrática de Ennor",
               "ref": "atlas:ennor-place-097",
               "regionId": "ennor"
             },
             {
               "id": "place-306",
               "title": "Dulcesidra",
-              "detail": "Reino de Ennor",
+              "detail": "República Democrática de Ennor",
               "ref": "atlas:ennor-place-306",
               "regionId": "ennor"
             }
@@ -23220,7 +23322,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/ennor.json",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23228,20 +23331,20 @@ window.AET_CODEX_DATA = {
           "title": "Gobierno e instituciones",
           "icon": "♟",
           "status": "documentado",
-          "lead": "Altos Consejeros, Consejo de los Diez y gobierno de los cinco distritos de Eirae.",
+          "lead": "República Democrática de Ennor: dos Altos Consejeros, Consejo de los Diez y Cabildo de Eirae.",
           "paragraphs": [
-            "Dos altos consejeros, un hombre y una mujer, son elegidos cada cinco años; un consejo de gremios y representantes civiles se renueva cada diez años.",
-            "Los Altos Consejeros son elegidos cada cinco años y pueden reelegirse. El Consejo de los Diez representa al Consorcio de la Balanza, Alianza de la Llanura, Cónclave del Sello, Cofradía del Mortero, Unión de los Oficios, Academia de Aurelia, fuerzas de defensa y delegados civiles de Eirae y Comarca Esmeralda. Su aprobación por unanimidad puede detener propuestas de los Altos Consejeros.",
-            "El reino de Ennor es parte de la Confederación de las Tres Hojas, un conjunto de los 3 reinos del gran bosque Veridia, sin embargo para temas internos que conciernen solo a los Nórin y sus territorios, dicha raza mantiene su autonomía. Los mayores representantes del gobierno Nórin son los altos consejeros, un hombre y una mujer, que son electos cada 5 años, si bien los altos consejeros pueden o no estar emparentados, desde hace ya varias generaciones suele elegirse a un matrimonio para llevar el cargo. Si bien ellos son quiénes tienen mayor poder individual en el gobierno, tienen un consejo que los ayuda a tomar las desiciones más importantes y, si el consejo vota de forma unánime, pueden aceptar o rechazar leyes y propuestas con o sin el consentimiento de los altos consejeros, aunque esta situación no sucede desde hace 350 años. Dicho consejo está conformado por un representante de cada gremio oficial y un representante civil, el consejo también es electo por el pueblo, aunque dichas elecciones ocurren cada 10 años. Tanto los consejeros como los altos consejeros pueden ser reelectos cuántas veces lo decida el pueblo, haciendo común que si un mandato es próspero y tranquilo para el reino los consejeros y altos consejeros sean reelectos.",
-            "Así mismo, debido a su naturaleza sociable y su abertura a las demás razas, los Nórin ocupan el lugar central del consejo de la Confederación de las Tres Hojas, siendo su rostro público ante las demás razas en los asuntos oficiales, teniendo su especialidad en los asuntos relacionados a la agricultura y el comercio. Aún así todas las desiciones del consejo deben de ser aprobadas de forma unánime por los representantes de las 3 razas.",
-            "Cada uno de los diez asientos del Consejo reúne a una comunidad de intereses distinta. Las corporaciones económicas y de oficios llevan registros de contratos y contribuciones; los representantes de educación, salud y defensa informan sobre las necesidades de la República. La Sala del Consejo organiza las audiencias y custodia las decisiones de los Altos Consejeros junto a los documentos refrendados por el Cónclave del Sello."
+            "Los Altos Consejeros son elegidos cada cinco años, con posibilidad de reelección. El Consejo de los Diez renueva sus integrantes cada diez años y puede bloquear por unanimidad propuestas de los Altos Consejeros. No ha ejercido esa facultad en los últimos 350 años.",
+            "El Consejo integra al Consorcio de la Balanza, Alianza de la Llanura, Cónclave del Sello, Cofradía del Mortero, Unión de los Oficios, Voz de Aurelia, Mando Noroeste de la Compañía Obsidiana, Guardia Esmeralda y representantes civiles de Eirae y la Comarca Esmeralda.",
+            "Eirae administra sus asuntos municipales mediante el Cabildo de los Cinco Distritos, presidido por el Consejero de Eirae y constituido por delegados de los sectores civiles y un enlace militar del Acero.",
+            "Ennor participa en la Confederación de las Tres Hojas con Elenya y la Unión Vah de los Pueblos Sin’Hair. La Confederación coordina tratados, defensa, relaciones exteriores y protección de culturas, mientras cada gobierno conserva su autonomía."
           ],
           "links": [],
           "records": [],
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23266,7 +23369,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23280,7 +23384,8 @@ window.AET_CODEX_DATA = {
             "Las explotaciones concretas, sus cantidades y rutas comerciales se registrarán por asentamiento cuando existan datos suficientes.",
             "Es normal ver a los medianos dedicando su vida entera al cuidado de sus tierras, las comunidades suelen ser pequeñas y bastante unidas, sin contar las 2 grandes ciudades que tiene y, aun en ellas, se respira el ambiente de un pequeño pueblo en el que todos se conocen. La agricultura y la recolección son la principal fuente de alimento de esta raza; sin embargo, cuentan con un pequeño grupo de cazadores que se aventura a los límites del gran bosque para cazar bestias y animales medianos o pequeños, algunos de los cuales también han aprendido a criar, ya sea como ganado o como mascotas.",
             "Su personalidad afable y su facilidad para entablar conversación con casi cualquier persona que se les ponga en frente los han convertido en los comerciantes y los diplomáticos por excelencia del continente, suele verse a miembros de esta raza mediando las negociaciones de sus razas hermanas o fungiendo como embajadores de las mismas en tierras ajenas o ante representantes de las razas espirituales y terrenales.",
-            "Suelen tener un amplio conocimiento de la agricultura, así como una facilidad increíble para identificar semillas y plantas comestibles y venenosas. El hecho de que vivan sus vidas enteras cuidando de sus tierras les ha otorgado un gran conocimiento sobre la misma y sus alrededores, conociendo sus pueblos y comarcas como si fueran la palma de sus manos. Cuentan con una agilidad y velocidad considerables, eso más sus conocimientos de la topografía los hace seres extremadamente escurridizos, expertos en esquivar los peligros del día a día y grandes usuarios del sigilo. También tienen afinidad con la herbomancia, aunque ellos la enfocan más hacia el uso en la agricultura y la medicina."
+            "Suelen tener un amplio conocimiento de la agricultura, así como una facilidad increíble para identificar semillas y plantas comestibles y venenosas. El hecho de que vivan sus vidas enteras cuidando de sus tierras les ha otorgado un gran conocimiento sobre la misma y sus alrededores, conociendo sus pueblos y comarcas como si fueran la palma de sus manos. Cuentan con una agilidad y velocidad considerables, eso más sus conocimientos de la topografía los hace seres extremadamente escurridizos, expertos en esquivar los peligros del día a día y grandes usuarios del sigilo. También tienen afinidad con la herbomancia, aunque ellos la enfocan más hacia el uso en la agricultura y la medicina.",
+            "El puerto de Eirae gestiona el comercio ultramarino bajo la supervisión del Consorcio de la Balanza y la Capitanía y Aduana de la Media Luna. Los mercados y contratos del Cónclave del Sello se abastecen de cosechas de la Gran Llanura, corteza negra y maderas del bosque Veridia."
           ],
           "links": [
             "economia:oficios",
@@ -23291,7 +23396,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23299,10 +23405,10 @@ window.AET_CODEX_DATA = {
           "title": "Fuerzas y tradición militar",
           "icon": "⚔",
           "status": "documentado",
-          "lead": "La ficha caracteriza a Ennor como una sociedad agrícola y diplomática. No se documenta una doctrina militar única para los Nórin.",
+          "lead": "La defensa de Ennor recae en la Guardia Esmeralda y el Mando Noroeste de la Compañía Obsidiana.",
           "paragraphs": [
-            "La ficha caracteriza a Ennor como una sociedad agrícola y diplomática. No se documenta una doctrina militar única para los Nórin.",
-            "Si bien no son una raza que sea muy aficionada a la violencia, suelen tener entre ellos arqueros decentes gracias a sus actividades de cacería, también suelen llevar dagas o cuchillos, aunque su uso es más como herramientas de apoyo que como armas en sí."
+            "La Guardia Esmeralda constituye la rama territorial de la Orden de Veridia en Ennor. Sus efectivos incluyen mayoritariamente Amarant y Sin’Hair, con exploradores y mensajeros Nórin. Custodian las calles de Eirae y las rutas terrestres.",
+            "El Mando Noroeste de la Compañía Obsidiana mantiene patrullas costeras, astilleros y diques secos. El navío «Escudo de los Inocentes», denominado «Muro Negro», permanece como elemento disuasorio ante la bahía."
           ],
           "links": [
             "historia:alianzas"
@@ -23311,7 +23417,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23322,7 +23429,8 @@ window.AET_CODEX_DATA = {
           "lead": "Culto a Rhoroe y Nyeru, los cuatro primordiales y los festivales de la tierra y del mar.",
           "paragraphs": [
             "Rhoroe es la principal figura de culto; Nyeru ocupa también un lugar importante en las tradiciones nórin.",
-            "Si bien los medianos creen en la existencia de los 4 dioses primordiales, su creencia y devoción principal es hacia el dios de la tierra, a quien conocen por el nombre Rhoroe , pues según los mitos es él quien los creó. Sumado a ello, el segundo Dios al que son más devotos es la diosa del agua, que en su cultura es conocida como Nyeru, ya que suelen pedir y agradecer sus bendiciones en el mar. La diosa del fuego, Anue e Istak, dios del viento, son respetados como dioses primordiales, pero no suelen rendirle culto muy seguido. No veneran a ningún dios menor, a pesar de aceptar que existen, de hecho suelen sentirse incómodos y evitar el tema cuando otras razas hablan de ellos, esto debido a las cicatrices que dejó en su raza la caída de la gran ciudad Farathia, ahora conocida como las ruinas de las lágrimas."
+            "Si bien los medianos creen en la existencia de los 4 dioses primordiales, su creencia y devoción principal es hacia el dios de la tierra, a quien conocen por el nombre Rhoroe , pues según los mitos es él quien los creó. Sumado a ello, el segundo Dios al que son más devotos es la diosa del agua, que en su cultura es conocida como Nyeru, ya que suelen pedir y agradecer sus bendiciones en el mar. La diosa del fuego, Anue e Istak, dios del viento, son respetados como dioses primordiales, pero no suelen rendirle culto muy seguido. No veneran a ningún dios menor, a pesar de aceptar que existen, de hecho suelen sentirse incómodos y evitar el tema cuando otras razas hablan de ellos, esto debido a las cicatrices que dejó en su raza la caída de la gran ciudad Farathia, ahora conocida como las ruinas de las lágrimas.",
+            "La República es laica y protege el libre culto bajo sus leyes. En Eirae predomina la Senda Antigua, con Rhoroe como deidad principal y presencia destacada de Nyeru e Istak. Los templos ecuménicos y casas de acogida del Distrito de Madera atienden a residentes y viajeros."
           ],
           "links": [
             "mitologia:rhoroe",
@@ -23332,7 +23440,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23351,7 +23460,8 @@ window.AET_CODEX_DATA = {
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23359,17 +23469,19 @@ window.AET_CODEX_DATA = {
           "title": "Personas y protagonistas",
           "icon": "♙",
           "status": "documentado",
-          "lead": "Magistraturas, representantes gremiales y servidores de la República.",
+          "lead": "Bramel y Elke Brinsol encabezan la República; los Diez representan sus instituciones y territorios.",
           "paragraphs": [
-            "El gobierno, los gremios y las escuelas dan lugar a consejeros, guardianes y maestras cuya reputación se sostiene en sus obligaciones y logros.",
-            "Las figuras públicas de Ennor se reconocen por el cargo y la institución que representan: los dos Altos Consejeros dirigen los asuntos de la República; los Diez participan en las decisiones generales; el Consejero de Eirae preside el Cabildo de los Cinco Distritos. También ejercen autoridad quienes encabezan la Guardia Esmeralda, las capitanías de Obsidiana, la Academia de Aurelia y los gremios reconocidos. Estas dignidades cambian con las elecciones, los nombramientos y el relevo de sus miembros."
+            "Bramel Brinsol y Elke Brinsol ejercen como Altos Consejeros. El Consejo de los Diez incluye a Maera Veldor, Torin Braevel, Alden Sellaer, Iria Moerdael, Gaelen Steen, Jorin Daelor, Lysandra Akraia, Kassandra Kyniska, Ewan Eirvael y Breina Groenvel.",
+            "Lirien Mor’lin dirige la Academia de Aurelia como decana y mantiene una relación de confianza con Jorin Daelor, Voz de Aurelia. Los perfiles individuales y sus biografías se pueden consultar en la ficha de Eirae del Atlas.",
+            "El nombre del Consejero municipal de Eirae no aparece en el documento. Para completar la ficha se ha añadido editorialmente a Orven Caelbrin, identificado expresamente como personaje inferido."
           ],
           "links": [],
           "records": [],
           "notes": [],
           "keywords": [],
           "sources": [
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         },
         {
@@ -23377,11 +23489,11 @@ window.AET_CODEX_DATA = {
           "title": "Alianzas y relaciones",
           "icon": "◈",
           "status": "documentado",
-          "lead": "La tradición reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos.",
+          "lead": "Confederación de las Tres Hojas: República de Ennor, Estratocracia de Elenya y Unión Vah de los Pueblos Sin’Hair.",
           "paragraphs": [
-            "La tradición reconoce su pertenencia a la Confederación de las Tres Hojas y sus relaciones con Amarant y humanos.",
-            "La Confederación de las Tres Hojas coordina a Ennor, Elenya y Seri’asak. Su flota conjunta es la Compañía Obsidiana y la fuerza terrestre compartida es la Orden de Veridia, de la que forma parte la Guardia Esmeralda.",
-            "Al ser personas hogareñas y amantes de su tierra natal, la mayor interacción con otras especies es justamente con aquellos que son sus vecinos. Tienen una gran amistad con las dos tribus de las Amarant y, de hecho, llevan una relación simbiótica entre ambas razas. Los medianos ofrecen sus conocimientos en la agricultura y la herbología, además de su facilidad para la diplomacia a cambio de la protección militar de sus vecinas guerreras, siendo ellas quienes se encargan incluso de la seguridad del Consejo. Con los elfos del bosque la relación es menos profunda, pero mantienen un trato cordial y amistoso con ellos a nivel personal y de gobierno, además de compartir de forma regular enseñanzas y métodos de cacería, agricultura e incluso magia. Los humanos también tienen una estrecha relación con los medianos, sobre todo con aquellos que son habitantes de la Isla Zafiro, su relación es mayormente comercial, pues mantienen una fuerte ruta marítima entre la capital de los medianos y Puerto Marina, además los habitantes de dicho puerto respaldan de forma militar a los Medianos, aunque en menor medida que las Amarant. Con el resto de especies llevan relaciones neutrales, ya que debido a las distancias no suelen tener muchos tratos con ellas, más allá de los ocasionales viajeros."
+            "La Confederación de las Tres Hojas reúne formalmente a la República Democrática de Ennor, la Estratocracia de Elenya y la Unión Vah de los Pueblos Sin’Hair. Sus instituciones compartidas son la Compañía Obsidiana para la defensa naval y la Orden de Veridia para la fuerza terrestre.",
+            "La Guardia Esmeralda, dependiente de la Orden de Veridia, mantiene el orden en Ennor. La Compañía Obsidiana patrulla las costas y dispone en Eirae del «Escudo de los Inocentes», conocido como «Muro Negro».",
+            "La República mantiene relaciones navales y comerciales con Isla Zafiro, en particular Puerto de la Luna y Marina. El tránsito de corteza negra, maderas nobles y productos de la Gran Llanura ocupa una parte central de esos vínculos."
           ],
           "links": [
             "razas:amarant",
@@ -23392,7 +23504,8 @@ window.AET_CODEX_DATA = {
           "keywords": [],
           "sources": [
             "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/razas/fichas/norin.md",
-            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md"
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/cronologia/eras/cuarta.md",
+            "https://github.com/Morpheus-Eko/aeternalis/blob/main/docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md"
           ]
         }
       ],

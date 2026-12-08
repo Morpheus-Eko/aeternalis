@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.3',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.4',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -720,6 +720,9 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       indicators:{...base.indicators,...(patch.indicators||{})},
       npcs:Array.isArray(patch.npcs)?patch.npcs:[],
       districts:Array.isArray(patch.districts)?patch.districts:[],
+      institutions:Array.isArray(patch.institutions)?patch.institutions:[],
+      ordinances:Array.isArray(patch.ordinances)?patch.ordinances:[],
+      editorialStatus:patch.editorialStatus||null,
     swordHouses:patch.swordHouses||null,
       generalDescription:typeof patch.generalDescription==='string'?patch.generalDescription:null,
       chronicle:patch.chronicle||null,
@@ -752,6 +755,8 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['demography','Demografía'],['strategic','Entorno estratégico'],
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
+    if(civic.institutions?.length)entries.push(['institutions','Instituciones']);
+    if(civic.ordinances?.length)entries.push(['ordinances','Leyes y ordenanzas']);
     if(civic.customs?.length)entries.push(['customs','Costumbres y curiosidades']);
     if(civic.swordHouses?.houses?.length)entries.push(['sword-houses','Casas de la Espada']);
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
@@ -770,7 +775,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   function renderStrategicBlock(val,label){
     if(!val||typeof val!=='object'||Array.isArray(val))return '<p>'+htmlText(val)+'</p>';
     let html='';
-    if(val.intro)html+='<p class="ae-atlas__strategic-intro">'+esc(val.intro)+'</p>';
+    if(val.intro)html+='<div class="ae-atlas__strategic-intro">'+civicParagraphs(val.intro)+'</div>';
     if(val.garrison&&typeof val.garrison==='object'){
       const g=val.garrison;
       html+='<div class="ae-atlas__force-roster"><div><small>FUERZA ESTIMADA EN MOVILIZACIÓN</small><strong>'+
@@ -795,7 +800,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
 
   function renderCityPanel(place,civic,tab) {
     const firstImage=place.image
-      ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="Panorámica de ${esc(place.name)}" loading="lazy">` : '';
+      ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración conceptual de':'Panorámica de'} ${esc(place.name)}" loading="lazy">` : '';
     if(tab==='general') {
       let description=(place.id==='place-318'&&civic.generalDescription)?civic.generalDescription:(place.description||'');
       // Solo Eirae: el texto original sigue intacto dentro de ATLAS_DATA.
@@ -812,13 +817,18 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const tension=current&&place.tension?`<h3>Conflicto característico</h3><p>${esc(place.tension)}</p>`:'';
       const curiosities=current&&place.curiosities?.length?`<h3>Datos, curiosidades y conflictos</h3>${place.curiosities.map(x=>`<p>${esc(x)}</p>`).join('')}`:'';
 
-      return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}</div>`;
+      const sourceNote=place.editorialStatus==='desarrollo-inferido'
+        ? '<p class="ae-atlas__civic-source">Ampliación editorial inferida del territorio de Ennor; las cifras y la organización local todavía no están fijadas por el canon.</p>':'';
+      return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}${sourceNote}</div>`;
     }
     if(tab==='basic')return `
       <h3>Gobierno e instituciones</h3>
       <dl class="ae-atlas__civic-facts">
         ${civicFact('Capitalidad / condición',civic.basic.capital)}
+        ${civic.basic.nation?civicFact('Estado / alianza',civic.basic.nation):''}
         ${civicFact('Gobierno',civic.basic.government)}
+        ${civic.basic.localGovernment?civicFact('Gobierno local',civic.basic.localGovernment):''}
+        ${civic.basic.authority?civicFact('Autoridades',civic.basic.authority):''}
         ${civicFact('Religión',civic.basic.religion)}
         ${civicFact('Idioma',civic.basic.language)}
         ${civicFact('Raza dominante',place.race)}
@@ -855,6 +865,21 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         (Array.isArray(c.founders)?'<footer class="ae-atlas__faeandir__founders">Fundadores · '+esc(c.founders.join(' · '))+'</footer>':'')+
         '</div>';
     }
+    if(tab==='institutions'&&civic.institutions?.length){
+      return '<h3>Instituciones de '+esc(place.name)+'</h3>'+
+        '<p class="ae-atlas__civic-lead">Órganos republicanos, municipales, gremiales, académicos y militares.</p>'+
+        '<div class="ae-atlas__strategic-table">'+civic.institutions.map(v=>
+          '<section class="ae-atlas__strategic-row"><h4>'+esc(v.title||'Institución')+'</h4>'+
+          '<div class="ae-atlas__prose"><p>'+esc(v.description||'')+'</p></div></section>'
+        ).join('')+'</div>';
+    }
+    if(tab==='ordinances'&&civic.ordinances?.length){
+      return '<h3>Leyes y ordenanzas de '+esc(place.name)+'</h3>'+
+        '<div class="ae-atlas__strategic-table">'+civic.ordinances.map(v=>
+          '<section class="ae-atlas__strategic-row"><small class="ae-atlas__source-category">'+esc(v.level||'Normativa')+'</small>'+
+          '<h4>'+esc(v.title||'Norma')+'</h4><div class="ae-atlas__prose">'+civicParagraphs(v.description||'')+'</div></section>'
+        ).join('')+'</div>';
+    }
     if(tab==='customs'&&civic.customs?.length){
       return '<h3>Costumbres y curiosidades</h3><div class="ae-atlas__strategic-table">'+
         civic.customs.map(item=>'<section class="ae-atlas__strategic-row"><h4>'+esc(item.title||'Tradición')+'</h4><div class="ae-atlas__prose"><p>'+esc(item.description||'')+'</p></div></section>').join('')+'</div>';
@@ -869,7 +894,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     if(tab==='npcs') {
       const npcs=civic.npcs;
       return `<h3>Personajes importantes</h3><p class="ae-atlas__civic-lead">Autoridades, consejeros, representantes de instituciones y otras figuras que influyen en el destino de esta localidad.</p>
-      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="Retrato de ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente"><span aria-hidden="true">♜</span><small>RETRATO PENDIENTE</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
+      ${npcs.length?`<div class="ae-atlas__npc-grid">${npcs.map(n=>`<article class="ae-atlas__npc-card">${n.image?`<img src="${esc(n.image)}" alt="${n.imageType==='emblem'?'Emblema institucional ilustrativo de':'Retrato de'} ${esc(n.name||'personaje')}" loading="lazy">`:`<div class="ae-atlas__npc-fallback" aria-label="Retrato pendiente"><span aria-hidden="true">♜</span><small>RETRATO PENDIENTE</small></div>`}<div class="ae-atlas__npc-record"><h4>${esc(n.name||'Personaje sin nombre')}</h4><strong>${esc(optional(n.role))}</strong>${n.epithet?`<p class="ae-atlas__npc-epithet">«${esc(n.epithet)}»</p>`:''}<p>${esc(optional(n.description))}</p>${n.sourceType==='inferido'?'<small class="ae-atlas__civic-source">Personaje de creación editorial · no mencionado en el documento</small>':''}${n.feats?`<div class="ae-atlas__npc-feats"><small>HECHOS Y HAZAÑAS</small><p>${esc(n.feats)}</p></div>`:''}${n.conflict?`<div class="ae-atlas__npc-conflict"><small>LEALTADES Y SOMBRAS</small><p>${esc(n.conflict)}</p></div>`:''}</div></article>`).join('')}</div>`:'<div class="ae-atlas__civic-awaiting">Los personajes y gobernantes de esta localidad aún no han sido incorporados al registro. La pestaña está preparada para añadir sus retratos, cargos y biografías.</div>'}`;
     }
     if(tab==='sword-houses'&&civic.swordHouses?.houses?.length){
       const sh=civic.swordHouses;
@@ -909,14 +934,14 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       return `<h3>Conexiones e itinerarios</h3><p class="ae-atlas__civic-lead">Caminos, sendas y travesías registrados desde ${esc(place.name)}. Las conexiones propuestas aún deben validarse en el lore.</p><div class="ae-atlas__connection-list">${details||'<p>Esta localidad no tiene rutas registradas por ahora.</p>'}</div>`;
     }
     if(tab==='districts'&&(civic.districts.length||place.hasDistricts))return `<h3>Los distritos de ${esc(place.name)}</h3><p class="ae-atlas__civic-lead">Cada distrito posee su propio carácter, instituciones y maneras de habitar la ciudad.</p>
-      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad posee distritos, pero sus nombres, número y descripciones aún no han sido aportados al Atlas.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="Panorámica de ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Ilustración del distrito pendiente</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose"><p>${esc(d.description)}</p></div></div></article>`).join('')}</div>`;
+      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad posee distritos, pero sus nombres, número y descripciones aún no han sido aportados al Atlas.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración conceptual de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Ilustración del distrito pendiente</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose">${civicParagraphs(d.description)}</div></div></article>`).join('')}</div>`;
     return '';
   }
   function openCity(place) {
     if(!place)return;
     const civic=cityCivic(place),tabs=cityTabs(place,civic),prefix='ae-city-'+place.id;
     const illustration=place.image
-      ? `<img class="ae-atlas__art" src="${esc(place.image)}" alt="Vista de ${esc(place.name)}" loading="lazy">`
+      ? `<img class="ae-atlas__art" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración conceptual de':'Vista de'} ${esc(place.name)}" loading="lazy">`
       : mapSnapshot(place);
     openModal(`<div class="ae-atlas__modal-grid ae-atlas__modal-grid--civic">
       <aside class="ae-atlas__modal-aside">${illustration}
@@ -930,15 +955,15 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         <p class="ae-atlas__panel-status">${esc(place.kind||'Localidad')} · Ficha cívica</p>
       </aside>
       <article class="ae-atlas__modal-article ae-atlas__city-v4">
-        <div class="ae-atlas__eyebrow">${svgIcon(place.faction)} ${esc(factionNames[place.faction])} · ${esc(place.kind||'Localidad')}</div>
+        <div class="ae-atlas__eyebrow">${svgIcon(place.faction)} ${esc(place.regionId==='ennor'?'República Democrática de Ennor':factionNames[place.faction])} · ${esc(place.kind||'Localidad')}</div>
         <div class="ae-atlas__city-heading">
           <div class="ae-atlas__city-heading__identity">
             <h2 id="ae-map-modal-title">${esc(place.name)}</h2>
             ${place.subtitle?`<p class="ae-atlas__city-subtitle">${esc(place.subtitle)}</p>`:''}
           </div>
-          ${civic.heraldry?.image && civic.chronicle?.text
+          ${civic.heraldry?.image
             ? `<figure class="ae-atlas__city-shield" title="${esc(civic.heraldry.name||'Escudo de '+place.name)}">
-              <img src="${esc(civic.heraldry.image)}" alt="Escudo de ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
+              <img src="${esc(civic.heraldry.image)}" alt="${civic.heraldry.conceptual?'Emblema ornamental provisional de':'Escudo de'} ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
             </figure>`
             : ''}
         </div>

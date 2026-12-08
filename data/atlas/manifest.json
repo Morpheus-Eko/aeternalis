@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-11-29-red-amarilla-visible-faelnir-v26",
+  "revision": "2026-12-08-ennor-confederacion-eirae-fichas-v1",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -490,5 +490,20 @@
     "visualization": "Tramos amarillos originales visibles como geometría de caminos; Fael’nir superpuesto desde Mapa 3.31",
     "overlaySource": "data/atlas/terrestre/caminos-amarillos-nelson-v01.json",
     "isolatedLocalityTreatment": "sin enlaces inventados; estimación manual mediante consulta de distancia geométrica"
+  },
+  "ennorUpdate": {
+    "document": "República Democrática de Ennor (1).docx",
+    "modifiedCities": [
+      "place-059",
+      "place-060",
+      "place-097",
+      "place-306"
+    ],
+    "npcsEirae": 14,
+    "documentedNpcs": 13,
+    "documentedInstitutions": 11,
+    "districts": 5,
+    "governance": "República Democrática de Ennor · Confederación de las Tres Hojas",
+    "note": "Eirae reconstruida en paneles y cuatro localidades enriquecidas; cifras censales previas y ampliaciones secundarias marcadas como estimación editorial. Coordenadas, rutas y polígonos sin cambios."
   }
 }

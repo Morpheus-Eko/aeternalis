@@ -1102,3 +1102,19 @@ body.ae-map-dialog-open { overflow:hidden !important; }
   #aeternalis-atlas .ae-atlas__city-shield{flex-basis:76px;width:76px;max-height:95px;margin-right:10px}
   #aeternalis-atlas .ae-atlas__city-heading__identity h2{overflow-wrap:break-word}
 }
+
+
+/* Ennor 2026-12-08: procedencia editorial visible en el visor de localidades.
+   No modifica estilos globales ni mapas geométricos. */
+#aeternalis-atlas .ae-atlas__civic-source{
+  display:block;margin:14px 0 0;padding:9px 13px;border-left:3px solid #a48555;
+  background:rgba(162,131,79,.08);color:var(--ae-muted,#b6a68a);
+  font:italic 12px/1.65 Georgia,serif
+}
+#aeternalis-atlas .ae-atlas__source-category{
+  display:inline-block;margin:0 0 8px;letter-spacing:.12em;text-transform:uppercase;
+  font:600 10px/1.3 Georgia,serif;color:#c4a775
+}
+#aeternalis-atlas .ae-atlas__npc-source{
+  display:block;font-size:11px;font-style:italic;line-height:1.4;color:#ae9369
+}
