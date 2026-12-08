@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.5';
+  var RELEASE='1.10.6';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -208,7 +208,7 @@
     root:'#aeternalis-atlas',
     guard:function(){return !!window.__AETERNALIS_SUPERMAPA_NAVAL__||!!doc.getElementById('ae-supermapa-naval-js');},
     start:function(){return waitUntil(function(){return window.__AE_ATLAS_LEAFLET_DEBUG__&&window.__AE_ATLAS_LEAFLET_DEBUG__.map&&window.L;},90000)
-      .then(function(){return withStyles('css/supermapa-naval.css','ae-supermapa-naval-css-v396','js/supermapa-naval.js','ae-supermapa-naval-js-v396','3.9.6');});}
+      .then(function(){return withStyles('css/supermapa-naval.css','ae-supermapa-naval-css-v397','js/supermapa-naval.js','ae-supermapa-naval-js-v397','3.9.7');});}
   };
   modules.cartografo={
     root:'#aeternalis-atlas',
