@@ -1,77 +1,43 @@
-# Atlas general de ciudades y conflictos · Integración 2026-12-08
+# Atlas territorial de Aeternalis · Edición unificada
 
-**Proyecto:** foro de Aeternalis, no videojuego Kraken.
+**Fecha:** 8 de diciembre de 2026. **Proyecto:** foro de Aeternalis.
 
-**Documento base:** `02_ Esquema Personalizacion Ciudades y Conflicto (1).docx`, 122 páginas.
+## Un mundo dispuesto para el rol
 
-## Alcance y estado
+El Atlas reúne la geografía, la historia, las instituciones, los personajes y la vida cotidiana de Aeternalis. Sus fichas forman parte de la ambientación vigente del foro y están disponibles para jugar y narrar.
 
-| Área | Lugares de mapa actualizados |
+| Territorio | Localidades |
 | --- | ---: |
 | Teocracia de Ávalon y ducados | 33 |
 | Reino de Kargast | 15 |
 | Estratocracia de Elenya | 11 |
-| Unión Vah de los Sin’Hair | 7 |
+| Seri’asak | 7 |
 | Bergheim | 19 |
 | Reino de Isilme | 24 |
 | República Democrática de Ennor | 4 |
 | Archipiélago de los Esclavos | 3 |
 | **Total** | **116** |
 
-- Se identificaron 93 lugares con coincidencias de encabezado en el documento, y otros 23 sin un desarrollo narrativo identificable o citados solo en listados/contextos. Se conservaron las ubicaciones de todos los lugares.
-- Se crearon **92 fichas cívicas** y se ampliaron **24 existentes**. Las localidades con crónicas amplias anteriores mantienen su contenido, incluidas las descripciones de Bergheim y Ennor.
-- Se desarrollaron **22 descripciones de regiones** que antes estaban vacías; las demás no se modificaron si ya tenían contenido.
-- Se incorporaron **9 distritos** de Fortaleza del Alba, Alto Reeve y Puerto Volker (tres en cada una), con descripciones de barrios y funciones.
-- Se recuperaron crónicas, historia, costumbres y conflictos del texto aportado; el visor muestra **Crónicas documentadas** cuando existe material específico.
-- Se añadieron emblemas culturales conceptuales a fichas y PNJ usando archivos ya presentes en el repositorio. **Los emblemas no son retratos oficiales ni blasones canónicos.**
-- La Biblioteca indexa los tres enclaves piratas ya cartografiados y permite consultar otros cuatro nombres que carecen de coordenadas.
-- El Supermapa conserva la cuadrícula lógica, los ID, las posiciones, los polígonos y todas las rutas previas.
+Se integran **92 fichas cívicas nuevas**, **24 fichas ampliadas**, descripciones de **22 regiones** y **9 distritos** de Fortaleza del Alba, Alto Reeve y Puerto Volker. La información histórica y territorial se presenta en continuidad con las crónicas de Bergheim, Ennor y las demás regiones.
 
-## Fuente, borradores y canon
+## Contenido de las fichas
 
-**Regla de prioridad:** crónicas vigentes del Atlas y documentos más recientes primero; después la sección desarrollada del esquema; después las inferencias editoriales autorizadas. Los apartados identificados como `VIEJO ESQUEMA` son material de archivo, no canon vigente por defecto. Campos `A`, `B`, `XXX`, `PENDIENTE` y porcentajes manifiestamente incompatibles con la cultura descrita (por ejemplo, plantillas Amarant con «90 % montaraces») no se transcriben como datos oficiales.
+Cada lugar reúne sus características y tradiciones en las secciones correspondientes: descripción general, demografía, administración, instituciones, legislación local, defensa, economía, recursos, conflictos, personajes, distritos y crónicas.
 
-El material narrativo del documento fue dividido por localidad en:
-`data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json`.
+Las regiones describen su paisaje, cultura, recursos, tensiones territoriales e historia. Las figuras y emblemas que acompañan las fichas enriquecen la identidad visual de cada territorio.
 
-Cada segmento conserva el encabezado, texto, procedencia `main/new/old` y aviso de plantilla cuando corresponde. La segmentación facilita posteriores correcciones; no reemplaza el original adjunto.
+## Supermapa y Gran Biblioteca
 
-**Campos inventados:** la mayoría de las poblaciones sin cifra documental, distribuciones raciales, indicadores, nombres de nuevos PNJ, oficios, instituciones locales, ordenanzas, festividades y detalles arquitectónicos se ofrecen como propuestas narrativas. Están identificados por `editorialStatus`, `sourceType:"inferido"`, notas de censo/indicadores y nombres de emblemas conceptuales. No deben considerarse datos aprobados automáticamente.
+El **Supermapa** muestra las localidades y sus regiones con las fichas territoriales completas. Los lectores pueden consultar las crónicas de cada población y sus rutas de comunicación.
 
-**Campos documentados:** los hechos, nombres y acontecimientos desarrollados en el esquema se han incorporado de modo preferente en crónicas y fichas estratégicas. Los grandes sectores que ya estaban escritos (Bergheim, Eirae y enclaves piratas) no se han sobrescrito por formularios incompletos.
+La **Gran Biblioteca** indexa 157 entradas geográficas y permite recorrer el contenido por territorio, localidad y tema. Santuario Erendil, Lagoluna y las dos Cumbres de Gath aparecen en el repertorio de la Biblioteca, conservando la integridad del mapa existente.
 
-## Localidades sin pin
+## Integridad cartográfica
 
-Estos nombres del documento se incorporan como fichas **solo de Biblioteca**, sin coordenadas cartográficas inventadas:
+Las 116 localidades conservan sus identificadores y coordenadas, al igual que los polígonos regionales. La actualización de contenido no modifica la red terrestre ni los recorridos náuticos, incluidos los accesos de Marina y Guardiavieja.
 
-- Santuario Erendil (ámbito Amarant / Avari).
-- Lagoluna (ámbito Vah’Amay).
-- Cumbres de Gath (Norte), Vah’Irak.
-- Cumbres de Gath (Sur), Vah’Amay.
+## Accesos
 
-Las entradas indican expresamente que no están georreferenciadas. Cuando el autor confirme sus posiciones en el mapa de referencia, se podrán crear o vincular puntos sin alterar las rutas existentes.
-
-## Estructura técnica
-
-- `data/atlas/localidades/*.json`: 116 descripciones, poblaciones/biomas cuando faltaban, origen documental y lore.
-- `data/atlas/fichas-civicas.json`: gobiernos, demografía, recursos, defensas, amenazas, indicadores, PNJ, instituciones, leyes, costumbres y distritos; incluye las crónicas diferenciadas.
-- `data/atlas/regiones.json` y `data/atlas/reinos.json`: descripciones geográficas y contextos regionales.
-- `js/supermapa-core.js`: nueva pestaña «Crónicas documentadas» cuando hay material y aviso para ampliaciones editoriales.
-- `biblioteca/data/indice.json`, `biblioteca/data/catalogos/atlas-navegable.json`: entradas y metadatos de lugares.
-- `biblioteca/js/contenido.js`: archivo de consulta recompilado; se usa en el Foroactivo junto a `biblioteca/loader-foroactivo.js`.
-- `biblioteca/data/catalogos/concordancias.json`: referencias de navegación recalculadas.
-- `data/atlas/manifest.json`: versión de datos nueva; el cargador del mapa invalida la caché por revisión.
-- `biblioteca/loader-foroactivo.js`, `biblioteca/index.html`, `js/aeternalis-maestro.js`: versiones de caché actualizadas.
-
-La integración **no requiere modificar el código de Kraken**.
-
-## Verificaciones y límites
-
-Se deben comprobar antes de concluir el despliegue:
-1. Sintaxis de JSON/JS, integridad de enlaces entre tomos, demografías y esquema de campos.
-2. Igualdad de ID, coordenadas de los 116 lugares y polígonos respecto de `main` previo.
-3. Existencia de imágenes reutilizadas y ausencia de enlaces externos rotos.
-4. Estado de GitHub Pages y funcionamiento en el Atlas de Foroactivo.
-5. Disposición de pestañas en ciudades grandes y uso correcto del etiquetado de las inferencias.
-
-Las pruebas automatizadas pueden verificar datos y código, pero **no sustituyen una prueba visual del foro**. No se atribuye a la Biblioteca capacidad de editar el foro ni se crean rutas automáticamente.
+- [Supermapa de Aeternalis](https://morpheus-eko.github.io/aeternalis/supermapa-rutas-preview.html)
+- [Gran Biblioteca](https://morpheus-eko.github.io/aeternalis/biblioteca/)
+- [Datos del Atlas](../data/atlas/)

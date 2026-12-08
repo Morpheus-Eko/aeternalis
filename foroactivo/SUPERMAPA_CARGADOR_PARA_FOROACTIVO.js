@@ -1,4 +1,4 @@
-/* AETERNALIS · Cargador de datos públicos desde GitHub Pages.
+/* AETERNALIS · Cargador Atlas territorial v1.1.1 desde GitHub Pages.
    MANTENER DESACTIVADO mientras el código v1.7 permanezca activo.
    Instalar en Foroactivo como UNICO JavaScript del Supermapa tras verificar Pages. */
 (()=>{

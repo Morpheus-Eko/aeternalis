@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.6';
+  var RELEASE='1.10.7';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -79,7 +79,7 @@
   modules.atlas={
     root:'#aeternalis-atlas',
     guard:function(){return !!window.__AETERNALIS_EXTERNAL_LOADING__||!!window.__AE_ATLAS_LEAFLET_DEBUG__||!!doc.querySelector('#aeternalis-atlas[data-ae-leaf-ready="1"]');},
-    start:function(){return js('foroactivo/SUPERMAPA_CARGADOR_PARA_FOROACTIVO.js','ae-master-atlas-loader','1.1.0');}
+    start:function(){return js('foroactivo/SUPERMAPA_CARGADOR_PARA_FOROACTIVO.js','ae-master-atlas-loader','1.1.1');}
   };
   modules.bestiario={
     root:'#aeb-bestiary',
@@ -106,8 +106,8 @@
     root:'#ae-biblioteca-app',
     guard:function(){var r=doc.getElementById('ae-biblioteca-app');return !!(r && r.dataset.aetBibliotecaBoot);},
     start:function(){
-      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v1413',
-        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v1413','1.4.13')
+      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v1414',
+        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v1414','1.4.14')
         .then(function(){
           return new Promise(function(resolve,reject){
             var started=Date.now();
