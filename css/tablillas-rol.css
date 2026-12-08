@@ -298,11 +298,6 @@
   filter:grayscale(.5) saturate(.4);
 }
 
-/* Compatibilidad del nombre interno de la primera prueba SIN tocar mensajes antiguos. */
-.ae-tablilla--cronica:not(.ae-tablilla--bergheim):not(.ae-tablilla--yugen):not(.ae-tablilla--sinhair):not(.ae-tablilla--enanos):not(.ae-tablilla--elfos):not(.ae-tablilla--norin):not(.ae-tablilla--amarant):not(.ae-tablilla--avalon){
-  --ae-page-art:url("../assets/codex/paginas/pergamino_vertical_ornamental_01.webp");
-}
-
 /* Música por identificador de YouTube: botón independiente solo en NUEVAS tablillas */
 .ae-tablilla .ae-rol-music{
   display:flex;
