@@ -73,7 +73,7 @@
       .replace(/Desarrollo de ambientación inferido del tipo de localidad/gi,'Tradición local')
       .replace(/institución editorial inferida/gi,'institución local')
       .replace(/institución editorial/gi,'institución local')
-      .replace(/norma editorial aún no ratificada/gi,'norma vigente')
+      .replace(/norma editorial aún no ratificada/gi,'')
       .replace(/costumbre editorial/gi,'costumbre local')
       .replace(/tradición editorial/gi,'tradición local')
       .replace(/obra editorial/gi,'obra territorial')
@@ -98,6 +98,7 @@
       .replace(/(?:\s+)no (?:se encuentra|está) validada? como canon\.?/gi,'')
       .replace(/\s+([,;:.])/g,'$1')
       .replace(/([.!?])\s*\./g,'$1')
+      .replace(/\.\s*norma vigente\./gi,'.')
       .replace(/[ \t]{2,}/g,' ')
       .trim();
     if(/^Emblema del árbol dorado/i.test(s))s=s.replace(/\s*·\s*$/,'');
@@ -141,7 +142,7 @@
     return updated;
   }
   if(!options.biblioteca)return finishedAtlas(root);
-  const updated=structuredClone(root);
+  const updated=JSON.parse(JSON.stringify(root));
   if(Array.isArray(updated.entries)){
     updated.entries=walk(updated.entries,'biblioteca.atlas.entries');
     if(Array.isArray(updated.realms))updated.realms=walk(updated.realms,'biblioteca.atlas.realms');
