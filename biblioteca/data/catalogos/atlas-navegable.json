@@ -46,6 +46,11 @@
       "id": "elenya",
       "name": "Elenya",
       "race": "amarant"
+    },
+    {
+      "id": "piratas",
+      "name": "Archipiélago de los Esclavos",
+      "race": "mixto"
     }
   ],
   "entries": [
@@ -10958,6 +10963,308 @@
       "sources": [
         "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/seriasak.json",
         "Documento facilitado: Resumen de los Sinhair (Elfos del bosque).docx",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "piratas",
+      "atlasType": "reino",
+      "atlasRealm": "piratas",
+      "atlasLabel": "Territorio independiente",
+      "atlasRegion": "piratas",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Territorio",
+          "Archipiélago de los Esclavos"
+        ]
+      ],
+      "paragraphs": [
+        "Conjunto de enclaves costeros y mercados de capitanes que actúan bajo pactos precarios. Puerto Ramera, Costa Sangrienta y Bahía Kraken tienen fichas de lectura y localización cartográfica."
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "links": [
+        "atlas:piratas-place-061",
+        "atlas:piratas-place-062",
+        "atlas:piratas-place-063"
+      ],
+      "featured": false
+    },
+    {
+      "id": "piratas-place-061",
+      "atlasType": "localidad",
+      "atlasRealm": "piratas",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "piratas",
+      "placeId": "place-061",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "Archipiélago de los Esclavos"
+        ],
+        [
+          "Tipo",
+          "Ciudad portuaria"
+        ],
+        [
+          "Población",
+          "100.000 habitantes (estimación editorial)"
+        ]
+      ],
+      "paragraphs": [
+        "Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.",
+        "Es una ciudad laberíntica, húmeda y seductora, levantada sobre pilotes de madera, canales estrechos y cascos de barcos viejos reconvertidos en salones de fiesta. A diferencia de la oscuridad de Bahía Kraken o la brutalidad de Costa Sangrienta, Puerto Ramera brilla toda la noche bajo miles de faroles de papel y cristal en tonos púrpuras y carmesíes, haciendo honor a su emblema: una vela roja y llama luminosa en la oscuridad sobre fondo morado oscuro.",
+        "Abastecimiento y actividad económica",
+        "Sus manantiales de las colinas interiores alimentan fuentes y casas de baños. El contrabando abastece de vinos, especias, fruta y barriles para destilados; la ciudad produce ron especiado y licores.",
+        "El mercado negro sostiene negocios de información, casas de juego, alquimia clandestina y el comercio de reliquias, mientras sus canales y muelles reciben cargamentos difíciles de declarar.",
+        "Qué es y por qué existe: Fundada también en el año 224, es la capital del placer, el espionaje, el vicio y el contrabando. Existe porque el oro y las joyas saqueadas no sirven de nada si no hay dónde gastarlos ni quién los lave; funciona como terreno neutral donde piratas, mercaderes corruptos y contrabandistas pueden comerciar, embriagarse y negociar sin matarse en el acto.",
+        "Cómo es: Es una ciudad laberíntica, húmeda y seductora, levantada sobre pilotes de madera, canales estrechos y cascos de barcos viejos reconvertidos en salones de fiesta. A diferencia de la oscuridad de Bahía Kraken o la brutalidad de Costa Sangrienta, Puerto Ramera brilla toda la noche bajo miles de faroles de papel y cristal en tonos púrpuras y carmesíes, haciendo honor a su emblema: una vela roja y llama luminosa en la oscuridad sobre fondo morado oscuro.",
+        "Alimentos y agua: Obtienen agua de manantiales en las colinas interiores, canalizada hacia fuentes y lujosas casas de baños. Aunque pescan en sus costas, su verdadera mesa se nutre del contrabando: vinos finos robados, especias exóticas, frutas dulces y la mayor producción de ron especiado y licores destilados de las islas.",
+        "Economía: El motor local es el mercado negro, los burdeles de lujo, las casas de apuestas, la venta de información y secretos políticos, la alquimia ilegal (venenos y narcóticos) y el comercio de reliquias o esclavos de compañía.",
+        "El Santuario de los Magos Fugitivos: Los sótanos y callejones de Puerto Ramera son el mayor refugio clandestino para los humanos nacidos con afinidad mágica que escapan de Ávalon; aquí sobreviven ocultos fabricando pociones, leyendo la fortuna o sirviendo como guardaespaldas secretos, siempre con el miedo constante de ser traicionados y vendidos como baterías humanas para recargar Piedra Umbra.",
+        "La Ley del Terciopelo: En el interior de los burdeles, casinos y salones de subastas está prohibido desenvainar acero. Si dos enemigos se encuentran dentro, solo pueden atacarse con palabras, apuestas o veneno disimulado; quien derrame sangre con espada rompe la paz del puerto y amanece flotando en el canal con los bolsillos llenos de piedras.",
+        "Las Monedas de Cera: Cuando un capitán o fugitivo compra la protección de los líderes del puerto, recibe un sello de cera roja endurecida con una marca secreta; mientras lo porte, ningún cazarrecompensas dentro de la isla tiene permitido tocarlo."
+      ],
+      "links": [
+        "atlas:piratas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "piratas-place-062",
+      "atlasType": "localidad",
+      "atlasRealm": "piratas",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "piratas",
+      "placeId": "place-062",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "Archipiélago de los Esclavos"
+        ],
+        [
+          "Tipo",
+          "Ciudad fortaleza"
+        ],
+        [
+          "Población",
+          "75.000 habitantes (estimación editorial)"
+        ]
+      ],
+      "paragraphs": [
+        "Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.",
+        "La ciudad se alza sobre acantilados de roca rojiza rodeados por un laberinto de arrecifes afilados. Los cascos destrozados de docenas de galeones encallados forman una muralla artificial alrededor de la bahía, conectados entre sí por puentes colgantes, pasarelas de madera húmeda y torres de vigilancia artilladas. El aire huele permanentemente a salitre, óxido, sangre y humo de forja.",
+        "Abastecimiento y actividad económica",
+        "El abastecimiento combina pesca de altura, caza de tiburones y granos saqueados. El agua dulce de cisternas y cascadas subterráneas se raciona especialmente para las travesías.",
+        "Sus fundiciones producen garfios, cadenas y espolones de abordaje; el puerto mantiene un mercado de personas cautivas.",
+        "Qué es y por qué existe: Fundada en el año 222 como la primera localidad sin ley del mar de Aeternalis, funciona como la capital militar del archipiélago y el centro neurálgico del tráfico de personas que le da nombre a las islas. Existe porque los capitanes más sanguinarios necesitaban una fortaleza inexpugnable donde retener, quebrantar y vender sus cargamentos humanos lejos del alcance de las armadas imperiales.",
+        "Cómo es: La ciudad se alza sobre acantilados de roca rojiza rodeados por un laberinto de arrecifes afilados. Los cascos destrozados de docenas de galeones encallados forman una muralla artificial alrededor de la bahía, conectados entre sí por puentes colgantes, pasarelas de madera húmeda y torres de vigilancia artilladas. El aire huele permanentemente a salitre, óxido, sangre y humo de forja.",
+        "Alimentos y bebida: Sobreviven de la pesca masiva en el Mar del Invierno y la caza de tiburones, acompañados de guisos espesos de granos saqueados y barriles interminables de ron y cerveza aguada, ya que el agua dulce de sus cascadas subterráneas y cisternas de lluvia se raciona para las travesías.",
+        "Economía: Su motor principal es la compra, doma y venta de esclavos de todas las razas, además de la fundición de armamento de abordaje (garfios, cadenas y espolones).",
+        "Las Arenas de Salmuera: En las playas bajas bajo los acantilados hay fosos de pelea enrejados donde los prisioneros rebeldes son obligados a batirse a duelo durante la marea baja; si ninguno mata a su oponente rápido, la subida de la marea los ahoga a ambos.",
+        "Bautizo de Escualo: Ningún timonel es reconocido como capitán en Costa Sangrienta hasta que salta a las aguas rojas atado solo con una cuerda para cazar con arpón a un tiburón del invierno.",
+        "La Campana de los Ahogados: En el muelle principal cuelga la campana de bronce del primer navío de la Compañía Solaria que desertó; solo se toca cuando una flota entera zarpa a la guerra o cuando el líder del puerto es desafiado a muerte."
+      ],
+      "links": [
+        "atlas:piratas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "piratas-place-063",
+      "atlasType": "localidad",
+      "atlasRealm": "piratas",
+      "atlasLabel": "Localidad cartografiada",
+      "atlasRegion": "piratas",
+      "placeId": "place-063",
+      "accessRole": "costa",
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "Archipiélago de los Esclavos"
+        ],
+        [
+          "Tipo",
+          "Puerto astillero"
+        ],
+        [
+          "Población",
+          "50.000 habitantes (estimación editorial)"
+        ]
+      ],
+      "paragraphs": [
+        "Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.",
+        "La localidad está construida de forma vertical dentro del cráter inundado de un volcán extinto rodeado de selva espesa. Sus aguas interiores son tan profundas que lucen casi negras, reflejando los colores de su estandarte: un Kraken de plata sobre fondo azul oscuro casi negro. La única entrada es un estrecho canal de piedra flanqueado por grúas colosales, poleas, cadenas oxidadas y muelles suspendidos donde cuelgan los cadáveres de bestias abisales recién cazadas.",
+        "Abastecimiento y actividad económica",
+        "El lago alto del cráter proporciona agua dulce mediante cascadas que bajan hasta los muelles. Sus habitantes consumen pesca, carne ahumada de criaturas marinas, jabalíes y frutas de la jungla.",
+        "Los astilleros construyen y modifican cascos reforzados; el despiece de grandes criaturas permite obtener aceites combustibles, cuero escamado y osamentas para usos artesanales y navales.",
+        "Qué es y por qué existe: Fundada en el año 224 junto con su pueblo hermano, Puerto Ramera. Es el corazón industrial, ballenero y de ingeniería naval de los piratas. Existe porque ninguna flota sobrevive en el Mar del Invierno sin un astillero propio capaz de reparar cascos destrozados y blindar embarcaciones fuera de la jurisdicción de los gremios imperiales.",
+        "Cómo es: La localidad está construida de forma vertical dentro del cráter inundado de un volcán extinto rodeado de selva espesa. Sus aguas interiores son tan profundas que lucen casi negras, reflejando los colores de su estandarte: un Kraken de plata sobre fondo azul oscuro casi negro. La única entrada es un estrecho canal de piedra flanqueado por grúas colosales, poleas, cadenas oxidadas y muelles suspendidos donde cuelgan los cadáveres de bestias abisales recién cazadas.",
+        "Alimentos y agua: Cuentan con el mejor suministro de agua dulce del archipiélago gracias a un lago de cráter en la cima de la montaña cuyas cascadas caen directamente hacia los muelles. Se alimentan de carne ahumada de monstruos marinos, pesca de altura, jabalíes salvajes y frutas tropicales de la jungla interior.",
+        "Economía: Su riqueza proviene de la construcción y modificación de barcos (especializados en resistencia y poder de ataque) y del despiece de grandes criaturas marinas para extraer aceite combustible, cuero de escamas impenetrable y huesos gigantescos.",
+        "Arquitectura de Leviatán: Los edificios más importantes, incluyendo la taberna principal y las oficinas de los maestres carpinteros, están construidos literalmente dentro de las cajas torácicas y cráneos blanqueados de monstruos marinos colosales varados hace siglos.",
+        "Fuego de Abismo: El aceite que extraen de las bestias de aguas profundas arde con una llama verdosa que no se apaga con el agua de mar, siendo el recurso más codiciado para las catapultas y flechas incendiarias del archipiélago.",
+        "El Silencio del Cráter: Los marineros locales rezan a Syran (dios de la locura) antes de salir a cazar en las fosas marinas, y tienen la estricta superstición de no silbar jamás dentro de la caldera para no despertar a las criaturas que duermen en el fondo del volcán inundado."
+      ],
+      "links": [
+        "atlas:piratas"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/localidades/piratas.json",
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "elenya-santuario-erendil",
+      "atlasType": "enclave-sin-pin",
+      "atlasRealm": "elenya",
+      "atlasLabel": "Localidad documental sin coordenadas",
+      "atlasRegion": "elenya-avari",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "elenya-avari"
+        ],
+        [
+          "Cartografía",
+          "No georreferenciado"
+        ],
+        [
+          "Procedencia",
+          "Topónimo documentado; descripción editorial inferida"
+        ]
+      ],
+      "paragraphs": [
+        "El Santuario Erendil recibe emisarios y miembros de las comunidades de Verdanteyl para celebraciones de recuerdo y unidad. Las Avari custodian los senderos que se internan en sus arboledas y organizan las visitas de comitivas. La descripción de sus instalaciones concretas es inferida: el documento acredita su nombre y vinculación ritual, pero no ofrece una ficha arquitectónica completa."
+      ],
+      "links": [
+        "atlas:elenya"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-lagoluna",
+      "atlasType": "enclave-sin-pin",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad documental sin coordenadas",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "seriasak-vahamay"
+        ],
+        [
+          "Cartografía",
+          "No georreferenciado"
+        ],
+        [
+          "Procedencia",
+          "Topónimo documentado; descripción editorial inferida"
+        ]
+      ],
+      "paragraphs": [
+        "Lagoluna figura entre los lugares vinculados a los dominios Vah’Amay. Se propone como comunidad forestal situada en las cercanías de un espejo de agua, con plataformas y senderos elevados para preservar las riberas; su cuidado se coordina con druidas y guardianes del clan. Esta ambientación es una inferencia pendiente de aprobación."
+      ],
+      "links": [
+        "atlas:seriasak"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-cumbres-gath-norte",
+      "atlasType": "enclave-sin-pin",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad documental sin coordenadas",
+      "atlasRegion": "seriasak-vahirak",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "seriasak-vahirak"
+        ],
+        [
+          "Cartografía",
+          "No georreferenciado"
+        ],
+        [
+          "Procedencia",
+          "Topónimo documentado; descripción editorial inferida"
+        ]
+      ],
+      "paragraphs": [
+        "Las Cumbres de Gath del Norte aparecen nombradas en el esquema territorial Sin’Hair. Se propone que los rastreadores Vah’Irak utilicen sus pasos de altura para observar las rutas de caza y los límites del bosque. No se registra ni inventa una coordenada y la propuesta queda como desarrollo editorial."
+      ],
+      "links": [
+        "atlas:seriasak"
+      ],
+      "sources": [
+        "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
+      ],
+      "featured": false
+    },
+    {
+      "id": "seriasak-cumbres-gath-sur",
+      "atlasType": "enclave-sin-pin",
+      "atlasRealm": "seriasak",
+      "atlasLabel": "Localidad documental sin coordenadas",
+      "atlasRegion": "seriasak-vahamay",
+      "placeId": null,
+      "accessRole": null,
+      "fluvialDeclared": false,
+      "meta": [
+        [
+          "Región",
+          "seriasak-vahamay"
+        ],
+        [
+          "Cartografía",
+          "No georreferenciado"
+        ],
+        [
+          "Procedencia",
+          "Topónimo documentado; descripción editorial inferida"
+        ]
+      ],
+      "paragraphs": [
+        "Las Cumbres de Gath del Sur se mencionan en el esquema de los dominios Vah’Amay. Se propone que círculos druídicos custodien senderos hacia arboledas de altura y manantiales de montaña. Al no existir una ubicación confirmada en el mapa 3.3, se documentan solo en la Biblioteca."
+      ],
+      "links": [
+        "atlas:seriasak"
+      ],
+      "sources": [
         "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json"
       ],
       "featured": false
