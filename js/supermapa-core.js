@@ -775,7 +775,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   function renderStrategicBlock(val,label){
     if(!val||typeof val!=='object'||Array.isArray(val))return '<p>'+htmlText(val)+'</p>';
     let html='';
-    if(val.intro)html+='<p class="ae-atlas__strategic-intro">'+esc(val.intro)+'</p>';
+    if(val.intro)html+='<div class="ae-atlas__strategic-intro">'+civicParagraphs(val.intro)+'</div>';
     if(val.garrison&&typeof val.garrison==='object'){
       const g=val.garrison;
       html+='<div class="ae-atlas__force-roster"><div><small>FUERZA ESTIMADA EN MOVILIZACIÓN</small><strong>'+
@@ -934,7 +934,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       return `<h3>Conexiones e itinerarios</h3><p class="ae-atlas__civic-lead">Caminos, sendas y travesías registrados desde ${esc(place.name)}. Las conexiones propuestas aún deben validarse en el lore.</p><div class="ae-atlas__connection-list">${details||'<p>Esta localidad no tiene rutas registradas por ahora.</p>'}</div>`;
     }
     if(tab==='districts'&&(civic.districts.length||place.hasDistricts))return `<h3>Los distritos de ${esc(place.name)}</h3><p class="ae-atlas__civic-lead">Cada distrito posee su propio carácter, instituciones y maneras de habitar la ciudad.</p>
-      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad posee distritos, pero sus nombres, número y descripciones aún no han sido aportados al Atlas.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración conceptual de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Ilustración del distrito pendiente</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose"><p>${esc(d.description)}</p></div></div></article>`).join('')}</div>`;
+      <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad posee distritos, pero sus nombres, número y descripciones aún no han sido aportados al Atlas.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración conceptual de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Ilustración del distrito pendiente</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose">${civicParagraphs(d.description)}</div></div></article>`).join('')}</div>`;
     return '';
   }
   function openCity(place) {
