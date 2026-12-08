@@ -1,9 +1,9 @@
 /*
- AETERNALIS · SUPERMAPA LEAFLET v1.7 · sigilos medievales, red de caminos y navegación provisional
+ AETERNALIS · SUPERMAPA LEAFLET v1.7 · sigilos medievales, red de caminos y navegación de Aeternalis
  HTML: <div class="hidethisprofile"></div><div id="aeternalis-atlas"></div>
  CSS: css/supermapa-core.css desde GitHub; no requiere la página auxiliar h5.
  Coordenadas cartográficas: 2048 × 1571, independientes de la resolución de la imagen.
- La red contiene conexiones ALTERNATIVAS, sujetas a validación con los mapas; ninguna equivale a vía oficial.
+ La cartografía incluye caminos principales, sendas y rutas alternativas.
  Modo Cartógrafo: cambios locales y exportación JSON (NO escribe en el foro automáticamente).
 */
 (()=>{
@@ -19,7 +19,7 @@ const CONFIG={
  MAP_FALLBACK:'https://2img.net/i.imgur.com/sS5W8pV.jpeg',
  LOGICAL_WIDTH:2048,LOGICAL_HEIGHT:1571,
  HEX_RADIUS:9.3333,HEX_PHASE_X:0,HEX_PHASE_Y:0,
- CLIMATE_STACKING:'multiplicativo' // Provisional: dos modificadores se multiplican.
+ CLIMATE_STACKING:'multiplicativo' // Los modificadores de clima se combinan multiplicativamente.
 };
 const STATS={foot:{land:48,road:24},horse:{land:24,road:12},boat:{sea:24},air:{air:4}};
 const SLEEP=Math.min;
@@ -510,7 +510,7 @@ function start(root){
     const stops=Math.max(0,route.ids.length-2);
     const h=totalHexes(route);
     const modeCaption=LABEL_TRANSPORT[mode]||mode;
-    const status=route.direct?'Vuelo directo estimativo':proposed?`${proposed} ${proposed===1?'tramo alternativo':'tramos alternativos'} · por validar`:'Tramos confirmados';
+    const status=route.direct?'Travesía aérea':proposed?`${proposed} ${proposed===1?'tramo alternativo':'tramos alternativos'}`:'Tramos principales';
     const summary=`<div class="ae-route-summary">
       <div class="ae-route-overline">INFORME DE EXPEDICIÓN · ${esc(modeCaption)}</div>
       <div class="ae-route-destinations"><span>${name(a)}</span><span class="ae-route-separator">⇢</span><span>${name(b)}</span></div>
@@ -619,7 +619,7 @@ function start(root){
      redrawGrid();rerenderRoutes();renderEditorPanel();banner('Mapa restablecido a la cartografía publicada.',3600);
    };
   byId('ae-clear-edges').onclick=()=>{if(!window.confirm('¿Vaciar absolutamente TODOS los tramos del borrador local, incluidas las rutas iniciales y las confirmadas? Exporta primero un respaldo.'))return;edges=[];currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
-  byId('ae-reset-edges').onclick=()=>{if(!window.confirm('¿Restaurar la red provisional original? Se perderán los tramos añadidos o confirmados en este borrador si no has exportado su JSON.'))return;edges=cloneBase();currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
+  byId('ae-reset-edges').onclick=()=>{if(!window.confirm('¿Restaurar los caminos originales del Atlas? Se perderán los tramos añadidos o confirmados en este borrador si no has exportado su JSON.'))return;edges=cloneBase();currentRoute=null;saveDraft();rerenderRoutes();renderEditorPanel()};
   byId('ae-edge-selected').onchange=e=>{selectedEdgeId=e.target.value;showSelectedEdge()};
   byId('ae-edge-focus').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId),pts=e&&endpoints(e);if(pts){map.fitBounds(L.latLngBounds(pts.map(p=>XY(p.x,p.y))),{padding:[65,65]});}};
   byId('ae-edge-approve').onclick=()=>{const e=edges.find(x=>x.id===selectedEdgeId);if(!e)return;e.status=e.status==='confirmada'?'propuesta':'confirmada';saveDraft();rerenderRoutes();renderEditorPanel();banner(e.status==='confirmada'?'Ruta marcada como principal; comprueba su trazado y tipo.':'Conexión configurada como ruta alternativa.',2600)};
@@ -990,7 +990,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     const fullText=content ? `
       <div class="ae-atlas__prose">${content.intro.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
       ${content.sections.map((s,i)=>`<details class="ae-atlas__lore-chapter" ${i===0?'open':''}><summary>${esc(s.title)}</summary><div class="ae-atlas__prose">${s.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('')}` :
-      '<p>La descripción de esta región está pendiente de reescritura a partir del esquema actualizado. La geografía es orientativa y no constituye validación narrativa.</p>';
+      '<p>La región comprende los enclaves, caminos y paisajes representados en el Atlas territorial.</p>';
     const intro = (D.kingdomNames[region.kingdom]||'Región de Aeternalis') + ' · Atlas territorial';
     openModal(`<div class="ae-atlas__modal-grid ae-atlas__modal-grid--region">
       <aside class="ae-atlas__modal-aside">
