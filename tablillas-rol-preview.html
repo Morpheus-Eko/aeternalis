@@ -1,65 +1,129 @@
 <!doctype html>
-<html lang="es"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tablillas de rol · Aeternalis</title>
-<link rel="stylesheet" href="./css/tablillas-rol.css?v=1.0.0">
+<link rel="stylesheet" href="./css/tablillas-rol.css?v=1.1.0">
 <style>
-html{background:#151915}body{margin:0;background:radial-gradient(ellipse at top,#34342a,#131816 66%);color:#e9d8b3;font:16px/1.5 Georgia,serif}
-main{max-width:1060px;margin:0 auto;padding:35px 22px 65px}
-header{text-align:center;padding:25px 20px 16px}header small{display:block;color:#c4a77b;letter-spacing:3px;text-transform:uppercase}
-h1{font:normal clamp(31px,5vw,55px)/1.1 Georgia,serif;margin:12px auto;color:#efdcb9}header p{max-width:570px;margin:9px auto;color:#beae93}
-h2.section{font:normal 21px/1.4 Georgia,serif;color:#d7b68a;margin:30px auto 12px;text-align:center}
-.note{max-width:800px;margin:0 auto 25px;text-align:center;color:#afaa99;font:13px/1.6 Georgia,serif}
-a{color:#dfc595}footer{margin-top:24px;padding:15px;text-align:center;color:#c5b493;font-size:13px}
-</style></head>
+*{box-sizing:border-box}html{background:#1b211f}
+body{margin:0;background:radial-gradient(ellipse at 60% 0,#454d49 0,#252a28 35%,#171e1b 95%);color:#e2dcd0;font:15px/1.6 Georgia,serif}
+main{max-width:1020px;margin:0 auto;padding:22px clamp(14px,3vw,30px) 64px}
+header{max-width:800px;margin:22px auto 38px;text-align:center}
+header small{display:block;letter-spacing:3px;color:#cbb58a;text-transform:uppercase;font-size:10px}
+h1{font:normal clamp(30px,5vw,54px)/1.1 Georgia,serif;color:#efdfc2;margin:12px auto}
+header p{color:#d5cabe;font-size:15px;max-width:650px;margin:10px auto}
+.preview{margin:20px 0 42px}
+.model-label{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 16px;border-bottom:1px solid #ffffff31;padding:0 4px 8px}
+.model-label h2{color:#e5cda9;font:normal 21px Georgia,serif;margin:0}
+.model-label span{color:#c6bdab;font-style:italic;font-size:13px;flex:1}
+a{color:#ecd2a2}
+.ae-tablilla{margin-top:16px}
+.ae-tablilla .ae-rol-body p{margin-bottom:1.1em}
+footer{margin:30px auto 0;text-align:center;color:#d1c2ae;font-size:13px}
+</style>
+</head>
 <body><main>
 <header>
-<small>Archivo de los narradores · Aeternalis</small>
-<h1>Tablillas de rol</h1>
-<p>Dos estilos ceremoniales para la narración. Un pestillo musical discreto permite reproducir o pausar una pista usando solo el identificador del vídeo.</p>
+<small>Crónicas de Aeternalis · Presentación de nuevos modelos</small>
+<h1>Tablillas de rol por facción</h1>
+<p>Folios blancos semitransparentes, ilustraciones de fondo apenas visibles y ornamentos en los márgenes. Los mensajes antiguos no reciben estos estilos.</p>
 </header>
-<h2 class="section">I · Crónica en pergamino</h2>
-<div class="ae-tablilla ae-tablilla--cronica" data-yt="M7lc1UVf-VE">
- <div class="ae-rol-sheet">
-  <div class="ae-rol-kicker">✦ Crónicas de Aeternalis ✦</div>
-  <div class="ae-rol-title">Las últimas luces de Bergheim</div>
-  <div class="ae-rol-subtitle">Un relato bajo las almenas del norte</div>
-  <div class="ae-rol-ornament"></div>
-  <div class="ae-rol-body">
-   <p>La noche descendía lentamente sobre las cubiertas de madera y los muros de piedra. Un viento cargado de nieve traía consigo el tañido lejano de las campanas; bajo los aleros, la luz de las antorchas dibujaba sombras largas.</p>
-   <p>Desde la puerta occidental llegaba el rumor de los viajeros. Nadie sabía todavía qué noticias traían de los senderos de montaña.</p>
+<section class="preview">
+  <div class="model-label"><h2>Bergheim</h2><span>Frío, runas y piedra</span> <a href="https://github.com/Morpheus-Eko/aeternalis/blob/main/foroactivo/TABLILLA_BERGHEIM_PEGAR.html">Ver HTML</a></div>
+<div class="ae-tablilla ae-tablilla--bergheim" data-yt="M7lc1UVf-VE">
+  <div class="ae-rol-sheet">
+    <span class="ae-rol-margins" aria-hidden="true"></span>
+    <div class="ae-rol-kicker">ᛟ Anales de Bergheim ᛟ</div>
+    <div class="ae-rol-title">Crónica de las tierras del norte</div>
+    <div class="ae-rol-subtitle">Bajo los pinos, la nieve y la piedra</div>
+    <div class="ae-rol-ornament" aria-hidden="true"></div>
+    <div class="ae-rol-body">
+      <p>La luz del amanecer apenas alcanzaba los tejados de madera. A lo lejos, los cuernos de los guardias resonaban entre los pinos y la roca nevada.</p>
+      <p>Nadie había cruzado todavía el puente del paso oriental, pero junto al camino se veían huellas demasiado recientes para ser olvidadas.</p>
+    </div>
+    <div class="ae-rol-facts">
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Invierno, día 12</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Bergheim</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Viajero anónimo</div>
+    </div>
+    <div class="ae-rol-endmark">ᛟ</div>
   </div>
-  <div class="ae-rol-facts">
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Invierno, día 12</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Bergheim</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Viajero anónimo</div>
-  </div>
-  <div class="ae-rol-endmark">❧</div>
- </div>
 </div>
-<h2 class="section">II · Saga del Norte</h2>
-<div class="ae-tablilla ae-tablilla--saga" data-yt="M7lc1UVf-VE">
- <div class="ae-rol-sheet">
-  <div class="ae-rol-kicker">ᛟ Los cantares de las tierras septentrionales ᛟ</div>
-  <div class="ae-rol-title">Juramento entre los pinos</div>
-  <div class="ae-rol-subtitle">Cuando la montaña guardó silencio</div>
-  <div class="ae-rol-ornament"></div>
-  <div class="ae-rol-body">
-   <p>El sendero se perdía entre peñascos y árboles antiguos. Sobre el hielo, las marcas recientes de unas botas conducían al puente, donde el río golpeaba las piedras con una furia incesante.</p>
-   <p>El hierro aguardaba en su vaina. Había promesas que únicamente podían pronunciarse lejos del calor de los salones.</p>
+
+</section>
+<section class="preview">
+  <div class="model-label"><h2>Yūgen · Amatsura</h2><span>Sakura y tinta suave</span> <a href="https://github.com/Morpheus-Eko/aeternalis/blob/main/foroactivo/TABLILLA_YUGEN_PEGAR.html">Ver HTML</a></div>
+<div class="ae-tablilla ae-tablilla--yugen" data-yt="M7lc1UVf-VE">
+  <div class="ae-rol-sheet">
+    <span class="ae-rol-margins" aria-hidden="true"></span>
+    <div class="ae-rol-kicker">✿ Memorias de Yūgen ✿</div>
+    <div class="ae-rol-title">Bajo los cerezos de Amatsura</div>
+    <div class="ae-rol-subtitle">Entre los senderos de sakura y los santuarios</div>
+    <div class="ae-rol-ornament" aria-hidden="true"></div>
+    <div class="ae-rol-body">
+      <p>Los pétalos del cerezo descendían lentamente sobre los escalones del santuario. Entre el perfume de la lluvia y el murmullo del río, las campanas anunciaron el comienzo de la vigilia.</p>
+      <p>Una figura permanecía inmóvil bajo el arco de madera, mientras las linternas mecían sus luces tras la cortina de flores.</p>
+    </div>
+    <div class="ae-rol-facts">
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Primavera, día 17</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Yukishima</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Viajero anónimo</div>
+    </div>
+    <div class="ae-rol-endmark">❀</div>
   </div>
-  <div class="ae-rol-facts">
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Invierno, día 14</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Montañas de Bergheim</div>
-   <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Guardián del paso</div>
-  </div>
-  <div class="ae-rol-endmark">ᛟ</div>
- </div>
 </div>
-<p class="note">El vídeo usado para probar el botón es el ejemplo público de la API de YouTube, no una pista musical recomendada. La reproducción oculta no está garantizada por YouTube y puede estar bloqueada por el navegador; si falla, el botón permite abrir el vídeo original.</p>
-<footer>Las tablillas originales del foro conservan su HTML. <a href="./docs/TABLILLAS_ROL.md">Manual de uso y publicación</a>.</footer>
-</main>
-<script src="./js/tablillas-rol.js?v=1.0.0" defer></script>
-</body></html>
+
+</section>
+<section class="preview">
+  <div class="model-label"><h2>Sin’hair · Seri’asak</h2><span>Raíces y bosque</span> <a href="https://github.com/Morpheus-Eko/aeternalis/blob/main/foroactivo/TABLILLA_SINHAIR_PEGAR.html">Ver HTML</a></div>
+<div class="ae-tablilla ae-tablilla--sinhair" data-yt="M7lc1UVf-VE">
+  <div class="ae-rol-sheet">
+    <span class="ae-rol-margins" aria-hidden="true"></span>
+    <div class="ae-rol-kicker">❧ Crónicas de Seri’asak ❧</div>
+    <div class="ae-rol-title">Las voces del bosque antiguo</div>
+    <div class="ae-rol-subtitle">Donde las raíces conservan los juramentos</div>
+    <div class="ae-rol-ornament" aria-hidden="true"></div>
+    <div class="ae-rol-body">
+      <p>El bosque respiraba al ritmo de las raíces. Sobre las pasarelas elevadas, los centinelas intercambiaban señales silenciosas mientras los senderos desaparecían entre las hojas.</p>
+      <p>La humedad de la tierra conservaba las marcas del viajero; allí donde el camino parecía detenerse, otra senda aguardaba entre los troncos.</p>
+    </div>
+    <div class="ae-rol-facts">
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Invierno, día 12</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Seri’asak</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Viajero anónimo</div>
+    </div>
+    <div class="ae-rol-endmark">❧</div>
+  </div>
+</div>
+
+</section>
+<section class="preview">
+  <div class="model-label"><h2>Cuero atenuado</h2><span>Veladura de cuero, casi invisible</span> <a href="https://github.com/Morpheus-Eko/aeternalis/blob/main/foroactivo/TABLILLA_SAGA_PEGAR.html">Ver HTML</a></div>
+<div class="ae-tablilla ae-tablilla--bergheim ae-tablilla--veladura" data-yt="M7lc1UVf-VE">
+  <div class="ae-rol-sheet">
+    <span class="ae-rol-margins" aria-hidden="true"></span>
+    <div class="ae-rol-kicker">ᛟ La saga del norte ᛟ</div>
+    <div class="ae-rol-title">Los juramentos de la montaña</div>
+    <div class="ae-rol-subtitle">En las salas de piedra y madera</div>
+    <div class="ae-rol-ornament" aria-hidden="true"></div>
+    <div class="ae-rol-body">
+      <p>El consejo reunido junto al hogar dejó a un lado sus copas cuando llegaron las noticias de las montañas. En el umbral se detuvo un explorador, empapado de nieve y barro.</p>
+      <p>A nadie se le ocurrió interrumpirlo: el silencio de la sala era más pesado que los juramentos de sus antiguos señores.</p>
+    </div>
+    <div class="ae-rol-facts">
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Era</span>Era actual</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Fecha</span>Invierno, día 12</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Lugar</span>Bergheim</div>
+      <div class="ae-rol-fact"><span class="ae-rol-fact-label">Personaje</span>Viajero anónimo</div>
+    </div>
+    <div class="ae-rol-endmark">ᛟ</div>
+  </div>
+</div>
+
+</section>
+<footer>El botón musical se genera solo en tablillas nuevas con un ID válido de YouTube; el vídeo de demostración es una muestra de la API y no representa una pista musical seleccionada. La reproducción oculta puede ser bloqueada por YouTube.</footer>
+</main><script src="./js/tablillas-rol.js?v=1.1.0" defer></script></body></html>
