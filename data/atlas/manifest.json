@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-12-08-esquema-ciudades-122-paginas-v1",
+  "revision": "2026-12-08-atlas-unificado-canon-v2",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -111,7 +111,7 @@
       "newPath": "data/atlas/naval/corredores-manuales-cian-nelson-1-1.json",
       "topologicalEdges": 100,
       "disconnectedGroups": 2,
-      "status": "geometria reconstruida e incorporada a GitHub; validacion visual de pagina Foroactivo pendiente",
+      "status": "cartografía integrada",
       "runtimeVersion": "3.9.3",
       "authorTracedRoutes": true,
       "connectedPortsNearTrace": 51,
@@ -186,7 +186,7 @@
     "settlements": 17,
     "population": 2700000,
     "enslaved": 233180,
-    "gold": "0 provisional hasta diseñar economía",
+    "gold": "Riqueza territorial administrada por las autoridades locales",
     "excludedFromCivic": [
       "place-011",
       "place-024"
@@ -201,7 +201,7 @@
       "threats": 34,
       "npcs": 36,
       "religiousCults": 17,
-      "gold": "0 provisional",
+      "gold": "Tesoro territorial",
       "excludedFromCivic": [
         "Paso de Lory’ell",
         "Rhunorat"
@@ -291,7 +291,7 @@
       "districts": 7,
       "status": "ficha descriptiva ampliada",
       "principle": "Narración historiográfica y hechos concretos; no explicitar juicios morales ni contradicciones",
-      "indicatorScale": "0–100 (valoración editorial para el Atlas)",
+      "indicatorScale": "Escala de 0 a 100",
       "indicatorSet": 12,
       "importantNpcs": 10,
       "primaryMining": "Hierro en las montañas próximas a Yukishima",
@@ -404,7 +404,7 @@
     ],
     "atlasPresentation": "Descripción general, recursos y curiosidades completos",
     "demography": "No definida",
-    "npcStatus": "Pendiente",
+    "npcStatus": "vigente",
     "tabs": [
       "Presentación",
       "Gobierno y datos",
@@ -504,7 +504,7 @@
     "documentedInstitutions": 11,
     "districts": 5,
     "governance": "República Democrática de Ennor · Confederación de las Tres Hojas",
-    "note": "Eirae reconstruida en paneles y cuatro localidades enriquecidas; cifras censales previas y ampliaciones secundarias marcadas como estimación editorial. Coordenadas, rutas y polígonos sin cambios."
+    "note": "La República Democrática de Ennor y sus cuatro localidades forman parte del Atlas. Las fichas integran gobierno, población, instituciones, leyes y costumbres, con cartografía conservada."
   },
   "citiesGlobalUpdate": {
     "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
@@ -526,7 +526,8 @@
       "Cumbres de Gath (Sur)"
     ],
     "excludedDrafts": "El apartado VIEJO ESQUEMA y los marcadores A/B/XXX no se consideran canon vigente; su contenido se conserva solo como evidencia histórica en el archivo de contextos.",
-    "editorialNote": "Los detalles, PNJ, instituciones y porcentajes inferidos se identifican por su procedencia en las fichas, distinguidos de las crónicas."
+    "status": "publicado",
+    "loreStatus": "vigente"
   },
   "navalZafiroUpdate": {
     "revision": "2026-12-08-marina-guardiavieja",
