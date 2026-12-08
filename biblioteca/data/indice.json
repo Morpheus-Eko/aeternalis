@@ -2787,12 +2787,12 @@
         },
         {
           "id": "ennor",
-          "title": "Ennor",
-          "description": "Reino o territorio de referencia cartográfica para el pueblo Nórin.",
-          "keywords": "Nórin territorio reino Ennor",
+          "title": "República Democrática de Ennor",
+          "description": "República nórin integrante de la Confederación de las Tres Hojas.",
+          "keywords": "Nórin República Ennor Confederación de las Tres Hojas",
           "paragraphs": [
-            "El Atlas identifica Ennor como territorio asociado a los Nórin.",
-            "El índice agrupa sus regiones y localidades. Los lugares sin descripción canónica permanecen señalados como pendientes."
+            "La República Democrática de Ennor participa en la Confederación de las Tres Hojas junto a Elenya y la Unión Vah de los Pueblos Sin’Hair.",
+            "El gobierno republicano corresponde a los Altos Consejeros y al Consejo de los Diez. Eirae es su capital y principal puerto."
           ],
           "links": [
             "razas:norin",
@@ -2807,11 +2807,13 @@
         {
           "id": "ennor-place-059",
           "title": "Eirae",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Eirae norin Ennor Eirae",
+          "description": "Capital de la República Democrática de Ennor · Puerto de la Media Luna",
+          "keywords": "Eirae Nórin Ennor República Ciudad capital",
           "paragraphs": [
-            "Eirae consta en el catálogo de localidades del Atlas, adscrita a la región Reino de Ennor.",
-            "Este índice recoge su posición y sus conexiones. La ficha extensa, cuando existe, permanece en el Atlas original; no se trasladan aquí campos antiguos sin verificación editorial."
+            "Asentada en el extremo norte del Verdanteyl, donde las suaves colinas de la Gran Llanura descienden hacia una bahía natural en forma de media luna, Eirae se alza como la capital de la República Democrática de Ennor y la principal puerta de entrada al continente verde. Al contar con el único puerto viable de toda la región frente a las rutas marítimas de Northia y las tierras humanas, la urbe ha crecido de forma orgánica hasta organizarse en cinco distritos distintos que equilibran el pulso mercantil, la sobriedad cívica, la disciplina militar y la vida comunitaria. Visualmente, combina el dinamismo de sus muelles y calles bien pavimentadas con una arquitectura contenida de piedra clara, madera y tejados rojizos que rechaza la ostentación y se integra con jardines y arbolado.",
+            "En sus vías se respira la atmósfera vibrante y aromática de un auténtico crisol multicultural, donde el olor a sal, alquitrán y especias exóticas se mezcla con la tinta fresca y la tierra húmeda. Aunque los Nórin conforman la mayoría cívica (Recorriendo la ciudad descalzos, vestidos con prendas sencillas de tonos terrosos y marcando el ritmo cotidiano con su afabilidad, humor ligero y parsimonia hogareña), conviven a diario con una presencia prominente de Amarant y Sin’Hair, una nutrida comunidad de mercaderes humanos y viajeros ocasionales de pueblos lejanos. Esta diversidad se refleja también en su espiritualidad cotidiana, regida por la fe en la senda antigua, donde el culto principal a Rhoroe convive con altares abiertos a todo el panteón.",
+            "La prosperidad de Eirae nace tanto del tránsito de los tesoros del interior (como la valiosa corteza negra, las maderas nobles y las cosechas de la llanura) como de su maquinaria financiera y diplomática, blindada por contratos minuciosos y respaldada por el prestigio de su saber secular. La vida política y urbana se administra con calma metódica desde las instituciones centrales de la República junto al gobierno local del Cabildo de los Cinco Distritos, todo ello bajo el escudo protector de la Confederación de las Tres Hojas. Mientras la Guardia Esmeralda mantiene el orden en calles y caminos, el mando Noroeste de la Compañía Obsidiana vigila el horizonte marino bajo la imponente y silenciosa presencia del coloso naval “Escudo de los Inocentes”, llamado comúnmente como “el Muro Negro”, que se encuentra anclado frente a la bahía como garantía de paz.",
+            "Sin embargo, bajo su aparente serenidad, Eirae enfrenta tensiones tanto externas como internas. Al otro lado del mar aguarda la Teocracia humana, cuyo credo supremacista y antimagia obliga a desconfiar de sus comerciantes, mientras que el antiguo rencor de los Altos Elfos y la dependencia continental de un solo puerto mantienen a la ciudad en constante alerta. Dentro de sus propias fronteras, la intensa mezcla cultural comienza a despertar un sordo descontento entre los habitantes originarios ante el arraigo de costumbres extranjeras, al tiempo que los servicios públicos de salud y educación tambalean ante una demanda creciente frente a instituciones privadas que acaparan a los mejores especialistas y recursos."
           ],
           "links": [
             "atlas:ennor",
@@ -2828,11 +2830,12 @@
         {
           "id": "ennor-place-060",
           "title": "Comarca Esmeralda",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Comarca Esmeralda norin Ennor Comarca Esmeralda",
+          "description": "Granero de Ennor · representación en el Consejo de los Diez",
+          "keywords": "Comarca Esmeralda Nórin Ennor República Comarca agrícola y núcleo de pueblos",
           "paragraphs": [
-            "Comarca Esmeralda consta en el catálogo de localidades del Atlas, adscrita a la región Reino de Ennor.",
-            "Este índice recoge su posición y sus conexiones. La ficha extensa, cuando existe, permanece en el Atlas original; no se trasladan aquí campos antiguos sin verificación editorial."
+            "La Comarca Esmeralda se extiende por las tierras de cultivo y las pequeñas aldeas que abastecen Eirae. Sus huertos, campos de grano y pastizales se conectan mediante caminos de carretas por los que circulan cosechas, semillas, animales y herramientas.",
+            "La Alianza de la Llanura coordina las rutas de aprovisionamiento y los intercambios entre comunidades. La República le reserva un asiento de representación civil en el Consejo de los Diez, ocupado por Breina Groenvel, mientras la Guardia Esmeralda patrulla las vías hacia la capital.",
+            "La distribución de pueblos, población aproximada y prácticas de cooperación aquí descritas amplían editorialmente el marco agrícola y político documentado para Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -2844,16 +2847,18 @@
           "status": "cartografiado",
           "regionId": "ennor",
           "placeId": "place-060",
-          "group": "Ennor"
+          "group": "Ennor",
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "ennor-place-097",
           "title": "Molino Blanco",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Molino Blanco norin Ennor Molino Blanco",
+          "description": "Molinos, graneros y rutas de abastecimiento",
+          "keywords": "Molino Blanco Nórin Ennor República Aldea molinera",
           "paragraphs": [
-            "Molino Blanco consta en el catálogo de localidades del Atlas, adscrita a la región Reino de Ennor.",
-            "Este índice recoge su posición y sus conexiones. La ficha extensa, cuando existe, permanece en el Atlas original; no se trasladan aquí campos antiguos sin verificación editorial."
+            "Molino Blanco se agrupa alrededor de canales de molienda, ruedas de madera y depósitos de harina. Los sacos de cereal procedentes de las aldeas vecinas se convierten en alimento para los mercados de la Comarca Esmeralda y las caravanas que parten hacia Eirae.",
+            "La vida se organiza entre turnos de los molineros, reparaciones de compuertas y comidas compartidas tras la cosecha. La Alianza de la Llanura y la Unión de los Oficios coordinan los pedidos, mientras los patrulleros de la Guardia Esmeralda recorren los caminos.",
+            "Topónimo y ubicación conservados del Atlas. La población, el funcionamiento local y las tradiciones son inferencias editoriales, no datos censales previos."
           ],
           "links": [
             "atlas:ennor",
@@ -2865,16 +2870,18 @@
           "status": "cartografiado",
           "regionId": "ennor",
           "placeId": "place-097",
-          "group": "Ennor"
+          "group": "Ennor",
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "ennor-place-306",
           "title": "Dulcesidra",
-          "description": "Localidad de Ennor, asentada en las regiones descritas por el Atlas.",
-          "keywords": "Dulcesidra norin Ennor Dulcesidra",
+          "description": "Huertos frutales, lagares y conservas",
+          "keywords": "Dulcesidra Nórin Ennor República Villa agrícola y de elaboración",
           "paragraphs": [
-            "Dulcesidra consta en el catálogo de localidades del Atlas, adscrita a la región Reino de Ennor.",
-            "Este índice recoge su posición y sus conexiones. La ficha extensa, cuando existe, permanece en el Atlas original; no se trasladan aquí campos antiguos sin verificación editorial."
+            "Dulcesidra reúne huertos frutales, bodegas ventiladas y pequeños lagares. Sus familias transforman las cosechas en bebidas, dulces y conservas que viajan por los caminos de Ennor hacia los bazares de Eirae y los mercados de la comarca.",
+            "Los patios sombreados y las ferias de la primera prensa ofrecen encuentros entre cosechadores, toneleros y carreteros. Las cooperativas locales colaboran con la Alianza de la Llanura y recurren a patrullas de la Guardia Esmeralda cuando las cargas atraviesan largos trayectos.",
+            "Se mantienen el nombre y la ubicación originales del Atlas. El perfil económico detallado y la población son desarrollo editorial inferido del carácter agrícola de Ennor."
           ],
           "links": [
             "atlas:ennor",
@@ -2886,7 +2893,8 @@
           "status": "cartografiado",
           "regionId": "ennor",
           "placeId": "place-306",
-          "group": "Ennor"
+          "group": "Ennor",
+          "editorialNote": "Ampliación inferida; no es censo ni descripción definitiva aprobada"
         },
         {
           "id": "seriasak",
