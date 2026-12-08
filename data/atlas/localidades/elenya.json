@@ -5,12 +5,12 @@
     "x": 1583.2,
     "y": 812.5,
     "faction": "elf",
-    "description": "Ruinas de Latherion aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Ruinas de Latherion, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Las Ruinas de Latherion recuerdan un puerto que llegó a reunir mercancías de pueblos lejanos antes de ser arrasado por una coalición de piratas. Sus antiguos muelles, hoy quebrados, desaparecen entre raíces costeras, piedra caída y las mareas que avanzan sobre los almacenes.\n\nLa llamada Masacre del Mar Rojo terminó con la vida mercantil del enclave. Los supervivientes lo abandonaron y desde entonces las guardianas Amarant vigilan su perímetro, impidiendo saqueos y expediciones imprudentes. No existe una población civil estable registrada.\n\nLas patrullas conservan caminos de ronda junto a los restos de los embarcaderos y advierten de estructuras inestables y posibles peligros de la costa. La función histórica y la custodia proceden del lore nórin previo; los detalles de ruina y vigilancia son inferencias descriptivas.",
     "population": "Sin población civil estable documentada",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Ruinas / lugar histórico",
     "oldName": "Latherion",
@@ -37,7 +37,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "documentado-con-desarrollo-descriptivo"
   },
   {
     "id": "place-065",
@@ -45,12 +46,12 @@
     "x": 1593,
     "y": 886,
     "faction": "elf",
-    "description": "Fuerte Azgereth aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Fuerte Azgereth, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Fuerte Azgereth ocupa una elevación de la selva de los dominios Surkei, con murallas de piedra húmeda, escalones anchos y torres de observación abiertas sobre el follaje. Sus patios interiores permiten entrenar lanzas, arcos y formaciones en terrenos embarrados.\n\nLa guarnición almacena agua de lluvia, alimentos secos y armas preparadas contra la humedad. Los puestos exteriores se comunican mediante corredores vegetales y señales discretas; las instructoras reservan una parte de la jornada al reconocimiento de rutas que desaparecen bajo las crecidas.\n\nAzgereth custodia el tránsito hacia territorios poco visitados y debe distribuir recursos entre guardias móviles y defensas permanentes. La forma arquitectónica y la rutina militar aquí descritas constituyen inferencia editorial.",
     "population": "≈ 9.800 habitantes (estimación editorial)",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Fuerte Azgereth",
@@ -77,7 +78,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-066",
@@ -85,12 +87,12 @@
     "x": 1853,
     "y": 900,
     "faction": "elf",
-    "description": "Ruinas de las Lágrimas aparece en el Atlas como ruinas / lugar histórico del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Ruinas de las Lágrimas, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Las Ruinas de las Lágrimas ocupan el lugar de la antigua Farathia, capital nórin famosa por sus riquezas y por la diversidad de quienes recorrían sus calles. Grandes construcciones derrumbadas sobresalen bajo una vegetación que ha cubierto avenidas y patios ceremoniales.\n\nLas crónicas hablan de una catástrofe surgida dentro de la propia ciudad. Una miasma de procedencia desconocida hace peligroso penetrar en la zona y las Amarant mantienen un perímetro de exclusión para impedir el ingreso de curiosos y saqueadores.\n\nNo existe vida urbana organizada en las ruinas. Los nombres de plazas, reconstrucciones y rutas interiores serían necesariamente conjeturales; se conservan las referencias a Farathia y a la zona de exclusión del lore nórin existente.",
     "population": "Sin población civil estable documentada",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Ruinas / lugar histórico",
     "oldName": "Farathia",
@@ -117,7 +119,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "documentado-con-desarrollo-descriptivo"
   },
   {
     "id": "place-067",
@@ -125,12 +128,12 @@
     "x": 1888,
     "y": 945,
     "faction": "elf",
-    "description": "Bastión Heidrun aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Bastión Heidrun, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Bastión Heidrun protege uno de los corredores de riberas en el extremo de Punta Veneno. Sus muros de piedra y madera resistente se abren en terrazas de guardia, viviendas sobrias y embarcaderos capaces de atender pequeñas naves de patrulla.\n\nLas compañías Surkei se relevan entre el bastión y los puestos del bosque, mientras armeros y carpinteras reparan protecciones, puentes y embarcaciones de río. Los desplazamientos requieren conocer los cambios de corriente y las rutas inundadas.\n\nEl enclave sostiene una defensa común con las comunidades de Veridia. Las posiciones de sus talleres y la distribución de sus dependencias son una ampliación editorial del bastión cartografiado.",
     "population": "≈ 9.800 habitantes (estimación editorial)",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Bastión Hiedrum",
@@ -157,7 +160,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-068",
@@ -165,12 +169,12 @@
     "x": 1295,
     "y": 956,
     "faction": "elf",
-    "description": "Guardia Zytheria aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Guardia Zytheria, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Guardia Zytheria se levanta como un recinto de vigilancia y reposo en uno de los pasos selváticos de Punta Veneno. Sus empalizadas cubiertas de musgo protegen almacenes secos, puestos de señales y un patio donde se comprueban el estado de los equipos antes de entrar en el bosque.\n\nLas guardianas Surkei patrullan sendas estrechas y riberas, acompañadas por rastreadoras que conocen los ciclos de lluvia y el comportamiento de los animales. Los viajeros dejan sus armas en registro cuando solicitan alojamiento y escuchan las advertencias de las centinelas antes de partir.\n\nEl puesto vive pendiente de los avisos que llegan desde Fohn’Veridan y Fuerte Azgereth; perder una señal durante una tormenta puede dejar aislada a una columna. Los detalles de funcionamiento y construcción son desarrollo editorial.",
     "population": "≈ 9.800 habitantes (estimación editorial)",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Guardia Zytheria",
@@ -197,7 +201,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-069",
@@ -205,12 +210,12 @@
     "x": 1470,
     "y": 1080,
     "faction": "elf",
-    "description": "Fohn’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Fohn’Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Fohn’Veridan domina uno de los corredores fluviales de Punta Veneno. La capital de las Surkei está organizada mediante patios de armas, muelles ligeros y grandes salones de instrucción rodeados por jardines de vegetación densa. Las barcazas que suben el río abastecen los talleres y los destacamentos que parten hacia los fuertes del dominio.\n\nLa disciplina marca el ritmo de la ciudad: guardias en los embarcaderos, instructoras en los patios de lanza y escribas que ordenan turnos de relevo. Las familias de guerreras conservan estandartes y listas de servicio, mientras las artesanas producen protecciones, arcos y utensilios apropiados para la humedad del bosque.\n\nFohn’Veridan debe coordinar una red de puestos dispersos y sostener la defensa común con las Avari. Cada temporada de crecidas obliga a decidir entre mantener patrullas en los caminos o enviar tropas a proteger las caravanas. Sus instituciones y arquitectura son ampliaciones editoriales de la capital Surkei mencionada en el esquema.",
     "population": "≈ 14.000 habitantes (estimación editorial)",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Villa o pueblo",
     "oldName": "Fohn'Veridan",
@@ -237,7 +242,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-070",
@@ -245,12 +251,12 @@
     "x": 1726,
     "y": 1056,
     "faction": "elf",
-    "description": "Torreón Ásdris aparece en el Atlas como localidad o enclave del territorio de Elenya (Punta Veneno · dominios Surkei).\n\nEn Torreón Ásdris, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "El Torreón Ásdris emerge por encima de las copas de los árboles y utiliza varias plataformas escalonadas para observar los caminos de Punta Veneno. Su interior combina salas de señales, depósitos de flechas y una pequeña residencia de guardia.\n\nLas exploradoras Surkei practican la lectura de humo, aves y corrientes de viento antes de transmitir avisos hacia los fuertes cercanos. La torre sirve como escala para mensajeros que llevan órdenes entre Fohn’Veridan y las patrullas de la costa.\n\nLa vegetación que crece alrededor de sus cimientos requiere mantenimiento constante. Los edificios, puestos de señales y servicios son detalles editoriales aún pendientes de canon.",
     "population": "≈ 9.800 habitantes (estimación editorial)",
     "climate": "Tropical húmedo",
     "biome": "Bosque tropical y costa",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-surkei",
     "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Torreón Adria",
@@ -277,7 +283,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-071",
@@ -285,12 +292,12 @@
     "x": 1328,
     "y": 1189,
     "faction": "elf",
-    "description": "Loth’Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).\n\nEn Loth’Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Loth’Veridan se oculta entre arroyos y arboledas del dominio Avari, con viviendas elevadas sobre plataformas de madera y pequeños pasos de piedra que evitan los cauces temporales. El asentamiento recibe exploradoras que recorren la selva antes de regresar con noticias de animales y cambios de vegetación.\n\nLas cuidadoras almacenan hierbas, herramientas de herbolaria y alimento para las bestias que acompañan a los grupos de reconocimiento. Los patios de reunión sirven para revisar rutas y repartir tareas entre familias y aprendices.\n\nLos habitantes deben decidir hasta dónde permitir el tránsito de forasteros sin alterar las zonas de crianza. La organización local y las edificaciones son una propuesta editorial.",
     "population": "≈ 14.000 habitantes (estimación editorial)",
     "climate": "Tropical cálido y lluvioso",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-avari",
     "kind": "Villa o pueblo",
     "oldName": "Loht'Veridan",
@@ -317,7 +324,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-072",
@@ -325,12 +333,12 @@
     "x": 1586,
     "y": 1206,
     "faction": "elf",
-    "description": "Alandra aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari). Su acceso a la red fluvial de Verdanteyl está documentado en las cartas de navegación del Atlas.\n\nEn Alandra, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Alandra es el centro político de la Estratocracia de Elenya y punto de encuentro entre las tradiciones Surkei y Avari. La ciudad combina salas de asamblea, patios de entrenamiento y jardines donde se reúnen comitivas llegadas de ambos dominios.\n\nEl mando de las Akari se refleja en la coordinación de guardias, domadoras, exploradoras y equipos de aprovisionamiento. Los caminos hacia Punta Veneno y el Infierno Verde llegan a sus depósitos, donde se intercambian herramientas, alimento y noticias de las patrullas.\n\nEn la capital se negocian los turnos de defensa y el cuidado de los santuarios compartidos. La distribución de sus instalaciones es una inferencia artística a partir de la condición de capital y del doble origen cultural Amarant.",
     "population": "≈ 94.400 habitantes (estimación editorial)",
     "climate": "Tropical cálido y lluvioso",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-avari",
     "kind": "Ciudad",
     "oldName": "Alandra",
@@ -357,7 +365,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-073",
@@ -365,12 +374,12 @@
     "x": 1461,
     "y": 1341,
     "faction": "elf",
-    "description": "Ris'Veridan aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).\n\nEn Ris'Veridan, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Ris’Veridan es uno de los principales centros Avari del Infierno Verde. Sus plazas se abren entre árboles enormes, con corrales sombreados, recintos de observación y embarcaderos ligeros donde llegan equipos de rastreo y provisiones.\n\nLas domadoras instruyen a sus aprendices en el conocimiento de las especies del bosque, sus ciclos de crianza y los límites de los hábitats. Las asambleas de clan reúnen a encargadas de cuidados, caminos y santuarios, cada una con registros de animales y recorridos.\n\nLa ciudad protege los senderos que comunican con Loth’Veridan y Alandra. La distribución de instalaciones, las costumbres y los trabajos descritos son desarrollo editorial a partir de la identidad Avari.",
     "population": "≈ 14.000 habitantes (estimación editorial)",
     "climate": "Tropical cálido y lluvioso",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-avari",
     "kind": "Villa o pueblo",
     "oldName": "Ris'Veridan",
@@ -397,7 +406,8 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-078",
@@ -405,12 +415,12 @@
     "x": 1517,
     "y": 1480,
     "faction": "elf",
-    "description": "Atalaya Éyniri aparece en el Atlas como localidad o enclave del territorio de Elenya (Infierno Verde · territorios Avari).\n\nEn Atalaya Éyniri, las guardianas mantienen los caminos y los lugares de descanso entre los pasos selváticos y las rutas de Elenya. La educación militar de las Surkei y el trato con criaturas de las Avari sostienen la vigilancia de los accesos. Las expediciones se abastecen gracias al trabajo compartido de artesanas, cuidadoras, recolectoras y exploradoras.",
+    "description": "Atalaya Éyniri domina un espacio despejado por encima de una red de senderos Avari. Varias pasarelas de madera enlazan el torreón de observación con pequeños almacenes y refugios de exploradoras.\n\nSu guarnición combina vigías, domadoras y conocedoras de la fauna local. Las señales se transmiten hacia las comunidades del Infierno Verde cuando alguna manada se aproxima a los cultivos o cuando el tránsito por un paso resulta inseguro.\n\nLa atalaya proporciona avisos tempranos y hospedaje breve a quienes patrullan lejos de casa. Los detalles arquitectónicos, señales y autoridades son propuestas editoriales.",
     "population": "≈ 9.800 habitantes (estimación editorial)",
     "climate": "Tropical cálido y lluvioso",
     "biome": "Selva tropical",
     "race": "Amarant",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "elenya-avari",
     "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Atalaya Eynir",
@@ -437,6 +447,7 @@
     "sourceDocuments": [
       "Resumen de los Amarant (Amazonas).docx",
       "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
-    ]
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   }
 ]
