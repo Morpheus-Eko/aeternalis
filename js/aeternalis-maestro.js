@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.3';
+  var RELEASE='1.10.4';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -70,6 +70,12 @@
     });
   }
 
+  // Tablillas de rol: estilos y botón YouTube por ID, solo si existen tablillas en la página.
+  modules.tablillasRol={
+    root:'.ae-tablilla, .trolus, .tama',
+    guard:function(){return !!window.AeternalisTablillasRol;},
+    start:function(){return withStyles('css/tablillas-rol.css','ae-tablillas-rol-css-v10','js/tablillas-rol.js','ae-tablillas-rol-js-v10','1.0.0');}
+  };
   modules.atlas={
     root:'#aeternalis-atlas',
     guard:function(){return !!window.__AETERNALIS_EXTERNAL_LOADING__||!!window.__AE_ATLAS_LEAFLET_DEBUG__||!!doc.querySelector('#aeternalis-atlas[data-ae-leaf-ready="1"]');},
