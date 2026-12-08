@@ -79,6 +79,10 @@ El nuevo **Tomo de Medicina — Códice de la Salud** reúne 88 folios ilustrado
 
 **Integridad editorial:** los grabados botánicos y algunas láminas raciales son estudios preliminares, no nuevas reglas. La fuente reglamentaria de las pestilencias permanece sin modificaciones.
 
+## Puertos de Isla Zafiro · Marina y Guardiavieja
+
+**Marina** tiene una conexión directa de 2 hexágonos con **Puerto de la Luna**. **Guardiavieja** enlaza con el corredor cian del Estrecho Almíbar. Ambos puertos están integrados en el resto de rutas de la Carta Náutica y conservan sus ubicaciones. [Detalles y pruebas](docs/PUERTOS_MARINA_GUARDIAVIEJA_2026_12_08.md).
+
 ## Carta Náutica integrada al Supermapa · v2.0
 
 La Carta Náutica funciona como **capa de Leaflet en el Supermapa**, no como parte del Astillero. Incluye **5.965 hexágonos de agua**, **14 corredores precalculados**, **6 polígonos de mares** y planificación dinámica de viajes entre **14 puertos**.

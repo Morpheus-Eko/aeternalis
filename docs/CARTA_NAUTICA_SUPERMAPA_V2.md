@@ -2,6 +2,10 @@
 
 **Fecha:** 26 de noviembre de 2026. **Rama:** main.
 
+## Marina y Guardiavieja · Isla Zafiro (diciembre de 2026)
+
+Marina y Guardiavieja están enlazadas con las rutas marítimas de la Carta Náutica. Marina dispone de un trayecto costero directo hacia Puerto de la Luna (2 hexágonos marinos); Guardiavieja enlaza con el corredor cian del Estrecho Almíbar. Ambas son escalas originales del Atlas, sin localidades añadidas. [Rutas, coordenadas y comprobaciones](PUERTOS_MARINA_GUARDIAVIEJA_2026_12_08.md).
+
 ## Arquitectura
 La **Carta Náutica vive únicamente en el Supermapa Leaflet**. El Astillero conserva el catálogo de ocho navíos y sus reglas de mejoras, pero ya no incorpora el contenedor de Carta ni carga automáticamente su JS.
 

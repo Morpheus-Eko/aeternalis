@@ -7,7 +7,7 @@
  if(window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__) return;
  window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=true;
  var BASE='https://morpheus-eko.github.io/aeternalis/';
- var VERSION='3.9.6';
+ var VERSION='3.9.7';
  var MAX_WAIT=90;
  var retries=0;
  function loadJSON(file){return fetch(BASE+file+'?v='+VERSION,{credentials:'omit',mode:'cors'}).then(function(r){if(!r.ok)throw Error(file+': '+r.status);return r.json();});}
@@ -37,12 +37,19 @@
      loadJSON('data/atlas/naval/cauces-verificados-kargast-v01.json'),
      loadJSON('data/atlas/naval/corredores-manuales-cian-nelson-1-1.json'),
      loadJSON('data/atlas/naval/ruta-eirae-comarca-directa.json'),
-     loadJSON('data/atlas/naval/acceso-rhorilen-v01.json')
+     loadJSON('data/atlas/naval/acceso-rhorilen-v01.json'),
+     loadJSON('data/atlas/naval/accesos-marina-guardiavieja-v01.json')
    ]).then(async function(docs){
-     var source=docs[0],routes=docs[1],zones=docs[2],nav=docs[3],fluvial=docs[4],localPolicy=docs[5],riverRaster=docs[6],traceDoc=docs[7],ennorDoc=docs[8],rhorilenDoc=docs[9];
+     var source=docs[0],routes=docs[1],zones=docs[2],nav=docs[3],fluvial=docs[4],localPolicy=docs[5],riverRaster=docs[6],traceDoc=docs[7],ennorDoc=docs[8],rhorilenDoc=docs[9],zafiroDoc=docs[10];
      if(!ennorDoc||ennorDoc.schema!=='aeternalis-red-directa-ennor-v2'||!Array.isArray(ennorDoc.legs)||ennorDoc.legs.length!==3)throw Error('Red directa de Ennor incompatible');
      if(!rhorilenDoc||rhorilenDoc.schema!=='aeternalis-acceso-local-naval-v1'||rhorilenDoc.id!=='place-085'||rhorilenDoc.sourceGraphRevision!==traceDoc.revision||!Array.isArray(rhorilenDoc.waypoints)||rhorilenDoc.waypoints.length<3)throw Error('Ramal de Rhori’len incompatible');
      if(traceDoc.schema!=='aeternalis-corredores-manuales-cian-v1'||traceDoc.encoding!=='deflate-base64')throw Error('Trazado cian del autor incompatible');
+     if(!zafiroDoc||zafiroDoc.schema!=='aeternalis-accesos-costas-zafiro-v1'||
+         zafiroDoc.sourceGraphRevision!==traceDoc.revision||
+         zafiroDoc.sourceWaterRevision!==source.revision||
+         !Array.isArray(zafiroDoc.harbors)||zafiroDoc.harbors.length!==2||
+         !Array.isArray(zafiroDoc.legs)||zafiroDoc.legs.length!==1)
+       throw Error('Datos de Marina y Guardiavieja incompatibles');
      var traceGraph=JSON.parse(new TextDecoder().decode(await decodeRedWater(traceDoc.packed)));
      if(traceDoc.extensions){Array.prototype.push.apply(traceGraph.nodes,traceDoc.extensions.nodes||[]);Array.prototype.push.apply(traceGraph.edges,traceDoc.extensions.edges||[]);}
      if(!Array.isArray(traceGraph.nodes)||!Array.isArray(traceGraph.edges)||traceGraph.edges.length!==traceDoc.stats.edges)throw Error('Grafo cian incompleto');
@@ -189,6 +196,66 @@
        var a=nearestTracedPoint(port.id,limit);
        if(a)traceAnchors.set(port.id,a);
      });
+
+     // Dos accesos costeros independientes de las localidades de Isla Zafiro.
+     // No se alteran los cien tramos cian preexistentes.
+     function validateZafiroSeaHexes(coords){
+       if(!Array.isArray(coords))throw Error('Hexágonos de Zafiro inválidos');
+       for(var i=0;i<coords.length;i++){
+         var tile=coords[i],cell=waterNodes.get(tile.join(','));
+         if(!Array.isArray(tile)||tile.length!==2||!cell)
+           throw Error('El enlace costero de Zafiro contiene tierra');
+         if(i){
+           var last=coords[i-1],previous=waterNodes.get(last.join(',')),
+               dq=tile[0]-last[0],dr=tile[1]-last[1],
+               bit=steps.findIndex(function(delta){return delta[0]===dq&&delta[1]===dr;});
+           if(bit<0||!(previous[4]&(1<<bit)))
+             throw Error('Hexágonos marinos de Zafiro sin continuidad');
+         }
+       }
+     }
+     var zafiroDocks=new Map();
+     var expectedHarbors=new Set(['place-055','place-057']);
+     zafiroDoc.harbors.forEach(function(dock){
+       var place=pinById.get(dock.id),port=portById.get(dock.id),
+           nearest=nearestTracedPoint(dock.id,50);
+       if(!expectedHarbors.has(dock.id)||zafiroDocks.has(dock.id)||!place||!port||
+          !Array.isArray(dock.waypoints)||dock.waypoints.length<2||!nearest)
+         throw Error('Puerto de Zafiro inexistente o duplicado');
+       var first=dock.waypoints[0],last=dock.waypoints[dock.waypoints.length-1];
+       if(Math.hypot(place.x-first[0],place.y-first[1])>1.1||
+          Math.hypot(nearest.point[0]-last[0],nearest.point[1]-last[1])>
+            (dock.maxJoinDistancePx||1)||
+          nearest.distance>(dock.id==='place-055'?22:12))
+         throw Error('El acceso de '+dock.name+' no alcanza el trazado cian');
+       validateZafiroSeaHexes(dock.waterHexes||[]);
+       zafiroDocks.set(dock.id,{waypoints:dock.waypoints,anchor:nearest});
+       traceAnchors.set(dock.id,{edge:nearest.edge,seg:nearest.seg,t:nearest.t,
+         point:nearest.point,distance:0,verifiedFeeder:true});
+     });
+     if(zafiroDocks.size!==2)throw Error('Falta Marina o Guardiavieja');
+     zafiroDoc.legs.forEach(function(leg){
+       var start=pinById.get(leg.from),finish=pinById.get(leg.to);
+       if(!start||!finish||leg.from!=='place-055'||leg.to!=='place-054'||
+          leg.seaHexes!==2||!Array.isArray(leg.waypoints)||
+          leg.waypoints.length<3)
+         throw Error('Ruta directa Marina–Puerto de la Luna inválida');
+       validateZafiroSeaHexes(leg.waterHexes);
+       var first=leg.waypoints[0],last=leg.waypoints[leg.waypoints.length-1];
+       if(Math.hypot(start.x-first[0],start.y-first[1])>1.1||
+          Math.hypot(finish.x-last[0],finish.y-last[1])>1.1)
+         throw Error('Ruta Marina–Luna no termina en los puertos');
+     });
+     function directZafiroRoute(fromId,toId){
+       var leg=zafiroDoc.legs.find(function(e){
+         return (e.from===fromId&&e.to===toId)||
+                (e.to===fromId&&e.from===toId);
+       });
+       if(!leg)return null;
+       var path=leg.from===fromId?leg.waypoints.slice():leg.waypoints.slice().reverse();
+       return {from:fromId,to:toId,waypoints:path,pixels:traceLength(path),
+         seaHexes:leg.seaHexes,fromSnap:0,toSnap:0,kind:'zafiro-directo'};
+     }
      // Tres tramos pintados directamente por el autor: Eirae ↔ unión ↔
      // Comarca Esmeralda, con acceso al sur para Dulcesidra.
      // Se guardan como una pequeña red topológica bidireccional, sin rodeos.
@@ -292,9 +359,12 @@
          pts=rhorilenDock.waypoints.slice(0,-1).concat(pts);
        if(rhorilenDock&&toId===rhorilenDock.id)
          pts=pts.concat(rhorilenDock.waypoints.slice(0,-1).reverse());
+       var dockStart=zafiroDocks.get(fromId),dockEnd=zafiroDocks.get(toId);
+       if(dockStart)pts=dockStart.waypoints.slice(0,-1).concat(pts);
+       if(dockEnd)pts=pts.concat(dockEnd.waypoints.slice(0,-1).reverse());
        return {from:fromId,to:toId,waypoints:pts,pixels:traceLength(pts),
-         fromSnap:fromId==='place-085'?0:start.distance,
-         toSnap:toId==='place-085'?0:finish.distance};
+         fromSnap:fromId==='place-085'||dockStart?0:start.distance,
+         toSnap:toId==='place-085'||dockEnd?0:finish.distance};
      }
 
 
@@ -302,6 +372,8 @@
      // Comarca Esmeralda o Dulcesidra. La nueva red puede actuar como
      // conexión hacia la malla general sin obligar a bordear la costa.
      function traceConnection(fromId,toId){
+       var zafiro=directZafiroRoute(fromId,toId);
+       if(zafiro)return zafiro;
        var direct=directEnnorRoute(fromId,toId);
        if(direct)return direct;
        var legacy=cyanTraceConnection(fromId,toId);
@@ -457,6 +529,14 @@
          }).bindTooltip('Acceso al puerto de '+placeLabel(id)+' · ramal del mapa actualizado')
            .addTo(traceNetworkLayer);
        });
+       zafiroDoc.harbors.forEach(function(harbor){
+         L.polyline(harbor.waypoints.map(function(p){return coord(p[0],p[1]);}),{
+           color:'#86d4c2',weight:3.2,opacity:.98,dashArray:'3 4',interactive:true,
+           className:'ae-naval-harbor-feeder-zafiro'
+         }).bindTooltip('Acceso portuario de '+harbor.name+' a la Carta Náutica')
+           .on('click',function(){from.value=harbor.id;state.from=harbor.id;updateNearby();})
+           .addTo(traceNetworkLayer);
+       });
        if(rhorilenDock)
          L.polyline(rhorilenDock.waypoints.map(function(p){return coord(p[0],p[1]);}),{
            color:'#4da9df',weight:3.2,opacity:1,dashArray:'4 5',
@@ -478,11 +558,11 @@
        var coords=route.waypoints.map(function(p){return coord(p[0],p[1]);});
        L.polyline(coords,{color:'#eec389',weight:4.6,opacity:.98,
          className:'ae-naval-manual-route-selected'}).addTo(routeLayer);
-       var hexApprox=Math.round(route.pixels/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
+       var hexApprox=route.kind==='zafiro-directo'?route.seaHexes:Math.round(route.pixels/(Math.sqrt(3)*R)),hours=hexApprox*[24,18,12,8][state.sails-1];
        var newAccess=route.kind==='ennor-directo'||route.kind==='ennor-directo-conectado'||
          ['place-060','place-306'].some(function(id){return id===route.from||id===route.to;});
        result.innerHTML='<strong>'+html(placeLabel(route.from))+' → '+html(placeLabel(route.to))+'</strong>'+
-         '<span>'+(route.kind==='ennor-directo'?'Ruta directa de Ennor, sin rodeo':route.kind==='ennor-directo-conectado'?'Enlace directo de Ennor y red náutica':'Ruta sobre el trazado celeste y azul del autor')+' · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
+         '<span>'+(route.kind==='ennor-directo'?'Ruta directa de Ennor, sin rodeo':route.kind==='ennor-directo-conectado'?'Enlace directo de Ennor y red náutica':route.kind==='zafiro-directo'?'Ruta marítima directa de Isla Zafiro':'Ruta sobre el trazado celeste y azul del autor')+' · '+hexApprox+' hexágonos equivalentes aproximados</span>'+
          '<span>'+hours+' horas · '+(hours/24).toLocaleString('es-CL',{maximumFractionDigits:2})+' días · velocidad fluvial equiparada</span>'+
          (newAccess?'<p class="ae-naval-fluvial-note">Puerto unido a su ramal cartográfico; calado del cauce sin verificar.</p>':'')+
          ((route.fromSnap>14||route.toSnap>14)?'<p class="ae-naval-access-warning">El marcador está separado de la línea náutica; se debe revisar el embarcadero.</p>':'');
@@ -622,10 +702,13 @@
        networkRequested=true;
        // Red del autor: no dibujar conexiones automáticas que no aparecen en el cian.
        if(traceEdges.length){
-         routes.routes=[];drawNetwork();updateNearby();
+         routes.routes=zafiroDoc.legs.map(function(e){return {
+           id:e.id,from:e.from,to:e.to,waypoints:e.waypoints,hexes:e.seaHexes
+         };});
+         drawNetwork();updateNearby();
          q('ae-naval-metrics').textContent=
            traceEdges.length+' tramos cartografiados por el autor · '+traceAnchors.size+
-           ' escalas vinculadas (incluye Dulcesidra y Comarca Esmeralda).';
+           ' escalas vinculadas, incluidos Marina, Guardiavieja, Dulcesidra y Comarca Esmeralda.';
          return;
        }
        rebuildSeaCorridors();
@@ -786,7 +869,7 @@
      q('ae-naval-toggle-network').addEventListener('change',function(e){state.showNetwork=e.target.checked;setVisible();});
      plotZones();drawPorts();drawVerifiedRivers();drawTracedNetwork();drawTracedEmbarkations();setVisible();
      // Public API for other modules, deliberately read-only for region and water data.
-     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014'),rhorilenHarborReady:!!rhorilenDock,rhorilenMappedHexagons:rhorilenDock?rhorilenDock.extraHexagons.length:0,ennorDirectRoutes:ennorDoc.legs.length,newHarborAccess:Object.fromEntries(['place-060','place-306'].map(function(id){var a=traceAnchors.get(id);return [id,{linked:!!a,distancePx:a?+a.distance.toFixed(1):null}];}))};}};
+     window.__AETERNALIS_SUPERMAPA_NAVAL__={version:VERSION,map:map,toggle:function(){button.click();},getState:function(){return Object.assign({},state);},getSummary:function(){return {hexagons:water.cells.length,otherWaterHexagons:surfaceWater.length,regions:zones.regions.length,connections:routes.routes.length,authorTracedEdges:traceEdges.length,authorTracedPortAnchors:traceAnchors.size,ports:ports.length,verifiedRiverSegments:verifiedRiverSegments.length,riverMouthReady:!!anchorById.get('place-014'),rhorilenHarborReady:!!rhorilenDock,rhorilenMappedHexagons:rhorilenDock?rhorilenDock.extraHexagons.length:0,ennorDirectRoutes:ennorDoc.legs.length,zafiroDirectRoutes:zafiroDoc.legs.length,zafiroHarborAccess:Object.fromEntries(['place-055','place-057'].map(function(id){return [id,{linked:zafiroDocks.has(id)}];})),newHarborAccess:Object.fromEntries(['place-060','place-306'].map(function(id){var a=traceAnchors.get(id);return [id,{linked:!!a,distancePx:a?+a.distance.toFixed(1):null}];}))};}};
      // Optional deep-link: ?naval=1 opens the maritime chart directly.
      if(new URLSearchParams(window.location.search).get('naval')==='1'){state.active=true;setVisible();ensureSeaCorridors();}
    }).catch(function(err){console.error('[Supermapa Naval]',err);window.__AETERNALIS_SUPERMAPA_NAVAL_LOADER__=false;});

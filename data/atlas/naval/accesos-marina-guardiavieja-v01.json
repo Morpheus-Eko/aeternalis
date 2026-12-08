@@ -1,0 +1,131 @@
+{
+  "schema": "aeternalis-accesos-costas-zafiro-v1",
+  "revision": "2026-12-08-marina-guardiavieja",
+  "sourceGraphRevision": "2026-11-30-trazado-actualizado-autor-mapa-nelson-1-1",
+  "sourceWaterRevision": "2026-11-28-mapa-nelson-1-1",
+  "coordinateSystem": "pixeles_logicos_atlas_2048x1571",
+  "description": "Ramales locales entre los puertos cartografiados de Marina y Guardiavieja y el corredor cian existente. No crea nuevos puertos, ni altera sus marcadores o rutas previas.",
+  "harbors": [
+    {
+      "id": "place-055",
+      "name": "Marina",
+      "start": [
+        1200,
+        805
+      ],
+      "joinHint": [
+        1200,
+        788
+      ],
+      "maxJoinDistancePx": 1,
+      "waypoints": [
+        [
+          1200,
+          805
+        ],
+        [
+          1189.99575,
+          800.20462
+        ],
+        [
+          1203.9957,
+          792.12174
+        ],
+        [
+          1200,
+          788
+        ]
+      ],
+      "waterHexes": [
+        [
+          85,
+          7
+        ],
+        [
+          86,
+          6
+        ]
+      ],
+      "status": "acceso_de_mar_por_hexagonos",
+      "description": "Marina enlaza con el corredor cian al sur de Puerto de la Luna por dos hexágonos de mar. El primer punto del ramal corresponde al marcador original de la ciudad."
+    },
+    {
+      "id": "place-057",
+      "name": "Guardiavieja",
+      "start": [
+        1320,
+        738
+      ],
+      "joinHint": [
+        1312.5,
+        733.5
+      ],
+      "maxJoinDistancePx": 1,
+      "waypoints": [
+        [
+          1320,
+          738
+        ],
+        [
+          1312.5,
+          733.5
+        ]
+      ],
+      "waterHexes": [],
+      "status": "acceso_corto_al_trazado_cian",
+      "description": "Guardiavieja, fortín marítimo con pequeña flota, enlaza con la línea cian dibujada a 8,75 píxeles de su marcador. El estuario es estrecho para la resolución de la máscara de hexágonos, por lo que no se crean falsos enlaces entre celdas."
+    }
+  ],
+  "legs": [
+    {
+      "id": "zafiro-marina-puerto-luna",
+      "from": "place-055",
+      "to": "place-054",
+      "waterHexes": [
+        [
+          85,
+          7
+        ],
+        [
+          85,
+          6
+        ],
+        [
+          86,
+          5
+        ]
+      ],
+      "waypoints": [
+        [
+          1200,
+          805
+        ],
+        [
+          1189.99575,
+          800.20462
+        ],
+        [
+          1189.99575,
+          784.03887
+        ],
+        [
+          1203.9957,
+          775.95599
+        ],
+        [
+          1207,
+          774
+        ]
+      ],
+      "seaHexes": 2,
+      "kind": "enlace_local_por_mar",
+      "description": "Acceso costero directo desde Marina hasta Puerto de la Luna, dos aristas de mar comprobadas sobre la máscara roja."
+    }
+  ],
+  "notes": [
+    "Marina y Guardiavieja ya figuran como localidades y escalas existentes en el Atlas.",
+    "Guardiavieja sustituye al nombre Puerto Miel mencionado por error; ni Puerto Miel ni Bosquemiel forman parte de esta modificación.",
+    "No se modifica el grafo cian original ni su estadística de nodos y aristas.",
+    "Las conexiones funcionan en ambos sentidos y se integran en los recorridos hacia otros puertos."
+  ]
+}
