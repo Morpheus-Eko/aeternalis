@@ -21,7 +21,7 @@ Música opcional mediante `data-yt="ID_DEL_VIDEO"`: botón lateral Play/Pausa in
 
 ## Atlas general: ciudades y conflictos · 122 páginas
 
-Revisión integral del **foro Aeternalis** basada en el «Esquema Personalizacion Ciudades y Conflicto»: 116 localidades, 92 fichas cívicas nuevas, 22 regiones, gobiernos, instituciones, leyes, PNJ, historias y costumbres. Las áreas ya desarrolladas no se han sustituido por formularios antiguos. Se preservan geometría y rutas existentes.
+Edición territorial unificada del **foro Aeternalis** basada en el «Esquema Personalizacion Ciudades y Conflicto»: 116 localidades, 92 fichas cívicas nuevas, 22 regiones, gobiernos, instituciones, leyes, PNJ, historias y costumbres. La versión integra crónicas, instituciones, costumbres y personajes como contenido propio de Aeternalis. Se preservan geometría y rutas existentes.
 
 - [Criterios, cobertura y procedencia](docs/ATLAS_ESQUEMA_CIUDADES_2026_12_08.md)
 - [Contextos documentales por localidad](data/atlas/fuentes/esquema-ciudades-contextos-2026-12-08.json)
@@ -30,7 +30,7 @@ Revisión integral del **foro Aeternalis** basada en el «Esquema Personalizacio
 
 ## Atlas de Ennor y Eirae · revisión territorial de diciembre de 2026
 
-Eirae y las otras tres localidades nórin se incorporan al **Supermapa** con fichas actualizadas, gobierno de la República Democrática de Ennor, Confederación de las Tres Hojas, cinco distritos de Eirae, instituciones, leyes, PNJ y costumbres. Las zonas rurales reciben desarrollos editoriales rotulados como tales; la geometría y las rutas originales permanecen inalteradas.
+Eirae y las otras tres localidades nórin se incorporan al **Supermapa** con fichas actualizadas, gobierno de la República Democrática de Ennor, Confederación de las Tres Hojas, cinco distritos de Eirae, instituciones, leyes, PNJ y costumbres. Las fichas de Ennor y sus zonas rurales presentan sus instituciones, personajes y costumbres como parte de la ambientación vigente; la cartografía original se conserva.
 
 - [Documentación y criterio de integración](docs/ATLAS_ENNOR_EIRAE_2026_12_08.md)
 - [Fuente narrativa conservada](docs/fuentes/ENNOR_EIRAE_TEXTO_FUENTE_2026_12_08.md)
