@@ -7,13 +7,13 @@
   host.dataset.aetBibliotecaBoot='loading';
   var DEFAULT_BASE='https://morpheus-eko.github.io/aeternalis/biblioteca/';
   var BASE=String(window.AETERNALIS_BIBLIOTECA_BASE||DEFAULT_BASE).replace(/\/?$/, '/');
-  var REVISION='1.4.10';
+  var REVISION='1.4.12';
   var resource=function(path){return BASE+path+'?v='+encodeURIComponent(REVISION);};
   // Mantener el CSS por separado. Se carga expresamente el corrector de
   // láminas al final, aun si un maestro antiguo inyectó estilos obsoletos.
   var plateStyles=document.createElement('link');
   plateStyles.rel='stylesheet';
-  plateStyles.id='ae-biblioteca-placas-v1410';
+  plateStyles.id='ae-biblioteca-placas-v1412';
   plateStyles.href=resource('css/laminas-v148.css');
   (document.head||document.documentElement).appendChild(plateStyles);
   function loadScript(path,id){
@@ -43,11 +43,11 @@
       main.dataset.aetAssetsBase=BASE;
       main.querySelectorAll('[src^="assets/"]').forEach(function(img){img.setAttribute('src',BASE+img.getAttribute('src'));});
       host.replaceChildren(main);
-      return loadScript('js/contenido.js','ae-biblioteca-contenido-v1410');
+      return loadScript('js/contenido.js','ae-biblioteca-contenido-v1412');
     })
     .then(function(){
       if(!window.AET_CODEX_DATA || !Array.isArray(window.AET_CODEX_DATA.tomes))throw new Error('Índice no disponible');
-      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v1410');
+      return loadScript('js/biblioteca.js','ae-biblioteca-motor-v1412');
     })
     .then(function(){
       if(!host.querySelector('#aet-biblioteca[data-ready="true"]'))throw new Error('La Biblioteca no inició');
