@@ -1915,12 +1915,17 @@
       {
         "tome": "atlas",
         "entry": "elenya-place-073",
-        "title": "Ris’Veridan"
+        "title": "Ris'Veridan"
       },
       {
         "tome": "atlas",
         "entry": "elenya-place-078",
         "title": "Atalaya Éyniri"
+      },
+      {
+        "tome": "atlas",
+        "entry": "elenya-santuario-erendil",
+        "title": "Santuario Erendil"
       },
       {
         "tome": "bestiario",
@@ -1990,7 +1995,7 @@
       {
         "tome": "atlas",
         "entry": "elenya-place-073",
-        "title": "Ris’Veridan"
+        "title": "Ris'Veridan"
       },
       {
         "tome": "atlas",
@@ -2384,7 +2389,7 @@
       {
         "tome": "atlas",
         "entry": "elenya-place-073",
-        "title": "Ris’Veridan"
+        "title": "Ris'Veridan"
       },
       {
         "tome": "atlas",
@@ -3553,6 +3558,44 @@
         "section": "localidades"
       }
     ],
+    "atlas:piratas": [
+      {
+        "tome": "atlas",
+        "entry": "piratas-place-061",
+        "title": "Puerto Ramera"
+      },
+      {
+        "tome": "atlas",
+        "entry": "piratas-place-062",
+        "title": "Costa Sangrienta"
+      },
+      {
+        "tome": "atlas",
+        "entry": "piratas-place-063",
+        "title": "Bahía Kraken"
+      }
+    ],
+    "atlas:piratas-place-061": [
+      {
+        "tome": "atlas",
+        "entry": "piratas",
+        "title": "Archipiélago de los Esclavos"
+      }
+    ],
+    "atlas:piratas-place-062": [
+      {
+        "tome": "atlas",
+        "entry": "piratas",
+        "title": "Archipiélago de los Esclavos"
+      }
+    ],
+    "atlas:piratas-place-063": [
+      {
+        "tome": "atlas",
+        "entry": "piratas",
+        "title": "Archipiélago de los Esclavos"
+      }
+    ],
     "atlas:seriasak": [
       {
         "tome": "razas",
@@ -3608,6 +3651,21 @@
         "tome": "atlas",
         "entry": "seriasak-place-106",
         "title": "Lothien"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-lagoluna",
+        "title": "Lagoluna"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-cumbres-gath-norte",
+        "title": "Cumbres de Gath (Norte)"
+      },
+      {
+        "tome": "atlas",
+        "entry": "seriasak-cumbres-gath-sur",
+        "title": "Cumbres de Gath (Sur)"
       },
       {
         "tome": "historia",
@@ -5998,7 +6056,7 @@
       {
         "tome": "atlas",
         "entry": "elenya-place-073",
-        "title": "Ris’Veridan"
+        "title": "Ris'Veridan"
       },
       {
         "tome": "atlas",
@@ -6713,7 +6771,7 @@
       {
         "tome": "atlas",
         "entry": "ennor",
-        "title": "Ennor"
+        "title": "República Democrática de Ennor"
       },
       {
         "tome": "atlas",
@@ -6943,6 +7001,6 @@
       }
     ]
   },
-  "nodeCount": 339,
-  "edgeCount": 1230
+  "nodeCount": 347,
+  "edgeCount": 1240
 }

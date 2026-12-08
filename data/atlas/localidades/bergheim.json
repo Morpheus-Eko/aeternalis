@@ -47,7 +47,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo nordic: 10×10 píxeles, área=94, relleno=0.94",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2.2
+    "revisionDelta": 2.2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-008",
@@ -97,7 +100,10 @@
     "symbolType": "capital",
     "symbolNote": "Estrella identificada visualmente sobre el mapa",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 39.1
+    "revisionDelta": 39.1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-009",
@@ -143,7 +149,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 7×7 píxeles, área=40, relleno=0.82",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 5.1
+    "revisionDelta": 5.1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-010",
@@ -189,7 +198,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo nordic: 9×9 píxeles, área=81, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2.2
+    "revisionDelta": 2.2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-011",
@@ -197,14 +209,14 @@
     "x": 465,
     "y": 537,
     "faction": "nordic",
-    "description": "",
-    "population": "",
-    "climate": "",
-    "biome": "",
-    "race": "",
-    "loreStatus": "pendiente",
+    "description": "Paso de Lory’ell pertenece a Bergheim · Montañas Guardianas. En su entorno de desfiladeros, roquedos y túneles conviven refugios de paso y portones vigilados, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.\n\nLa subsistencia local depende de protección y cartografía de rutas, además de forjas y enseñanza militar. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardapasos, exploradores y Hersir, particularmente cuando se aproxima los aludes, el bloqueo de pasos y la competencia por recursos.\n\nSus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Paso de Lory’ell se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 9.600 habitantes (estimación editorial)",
+    "climate": "Frío de alta montaña",
+    "biome": "Desfiladeros, roquedos y túneles",
+    "race": "Montaraces",
+    "loreStatus": "parcial",
     "regionId": "bergheim-guardianas",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Paso de Lory’ell",
     "coordinateStatus": "provisional",
     "extraFacts": [
@@ -219,7 +231,8 @@
     "symbolType": "no_mostrado",
     "symbolNote": "Paso de montaña / topónimo",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-013",
@@ -265,7 +278,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo nordic: 9×10 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-015",
@@ -365,7 +381,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo nordic: 9×10 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 21.2
+    "revisionDelta": 21.2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-017",
@@ -380,7 +399,7 @@
     "race": "Montaraces",
     "loreStatus": "actualizado",
     "regionId": "bergheim-mar",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Grimtar",
     "curiosities": [],
     "sourceTitle": "Grimskar",
@@ -414,7 +433,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 11×9 píxeles, área=45, relleno=0.45",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 13.5
+    "revisionDelta": 13.5,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-018",
@@ -464,7 +486,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 8×7 píxeles, área=43, relleno=0.77",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-019",
@@ -514,7 +539,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo blue: 10×10 píxeles, área=100, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 17
+    "revisionDelta": 17,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-020",
@@ -560,7 +588,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 7×7 píxeles, área=41, relleno=0.84",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2.2
+    "revisionDelta": 2.2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-021",
@@ -610,7 +641,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 7×8 píxeles, área=41, relleno=0.73",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1.4
+    "revisionDelta": 1.4,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-022",
@@ -660,7 +694,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 7×7 píxeles, área=40, relleno=0.82",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 19.6
+    "revisionDelta": 19.6,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-023",
@@ -675,7 +712,7 @@
     "race": "Montaraces",
     "loreStatus": "actualizado",
     "regionId": "bergheim-guardianas",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Maldra",
     "curiosities": [],
     "sourceTitle": "Haldra",
@@ -709,7 +746,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 7×7 píxeles, área=40, relleno=0.82",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-024",
@@ -717,14 +757,14 @@
     "x": 193,
     "y": 753,
     "faction": "nordic",
-    "description": "",
-    "population": "",
-    "climate": "",
-    "biome": "",
-    "race": "",
-    "loreStatus": "pendiente",
+    "description": "Rhunorat pertenece a Bergheim · Montañas de las Bestias. En su entorno de cumbres nevadas, cotos de caza y mesetas conviven senderos de caza y refugios entre los clanes del sur, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de caza mayor y curtidos, además de cría de huargos, alces y lobos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guerreros de clan y maestros de caza, particularmente cuando se aproxima las bestias salvajes y las disputas sobre territorios de caza.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Rhunorat se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.800 habitantes (estimación editorial)",
+    "climate": "Frío alpino",
+    "biome": "Cumbres nevadas, cotos de caza y mesetas",
+    "race": "Montaraces",
+    "loreStatus": "parcial",
     "regionId": "bergheim-bestias",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Rhunorat",
     "coordinateStatus": "provisional",
     "extraFacts": [
@@ -738,7 +778,8 @@
     "symbolType": "por_verificar",
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-100",
@@ -788,7 +829,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo blue: 8×8 píxeles, área=33, relleno=0.52",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-101",
@@ -834,7 +878,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo nordic: 8×7 píxeles, área=43, relleno=0.77",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 12.2
+    "revisionDelta": 12.2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-102",
@@ -884,6 +931,9 @@
     "symbolType": "especial",
     "symbolNote": "Punto especial reactivado a petición del autor; coordenadas pendientes de comprobación cartográfica fina",
     "cartographyReview": "visible_pendiente_revision_icono",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   }
 ]

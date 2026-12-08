@@ -5,12 +5,19 @@
     "kingdom": "kargast",
     "rgb": "182,128,80",
     "points": "33,45 768,45 774,140 728,214 705,273 531,323 423,317 357,370 281,372 190,341 99,378 30,364",
-    "description": "",
+    "description": "Grandes corredores de nieve, hielo y roca, con ciudades parcialmente excavadas en la montaña, minas de metal y pasos que solo los guías enanos conocen con seguridad.\n\nLos Gran Martillos y capataces organizan caminos y trabajo de cantera; los rumores sobre Nox, monolitos y galerías profundas mantienen a estudiosos y guardias en alerta.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Grandes corredores de nieve,  hielo y roca,  con ciudades parcialmente excavadas en la montaña",
+      "resources": "minería, forja y galerías",
+      "threats": "frío extremo, derrumbes y exploraciones subterráneas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "kargast-rocas",
@@ -18,12 +25,19 @@
     "kingdom": "kargast",
     "rgb": "188,134,94",
     "points": "768,45 1138,45 1115,153 982,170 912,241 840,243 799,331 728,331 705,273 728,214 774,140",
-    "description": "",
+    "description": "Macizos rocosos y tramas de túneles con fortalezas, puestos de tránsito y centros de comercio mineral. Los pasos elevados conectan escarpes y asentamientos dispersos.\n\nEn Vruhm y sus vecindades la circulación de mercancías requiere guías experimentados. Las autoridades del Gran Martillo vigilan entradas no autorizadas a la red de galerías.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Macizos rocosos y tramas de túneles con fortalezas,  puestos de tránsito y centros de comercio mineral. Los pasos elevados conectan escarpes y asentamientos dispersos.",
+      "resources": "comercio de minerales, hierro y canteras",
+      "threats": "contrabando y rutas de túneles sin registrar",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "kargast-valle",
@@ -31,12 +45,19 @@
     "kingdom": "kargast",
     "rgb": "208,165,108",
     "points": "417,318 523,315 652,306 728,320 733,503 683,538 613,519 537,476 461,470 404,425 361,379",
-    "description": "",
+    "description": "Un amplio corredor montañoso con terrenos de cultivo, riberas y pasos comerciales hacia Ávalon. Las viviendas y galerías enanas conviven con pequeñas explotaciones agrícolas.\n\nLa orfebrería, la cría de bestias de carga y el intercambio con poblaciones humanas hacen del valle la zona más abierta de Kargast.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Un amplio corredor montañoso con terrenos de cultivo,  riberas y pasos comerciales hacia Ávalon. Las viviendas y galerías enanas conviven con pequeñas explotaciones agrícolas.",
+      "resources": "orfebrería, huertos y comercio",
+      "threats": "crecidas, túneles olvidados y disputa por las rutas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "bergheim-ventisca",
@@ -44,12 +65,19 @@
     "kingdom": "bergheim",
     "rgb": "143,185,220",
     "points": "35,375 109,376 197,334 288,375 360,379 399,432 358,499 328,540 252,543 177,566 52,584 30,544",
-    "description": "",
+    "description": "Bosques fríos y cordilleras bajo nevadas intensas unen Rabbenjorg, Vargheim y Ulfvik. Los clanes conservan talleres, patios de caza y santuarios de antepasados.\n\nLa Sangre Heroica y el Lífsátt organizan auxilio mutuo, defensa de rutas y las obligaciones de las casas durante el invierno.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Bosques fríos y cordilleras bajo nevadas intensas unen Rabbenjorg,  Vargheim y Ulfvik. Los clanes conservan talleres,  patios de caza y santuarios de antepasados.",
+      "resources": "madera, caza, forja y memoria ritual",
+      "threats": "ventiscas, derrumbes y reparto de recursos",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "bergheim-guardianas",
@@ -57,12 +85,19 @@
     "kingdom": "bergheim",
     "rgb": "130,169,179",
     "points": "358,379 405,428 460,467 532,479 611,522 690,534 733,505 755,537 716,620 642,646 564,616 493,582 446,531 364,510 326,537 357,500",
-    "description": "",
+    "description": "Pasos profundos, fortalezas y minas constituyen el eje terrestre de Bergheim. Jorundathr coordina rutas, Fjellgard defiende las entradas y Fjjord sostiene las grandes forjas.\n\nLos guardapasos y jinetes de huargo mantienen caminos abiertos durante el invierno. Las Cavernas de Varnok custodian explotaciones rúnicas y antiguos sellos.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Pasos profundos,  fortalezas y minas constituyen el eje terrestre de Bergheim. Jorundathr coordina rutas,  Fjellgard defiende las entradas y Fjjord sostiene las grandes forjas.",
+      "resources": "armamento, rutas y minería de Nox",
+      "threats": "cierres de caminos y disputas por suministros",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "bergheim-bestias",
@@ -70,12 +105,19 @@
     "kingdom": "bergheim",
     "rgb": "155,145,183",
     "points": "30,587 176,564 252,541 326,538 367,516 446,534 487,585 566,616 564,716 519,743 460,767 423,796 382,807 340,843 253,826 159,813 86,820 33,775",
-    "description": "",
+    "description": "Cordillera salvaje de cotos de caza, corrales y grandes criaturas. Skaldal, Valgard y Valstath mantienen tradiciones distintas en el trato con las bestias.\n\nSus clanes combinan cacerías consagradas, crianza de monturas y ritos de las Pieles Juradas. Los recursos de las manadas son vitales para las otras Montañas.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Cordillera salvaje de cotos de caza,  corrales y grandes criaturas. Skaldal,  Valgard y Valstath mantienen tradiciones distintas en el trato con las bestias.",
+      "resources": "caza, crianza de huargos y curtidos",
+      "threats": "depredadores y conflictos sobre la posesión de animales",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "bergheim-mar",
@@ -83,12 +125,19 @@
     "kingdom": "bergheim",
     "rgb": "119,198,199",
     "points": "566,616 642,646 716,619 759,541 843,531 884,578 875,710 839,760 768,767 716,740 649,707 566,713",
-    "description": "",
+    "description": "Fiordos y bahías rocosas concentran los puertos de Vatnar, Torvask, Grimskar y otras comunidades marinas de Bergheim.\n\nLas ciudades compiten por astilleros, tripulaciones, contratos y comercio, mientras el Juramento del Ancla mantiene la neutralidad de Torvask dentro de la bahía.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Fiordos y bahías rocosas concentran los puertos de Vatnar,  Torvask,  Grimskar y otras comunidades marinas de Bergheim.",
+      "resources": "navegación, astilleros, comercio y corsarios",
+      "threats": "tormentas y rivalidades entre capitanes",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-reeve",
@@ -96,12 +145,19 @@
     "kingdom": "avalon",
     "rgb": "155,195,142",
     "points": "831,144 948,141 1070,149 1267,165 1271,305 1241,355 1215,412 1183,447 1114,487 1009,496 889,505 809,440 795,340 839,253",
-    "description": "",
+    "description": "Ducado situado junto a La Cicatriz y a los confines de Kargast, atravesado por el Bosque Lluvioso y el curso del río Reeve. Sus pueblos trabajan madera, pesca y caravanas.\n\nLa corte de Alto Reeve, el Colegio de Bardos, los puestos del bosque y los puertos costeros administran una frontera de intercambio continuo. Las tribus Konawe, Cozari y Nakozi mantienen distintas relaciones con los pueblos vecinos.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Ducado situado junto a La Cicatriz y a los confines de Kargast,  atravesado por el Bosque Lluvioso y el curso del río Reeve. Sus pueblos trabajan madera,  pesca y caravanas.",
+      "resources": "maderas nobles, arte y comercio",
+      "threats": "tensiones forestales, incursiones y riesgos de La Cicatriz",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-llanuras",
@@ -109,12 +165,19 @@
     "kingdom": "avalon",
     "rgb": "223,197,122",
     "points": "1267,165 1478,190 1558,173 1616,211 1564,372 1514,426 1432,487 1244,517 1115,488 1180,443 1217,414 1271,303",
-    "description": "",
+    "description": "Amplia tierra de siembras, prados y caminos del río Hylain. Archlond y sus fortalezas forman el corazón de la caballería ducal y de los envíos de alimento a Fortaleza del Alba.\n\nLas grandes escuelas de caballería, huertos, viñedos y puertos fluviales sostienen la economía. Sus gobernantes se enorgullecen del servicio militar a la familia imperial.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Amplia tierra de siembras,  prados y caminos del río Hylain. Archlond y sus fortalezas forman el corazón de la caballería ducal y de los envíos de alimento a Fortaleza del Alba.",
+      "resources": "ganadería, grano y caballería",
+      "threats": "rivalidades con Reeve, plagas agrícolas y rutas expuestas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-bosqueniebla",
@@ -122,13 +185,20 @@
     "kingdom": "avalon",
     "rgb": "114,166,150",
     "points": "1503,145 1521,150 1545,154 1568,151 1593,155 1616,146 1644,140 1675,143 1692,155 1720,156 1742,165 1766,171 1780,181 1773,191 1758,204 1733,211 1709,225 1683,238 1653,255 1626,266 1602,271 1583,289 1556,291 1540,275 1529,253 1524,232 1517,210 1511,187 1504,161",
-    "description": "",
+    "description": "Bosques húmedos y escarpes cubiertos por nieblas que ocultan caminos y puertos. Los mineros trabajan carbón, madera negra y Piedra Umbra a través de una red de enclaves.\n\nLa población combina la vigilancia religiosa con viejas costumbres de caza, supersticiones y disputas por peajes. El Puerto del Ahogado y Lothom conectan las rutas del bosque con el litoral.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1498,142 1520,132 1562,123 1610,114 1666,111 1710,105 1755,118 1788,138 1791,171 1771,190 1743,201 1713,221 1686,247 1652,272 1622,283 1598,296 1566,279 1546,248 1518,219 1502,192",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Bosques húmedos y escarpes cubiertos por nieblas que ocultan caminos y puertos. Los mineros trabajan carbón,  madera negra y Piedra Umbra a través de una red de enclaves.",
+      "resources": "minería, madera negra y puertos",
+      "threats": "desapariciones, contrabando y tensiones eclesiásticas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-isla-negra",
@@ -136,13 +206,20 @@
     "kingdom": "avalon",
     "rgb": "143,165,189",
     "points": "1659,306 1681,296 1708,290 1730,291 1754,306 1774,326 1765,344 1742,355 1719,362 1699,358 1678,367 1656,360 1639,343 1649,322",
-    "description": "",
+    "description": "Isla rocosa y defensiva sobre el Estrecho Brumoso, atravesada por guarniciones, torres y depósitos vinculados al comercio marítimo.\n\nFuerte Elyssfor gobierna las entradas de la zona y comparte vínculos nobiliarios con Puerto del Ahogado; el cobro de tributos condiciona el tráfico de barcos.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1610,312 1645,289 1681,277 1707,261 1746,249 1777,255 1807,270 1792,289 1759,303 1722,311 1688,331 1660,354 1637,361 1618,343",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Isla rocosa y defensiva sobre el Estrecho Brumoso,  atravesada por guarniciones,  torres y depósitos vinculados al comercio marítimo.",
+      "resources": "peajes, cobre y estaño",
+      "threats": "piratas, temporales y rivalidades de la nobleza",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-isla-reina",
@@ -150,13 +227,20 @@
     "kingdom": "avalon",
     "rgb": "187,145,192",
     "points": "1820,101 1838,94 1862,93 1880,101 1908,108 1926,122 1930,147 1920,169 1913,189 1888,198 1861,196 1841,184 1825,186 1809,180 1808,158 1810,136 1816,119",
-    "description": "",
+    "description": "Costas frías y puertos aislados cuyos habitantes dependen de navegación, pesca y la llegada de convoyes. Las corrientes oceánicas limitan el tráfico en temporadas difíciles.\n\nPuerto Elizabeth evoca la historia de una reina exploradora; en torno a Torres Viejas sobreviven relatos de prisiones y maravillas de mar.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1773,39 1822,36 1875,48 1901,73 1924,107 1915,150 1913,191 1897,217 1864,217 1826,206 1787,207 1760,182 1759,150 1755,116 1759,78",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Costas frías y puertos aislados cuyos habitantes dependen de navegación,  pesca y la llegada de convoyes. Las corrientes oceánicas limitan el tráfico en temporadas difíciles.",
+      "resources": "pesca y puertos insulares",
+      "threats": "piratería y aislamiento",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-zafiro-norte",
@@ -164,13 +248,20 @@
     "kingdom": "avalon",
     "rgb": "223,183,127",
     "points": "1126,560 1144,546 1168,546 1191,545 1215,553 1245,553 1264,548 1296,535 1324,527 1354,536 1385,530 1408,522 1427,514 1446,529 1451,549 1443,578 1455,603 1468,626 1468,654 1470,684 1450,703 1422,700 1393,709 1362,723 1326,712 1302,696 1272,702 1248,713 1223,724 1191,720 1166,731 1144,714 1131,693 1112,686 1100,664 1092,630 1100,606 1116,586",
-    "description": "",
+    "description": "Laderas volcánicas, puertos blancos y colinas de cultivo sostienen la mitad septentrional de Isla Zafiro. Puerto del Sol es uno de los centros navales del Imperio.\n\nLa Compañía Solaria y las defensas de Kárdalos custodian el paso entre mares. Las ceremonias de Shadya y los movimientos de los volcanes forman parte de la vida insular.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1147,513 1371,500 1472,563 1541,635 1493,707 1400,704 1308,693 1241,693 1150,643 1115,591",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Laderas volcánicas,  puertos blancos y colinas de cultivo sostienen la mitad septentrional de Isla Zafiro. Puerto del Sol es uno de los centros navales del Imperio.",
+      "resources": "astilleros, pesca, comercio y navegación",
+      "threats": "vulcanismo y ataques piratas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "avalon-zafiro-sur",
@@ -178,13 +269,20 @@
     "kingdom": "avalon",
     "rgb": "209,164,105",
     "points": "1154,714 1173,718 1193,719 1214,723 1236,738 1259,742 1278,733 1306,730 1330,727 1353,733 1382,748 1402,770 1403,790 1393,805 1371,814 1341,821 1305,823 1278,813 1252,801 1226,790 1205,782 1180,784 1165,776 1156,755",
-    "description": "",
+    "description": "La costa meridional es más abierta a mercaderes y viajeros de diferentes pueblos que otros dominios de Ávalon. Puerto de la Luna y Marina son nodos esenciales entre Isla Zafiro y Ennor.\n\nLas alianzas mercantiles, las academias de alquimia y las patrullas del Bosquemiel conviven con la atención creciente que el poder imperial presta a los contactos con pueblos extranjeros.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1239,701 1302,693 1399,704 1491,705 1508,782 1440,825 1359,837 1249,826 1180,792 1136,713",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "La costa meridional es más abierta a mercaderes y viajeros de diferentes pueblos que otros dominios de Ávalon. Puerto de la Luna y Marina son nodos esenciales entre Isla Zafiro y Ennor.",
+      "resources": "comercio, apicultura y mar",
+      "threats": "piratería y vigilancia inquisitorial",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "isilme-fallenor",
@@ -192,12 +290,19 @@
     "kingdom": "isilme",
     "rgb": "188,169,143",
     "points": "39,811 174,805 294,801 385,798 470,776 520,831 475,945 454,1046 414,1156 269,1166 141,1105 42,1116",
-    "description": "",
+    "description": "Meseta arbolada y elevada con ciudades élficas, caminos ceremoniales y fortalezas que conectan el territorio con los pasos del norte.\n\nLas Casas de Isilme, la figura de la Voz y los grandes archivos de linaje ordenan las relaciones entre ciudades y custodian los saberes de su pueblo.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Meseta arbolada y elevada con ciudades élficas,  caminos ceremoniales y fortalezas que conectan el territorio con los pasos del norte.",
+      "resources": "oficios refinados, rutas y erudición",
+      "threats": "intrigas dinásticas y protección de pasos",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "isilme-galanor",
@@ -205,12 +310,19 @@
     "kingdom": "isilme",
     "rgb": "152,195,162",
     "points": "475,795 576,801 707,807 736,949 669,1066 636,1177 499,1195 416,1156 455,1054 479,945 520,829",
-    "description": "",
+    "description": "Praderas abiertas, bosques y murallas monumentales componen una región de defensa y comercio. En Ifnolir se encuentra uno de los bastiones más militarizados de todo Isilme.\n\nLos caminos entre Rhori’len, Kale, Cyn’dorei y las ciudades de montaña reúnen viajeros, comerciantes y custodios de rutas. Persisten tensiones por la caza y los movimientos antiesclavistas.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Praderas abiertas,  bosques y murallas monumentales componen una región de defensa y comercio. En Ifnolir se encuentra uno de los bastiones más militarizados de todo Isilme.",
+      "resources": "caza, ferias y guardia fronteriza",
+      "threats": "conflictos de cotos, esclavitud y rutas fortificadas",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "isilme-ithariamil",
@@ -218,12 +330,19 @@
     "kingdom": "isilme",
     "rgb": "167,198,184",
     "points": "141,1113 267,1171 411,1157 498,1198 630,1183 725,1139 787,1242 781,1404 705,1441 531,1407 394,1394 244,1357 156,1309 106,1227",
-    "description": "",
+    "description": "El valle sigue un sistema de ríos, litorales y bosques antiguos, con bahías que permiten transportar provisiones y conectar poblaciones de Isilme.\n\nLas comunidades mantienen jardines, rutas acuáticas, puentes y caminos arbolados. Los registros de navegación y de los pasos terrestres se custodian en casas de la Voz.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "El valle sigue un sistema de ríos,  litorales y bosques antiguos,  con bahías que permiten transportar provisiones y conectar poblaciones de Isilme.",
+      "resources": "silvicultura, navegación y oficios élficos",
+      "threats": "crecidas y control del tránsito marítimo",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "ennor",
@@ -244,12 +363,19 @@
     "kingdom": "elenya",
     "rgb": "184,126,156",
     "points": "1502,779 1631,758 1701,798 1871,813 1981,895 1969,1075 1854,1116 1739,1084 1623,1113 1502,1171 1396,1125 1327,1043 1350,933",
-    "description": "",
+    "description": "Territorio selvático y costero ocupado por las casas militares Surkei, marcado por fuertes, atalayas y antiguas ciudades en ruinas.\n\nSu Akari dirige la tradición marcial de las Amarant, con guardianas entrenadas para el combate, la vigilancia de senderos y la protección de las fronteras del Verdanteyl.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Territorio selvático y costero ocupado por las casas militares Surkei,  marcado por fuertes,  atalayas y antiguas ciudades en ruinas.",
+      "resources": "escuelas guerreras, guardias y rutas selváticas",
+      "threats": "ruinas peligrosas e incursiones en los pasos",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "elenya-avari",
@@ -257,12 +383,19 @@
     "kingdom": "elenya",
     "rgb": "143,200,160",
     "points": "1327,1046 1396,1121 1502,1172 1623,1108 1722,1149 1786,1283 1745,1448 1622,1554 1393,1554 1253,1430 1230,1250",
-    "description": "",
+    "description": "Región de bosques densos, ríos y claros rituales donde las Avari conocen la crianza y el comportamiento de bestias.\n\nLos santuarios y caminos exigen destreza de exploradoras y domadoras. La alianza con las Surkei y con la Confederación de las Tres Hojas permite proteger este interior selvático.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Región de bosques densos,  ríos y claros rituales donde las Avari conocen la crianza y el comportamiento de bestias.",
+      "resources": "cuidado de bestias, herbolaria y exploración",
+      "threats": "criaturas, sendas cambiantes y disputas de custodia",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "seriasak-vahirak",
@@ -270,12 +403,19 @@
     "kingdom": "seriasak",
     "rgb": "127,168,141",
     "points": "1722,1152 1849,1119 2016,1128 2016,1532 1837,1541 1775,1438 1742,1333",
-    "description": "",
+    "description": "Cotos de caza y senderos boscosos custodiados por el clan Sin’Hair Vah’Irak, célebre por sus rastreadores y cazadores.\n\nEl Bara’Ak dirige la rama patriarcal, cuyos exploradores negocian con los otros pueblos de la Confederación mientras protegen las zonas de corteza negra.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Cotos de caza y senderos boscosos custodiados por el clan Sin’Hair Vah’Irak,  célebre por sus rastreadores y cazadores.",
+      "resources": "caza, rastreo y corteza negra",
+      "threats": "talas no autorizadas y conflictos de senderos",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "seriasak-vahamay",
@@ -283,12 +423,19 @@
     "kingdom": "seriasak",
     "rgb": "118,180,167",
     "points": "1613,1403 1742,1333 1776,1436 1839,1541 1839,1554 1472,1556 1470,1527",
-    "description": "",
+    "description": "Arboledas profundas y santuarios protegidos por hechiceras, sanadoras y druidas Sin’Hair.\n\nBajo la autoridad matriarcal de la Bara’Ay, las comunidades preservan la memoria del bosque y colaboran con sus aliados de la Confederación de las Tres Hojas.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "calibración v3 (contornos sujetos a revisión manual)",
-    "geometryReview": "sin_revisar_4100"
+    "geometryReview": "sin_revisar_4100",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Arboledas profundas y santuarios protegidos por hechiceras,  sanadoras y druidas Sin’Hair.",
+      "resources": "herbolaria, druidismo y custodia del bosque",
+      "threats": "intrusiones y daño de lugares sagrados",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "piratas",
@@ -296,13 +443,20 @@
     "kingdom": "piratas",
     "rgb": "195,134,142",
     "points": "1540,589 1563,575 1602,564 1648,554 1696,560 1730,573 1760,595 1790,607 1838,621 1875,643 1910,668 1920,693 1896,718 1853,732 1813,747 1786,750 1752,733 1714,729 1684,713 1650,710 1612,698 1581,674 1560,645 1535,619",
-    "description": "",
+    "description": "Archipiélago de puertos, caletas y enclaves insulares en el que coexisten mercados clandestinos, capitanes de guerra y asentamientos fortificados.\n\nPuerto Ramera, Bahía Kraken y la Costa Sangrienta conservan pactos y rituales propios, bajo alianzas inestables que los comerciantes deben conocer antes de tocar puerto.",
     "image": "",
     "places": [],
     "loreStatus": "vigente",
     "sourceGeometry": "v1.2: trazado editorial preliminar de costa/forestación sobre imagen 2048, pendiente ratificar en raster 4100",
     "preAuditPoints": "1664,553 1807,552 1890,602 2006,663 1972,787 1799,772 1646,710",
-    "geometryReview": "refinada_preliminar"
+    "geometryReview": "refinada_preliminar",
+    "editorialSummary": {
+      "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
+      "biomes": "Archipiélago de puertos,  caletas y enclaves insulares en el que coexisten mercados clandestinos,  capitanes de guerra y asentamientos fortificados.",
+      "resources": "mercados, pesca y comercio de cautivos",
+      "threats": "rivalidades navales y ataques a embarcaciones",
+      "status": "síntesis geográfica con desarrollo editorial"
+    }
   },
   {
     "id": "ushios",

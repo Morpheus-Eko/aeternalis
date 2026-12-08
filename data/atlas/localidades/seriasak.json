@@ -5,14 +5,14 @@
     "x": 1819.4,
     "y": 1157.5,
     "faction": "elf",
-    "description": "Fedethrill figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Fedethrill, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
-    "population": "",
-    "climate": "",
+    "description": "Fedethrill es una de las principales sedes Vah’Irak, situada en rutas de bosque donde convergen partidas de caza, arqueras y rastreadores. Sus grandes árboles sostienen plataformas de reunión, depósitos de presas conservadas y caminos elevados que permiten observar sin destruir el sotobosque.\n\nEl clan celebra asambleas para delimitar terrenos de caza, enviar exploradores y mantener la red de pasos. Los talleres se especializan en arcos, fibras, cuero y herramientas ligeras que permiten largas travesías entre árboles.\n\nLa protección del bosque exige negociar con otros pueblos de la Confederación el tránsito de mercancías y la extracción de corteza negra. Los detalles urbanísticos proceden de una ampliación editorial del papel Vah’Irak.",
+    "population": "≈ 14.000 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "seriasak-vahirak",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Fedethrill",
     "curiosities": [],
     "sourceTitle": "FEDETHRILL (CAPITAL)",
@@ -35,8 +35,10 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-075",
@@ -44,14 +46,14 @@
     "x": 1649,
     "y": 1396.2,
     "faction": "elf",
-    "description": "Driadem figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Driadem, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
-    "population": "",
-    "climate": "",
+    "description": "Driadem es la gran sede de las comunidades Vah’Amay en el bosque profundo. Los recintos de culto se ordenan alrededor de arboledas antiguas, con salas de enseñanza, jardines de plantas curativas y pasos de madera sobre los arroyos.\n\nLa Bara’Ay y las maestras druídicas reciben a quienes solicitan mediación sobre santuarios, rutas de herbolaria y conflictos de conservación. Sus aprendices aprenden el cuidado de especies, el uso prudente de la magia y los acuerdos entre comunidades.\n\nLas lluvias alteran los senderos y obligan a disponer refugios para viajeros y equipos de vigilancia. La arquitectura y las prácticas específicas son desarrollo editorial.",
+    "population": "≈ 4.200 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo, lluvias regulares",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "seriasak-vahamay",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Driadem",
     "curiosities": [],
     "sourceTitle": "DRIADEM (CAPITAL)",
@@ -74,8 +76,10 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-076",
@@ -83,14 +87,14 @@
     "x": 1894,
     "y": 1408,
     "faction": "elf",
-    "description": "Ianelya figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Ianelya, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
-    "population": "",
-    "climate": "",
+    "description": "Ianelya, capital de la Unión Vah, se desarrolla entre grandes árboles y puentes de sombra, con espacios de asamblea donde las delegaciones Vah’Irak y Vah’Amay discuten acuerdos sobre protección del bosque, comercio y caminos.\n\nLos cazadores traen noticias de las fronteras y las druidas llevan registros de plantas y santuarios. La ciudad recibe comitivas de Ennor y Elenya y coordina el tránsito de maderas nobles y corteza negra bajo los acuerdos confederales.\n\nLa capital conserva la autoridad de los clanes y requiere pactar la defensa común sin reemplazar sus instituciones propias. La disposición artística de la ciudad es inferida a partir de sus funciones.",
+    "population": "≈ 94.400 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "seriasak-vahirak",
-    "kind": "Localidad o enclave",
+    "kind": "Ciudad",
     "oldName": "Ianelya",
     "curiosities": [],
     "sourceTitle": "CAPITAL: IANELYA",
@@ -113,8 +117,10 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-077",
@@ -122,14 +128,14 @@
     "x": 1841.3,
     "y": 1495.2,
     "faction": "elf",
-    "description": "Coriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Coriel, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
-    "population": "",
-    "climate": "",
+    "description": "Coriel se encuentra en una zona de bosque húmedo atravesada por pequeños cursos de agua. Sus casas se agrupan cerca de un patio de intercambio y de espacios reservados a plantas y ceremonias de las comunidades Vah’Amay.\n\nLas druidas y guardianes de senderos inspeccionan las arboledas, mantienen caminos transitables y reciben noticias de exploradores que viajan hacia Driadem. La protección de los recursos depende de turnos y pactos entre familias.\n\nEl asentamiento conserva una relación estrecha con el bosque y con los cultos del clan. Los nombres de recintos y su funcionamiento detallado son desarrollo editorial.",
+    "population": "≈ 4.200 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo, lluvias regulares",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "regionId": "seriasak-vahamay",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Cortel",
     "curiosities": [],
     "sourceTitle": "CORIEL",
@@ -152,8 +158,10 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-104",
@@ -162,15 +170,15 @@
     "x": 1883,
     "y": 1226.5,
     "faction": "elf",
-    "description": "Thyriel figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Thyriel, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
+    "description": "Thyriel se asienta en un claro de bosque antiguo, comunicado por senderos de cazadores y pequeños puentes de madera entre raíces. Sus casas se confunden con las arboledas y los espacios de intercambio se mantienen despejados solo lo imprescindible.\n\nLas familias Vah’Irak organizan la llegada de presas, las reparaciones de arcos y las expediciones de reconocimiento. Los ancianos de ruta enseñan a los jóvenes a reconocer señales de otros clanes y a evitar las zonas donde los animales crían.\n\nLos desacuerdos por los cotos y los pasos comerciales forman parte de la vida colectiva. Se trata de una ampliación editorial sin instituciones propias definidas previamente.",
     "curiosities": [],
     "regionId": "seriasak-vahirak",
-    "population": "",
-    "climate": "",
+    "population": "≈ 4.900 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
     "kind": "Localidad",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "coordinateStatus": "calibrado_en_imagen_2048",
     "sourceTitle": "THYRIEL",
     "sourceRange": [
@@ -190,8 +198,10 @@
     "cartographyReview": "precalibrado_2048",
     "revisionDelta": 17.8,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-105",
@@ -200,15 +210,15 @@
     "x": 1988.7,
     "y": 1290.4,
     "faction": "elf",
-    "description": "Dael’enor figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Irak en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Dael’enor, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
+    "description": "Dael’enor custodia uno de los corredores boscosos de la Unión Vah, donde antiguas sendas y arroyos conectan los asentamientos de cazadores. Las viviendas se agrupan en torno a patios de entrenamiento bajo las ramas.\n\nLos exploradores Vah’Irak conservan registros de huellas, rutas de manadas y temporadas de recolección. Cerca de los accesos se dispone de albergues para emisarios de las otras hojas de la Confederación.\n\nLos jefes de partida deben conciliar las necesidades de caza con la protección de los caminos comunales. La distribución de sus recintos es desarrollo editorial.",
     "curiosities": [],
     "regionId": "seriasak-vahirak",
-    "population": "",
-    "climate": "",
+    "population": "≈ 4.900 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
     "kind": "Localidad",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "coordinateStatus": "provisional",
     "sourceTitle": "DAEL’ENOR",
     "sourceRange": [
@@ -228,8 +238,10 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-106",
@@ -238,15 +250,15 @@
     "x": 1743.4,
     "y": 1416.3,
     "faction": "elf",
-    "description": "Lothien figura como localidad o enclave cartografiado de los Sin’Hair, dentro de los territorios del clan Vah’Amay en el gran bosque de Veridia. Los testimonios actuales describen para este pueblo comunidades relacionadas con la cacería, la exploración y el aprovechamiento respetuoso del bosque, pero no atribuyen a esta localidad concreta una población, un gobernante o un oficio dominante.\n\nEn Lothien, los senderos comunican los espacios de reunión con los puestos de observación, la recolección y la vida de los clanes. Los cazadores reconocen las huellas en los senderos del gran bosque Veridia, mientras las familias mantienen los caminos y los vínculos con otros asentamientos. Los trabajos del bosque incluyen la custodia de árboles, el uso ritual de plantas y los oficios de madera y fibras.",
+    "description": "Lothien es un asentamiento de arboledas sombreadas en las tierras Vah’Amay, donde los pequeños recintos de enseñanza se confunden con las raíces y los jardines rituales. Los habitantes conservan semillas, herramientas de herbolaria y archivos de estaciones.\n\nLas maestras de plantas enseñan a reconocer especies medicinales y registran los cambios de los manantiales. La vida del pueblo gira alrededor del cuidado de senderos y de la transmisión de saberes entre generaciones.\n\nLas reuniones de vecinos tratan los límites de las zonas protegidas y el paso de caravanas. Sus detalles cotidianos son inferencias editoriales.",
     "curiosities": [],
     "regionId": "seriasak-vahamay",
-    "population": "",
-    "climate": "",
+    "population": "≈ 4.900 habitantes (estimación editorial)",
+    "climate": "Bosque templado-húmedo, lluvias regulares",
     "biome": "Bosque de Veridia",
     "race": "Sinhair",
     "kind": "Localidad",
-    "loreStatus": "referencia-territorial-sin-crónica-local",
+    "loreStatus": "parcial",
     "coordinateStatus": "provisional",
     "sourceTitle": "LOTHIEN",
     "sourceRange": [
@@ -266,7 +278,9 @@
     "cartographyReview": "pendiente_4100",
     "revisionDelta": 0,
     "sourceDocuments": [
-      "Resumen de los Sinhair (Elfos del bosque).docx"
-    ]
+      "Resumen de los Sinhair (Elfos del bosque).docx",
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "ampliado-por-inferencia"
   }
 ]

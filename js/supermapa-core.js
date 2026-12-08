@@ -9,7 +9,7 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.4',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.5',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -722,6 +722,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       districts:Array.isArray(patch.districts)?patch.districts:[],
       institutions:Array.isArray(patch.institutions)?patch.institutions:[],
       ordinances:Array.isArray(patch.ordinances)?patch.ordinances:[],
+      sourceChronicles:Array.isArray(patch.sourceChronicles)?patch.sourceChronicles:[],
       editorialStatus:patch.editorialStatus||null,
     swordHouses:patch.swordHouses||null,
       generalDescription:typeof patch.generalDescription==='string'?patch.generalDescription:null,
@@ -756,6 +757,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       ['metrics','Indicadores'],['npcs','PNJ importantes'],['routes','Conexiones']
     ];
     if(civic.institutions?.length)entries.push(['institutions','Instituciones']);
+    if(civic.sourceChronicles?.length)entries.push(['local-chronicles','Crónicas documentadas']);
     if(civic.ordinances?.length)entries.push(['ordinances','Leyes y ordenanzas']);
     if(civic.customs?.length)entries.push(['customs','Costumbres y curiosidades']);
     if(civic.swordHouses?.houses?.length)entries.push(['sword-houses','Casas de la Espada']);
@@ -817,8 +819,9 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       const tension=current&&place.tension?`<h3>Conflicto característico</h3><p>${esc(place.tension)}</p>`:'';
       const curiosities=current&&place.curiosities?.length?`<h3>Datos, curiosidades y conflictos</h3>${place.curiosities.map(x=>`<p>${esc(x)}</p>`).join('')}`:'';
 
-      const sourceNote=place.editorialStatus==='desarrollo-inferido'
-        ? '<p class="ae-atlas__civic-source">Ampliación editorial inferida del territorio de Ennor; las cifras y la organización local todavía no están fijadas por el canon.</p>':'';
+      const sourceStatus=String(place.editorialStatus||'').toLowerCase();
+      const sourceNote=/inferid|inferenc/.test(sourceStatus)?
+        '<p class="ae-atlas__civic-source">Ampliación de ambientación propuesta editorialmente: los nombres, cifras y detalles inferidos aún no forman parte del canon confirmado.</p>':'';
       return `${firstImage}<div class="ae-atlas__prose">${place.id==='place-318'?'<h3>Descripción general de Kazehara</h3>':''}${prose}${aspects}${tension}${curiosities}${sourceNote}</div>`;
     }
     if(tab==='basic')return `
@@ -864,6 +867,14 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         (c.origin?'<span>Fundación · '+esc(c.origin)+'</span>':'')+'</div></header>'+blocks+
         (Array.isArray(c.founders)?'<footer class="ae-atlas__faeandir__founders">Fundadores · '+esc(c.founders.join(' · '))+'</footer>':'')+
         '</div>';
+    }
+    if(tab==='local-chronicles'&&civic.sourceChronicles?.length){
+      return '<h3>Crónicas documentadas de '+esc(place.name)+'</h3>'+
+        '<p class="ae-atlas__civic-lead">Pasajes del esquema territorial original. Los datos editoriales inferidos se indican por separado en las demás pestañas.</p>'+
+        '<div class="ae-atlas__strategic-table">'+civic.sourceChronicles.map(v=>
+          '<section class="ae-atlas__strategic-row"><h4>'+esc(v.title||'Relato')+'</h4>'+
+          '<div class="ae-atlas__prose">'+civicParagraphs(v.text||'')+'</div></section>'
+        ).join('')+'</div>';
     }
     if(tab==='institutions'&&civic.institutions?.length){
       return '<h3>Instituciones de '+esc(place.name)+'</h3>'+

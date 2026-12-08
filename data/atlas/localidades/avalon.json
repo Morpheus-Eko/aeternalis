@@ -6,13 +6,13 @@
     "y": 140,
     "faction": "human",
     "description": "En lo alto de una colina y cerca de donde nace el río Kyder se asienta un modesto pueblo fluvial, oculto entre la niebla septentrional. Colinabruma es conocido por ser receloso y misterioso, albergando distintas creencias que suelen alejarse de la vista de la iglesia. Sus habitantes llevan linternas de cristal ahumado atadas al cinturón y suelen hablar en voz muy baja, utilizando silbatos de hueso para llamarse a distancia.",
-    "population": "",
+    "population": "≈ 13.800 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Colindrama",
     "curiosities": [
       "Este pueblo no suele aceptar a desconocidos con facilidad, y es frecuente el recelo entre los mismos habitantes.",
@@ -38,7 +38,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×8 píxeles, área=46, relleno=0.72",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-027",
@@ -47,13 +50,13 @@
     "y": 134,
     "faction": "human",
     "description": "Un poblado rural rodeado de bosque y montañas donde se levanta la niebla más densa de todo el ducado (incluso más que en Colinabruma), tanto así que incluso a mediodía los habitantes deben guiarse mediante cuerdas atadas de puerta en puerta para poder desplazarse por el pueblo. En los últimos años se ha visto invadida de capitalinos y por la iglesia, debido al hallazgo de una pequeña mina de Piedra Umbra, escondida entre sus clásicas minas de carbón.",
-    "population": "",
+    "population": "≈ 13.800 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Engerfrost",
     "curiosities": [
       "La mujer más vieja y fea de Engerfrost asegura conocer la historia que habla de que en lo profundo del Bosqueniebla, protegido por las tribus de salvajes, vive un misterioso individuo conocido como el Tejedor de la Niebla, por su supuesta capacidad de volver la niebla más densa para ocultar caminos o sectores, así como de disiparla para mostrar lo desconocido o guiar a personas perdidas entre la arboleda. Esta leyenda ha vuelto a resonar con más fuerza en el ducado, principalmente en Engerfrost desde que algunos miembros del nuevo culto pagano originado en Colinabruma rumoreasen buscar al tejedor, aunque nadie sabe el por qué ¿acaso el misterioso individuo esconde algo valioso o sólo se trata de algo que la niebla intenta ocultar y sellar?"
@@ -76,7 +79,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×8 píxeles, área=42, relleno=0.75",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-028",
@@ -84,14 +90,14 @@
     "x": 1726,
     "y": 76,
     "faction": "human",
-    "description": "Es un pueblo minero de alta montaña, semi-congelado la mayor parte del año, que se ha vuelto estratégicamente fundamental, tanto económica como militarmente gracias a sus minas de Piedra Umbra.",
-    "population": "",
+    "description": "Es un pueblo minero de alta montaña, semi-congelado la mayor parte del año, que se ha vuelto estratégicamente fundamental, tanto económica como militarmente gracias a sus minas de Piedra Umbra.\n\nLa subsistencia local depende de madera negra y oficios portuarios, además de minerales, pieles y comercio marítimo. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia ducal de la Niebla y destacamentos de puerto, particularmente cuando se aproxima la niebla, el contrabando y las tensiones con la Iglesia de las Cuatro Luces.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Engerlass se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.800 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Engerlass",
     "curiosities": [
       "Este pueblo contiene en sus cercanías las principales minas de Piedra Umbra, necesarias para el pacto de esclavitud que se realiza en Ávalón. La extracción está fuertemente supervisada por la Iglesia de las Cuatro Luces.",
@@ -117,7 +123,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=41, relleno=0.84",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-029",
@@ -125,14 +135,14 @@
     "x": 1335,
     "y": 145,
     "faction": "human",
-    "description": "",
-    "population": "",
-    "climate": "",
+    "description": "Atanner pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven minas y deslizamientos de rocas en los accesos, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Atanner se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.800 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
     "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Atanner",
     "curiosities": [
       "Se ha observado un inusual aumento en la frecuencia de desprendimiento de piedras en las montañas y minas. Los más supersticiosos lo asocian a divinidades y magias, otros acusan la participación de terceros."
@@ -155,7 +165,11 @@
     "symbolType": "por_verificar",
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-030",
@@ -163,14 +177,14 @@
     "x": 1486,
     "y": 148,
     "faction": "human",
-    "description": "Se trata de un frío y pequeño pueblo fluvial junto al río mas grande del reino. Algunos aseguran  que el río realmente parte mucho más al norte, a donde nadie ha podido llegar jamás por la eterna tundra.",
-    "population": "",
-    "climate": "",
+    "description": "Se trata de un frío y pequeño pueblo fluvial junto al río mas grande del reino. Algunos aseguran  que el río realmente parte mucho más al norte, a donde nadie ha podido llegar jamás por la eterna tundra.\n\nSu paisaje se reconoce por una ribera fría y antiguas monedas de origen incierto. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Riwer se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fluviales",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Ryve",
     "coordinateStatus": "calibrado_en_imagen_2048",
     "extraFacts": [],
@@ -187,7 +201,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×7 píxeles, área=40, relleno=0.71",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-031",
@@ -195,14 +213,14 @@
     "x": 1170,
     "y": 166,
     "faction": "human",
-    "description": "Es un viejo pueblo principalmente maderero y, en menor medida, minero gracias a sus yacimientos de carbón y algunas venas de hierro.",
-    "population": "",
-    "climate": "",
+    "description": "Nyde pertenece a Teocracia de Ávalon · Sacro Imperio de Arcadia. En su entorno de bosque lluvioso, montes y valles conviven bosques explotados por gremios rivales y cargas tributarias, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de maderas nobles y carpintería, además de herbolaria, comercio de caravanas y cultivos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias ducales y patrullas de Reeve, particularmente cuando se aproxima la disputa por la explotación forestal y los pasos de La Cicatriz.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Nyde se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Nyde",
     "curiosities": [
       "En los últimos años los Barones de Nyde han creado impuestos tan draconianos a la madera que los gremios menores operan de noche en las profundidades del bosque, utilizando un código de silbidos basado en cantos de aves nocturnas, arriesgándose a encuentros desafortunados con los Cozari.",
@@ -230,7 +248,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×8 píxeles, área=43, relleno=0.77",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-032",
@@ -238,14 +260,14 @@
     "x": 999,
     "y": 171,
     "faction": "human",
-    "description": "Es el pueblo más cercano a Alto Reeve, y es conocido por su actividad agrícola y recolección de hierbas medicinales, pero principalmente por su apicultura.",
-    "population": "",
-    "climate": "",
+    "description": "Es el pueblo más cercano a Alto Reeve, y es conocido por su actividad agrícola y recolección de hierbas medicinales, pero principalmente por su apicultura.\n\nSu paisaje se reconoce por colmenares, herbolaria y flores que brotan fuera de estación. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de maderas nobles y carpintería, además de herbolaria, comercio de caravanas y cultivos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardias ducales y patrullas de Reeve, particularmente cuando se aproxima la disputa por la explotación forestal y los pasos de La Cicatriz.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Liff se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Liff",
     "curiosities": [
       "Algo extraño ha comenzado a gestarse en el bosque al este. Tanto nativos como ciudadanos han reportado de que la naturaleza se está comportando de manera extraña, señalando inicialmente a árboles que florecen fuera de temporada o extraños colores antinaturales en buena parte de la flora, sin embargo el problema se ha ido agravando en el último año con enredaderas que parecen crecer con un diseño inteligente y frutos conocidos ampliamente pero que ahora han desarrollado propiedades alucinógenas o venenosas. Algunos nobles ya comienzan a plantearse culpar a la presencia de Sinhair en la capital o a las Amarant de Villalago y, de paso, convocar a la Iglesia de la Eterna Penitencia. Pero el Barón y la Baronesa del pueblo, junto con la ayuda de los Nakosi, han mantenido el problema confinado hasta el momento."
@@ -272,7 +294,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×8 píxeles, área=46, relleno=0.72",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-033",
@@ -280,14 +306,14 @@
     "x": 892,
     "y": 230,
     "faction": "human",
-    "description": "La hermosa e imponente ciudad de Alto Reeve se encuentra allí donde la montaña comienza a fusionarse con el Bosque Lluvioso. Los expertos aseguran que la clave de su elegancia es la fuerte influencia élfica (tanto Sinhair como Altos Elfos) sobre la arquitectura, la cultura y algunos elementos de su dialecto. Hasta la actualidad, no es raro ver algún Sin’Hair viviendo en la gran ciudad.",
-    "population": "",
-    "climate": "",
+    "description": "Erigida sobre una meseta rocosa que domina el nacimiento del Río Reeve y los confines del Bosque Lluvioso, Alto Reeve es una ciudad de elegancia aristocrática y arquitectura refinada por su marcada influencia élfica (Sinhair & Altos Elfos). Sus edificaciones combinan muros de piedra clara con techos empinados de trabajada madera oscura. Rodeada de jardines colgantes y arboledas domesticadas, proyecta una imagen de riqueza, orden y sofisticación cortesana, que la posiciona como la ciudad mas bella del reino, sólo por detrás de Puerto del Sol.",
+    "population": "≈ 94.300 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Ciudad",
     "oldName": "Alto Reeve",
     "curiosities": [
       "Es considerada como la ciudad más bella del imperio (incluso sobre Puerto del Sol), además de ser el centro del arte y la poesía del reino.",
@@ -314,7 +340,11 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo human: 10×10 píxeles, área=100, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ],
+    "editorialStatus": "fuente-documental-con-complementos-civicos-editoriales"
   },
   {
     "id": "place-034",
@@ -323,13 +353,13 @@
     "y": 220,
     "faction": "human",
     "description": "Se trata de un bello y humilde pueblo de pescadores construido, en gran parte, sobre pilotes de madera a la orilla del Lago Verde.\n\nEn los últimos años las dinámicas del pueblo han cambiado debido a una importante inmigración de Amarants (bien recibidas y aceptadas por el consejo), por lo ha aumentado de forma significativa tanto la caza como la peletería.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 27.300 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Comarca o región habitada",
     "oldName": "Villa Lago",
     "curiosities": [
       "A diferencia de la enorme mayoría de los pueblos de Ávalon, Villalago está gobernado por una Gerontocracia (mediante un consejo de ancianos que se compone de los nueve hombres o mujeres más viejos del pueblo).",
@@ -362,7 +392,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×8 píxeles, área=43, relleno=0.67",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 9
+    "revisionDelta": 9,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-035",
@@ -371,13 +404,13 @@
     "y": 316,
     "faction": "human",
     "description": "Es, con diferencia, el pueblo con más habitantes de Ávalon, lo cual ha sido posible gracias a su beneficiosa conexión y posición en el corazón del ducado. Esta localidad fluvial también es conocida por sus enormes molinos de agua y sus talleres de carpintería pesada, así como por ser un gran corazón económico del reino gracias a las constantes caravanas mercantes que cruzan por sus caminos, haciendo parecer que se trate de un pueblo que nunca duerme.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Bajo Reeve",
     "curiosities": [
       "Es uno de los pocos lugares que cuenta con una significativa población de raza no humana (ni enana). Son numerosas las familias Norin que se han mudado a este pueblo por la gran oportunidad de hacer buenos negocios.",
@@ -405,7 +438,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=41, relleno=0.84",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-036",
@@ -413,14 +449,14 @@
     "x": 1306,
     "y": 262,
     "faction": "human",
-    "description": "",
-    "population": "",
-    "climate": "",
+    "description": "Fuerte Hydell pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven maestrías de caballería, patios de armas y fortificaciones de entrenamiento, con edificaciones adaptadas al clima y a la actividad de la región. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nSus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Hydell se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
     "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Fuerte Hydell",
     "curiosities": [
       "Por las causas que aquejan al ducado, hay intereses políticos tanto de Archlond, como desde la capital del Imperio, que están presionando para bajar las exigencias y el tiempo de formación de caballeros.",
@@ -444,7 +480,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=43, relleno=0.88",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 20.2
+    "revisionDelta": 20.2,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-037",
@@ -452,14 +492,14 @@
     "x": 1402,
     "y": 290,
     "faction": "human",
-    "description": "",
-    "population": "",
-    "climate": "",
+    "description": "Archlond pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven caballeros, cuadras, campos de cereal y convoyes del Hylain, con edificaciones adaptadas al clima y a la actividad de la región. Sus avenidas, patios de trabajo y recintos públicos expresan la importancia que su territorio concede a los pactos, el comercio y la custodia de las comunidades.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEn sus calles se cruzan visitantes y familias asentadas. Los cambios de autoridad, el reparto de suministros y los acuerdos entre corporaciones ofrecen abundantes motivos para historias locales. Esta ampliación de Archlond se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 94.300 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
     "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Ciudad",
     "oldName": "Archlond",
     "curiosities": [
       "Archlond, y el Ducado en general, es la ciudad que más provee a la capital del imperio, tanto de caballos y ganado en general, como de comida de siembras. *Para efectos del Sistema de Distritos, Archlond de inicio cuenta con las mejoras “Gremio de Agricultores y Ganaderos” y “Establos”.",
@@ -487,7 +527,11 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo human: 10×9 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-039",
@@ -496,13 +540,13 @@
     "y": 180,
     "faction": "human",
     "description": "La enorme capital de las tierras de la niebla se levanta sobre un enorme acantilado, en forma de cuña, siendo el Castillo de la Bruma quien corona tal formación. El pueblo y sus habitantes se desarrollan hacia abajo hasta llegar a la costa, donde el gran puerto recibe un sin número de barcos mercantes, militares, y otros de dudosa procedencia. El estilo de la capital destaca de sobremanera por sobre el resto de localidades del ducado principalmente por su aspecto elegante, frío y oscuro, el cual se realza por sobre la oscuridad que lo envuelve todo., y del reino en sí; sus construcciones más importantes están hechas de a partir de piedra negra, adornada con gárgolas de hierro fundido, incluso las más altas normalmente están unidas por pasadizos cubiertos que comunican los pisos superiores, con el supuesto objetivo de evitar la bruma. No es infrecuente ver a sus nobles cerca del castillo de los duques, vestidos con sus largos abrigos oscuros y siempre, o con un bastón de madera tallado como muestra de status, o una sombrilla reforzada para protegerse en caso de lluvia.",
-    "population": "",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-isla-reina",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Puerto Volker",
     "curiosities": [
       "La caza está muy regulada, siendo casi exclusivamente una actividad de los nobles, los cuales la usan como eventos sociales de prestigio, y ejercicio militar. Los plebeyos no pueden cazar sin permiso previo de la nobleza y sólo en momentos muy acotados, so pena de arriesgarse a multas o mutilaciones.",
@@ -532,7 +576,10 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo human: 10×9 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2
+    "revisionDelta": 2,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-040",
@@ -540,14 +587,14 @@
     "x": 1923,
     "y": 200,
     "faction": "human",
-    "description": "Localidad de gran tamaño para el común de los pueblos. Se construyó hace cientos de años en honor a la descubridora de la isla, la Reina Elizabeth, quien se asentó aquí por casi un año antes de perderse en el mar del oeste para no volver jamás.",
-    "population": "",
+    "description": "Localidad de gran tamaño para el común de los pueblos. Se construyó hace cientos de años en honor a la descubridora de la isla, la Reina Elizabeth, quien se asentó aquí por casi un año antes de perderse en el mar del oeste para no volver jamás.\n\nLa subsistencia local depende de puertos y abastecimiento de navíos, además de pesca, almacenes y rutas de vela. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia costera y capitanías de la Niebla, particularmente cuando se aproxima las corrientes marítimas, la piratería y el aislamiento político.\n\nLas tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto Elizabeth se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-isla-reina",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Puerto Ellyrub",
     "curiosities": [
       "No es sencillo llegar al puerto de la reina, debido a las corrientes y a los recurrentes piratas que acechan las costas.",
@@ -575,7 +622,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=43, relleno=0.88",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1.4
+    "revisionDelta": 1.4,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-041",
@@ -584,13 +635,13 @@
     "y": 212,
     "faction": "human",
     "description": "A pesar de ser una localidad relativamente humilde, Lothom es el pueblo más grande y más habitado del ducado, gracias a su posición estratégica y su puerto que funciona como lugar de reposo para los barcos que navegan buscando la seguridad del Estrecho Brumoso. Está construido casi enteramente con troncos sin descortezar, lo que hace que el pueblo parezca fundirse con la espesura del Bosqueniebla.",
-    "population": "",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Lothom",
     "curiosities": [
       "Este pueblo suele aceptar a desconocidos con cierta facilidad.",
@@ -619,7 +670,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×7 píxeles, área=42, relleno=0.75",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-042",
@@ -628,13 +682,13 @@
     "y": 234,
     "faction": "human",
     "description": "El pueblo del faro debería ser un punto de salvaguarda, evitando que los piratas se acerquen a la capital de la niebla, pero esto es una verdad a medias, pues Faro Crepuscular realmente es un punto de encuentro para muchos delincuentes del mar. Muchos en la ciudad incluso aseguran que hasta los Barones comercian con mercancía de dudosa procedencia, tanto de importación como de exportación. Así mismo, esto no los protege de los granujas en altamar, puesto que es sabido que las embarcaciones cuando cometen el error de adentrarse en el mar demasiado hacia el sur, se exponen al asalto de piratas una vez que pierden de vista las costas.",
-    "population": "",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Faro Crepuscular",
     "curiosities": [
       "El gran faro es protegido por la propia familia de los barones y jamás se apaga, exceptuando el inicio de la fiesta correspondiente al solsticio de invierno."
@@ -657,7 +711,10 @@
     "symbolType": "especial",
     "symbolNote": "Faro / punto especial",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-043",
@@ -666,13 +723,13 @@
     "y": 295,
     "faction": "human",
     "description": "Es un pueblo decadente que funciona como puerto de entrada a las tierras de la niebla. Sus muelles están sostenidos por pilares de piedra y madera, cubiertos de percebes, y sus casas suelen tener balcones de hierro forjado oxidado, pero su posición estratégica para caravanas mercantes hizo que su la localidad creciese de sobremanera, hasta que hace doscientos años la familia de los actuales barones, para proteger sus dominios ante una treta de piratas, derribaron decenas de barcos antes de que estos tocasen tierra, sin discriminar entre mercantes o piratas. El sin número de cuerpos que ese día quedaron flotando en el mar, fue lo que le dió el nombre al poblado.",
-    "population": "",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-bosqueniebla",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Puerto del Ahogado",
     "curiosities": [
       "A diferencia de la capital del ducado, en este decadente puerto la cacería dentro del bosque está permitida para el pueblo llano, siempre y cuando este pague el impuesto correspondiente.",
@@ -707,7 +764,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=42, relleno=0.86",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 2.8
+    "revisionDelta": 2.8,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-044",
@@ -716,13 +776,13 @@
     "y": 327,
     "faction": "human",
     "description": "Se trata de un pequeña pero robusta fortaleza gobernada por el mismo linaje que rige sobre Puerto del Ahogado. Posee una serie de torres con una ligera inclinación hacia adelante, hechas de piedra, madera y basalto negro. Tras la batalla de los mil ahogados, la influencia y el poder de los nobles de la zona creció tanto que levantaron un fuerte en Isla Negra para controlar estratégicamente el estrecho que llevaba hacia la capital. El pueblo y sus habitantes llegaron años después, ampliando el reconocimiento terrestre y encontrando importantes yacimientos de cobre y estaño.",
-    "population": "",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
     "biome": "Bosque brumoso y costa",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-isla-negra",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Fuerte Hylfar",
     "curiosities": [
       "Sus habitantes tienen la costumbre de arrojar una moneda de cobre al mar antes de embarcarse, sin importar cuán corto sea el viaje.",
@@ -747,7 +807,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=41, relleno=0.84",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 17.8
+    "revisionDelta": 17.8,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-045",
@@ -755,14 +818,14 @@
     "x": 1347,
     "y": 332,
     "faction": "human",
-    "description": "",
-    "population": "",
-    "climate": "",
-    "biome": "",
-    "race": "",
-    "loreStatus": "pendiente",
+    "description": "Monasterio Celendyr pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven su clausura religiosa y el tránsito de peregrinos por las Llanuras, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Monasterio Celendyr se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
+    "biome": "Llanuras de cultivo y corredores del río Hylain",
+    "race": "Humanos",
+    "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Montaña de Cinydir",
     "coordinateStatus": "calibrado_en_imagen_2048",
     "extraFacts": [
@@ -781,7 +844,11 @@
     "symbolType": "especial",
     "symbolNote": "Monasterio",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-046",
@@ -789,14 +856,14 @@
     "x": 1429,
     "y": 392,
     "faction": "human",
-    "description": "Es un asentamiento de gran tamaño, dedicado fuertemente a la producción de alimentos, tanto a través de la pesca como de la agricultura y la ganadería. Este pueblo es conocido por sus interminables viñedos y campos de manzanos.",
-    "population": "",
-    "climate": "",
+    "description": "Es un asentamiento de gran tamaño, dedicado fuertemente a la producción de alimentos, tanto a través de la pesca como de la agricultura y la ganadería. Este pueblo es conocido por sus interminables viñedos y campos de manzanos.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Kyder se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Kyder",
     "curiosities": [
       "Enemigo Acérrimo: Tan sabido como que después de la noche se erguirá el sol, es conocida la pugna y rencor que los habitantes de Cyder sienten por Kyder.",
@@ -832,7 +899,11 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=40, relleno=0.82",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-047",
@@ -840,14 +911,14 @@
     "x": 1182,
     "y": 399,
     "faction": "human",
-    "description": "Famoso por sus incontables huertos de verduras, Cyder se posiciona junto al río más grande del imperio, muy cercano a la capital del mismo.",
-    "population": "",
-    "climate": "",
+    "description": "Cyder pertenece a Teocracia de Ávalon · Ducado de las Llanuras. En su entorno de llanuras de cultivo y corredores del río hylain conviven los grandes huertos de verduras y una rivalidad conocida con Kyder, con edificaciones adaptadas al clima y a la actividad de la región. Las casas se organizan alrededor de un espacio de mercado, hornos comunes y senderos de labor; la vida cotidiana mantiene una relación estrecha con las estaciones y los oficios.\n\nLa subsistencia local depende de cereales y ganadería, además de cría de caballos y caballería. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en caballería ducal y guarniciones de las Llanuras, particularmente cuando se aproxima las rivalidades fronterizas, las cargas tributarias y las rutas expuestas.\n\nEntre los habitantes circulan noticias de mercaderes y exploradores; la distribución de los recursos y las obligaciones de los gremios son cuestiones recurrentes en las asambleas. Esta ampliación de Cyder se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Cyder",
     "curiosities": [
       "Enemigo Acérrimo: Tan sabido como que después de la noche se erguirá el sol, es conocida la pugna y rencor que los habitantes de Cyder sienten por Kyder.",
@@ -873,7 +944,11 @@
     "symbolType": "por_verificar",
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-048",
@@ -882,13 +957,13 @@
     "y": 397,
     "faction": "human",
     "description": "Se trata de un pequeño fuerte con una característica torre de gran altura, sobre la cual descansa una estatua grande de madera negra con forma de búho. Su creación estuvo a cargo de una antigua familia de linaje noble que gobernaba en Belluart, y se construyó para poseer un puesto de avanzada que permitiese tener cierto control sobre los ataques y movimientos de los Konawe. Actualmente la Atalaya del Búho cuenta con un pequeño pueblo adherido (principalmente familias de soldados y guardabosques) con murallas fortificadas; y su propósito, ahora a manos de nuevos Barones, se mantiene.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Bosque templado y ríos",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-reeve",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Altar del Búho",
     "curiosities": [
       "Como son los más cercanos a Cyder, los Duques les han encargado la protección de la frontera de Cyder, por el creciente conflicto con los ladrones de madera y cazadores furtivos que suelen actuar en el este del bosque. Algunos sospechan de un trato o alianza oculta entre los ladrones y los Konawe, una especie de pacto de no agresión para hacerle frente a las fuerzas de la Atalaya. Tras numerosas bajas de soldados, caballeros y guardabosques, las fuerzas militares del pueblo no están dando abasto, haciendo incluso que Atalaya no pueda defender ciertas caravanas las cuales han estado siendo atacadas mas frecuentemente por la tribu hostil. Recientes comisiones de atalaya del Búho se han presentado en Alto Reeve y en Fortaleza del Alba para solicitar ayuda y efectivos militares, obteniendo respuestas poco efectivas."
@@ -911,7 +986,10 @@
     "symbolType": "especial",
     "symbolNote": "Atalaya",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 23.7
+    "revisionDelta": 23.7,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-049",
@@ -920,13 +998,13 @@
     "y": 491,
     "faction": "human",
     "description": "Se trata de una titánica ciudad protegida por tres colosales murallas que forman los tres distritos de la ciudad. En el centro convive la alta nobleza junto al castillo del emperador, el cual inspira el nombre de la ciudad. Después del primer muro se encuentra un gran territorio compartido por la baja nobleza y los trabajadores de mas alto nivel, como artesanos, escribas, galenos, mercantes y otros; mientras que en el círculo más exterior se acumulan los más pobres, los abandonados, los enfermos y endeudados, los delincuentes y estafadores, básicamente lo que muchos consideran la escoria de la humanidad.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
+    "climate": "Templado continental, estaciones marcadas",
     "biome": "Llanuras fértiles",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-llanuras",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Fortaleza del Alba",
     "curiosities": [],
     "sourceTitle": "CAPITAL: FORTALEZA DEL ALBA",
@@ -947,7 +1025,10 @@
     "symbolType": "capital",
     "symbolNote": "Estrella identificada visualmente sobre el mapa",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 4.5
+    "revisionDelta": 4.5,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-050",
@@ -955,14 +1036,14 @@
     "x": 1212.7,
     "y": 524.3,
     "faction": "human",
-    "description": "Es un bastión militar costero que no sólo vigila el Estrecho de Kárdalos, sino que además asegura la tranquilidad del viaje marítimo entre Puerto del Sol y la capital imperial.",
-    "population": "",
-    "climate": "",
+    "description": "Es un bastión militar costero que no sólo vigila el Estrecho de Kárdalos, sino que además asegura la tranquilidad del viaje marítimo entre Puerto del Sol y la capital imperial.\n\nSu paisaje se reconoce por baterías del estrecho de Kárdalos y depósitos subterráneos. El recinto se ordena en patios de guardia, salas de armas, depósitos de grano y puntos de observación; la defensa condiciona tanto el paso de forasteros como los ritmos del vecindario.\n\nLa subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.\n\nSus vigías transmiten señales a enclaves próximos y los comandantes deben equilibrar las necesidades de la tropa con las de las familias que dependen de esa protección. Esta ampliación de Fuerte Nurtac se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
+    "climate": "Templado marítimo con actividad volcánica",
     "biome": "Isla costera / montaña",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-zafiro-norte",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Puerto Nurata",
     "curiosities": [
       "La dependencia en alimento a Puerto del Sol y Fortaleza del Alba crea una vulnerabilidad que puede generar escasez de alimentos y recursos básicos, pues la isla no tiene una capacidad para sostener guarniciones numerosas sin apoyo externo; sin mencionar que tormentas, ciclones o huracanes pueden dañar la estructura.",
@@ -992,7 +1073,11 @@
     "symbolType": "por_verificar",
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-051",
@@ -1000,14 +1085,14 @@
     "x": 1219,
     "y": 551,
     "faction": "human",
-    "description": "La radiante ciudad blanca conocida como Puerto del Sol, se encuentra enclavada en el extremo noroeste de la Isla Zafiro, y es famosa por su prosperidad, su arquitectura abierta, sus plazas soleadas y su poderosa armada.",
-    "population": "",
-    "climate": "",
+    "description": "La radiante ciudad blanca conocida como Puerto del Sol, se encuentra enclavada en el extremo noroeste de la Isla Zafiro, y es famosa por su prosperidad, su arquitectura abierta, sus plazas soleadas y su poderosa armada.\n\nLa subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.\n\nLas tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto del Sol se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
+    "climate": "Templado marítimo con actividad volcánica",
     "biome": "Isla costera / montaña",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-zafiro-norte",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Puerto del Sol",
     "curiosities": [
       "Después de la Flota Imperial, esta ciudad es poseedora de la fuerza naval más fuerte del reino, La Compañía Solaria.",
@@ -1033,7 +1118,11 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo human: 10×10 píxeles, área=89, relleno=0.89",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-052",
@@ -1041,14 +1130,14 @@
     "x": 1422.5,
     "y": 528,
     "faction": "human",
-    "description": "Es un pueblo costero de aguas turquesas donde las casas están pintadas con tonos pasteles. Su economía además de la pesca, gira en torno a la extracción de arrecifes y joyería marina.",
-    "population": "",
-    "climate": "",
+    "description": "Es un pueblo costero de aguas turquesas donde las casas están pintadas con tonos pasteles. Su economía además de la pesca, gira en torno a la extracción de arrecifes y joyería marina.\n\nLa subsistencia local depende de comercio naval y astilleros, además de pesca, viñas y cultivos mediterráneos. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en Compañía Solaria y guarniciones ducales, particularmente cuando se aproxima la actividad volcánica y las incursiones piratas.\n\nLas tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Bahía Coral se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
+    "climate": "Templado marítimo con actividad volcánica",
     "biome": "Isla costera / montaña",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-zafiro-norte",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Bahía Coral",
     "curiosities": [
       "Junto con las localidades ubicadas mas al sur de las tierras de la niebla, Bahía Coral es el lugar más atacado por piratas en todo el reino, por ello, durante la guerra civil, este pueblo fue unos de los aliados más fieles de los Fenwyn, lealtad que se mantiene hasta la actualidad."
@@ -1075,7 +1164,11 @@
     "symbolType": "especial",
     "symbolNote": "Bahía / accidente geográfico",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-053",
@@ -1084,13 +1177,13 @@
     "y": 661,
     "faction": "human",
     "description": "Se trata de un asentamiento interior en la isla, rodeado de colinas ondulantes cultivadas con viñedos y plantaciones de cítricos que aprovechan el clima templado. En su borde más occidental se encuentra un enorme faro que ayuda a guiar a los barcos que se aventuran por los mares cercanos al archipiélago, y en la base de la gran torre se encuentra un gran palomar, utilizado para informar a la capital, y con máxima eficiencia, cualquier avistamientos sospechoso.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
+    "climate": "Templado marítimo con actividad volcánica",
     "biome": "Isla costera / montaña",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-zafiro-norte",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Decamino",
     "curiosities": [
       "Existe un órgano compuesto por astrónomos, clérigos, escribas del tiempo y el propio Duque. Designado como Consejo celeste, donde se dictan las políticas científicas, religiosas y de conservación del conocimiento astronómico.",
@@ -1115,7 +1208,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×7 píxeles, área=41, relleno=0.73",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-054",
@@ -1123,14 +1219,14 @@
     "x": 1207,
     "y": 774,
     "faction": "human",
-    "description": "Es la segunda gran ciudad capital del ducado, funcionado como gran pulmón comercial y pesquero de la isla, orientado hacia el sur, famoso por sus muelles iluminados por faroles de aceite de ballena y su bulliciosa vida nocturna. Es la ciudad que, por lejos, cuenta con una mayor diversidad de razas entre sus habitantes.",
-    "population": "",
-    "climate": "",
+    "description": "Es la segunda gran ciudad capital del ducado, funcionado como gran pulmón comercial y pesquero de la isla, orientado hacia el sur, famoso por sus muelles iluminados por faroles de aceite de ballena y su bulliciosa vida nocturna. Es la ciudad que, por lejos, cuenta con una mayor diversidad de razas entre sus habitantes.\n\nLa subsistencia local depende de pesca y comercio entre Ennor y Ávalon, además de apicultura, huertos y carpintería naval. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia de Isla Zafiro y patrullas de puerto, particularmente cuando se aproxima la piratería y las fricciones entre las disposiciones imperiales y los puertos cosmopolitas.\n\nLas tabernas recogen noticias de rutas lejanas; cada temporal obliga a resolver qué barcos reciben primero abrigo, reparaciones y provisiones. Esta ampliación de Puerto de la Luna se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
+    "climate": "Marítimo templado, húmedo",
     "biome": "Isla costera / bosque",
     "race": "Humanos",
-    "loreStatus": "actualizado",
+    "loreStatus": "parcial",
     "regionId": "avalon-zafiro-sur",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Puerto de la Luna",
     "curiosities": [
       "Es con diferencia el centro neurálgico comercial del imperio",
@@ -1155,7 +1251,11 @@
     "symbolType": "ciudad",
     "symbolNote": "Glifo human: 9×10 píxeles, área=90, relleno=1.00",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "editorialStatus": "ampliado-por-inferencia",
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-055",
@@ -1164,13 +1264,13 @@
     "y": 805,
     "faction": "human",
     "description": "Así como Reeve tiene la ciudad más bella del reino, la isla Zafiro cuenta, según muchos artistas y músicos, con el pueblo más bello de Ávalon: Marina (y el más poblado de todos, superado solamente por Bajo Reeve), pero la belleza no es su único atractivo, pues el pueblo cuenta con un comercio que poco envidia al de las grandes capitales, esto gracias a su privilegiada posición entre dos titanes del comercio marítimo.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 17.300 habitantes (estimación editorial)",
+    "climate": "Marítimo templado, húmedo",
     "biome": "Isla costera / bosque",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-zafiro-sur",
-    "kind": "Localidad o enclave",
+    "kind": "Puerto / localidad costera",
     "oldName": "Marina",
     "curiosities": [
       "Marina es el hogar del Linaje Fenwyn, pero tras su ascenso a duques del zafiro, el pueblo ha quedado bajo el mando de la Casa Ferrell después de que su primogénito se casase con Ophelia Fenwyn tras la guerra civil.",
@@ -1198,7 +1298,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 10×9 píxeles, área=68, relleno=0.76",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-056",
@@ -1206,14 +1309,14 @@
     "x": 1308,
     "y": 797,
     "faction": "human",
-    "description": "",
-    "population": "",
-    "climate": "",
+    "description": "Bosquemiel pertenece a Teocracia de Ávalon · Ducado Zafiro. En su entorno de costa templada, bosques y terrenos de cultivo conviven bosques de floración abundante y colmenares, con edificaciones adaptadas al clima y a la actividad de la región. No se trata de una sola plaza urbana: los lugares de residencia y trabajo se dispersan entre caminos, campos y enclaves donde las comunidades intercambian recursos.\n\nLa subsistencia local depende de pesca y comercio entre Ennor y Ávalon, además de apicultura, huertos y carpintería naval. Sus habitantes mantienen tratos con otros asentamientos del territorio y se apoyan en guardia de Isla Zafiro y patrullas de puerto, particularmente cuando se aproxima la piratería y las fricciones entre las disposiciones imperiales y los puertos cosmopolitas.\n\nLas comunidades sostienen sus vínculos por ferias y promesas de auxilio, mientras las cosechas y la seguridad de los caminos marcan los asuntos colectivos. Esta ampliación de Bosquemiel se ha desarrollado editorialmente a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon.",
+    "population": "≈ 27.300 habitantes (estimación editorial)",
+    "climate": "Marítimo templado, húmedo",
     "biome": "Isla costera / bosque",
     "race": "Humanos",
-    "loreStatus": "pendiente",
+    "loreStatus": "parcial",
     "regionId": "avalon-zafiro-sur",
-    "kind": "Localidad o enclave",
+    "kind": "Comarca o región habitada",
     "oldName": "Bosquemiel",
     "coordinateStatus": "provisional",
     "extraFacts": [
@@ -1228,7 +1331,8 @@
     "symbolType": "no_mostrado",
     "symbolNote": "Sin glifo cromático verificable en la posición; requiere inspección",
     "cartographyReview": "pendiente_4100",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "editorialStatus": "ampliado-por-inferencia"
   },
   {
     "id": "place-057",
@@ -1237,13 +1341,13 @@
     "y": 738,
     "faction": "human",
     "description": "Se trata de un viejo fortín pensado para proteger la entrada del Estrecho Almíbar frente a los ataques piratas. Actualmente cuenta con un pueblo adosado en el que residen tanto soldados como granjeros y apicultores. Cuenta con su propia flota pequeña y se encarga de proteger tanto el mar como a las comunidades que viven en el noroeste del Bosquemiel.",
-    "population": "",
-    "climate": "",
+    "population": "≈ 9.700 habitantes (estimación editorial)",
+    "climate": "Marítimo templado, húmedo",
     "biome": "Isla costera / bosque",
     "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-zafiro-sur",
-    "kind": "Localidad o enclave",
+    "kind": "Fortaleza / puesto de vigilancia",
     "oldName": "Guardaniya",
     "curiosities": [
       "Se dice que en Guardiavieja se produce el mejor hidromiel del reino.",
@@ -1267,7 +1371,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=41, relleno=0.84",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 0
+    "revisionDelta": 0,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-058",
@@ -1276,13 +1383,13 @@
     "y": 104,
     "faction": "human",
     "description": "Inicialmente creado como un puesto de avanzada para defender la eventual entrada marítima del este de Engerlass, se volvió rápidamente inutil con los años, no sólo por el frío extremo, sino porque los piratas casi nunca frecuentaron rutas tan hostiles, ni siquiera por la preciada Piedra Umbra de la mina norteña. Es por ello que se transformó en un recinto carcelario de renombre por su dureza y el pueblo que se formó alrededor se terminó quedando para dar origen a un lugar lleno de leyendas y secretos resguardados por extraños habitantes de miradas esquivas y piel cetrina",
-    "population": "",
+    "population": "≈ 13.900 habitantes (estimación editorial)",
     "climate": "Brumoso (contexto territorial)",
-    "biome": "",
-    "race": "",
+    "biome": "Costas escarpadas y tierras insulares",
+    "race": "Humanos",
     "loreStatus": "actualizado",
     "regionId": "avalon-isla-reina",
-    "kind": "Localidad o enclave",
+    "kind": "Villa o pueblo",
     "oldName": "Torre Vijia",
     "coordinateStatus": "calibrado_en_imagen_2048",
     "extraFacts": [
@@ -1307,7 +1414,10 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 8×7 píxeles, área=43, relleno=0.77",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 1
+    "revisionDelta": 1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   },
   {
     "id": "place-103",
@@ -1321,8 +1431,8 @@
       "Hace algunos años han comenzado, de forma más seria y financiada por los duques, algunas expediciones hacia el sur de La Cicatriz. Los resultados, según dicen las malas lenguas, han sido tan impresionantes como inquietantes, pero en general no se han revelado los detalles. Se cree que los barones saben más de lo que dicen, y que incluso saben más que los mismos duques."
     ],
     "regionId": "avalon-reeve",
-    "population": "",
-    "climate": "",
+    "population": "≈ 18.100 habitantes (estimación editorial)",
+    "climate": "Oceánico húmedo, lluvioso",
     "biome": "Costa y bosque templado",
     "race": "Humanos",
     "kind": "Puerto y localidad",
@@ -1348,6 +1458,9 @@
     "symbolType": "pueblo",
     "symbolNote": "Glifo human: 7×7 píxeles, área=40, relleno=0.82",
     "cartographyReview": "precalibrado_2048",
-    "revisionDelta": 36.1
+    "revisionDelta": 36.1,
+    "sourceDocuments": [
+      "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx"
+    ]
   }
 ]
