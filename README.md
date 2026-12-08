@@ -6,16 +6,18 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
-## Tablillas de rol · Crónica y Saga
+## Tablillas de rol · Folios por facción
 
-Dos modelos renovados para mensajes narrativos: pergamino ceremonial y saga nórdica en cuero oscuro. El usuario pega únicamente el HTML y puede añadir la música escribiendo `data-yt="ID_DEL_VIDEO"`: el botón lateral Play/Pausa se genera desde GitHub, sin mostrar un vídeo.
+Modelos de rol **nuevos y aislados**: folios blancos semitransparentes con motivos de cada cultura. Runas para Bergheim, sakura para Yūgen, raíces para Sin’hair y variantes élficas, enanas, Nórin, Amarant y humanas. El cuero se conserva solo como veladura opcional muy tenue. **No se modifica el aspecto de las antiguas tablillas** `.trolus` y `.tama`.
 
-- [Vista previa de ambos diseños](https://morpheus-eko.github.io/aeternalis/tablillas-rol-preview.html)
-- [HTML para Crónica en Pergamino](foroactivo/TABLILLA_CRONICA_PEGAR.html)
-- [HTML para Saga del Norte](foroactivo/TABLILLA_SAGA_PEGAR.html)
-- [Guía e integración en Foroactivo](docs/TABLILLAS_ROL.md)
+- [Vista previa comparativa](https://morpheus-eko.github.io/aeternalis/tablillas-rol-preview.html)
+- [HTML · Bergheim](foroactivo/TABLILLA_BERGHEIM_PEGAR.html)
+- [HTML · Yūgen](foroactivo/TABLILLA_YUGEN_PEGAR.html)
+- [HTML · Sin’hair](foroactivo/TABLILLA_SINHAIR_PEGAR.html)
+- [HTML · Cuero atenuado](foroactivo/TABLILLA_SAGA_PEGAR.html)
+- [Manual y otras facciones](docs/TABLILLAS_ROL.md)
 
-La reproducción de YouTube en un reproductor oculto es una modalidad no garantizada por la plataforma: ante bloqueo se puede abrir el enlace original. El resto de módulos del foro permanece intacto.
+Música opcional mediante `data-yt="ID_DEL_VIDEO"`: botón lateral Play/Pausa integrado desde GitHub, sin alterar otros mensajes. YouTube puede restringir la reproducción de vídeos ocultos.
 
 ## Atlas general: ciudades y conflictos · 122 páginas
 
