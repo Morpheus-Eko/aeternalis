@@ -1,65 +1,408 @@
 {
-  "schema": "aeternalis-bestiario-v2",
-  "revision": "2026-11-26-bestiario-v2-alpha-restaurada",
-  "totalCreatures": 80,
-  "totalVolumes": 8,
+  "schema": "aeternalis-bestiario-v3",
+  "revision": "2026-12-09-siete-regiones-tres-tomos-v3",
+  "totalCreatures": 203,
+  "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
+  "regions": {
+    "bergheim": {
+      "name": "Bergheim",
+      "subtitle": "Montañas Guardianas, Ventisca, Bestias y Mar",
+      "chapter": "Bestias de las Cuatro Montañas",
+      "cover": 4,
+      "paper": 3,
+      "prev": 20,
+      "next": 13,
+      "separator": 5,
+      "emblem": 21,
+      "descriptions": [
+        "Bosques, riscos, cavernas y turberas",
+        "Rapaces, córvidos y fauna de los cielos",
+        "Fiordos, lagos glaciares, ríos y mar polar"
+      ],
+      "themes": [
+        {
+          "separator": 5,
+          "emblem": 21
+        },
+        {
+          "separator": 15,
+          "emblem": 22
+        },
+        {
+          "separator": 6,
+          "emblem": 23
+        }
+      ],
+      "creatures": 45,
+      "tomes": 3
+    },
+    "yugen": {
+      "name": "Amatsura · Yūgen",
+      "subtitle": "Hanamori, Iwagiri y Shiranui",
+      "chapter": "Bestias de las Islas Yūgen",
+      "cover": 2,
+      "paper": 1,
+      "prev": 59,
+      "next": 60,
+      "separator": 45,
+      "emblem": 54,
+      "descriptions": [
+        "Bosques húmedos, cultivos y montaña",
+        "Aves de acantilado y arrozal",
+        "Ríos, estuarios, arrecifes y mar abierto"
+      ],
+      "themes": [
+        {
+          "separator": 45,
+          "emblem": 54
+        },
+        {
+          "separator": 46,
+          "emblem": 53
+        },
+        {
+          "separator": 47,
+          "emblem": 55
+        }
+      ],
+      "creatures": 24,
+      "tomes": 3
+    },
+    "norin": {
+      "name": "Ennor · Nórin",
+      "subtitle": "La Gran Llanura, Comarca Esmeralda, Molino Blanco y Eirae",
+      "chapter": "Cuadernos de los Campos de Ennor",
+      "descriptions": [
+        "Praderas lluviosas, huertos y caminos",
+        "Aves del cultivo y del cielo templado",
+        "Acequias, ríos, estuarios y bahías"
+      ],
+      "cover": "assets/bestiario/norin/portada.svg",
+      "paper": "assets/bestiario/norin/paginas.svg",
+      "prev": "assets/bestiario/norin/nav-anterior.svg",
+      "next": "assets/bestiario/norin/nav-siguiente.svg",
+      "separator": "assets/bestiario/norin/ornamento-terrestres.svg",
+      "emblem": "assets/bestiario/norin/sello.svg",
+      "themes": [
+        {
+          "separator": "assets/bestiario/norin/ornamento-terrestres.svg",
+          "emblem": "assets/bestiario/norin/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/norin/ornamento-aereas.svg",
+          "emblem": "assets/bestiario/norin/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/norin/ornamento-acuaticas.svg",
+          "emblem": "assets/bestiario/norin/sello.svg"
+        }
+      ],
+      "creatures": 22,
+      "tomes": 3
+    },
+    "elfos": {
+      "name": "Isilme · Altos Elfos",
+      "subtitle": "Fallenor, Galanor e Ithar’iamil",
+      "chapter": "Anales Naturales de Isilme",
+      "descriptions": [
+        "Bosques antiguos, colinas y mesetas",
+        "Rapaces de los riscos y fauna del cielo",
+        "Ríos antiguos, lagunas y costa"
+      ],
+      "cover": "assets/bestiario/elfos/portada.svg",
+      "paper": "assets/bestiario/elfos/paginas.svg",
+      "prev": "assets/bestiario/elfos/nav-anterior.svg",
+      "next": "assets/bestiario/elfos/nav-siguiente.svg",
+      "separator": "assets/bestiario/elfos/ornamento-terrestres.svg",
+      "emblem": "assets/bestiario/elfos/sello.svg",
+      "themes": [
+        {
+          "separator": "assets/bestiario/elfos/ornamento-terrestres.svg",
+          "emblem": "assets/bestiario/elfos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/elfos/ornamento-aereas.svg",
+          "emblem": "assets/bestiario/elfos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/elfos/ornamento-acuaticas.svg",
+          "emblem": "assets/bestiario/elfos/sello.svg"
+        }
+      ],
+      "creatures": 25,
+      "tomes": 3
+    },
+    "amarant": {
+      "name": "Elenya · Amarant",
+      "subtitle": "Punta Veneno y el Infierno Verde",
+      "chapter": "Tratado de las Selvas de Elenya",
+      "descriptions": [
+        "Selva tropical, claros y raíces",
+        "Grandes aves, dosel y vientos cálidos",
+        "Ríos selváticos, pozas y estuarios"
+      ],
+      "cover": "assets/bestiario/amarant/portada.svg",
+      "paper": "assets/bestiario/amarant/paginas.svg",
+      "prev": "assets/bestiario/amarant/nav-anterior.svg",
+      "next": "assets/bestiario/amarant/nav-siguiente.svg",
+      "separator": "assets/bestiario/amarant/ornamento-terrestres.svg",
+      "emblem": "assets/bestiario/amarant/sello.svg",
+      "themes": [
+        {
+          "separator": "assets/bestiario/amarant/ornamento-terrestres.svg",
+          "emblem": "assets/bestiario/amarant/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/amarant/ornamento-aereas.svg",
+          "emblem": "assets/bestiario/amarant/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/amarant/ornamento-acuaticas.svg",
+          "emblem": "assets/bestiario/amarant/sello.svg"
+        }
+      ],
+      "creatures": 28,
+      "tomes": 3
+    },
+    "humanos": {
+      "name": "Ávalon · Humanos",
+      "subtitle": "Reeve, Llanuras, Bosqueniebla e Isla Zafiro",
+      "chapter": "Libros de la Fauna de Ávalon",
+      "descriptions": [
+        "Herbívoros, valles, bosques y granjas",
+        "Rapaces, aves del grano y marinas",
+        "Lagos, grandes ríos y mares insulares"
+      ],
+      "cover": "assets/bestiario/humanos/portada.svg",
+      "paper": "assets/bestiario/humanos/paginas.svg",
+      "prev": "assets/bestiario/humanos/nav-anterior.svg",
+      "next": "assets/bestiario/humanos/nav-siguiente.svg",
+      "separator": "assets/bestiario/humanos/ornamento-terrestres.svg",
+      "emblem": "assets/bestiario/humanos/sello.svg",
+      "themes": [
+        {
+          "separator": "assets/bestiario/humanos/ornamento-terrestres.svg",
+          "emblem": "assets/bestiario/humanos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/humanos/ornamento-aereas.svg",
+          "emblem": "assets/bestiario/humanos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/humanos/ornamento-acuaticas.svg",
+          "emblem": "assets/bestiario/humanos/sello.svg"
+        }
+      ],
+      "creatures": 36,
+      "tomes": 3
+    },
+    "enanos": {
+      "name": "Kargast · Enanos",
+      "subtitle": "Neithem, Las Rocas y el Valle de Reddas",
+      "chapter": "Compendio de las Piedras Vivas",
+      "descriptions": [
+        "Cumbres, galerías y animales de carga",
+        "Aves de farallón y vuelos cavernarios",
+        "Ríos fríos, pozas minerales y cavernas"
+      ],
+      "cover": "assets/bestiario/enanos/portada.svg",
+      "paper": "assets/bestiario/enanos/paginas.svg",
+      "prev": "assets/bestiario/enanos/nav-anterior.svg",
+      "next": "assets/bestiario/enanos/nav-siguiente.svg",
+      "separator": "assets/bestiario/enanos/ornamento-terrestres.svg",
+      "emblem": "assets/bestiario/enanos/sello.svg",
+      "themes": [
+        {
+          "separator": "assets/bestiario/enanos/ornamento-terrestres.svg",
+          "emblem": "assets/bestiario/enanos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/enanos/ornamento-aereas.svg",
+          "emblem": "assets/bestiario/enanos/sello.svg"
+        },
+        {
+          "separator": "assets/bestiario/enanos/ornamento-acuaticas.svg",
+          "emblem": "assets/bestiario/enanos/sello.svg"
+        }
+      ],
+      "creatures": 23,
+      "tomes": 3
+    }
+  },
+  "habitats": {
+    "terrestres": "El terreno firme es su medio principal.",
+    "aereas": "La mayor parte de su actividad se desarrolla en vuelo.",
+    "acuaticas": "La alimentación, el reposo o el ciclo vital transcurren principalmente en el agua."
+  },
   "volumes": [
     {
       "region": "bergheim",
       "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
       "path": "data/bestiario/bergheim/tomo-1.json",
-      "creatures": 10,
-      "originalGzipSha256": "86e83b2e542baba98d004a6b883762e86b8a25df8ffe25c3a9efa99487fd651f"
+      "creatures": 24
     },
     {
       "region": "bergheim",
       "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
       "path": "data/bestiario/bergheim/tomo-2.json",
-      "creatures": 10,
-      "originalGzipSha256": "4d5dd0a140f8f03b9d93bbde67fc56b25dd6fd1e1302785d8f0cd11513f73b1c"
+      "creatures": 9
     },
     {
       "region": "bergheim",
       "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
       "path": "data/bestiario/bergheim/tomo-3.json",
-      "creatures": 10,
-      "originalGzipSha256": "5d486ace7e52b4e7d0ff7b7dc41f01a6b2ed6b80c941de80a37f72d3bf4783dc"
-    },
-    {
-      "region": "bergheim",
-      "volume": 4,
-      "path": "data/bestiario/bergheim/tomo-4.json",
-      "creatures": 10,
-      "originalGzipSha256": "1212dd323c3ef88e1087132ebc086222f29089eb2f4c1152fbf089e14eb3af69"
+      "creatures": 12
     },
     {
       "region": "yugen",
       "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
       "path": "data/bestiario/yugen/tomo-1.json",
-      "creatures": 10,
-      "originalGzipSha256": "00316aab115cbad0e5257b42f254c1844c412a96766c19264e928ec69e4f8743"
+      "creatures": 11
     },
     {
       "region": "yugen",
       "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
       "path": "data/bestiario/yugen/tomo-2.json",
-      "creatures": 10,
-      "originalGzipSha256": "262ff9185403f0775cb11f30e51ef55997d543abd92260618e470ff436b25e28"
+      "creatures": 3
     },
     {
       "region": "yugen",
       "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
       "path": "data/bestiario/yugen/tomo-3.json",
-      "creatures": 10,
-      "originalGzipSha256": "2af19a8b3fdb3492d82ed3e3a0401ae5549b2dc7690713be1f43bb825446b8fb"
+      "creatures": 10
     },
     {
-      "region": "yugen",
-      "volume": 4,
-      "path": "data/bestiario/yugen/tomo-4.json",
-      "creatures": 10,
-      "originalGzipSha256": "c9f83762cbe74623aa94c7e57600330c9d4d1f64d9d8ceb599343a26dfa152c0"
+      "region": "norin",
+      "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
+      "path": "data/bestiario/norin/tomo-1.json",
+      "creatures": 12
+    },
+    {
+      "region": "norin",
+      "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
+      "path": "data/bestiario/norin/tomo-2.json",
+      "creatures": 4
+    },
+    {
+      "region": "norin",
+      "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
+      "path": "data/bestiario/norin/tomo-3.json",
+      "creatures": 6
+    },
+    {
+      "region": "elfos",
+      "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
+      "path": "data/bestiario/elfos/tomo-1.json",
+      "creatures": 14
+    },
+    {
+      "region": "elfos",
+      "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
+      "path": "data/bestiario/elfos/tomo-2.json",
+      "creatures": 5
+    },
+    {
+      "region": "elfos",
+      "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
+      "path": "data/bestiario/elfos/tomo-3.json",
+      "creatures": 6
+    },
+    {
+      "region": "amarant",
+      "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
+      "path": "data/bestiario/amarant/tomo-1.json",
+      "creatures": 15
+    },
+    {
+      "region": "amarant",
+      "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
+      "path": "data/bestiario/amarant/tomo-2.json",
+      "creatures": 6
+    },
+    {
+      "region": "amarant",
+      "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
+      "path": "data/bestiario/amarant/tomo-3.json",
+      "creatures": 7
+    },
+    {
+      "region": "humanos",
+      "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
+      "path": "data/bestiario/humanos/tomo-1.json",
+      "creatures": 20
+    },
+    {
+      "region": "humanos",
+      "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
+      "path": "data/bestiario/humanos/tomo-2.json",
+      "creatures": 7
+    },
+    {
+      "region": "humanos",
+      "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
+      "path": "data/bestiario/humanos/tomo-3.json",
+      "creatures": 9
+    },
+    {
+      "region": "enanos",
+      "volume": 1,
+      "label": "Terrestres",
+      "habitat": "terrestres",
+      "path": "data/bestiario/enanos/tomo-1.json",
+      "creatures": 14
+    },
+    {
+      "region": "enanos",
+      "volume": 2,
+      "label": "Aéreos",
+      "habitat": "aereas",
+      "path": "data/bestiario/enanos/tomo-2.json",
+      "creatures": 4
+    },
+    {
+      "region": "enanos",
+      "volume": 3,
+      "label": "Acuáticos",
+      "habitat": "acuaticas",
+      "path": "data/bestiario/enanos/tomo-3.json",
+      "creatures": 5
     }
   ],
   "engine": "js/bestiario/motor.js",
