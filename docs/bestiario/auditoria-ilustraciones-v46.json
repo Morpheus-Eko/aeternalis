@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-09-pictorico-v46-ennor-17",
+  "revision": "2026-12-09-pictorico-v46-ennor-22",
   "sourceCommit": "732f007b7d39eaf3d80d38a4505d2a873b2759a9",
   "creatures": 277,
   "volumes": 21,
@@ -77,6 +77,30 @@
       "sha256": "91703041ae4af820226d4276b3b116ddef378619cabe49988d7173b1eb31cd31"
     },
     {
+      "id": "norin-07",
+      "name": "Topo de Molino Blanco",
+      "old": "assets/bestiario/norin/criaturas/07.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-07-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 303164,
+      "sha256": "719d2cf100864f0d8322c5965efe84296f9bad04e9eff21e66edbf9aae1b1b98"
+    },
+    {
+      "id": "norin-08",
+      "name": "Erizo de los Manzanares",
+      "old": "assets/bestiario/norin/criaturas/08.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-08-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 330096,
+      "sha256": "d0c88cb05aadd34e81ecacc679495c1ef4312b9a4735585f4dd23c05a65cb8ee"
+    },
+    {
       "id": "norin-09",
       "name": "Jabalí de la Cañada Verde",
       "old": "assets/bestiario/norin/criaturas/09.svg",
@@ -135,6 +159,42 @@
       ],
       "bytes": 291522,
       "sha256": "462bd029fb899a22e0d707101446ad2c8f103e639c33fe220d4f742f63ea3764"
+    },
+    {
+      "id": "norin-14",
+      "name": "Cernícalo de la Gran Llanura",
+      "old": "assets/bestiario/norin/criaturas/14.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-14-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 252550,
+      "sha256": "758849410ed97307441e8a65d88b7c1853154893e96a5488967b8596c2bf621c"
+    },
+    {
+      "id": "norin-15",
+      "name": "Golondrina de los Lagares",
+      "old": "assets/bestiario/norin/criaturas/15.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-15-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 295062,
+      "sha256": "548810c36c14ce7e6ac69fa2822b02fbef88f4620308787b6d8d9d4203a234c1"
+    },
+    {
+      "id": "norin-16",
+      "name": "Abejaruco del Manzanal",
+      "old": "assets/bestiario/norin/criaturas/16.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-16-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 307320,
+      "sha256": "ed53c43710a09bcc26c193d8d941212eb9c26d565c4be7192a554924b01e9745"
     },
     {
       "id": "norin-17",
@@ -221,8 +281,8 @@
       "imgur": 17
     },
     "norin": {
-      "webp": 22,
-      "svg": 5,
+      "webp": 27,
+      "svg": 0,
       "imgur": 0
     },
     "elfos": {
@@ -247,36 +307,6 @@
     }
   },
   "pendingSvg": [
-    {
-      "id": "norin-07",
-      "name": "Topo de Molino Blanco",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/07.svg"
-    },
-    {
-      "id": "norin-08",
-      "name": "Erizo de los Manzanares",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/08.svg"
-    },
-    {
-      "id": "norin-14",
-      "name": "Cernícalo de la Gran Llanura",
-      "tome": "data/bestiario/norin/tomo-2.json",
-      "image": "assets/bestiario/norin/criaturas/14.svg"
-    },
-    {
-      "id": "norin-15",
-      "name": "Golondrina de los Lagares",
-      "tome": "data/bestiario/norin/tomo-2.json",
-      "image": "assets/bestiario/norin/criaturas/15.svg"
-    },
-    {
-      "id": "norin-16",
-      "name": "Abejaruco del Manzanal",
-      "tome": "data/bestiario/norin/tomo-2.json",
-      "image": "assets/bestiario/norin/criaturas/16.svg"
-    },
     {
       "id": "elfos-01",
       "name": "Ciervo de la Corteza Plateada",
