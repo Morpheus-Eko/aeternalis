@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1024" viewBox="0 0 768 1024" role="img" aria-label="Lámina de estudio naturalista: Cangrejo de Jade de Shiranui">
+<defs>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="19"/><feColorMatrix type="saturate" values=".15"/><feComponentTransfer><feFuncA type="linear" slope=".095"/></feComponentTransfer></filter>
+ <linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f5e7c9"/><stop offset=".55" stop-color="#e6d2ac"/><stop offset="1" stop-color="#bead8b"/></linearGradient>
+ <radialGradient id="mist"><stop stop-color="#bacbc4" stop-opacity=".85"/><stop offset="1" stop-color="#7f9c9a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202b36"/><stop offset=".52" stop-color="#4b5656"/><stop offset="1" stop-color="#8d6b55"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#516d76"/><stop offset="1" stop-color="#243b4d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d8f3dc"/><stop offset=".5" stop-color="#75c1ad"/><stop offset="1" stop-color="#2b6975" stop-opacity=".05"/></radialGradient>
+</defs>
+<rect width="768" height="1024" fill="url(#paper)"/>
+<rect width="768" height="1024" filter="url(#grain)" opacity=".95"/>
+<g fill="none" stroke="#725e4e" stroke-width="2" opacity=".55"><path d="M42 65h684 M42 952h684 M56 48v927 M712 48v927"/><path d="M64 78q30-32 60 0 M644 78q30-32 60 0 M64 940q30 32 60 0 M644 940q30 32 60 0"/></g>
+<ellipse cx="407" cy="478" rx="328" ry="393" fill="url(#mist)" opacity=".52"/>
+<path d="M92 278q190-190 355-65t267-34" stroke="#748e86" stroke-width="21" opacity=".09" fill="none"/>
+<g opacity=".25" stroke="#5b6a63" stroke-width="2" fill="none"><path d="M95 777q250-57 560 0 M120 806q230-54 500 0 M117 830q250-35 523 0"/></g>
+<g fill="url(#sea)" opacity=".85"><path d="M75 640q176-93 317-17t309-15v250H75Z"/></g>
+<g fill="none" stroke="#b3c5b9" stroke-width="6" opacity=".65"><path d="M77 724q141-56 284-5t321-13 M95 774q167-30 314 18t279-16 M104 816q152-31 291 13t260-14"/></g>
+<g stroke="#403c39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="382" cy="532" rx="155" ry="110" fill="#7f9b8e"/>
+<path d="M246 511l-106-84-68 35 76 82 113 36m266-63 99-85 69 36-77 75-110 48" fill="#657e76"/>
+<path d="M152 431q-75-81-95-16-8 43 39 63 27-30 56-47m465 9q83-89 102-20 3 45-42 61-35-39-60-41" fill="#9f786b"/>
+<path d="M257 558l-133 56-35 77m189-92-118 103-16 73m169-129-59 129-8 60M515 565l130 50 37 77m-190-91 109 112 20 57m-180-123 52 136 10 60" fill="none" stroke="#746f5a" stroke-width="18"/>
+<path d="M287 459q93-72 194 9-10 77-94 96-105-26-100-105Z" fill="#a0aa91"/>
+</g>
+<path d="M323 462q66-17 137 12M312 501q84 31 147 9" stroke="#527c71" stroke-width="9" fill="none"/><circle cx="327" cy="428" r="14" fill="#23313a"/><circle cx="443" cy="428" r="14" fill="#23313a"/>
+<g fill="none" stroke="#8b3035" stroke-width="2.5"><circle cx="633" cy="877" r="38"/><rect x="609" y="853" width="48" height="48" rx="3"/></g><g stroke="#8b3035" stroke-width="3" fill="none"><path d="M632 852v50M608 878h49 M619 861l25 32 M647 862l-28 30"/></g>
+<g fill="#a3555a" opacity=".5"><circle cx="114" cy="126" r="7"/><circle cx="132" cy="144" r="5"/><circle cx="120" cy="169" r="6"/><circle cx="159" cy="130" r="5"/><circle cx="655" cy="177" r="6"/><circle cx="673" cy="155" r="5"/></g>
+<text x="384" y="87" text-anchor="middle" font-family="serif" letter-spacing="8" font-size="17" fill="#5f5a50">YŪGEN · CUADERNO NATURALISTA</text>
+<text x="384" y="908" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-style="italic" fill="#3d4545">Cangrejo de Jade de Shiranui</text>
+</svg>
