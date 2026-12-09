@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-enanos-regional-v39",
+  "revision": "2026-12-09-portadas-ilustradas-v40",
   "totalCreatures": 277,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
@@ -9,7 +9,7 @@
       "name": "Bergheim",
       "subtitle": "Montañas Guardianas, Ventisca, Bestias y Mar",
       "chapter": "Bestias de las Cuatro Montañas",
-      "cover": 4,
+      "cover": "assets/bestiario/bergheim/portada-ilustrada.webp",
       "paper": 3,
       "prev": 20,
       "next": 13,
@@ -41,7 +41,7 @@
       "name": "Amatsura · Yūgen",
       "subtitle": "Hanamori, Iwagiri y Shiranui",
       "chapter": "Bestias de las Islas Yūgen",
-      "cover": 2,
+      "cover": "assets/bestiario/yugen/portada-ilustrada.webp",
       "paper": 1,
       "prev": 59,
       "next": 60,
@@ -78,7 +78,7 @@
         "Aves del cultivo y del cielo templado",
         "Acequias, ríos, estuarios y bahías"
       ],
-      "cover": "assets/bestiario/norin/portada.svg",
+      "cover": "assets/bestiario/norin/portada-ilustrada.webp",
       "paper": "assets/bestiario/norin/paginas.svg",
       "prev": "assets/bestiario/norin/nav-anterior.svg",
       "next": "assets/bestiario/norin/nav-siguiente.svg",
@@ -110,7 +110,7 @@
         "Rapaces de los riscos y fauna del cielo",
         "Ríos antiguos, lagunas y costa"
       ],
-      "cover": "assets/bestiario/elfos/portada.svg",
+      "cover": "assets/bestiario/elfos/portada-ilustrada.webp",
       "paper": "assets/bestiario/elfos/paginas.svg",
       "prev": "assets/bestiario/elfos/nav-anterior.svg",
       "next": "assets/bestiario/elfos/nav-siguiente.svg",
@@ -142,7 +142,7 @@
         "Grandes aves, dosel y vientos cálidos",
         "Ríos selváticos, pozas y estuarios"
       ],
-      "cover": "assets/bestiario/amarant/portada.svg",
+      "cover": "assets/bestiario/amarant/portada-ilustrada.webp",
       "paper": "assets/bestiario/amarant/paginas.svg",
       "prev": "assets/bestiario/amarant/nav-anterior.svg",
       "next": "assets/bestiario/amarant/nav-siguiente.svg",
@@ -174,7 +174,7 @@
         "Rapaces, aves del grano y marinas",
         "Lagos, grandes ríos y mares insulares"
       ],
-      "cover": "assets/bestiario/humanos/portada.svg",
+      "cover": "assets/bestiario/humanos/portada-ilustrada.webp",
       "paper": "assets/bestiario/humanos/paginas.svg",
       "prev": "assets/bestiario/humanos/nav-anterior.svg",
       "next": "assets/bestiario/humanos/nav-siguiente.svg",
@@ -206,7 +206,7 @@
         "Aves de farallón y vuelos cavernarios",
         "Ríos fríos, pozas minerales y cavernas"
       ],
-      "cover": "assets/bestiario/enanos/portada.svg",
+      "cover": "assets/bestiario/enanos/portada-ilustrada.webp",
       "paper": "assets/bestiario/enanos/paginas.svg",
       "prev": "assets/bestiario/enanos/nav-anterior.svg",
       "next": "assets/bestiario/enanos/nav-siguiente.svg",
