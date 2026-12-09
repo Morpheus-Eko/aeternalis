@@ -5,14 +5,14 @@
   "habitatClass": "aereas",
   "source": "Cuaderno de campo de Aeternalis",
   "preface": [
-    "El aéreos de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "El tomo aéreo de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
     "Las aves y los invertebrados voladores dependen de territorios de cría, alturas y estaciones más que de fronteras políticas.",
     "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
   ],
   "creatures": [
     {
       "id": "elfos-15",
-      "number": 22,
+      "number": 23,
       "name": "Águila de Galanor",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-16",
-      "number": 23,
+      "number": 24,
       "name": "Halcón de los Balcones de Rhori’len",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-17",
-      "number": 24,
+      "number": 25,
       "name": "Lechuza de las Vidrieras",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-18",
-      "number": 25,
+      "number": 26,
       "name": "Abeja Dorada de Aurelith",
       "subtitle": "himenóptero · aéreos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-19",
-      "number": 26,
+      "number": 27,
       "name": "Luciérnaga de la Voz",
       "subtitle": "coleóptero · aéreos de Isilme",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "elfos-33",
-      "number": 27,
+      "number": 28,
       "name": "Azor de los Arcos de Ithar’iamil",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -520,7 +520,7 @@
     },
     {
       "id": "elfos-34",
-      "number": 28,
+      "number": 29,
       "name": "Martín Pescador de Er’yelia",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -588,7 +588,7 @@
     },
     {
       "id": "elfos-35",
-      "number": 29,
+      "number": 30,
       "name": "Mariposa Cometa de Sylvanis",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -653,6 +653,99 @@
         }
       ],
       "explorerNote": "«La belleza de sus alas no es hechicería: es una señal de cortejo que cambia al recibir la luz.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-40",
+      "number": 31,
+      "name": "Murciélago de la Vidriera de Ithar’iamil",
+      "subtitle": "El cazador de insectos entre arcos azules",
+      "image": "assets/bestiario/elfos/criaturas/murcielago-vidriera-ithariamil.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Mamífero quiróptero insectívoro"
+        ],
+        [
+          "Hábitat",
+          "Arbolado viejo, arcos de piedra y ruinas ventiladas de Ithar’iamil"
+        ],
+        [
+          "Envergadura",
+          "28–38 cm; cuerpo de 8–11 cm"
+        ],
+        [
+          "Dieta",
+          "Polillas nocturnas, mosquitos y escarabajos pequeños"
+        ],
+        [
+          "Organización",
+          "Colonias de 15–80; machos más dispersos"
+        ],
+        [
+          "Reproducción",
+          "Normalmente una cría por hembra y año"
+        ],
+        [
+          "Longevidad",
+          "Hasta 16 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; evitar contacto para prevenir mordidas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El murciélago de la vidriera posee alas de membrana gris azulada, orejas anchas y una pequeña máscara facial de pliegues que mejora la recepción de ecos. Durante el vuelo parece recortar sombras sobre la luz de las ventanas altas. No tiene plumas ni picotea los cristales: sus dedos alargados sostienen el ala y el cuerpo ligero gira con rapidez alrededor de columnas. Los ejemplares jóvenes muestran vientre más claro; los adultos desarrollan un reflejo plateado que se distingue cuando atraviesan la luz de luna."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia en huecos de árboles antiguos, torres abandonadas y cornisas protegidas de Ithar’iamil. Los edificios utilizados necesitan entradas estrechas, temperatura estable y ausencia de molestia frecuente. Caza sobre jardines, cursos de agua y plazas donde la iluminación atrae insectos, pero no permanece durante el día sobre muros expuestos al sol. Los arcos de ciudades élficas pueden ser refugios útiles si se conservan pasajes sin cerrar; el reemplazo de piedra antigua por superficies lisas elimina muchas grietas donde descansaba."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Captura insectos en vuelo mediante cambios súbitos de dirección y ecolocalización, reduciendo concentraciones de mosquitos y polillas nocturnas. No consume fruta, sangre ni flores, aunque beba en láminas de agua quieta. Su excremento aporta nutrientes a hongos y pequeños invertebrados en los refugios. La pérdida de zonas de caza cerca de una colonia obliga a desplazamientos más largos, que consumen energía antes de alimentar a las crías. Los naturalistas distinguen su llamada aguda de la de aves nocturnas."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Abandona el refugio poco después del ocaso y suele seguir líneas de árboles o muros que sirven de referencia. Una colonia perturbada de día puede entrar en pánico y provocar que individuos caigan al suelo. No busca el cabello ni ataca deliberadamente a los habitantes de la ciudad. Las señales de ocupación son pequeños montones de excrementos secos, movimientos breves tras las celosías y sonidos finos al crepúsculo. Quien encuentre uno herido no debería sujetarlo con las manos desnudas."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras se reúnen en refugios de cría y paren normalmente un solo descendiente, que permanece aferrado a ellas al inicio. A medida que crece, se queda en la colonia mientras la madre sale a cazar. La madurez del vuelo exige coordinación compleja; las pérdidas por tormentas frías son importantes. Los adultos pueden vivir bastantes años si conservan rutas y refugios, por lo que cerrar de golpe una torre tradicional puede destruir una población local acumulada durante décadas."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Entre los cuidadores de Ithar’iamil existe la costumbre de mantener pequeñas rendijas altas en ciertos pabellones viejos, no por superstición, sino porque los murciélagos limitan plagas nocturnas. Las vidrieras azules hicieron que su silueta entrara en poemas sobre guardianes de secretos, aunque la criatura sólo procura insectos y descanso. Los maestros constructores consultan a observadores de fauna antes de restaurar arcos con colonias y programan obras fuera de la temporada de cría."
+        }
+      ],
+      "explorerNote": "«No rompió un solo cristal. Fue la noche la que aprendió a pasar entre ellos». — Registro de un conservador de Ithar’iamil.",
+      "habitatClass": "aereas"
     }
   ]
 }

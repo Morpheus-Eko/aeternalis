@@ -5,7 +5,7 @@
   "habitatClass": "terrestres",
   "source": "Cuaderno de campo de Aeternalis",
   "preface": [
-    "El terrestres de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "El tomo terrestre de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
     "Los animales terrestres pasan la mayor parte del tiempo sobre suelo firme, incluso si atraviesan canales o charcas.",
     "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
   ],
@@ -1717,6 +1717,99 @@
         }
       ],
       "explorerNote": "«Retirar todos los árboles secos empobrece el bosque; estos escarabajos convierten madera en suelo fértil.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-39",
+      "number": 22,
+      "name": "Topillo de los Helechos de Aurelith",
+      "subtitle": "El habitante diminuto de las raíces antiguas",
+      "image": "assets/bestiario/elfos/criaturas/topillo-helechos-aurelith.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pequeño roedor herbívoro del suelo forestal"
+        ],
+        [
+          "Hábitat",
+          "Helechales húmedos, claros de robledal y márgenes de Aurelith"
+        ],
+        [
+          "Tamaño",
+          "9–14 cm de cuerpo; 18–42 g"
+        ],
+        [
+          "Dieta",
+          "Semillas de hierbas, brotes y raíces blandas"
+        ],
+        [
+          "Organización",
+          "Galerías familiares con territorios variables"
+        ],
+        [
+          "Reproducción",
+          "De dos a cinco crías por camada"
+        ],
+        [
+          "Longevidad",
+          "1–3 años"
+        ],
+        [
+          "Peligrosidad",
+          "Muy baja; mordida defensiva"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El topillo de Aurelith posee ojos pequeños, pelaje pardo con reflejos oliváceos y patas cortas, apropiadas para abrir corredores bajo las hojas muertas. Su hocico ancho explora el barro y las raíces, y las vibrisas reconocen obstáculos en la oscuridad. No trepa los grandes árboles como la ardilla de corteza azul; vive en la superficie y a poca profundidad, donde deja diminutos senderos entre helechos. La cola corta lo distingue del ratón espiguero de Ennor, y su cuerpo compacto conserva calor durante los días fríos."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita el suelo húmedo de robledales y helechales próximos a Aurelith, donde los troncos caídos crean refugios y el agua desciende lentamente por las pendientes. Evita las mesetas desnudas y los pasos con heladas persistentes, así como los humedales donde las galerías se llenan de agua. Una población puede concentrarse bajo un solo árbol antiguo y desaparecer de un claro abierto a pocos pasos. Su presencia depende de raíces, hongos, cobertura vegetal y pequeños corredores entre áreas de bosque conservado."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Consume semillas caídas, brotes, raíces y cortezas tiernas, además de hongos en ciertas estaciones. Al trasladar semillas a cámaras de almacenamiento olvida parte de ellas, facilitando el establecimiento de nuevas plantas. Remueve la hojarasca y facilita la aireación del suelo superficial, aunque una densidad elevada puede dañar plántulas jóvenes. Es alimento habitual de lechuzas, martas y zorros, y su abundancia ayuda a sostener depredadores que no pueden vivir únicamente de caza mayor."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Recorre rutas fijas bajo vegetación densa y responde a los ruidos quedándose inmóvil o entrando en una galería. Las huellas rara vez son claras; se detecta mejor por hierba cortada, pequeños orificios y semillas roídas. Los adultos compiten por refugios y pueden emitir chillidos breves, pero no atacan animales grandes. Un visitante que escarba un tronco para buscarlos destruye con facilidad varias galerías que protegen de la lluvia a jóvenes y adultos."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Construye cámaras de hierba bajo raíces protegidas, con entradas conectadas por corredores poco profundos. En las estaciones benignas puede reproducirse más de una vez, aunque la mortalidad por depredación, inundaciones locales y frío es alta. Las crías comienzan a explorar el entorno poco después de abandonar el nido. Si desaparece el sotobosque de helechos, la reproducción cae por falta de cubierta, aun cuando los árboles grandes sigan en pie y el bosque parezca intacto desde arriba."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los archivos de Isilme lo mencionan como un ejemplo de vida que prospera a la sombra de los árboles celebrados por los poetas. Algunas cuadrillas que limpian senderos dejan montones de ramas lejos de las rutas principales para preservar pequeños refugios. Los guardianes de Aurelith no lo consideran sagrado ni especialmente raro, pero advierten que la salud del bosque se mide también por criaturas cuyo nombre rara vez aparece en los cantares. Los naturalistas estudian sus galerías para reconocer humedad y cambios de suelo."
+        }
+      ],
+      "explorerNote": "«Nos pidieron dibujar el gran roble; dibujé también los diez pasos de hierba que escondían un reino diminuto». — Folio de Aurelith.",
+      "habitatClass": "terrestres"
     }
   ]
 }

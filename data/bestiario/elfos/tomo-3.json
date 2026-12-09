@@ -5,14 +5,14 @@
   "habitatClass": "acuaticas",
   "source": "Cuaderno de campo de Aeternalis",
   "preface": [
-    "El acuáticos de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "El tomo acuático de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
     "Las criaturas acuáticas ocupan ríos, humedales y litorales; las especies anfibias se incluyen aquí cuando cazan, reposan y se desplazan mayormente sumergidas.",
     "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
   ],
   "creatures": [
     {
       "id": "elfos-20",
-      "number": 30,
+      "number": 32,
       "name": "Trucha de Cristal de Thalindor",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-21",
-      "number": 31,
+      "number": 33,
       "name": "Nutria de la Plata de Ithar’iamil",
       "subtitle": "mamífero semiacuático · acuáticos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-22",
-      "number": 32,
+      "number": 34,
       "name": "Esturión del Valle Velado",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-23",
-      "number": 33,
+      "number": 35,
       "name": "Anguila de las Raíces",
       "subtitle": "pez alargado · acuáticos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-24",
-      "number": 34,
+      "number": 36,
       "name": "Salamandra de Agua de Elorian",
       "subtitle": "anfibio acuático · acuáticos de Isilme",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "elfos-25",
-      "number": 35,
+      "number": 37,
       "name": "Gobio de los Puentes de Er’yelia",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "elfos-36",
-      "number": 36,
+      "number": 38,
       "name": "Carpa de las Terrazas de Aurelith",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -608,7 +608,7 @@
     },
     {
       "id": "elfos-37",
-      "number": 37,
+      "number": 39,
       "name": "Cangrejo del Estuario de Calad",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -676,7 +676,7 @@
     },
     {
       "id": "elfos-38",
-      "number": 38,
+      "number": 40,
       "name": "Tritón de la Laguna de Baelwyn",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -741,6 +741,99 @@
         }
       ],
       "explorerNote": "«Si las orillas se vuelven turbias y desaparecen las plantas, el tritón es de los primeros en retirarse.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-41",
+      "number": 41,
+      "name": "Lamprea de los Saltos de Eledhyn",
+      "subtitle": "La migrante de los cauces antiguos",
+      "image": "assets/bestiario/elfos/criaturas/lamprea-saltos-eledhyn.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Agnato migrador de aguas templadas y frías"
+        ],
+        [
+          "Hábitat",
+          "Ríos de grava y saltos moderados de Eledhyn"
+        ],
+        [
+          "Longitud",
+          "32–74 cm; sin mandíbulas verdaderas"
+        ],
+        [
+          "Dieta",
+          "Larvas filtradoras; adultos parasitan peces durante su fase migratoria"
+        ],
+        [
+          "Organización",
+          "Solitarias, concentradas en las migraciones"
+        ],
+        [
+          "Reproducción",
+          "Desove comunitario sobre grava y muerte frecuente tras la puesta"
+        ],
+        [
+          "Longevidad",
+          "6–10 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja para personas; puede lesionar peces"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La lamprea de Eledhyn tiene cuerpo alargado, piel lisa y una boca circular provista de pequeños dientes córneos. Carece de las mandíbulas de una anguila común y deja ver varias aberturas branquiales detrás de la cabeza. Su dorso es oliva oscuro y el vientre plateado, con un borde fino en la aleta caudal. Los naturalistas la reconocen por la boca adherente y por las marcas circulares que puede dejar sobre peces, no por leyendas de serpientes de río."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Sus juveniles viven enterrados en sedimentos finos de tramos tranquilos, mientras los adultos remontan ríos oxigenados y buscan grava para reproducirse. Los saltos de Eledhyn, cuando conservan pequeños rebordes húmedos, permiten ascender por tramos sucesivos; un muro seco y liso puede cortar la migración. El animal evita aguas demasiado cálidas o contaminadas. La conectividad entre estuario, cauce y zonas de cría determina su supervivencia más que la distancia política entre asentamientos élficos."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Las larvas filtran materia orgánica y microorganismos presentes en el sedimento. Al transformarse, muchos adultos se alimentan temporalmente de fluidos de peces mediante su boca adhesiva, aunque no todos sobreviven a la migración. De este modo participa tanto en el reciclaje de nutrientes como en relaciones de parasitismo. Las aves y otros peces consumen individuos juveniles y adultos debilitados. Su presencia demuestra la complejidad de un río antiguo: distintas fases del mismo animal requieren hábitats que parecen incompatibles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza más durante noches húmedas y utiliza la boca como punto de fijación al atravesar corrientes. Las huellas no se imprimen en barro como las de un mamífero; los observadores identifican su paso por movimientos sobre piedras de rápidos y por pequeñas cicatrices en peces capturados. No persigue nadadores ni drena a una persona. Una mordida de su boca adherente puede causar dolor, pero su riesgo para viajeros es menor que el del cauce frío y rápido donde vive."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos alcanzan tramos de grava y construyen depresiones poco profundas donde depositan huevos. Tras el desove muchos mueren; las larvas permanecen años en sedimentos blandos antes de transformarse. Los ciclos largos vuelven engañosa una observación de una sola estación: la ausencia de adultos puede reflejar el paso de una cohorte, pero la desaparición de larvas de varios tamaños indica un problema más grave. Las crecidas moderadas oxigenan la grava y las violentas pueden arrastrar las puestas."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En Isilme la lamprea no goza de la estima reservada a las truchas de cristal, pero los archiveros de Eledhyn registran sus migraciones como medida de la continuidad del río. Algunos pescadores consideran su boca repulsiva y proponen eliminarla; los naturalistas sostienen que un cauce sano incluye depredación, filtración y parasitismo. En grabados de márgenes de manuscritos aparece como una línea que cruza cascadas, imagen sencilla de una vida que necesita pasar por lugares distintos para completarse."
+        }
+      ],
+      "explorerNote": "«En la misma piedra vi una larva que apenas se movía y una adulta que luchaba por subir: eran dos edades de una misma corriente». — Notas de Eledhyn.",
+      "habitatClass": "acuaticas"
     }
   ]
 }

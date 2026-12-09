@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-norin-regional-v36",
-  "totalCreatures": 259,
+  "revision": "2026-12-09-elfos-regional-v37",
+  "totalCreatures": 262,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -130,7 +130,7 @@
           "emblem": "assets/bestiario/elfos/sello.svg"
         }
       ],
-      "creatures": 38,
+      "creatures": 41,
       "tomes": 3
     },
     "amarant": {
@@ -314,7 +314,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/elfos/tomo-1.json",
-      "creatures": 21
+      "creatures": 22
     },
     {
       "region": "elfos",
@@ -322,7 +322,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/elfos/tomo-2.json",
-      "creatures": 8
+      "creatures": 9
     },
     {
       "region": "elfos",
@@ -330,7 +330,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/elfos/tomo-3.json",
-      "creatures": 9
+      "creatures": 10
     },
     {
       "region": "amarant",
