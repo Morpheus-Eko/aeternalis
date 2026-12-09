@@ -6,18 +6,18 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 
 | Región | Terrestres | Aéreos | Acuáticos | Total |
 |---|---:|---:|---:|---:|
-| Bergheim | 24 | 9 | 12 | 45 |
+| Bergheim | 24 | 9 | 11 | 44 |
 | Amatsura · Yūgen | 11 | 3 | 10 | 24 |
 | Ennor · Nórin | 12 | 4 | 6 | 22 |
 | Isilme · Altos Elfos | 21 | 8 | 9 | 38 |
 | Elenya · Amarant | 15 | 6 | 7 | 28 |
 | Ávalon · Humanos | 38 | 11 | 16 | 65 |
 | Kargast · Enanos | 14 | 4 | 5 | 23 |
-| **Total** | **135** | **45** | **65** | **245** |
+| **Total** | **135** | **45** | **64** | **244** |
 
 ## Distribución y decisiones
 
-**Bergheim:** cordilleras, fiordos, turberas y bosques más extensos. Se conservan las 40 especies originales y se añaden cinco aves o invertebrados voladores locales. Las especies anfibias o lacustres se agrupan según su hábitat predominante.
+**Bergheim:** cordilleras, fiordos, turberas y bosques más extensos. Se conservan 39 especies del catálogo anterior, retirando el Afanc Glacial —reptil crocodiliano incompatible con el medio boreal—, y se incorporan cinco aves o invertebrados voladores. Las especies anfibias o lacustres se agrupan según su hábitat predominante.
 
 **Amatsura:** isla más pequeña, con tres clanes, arrozales, bosques montañosos, litoral y mar exterior. Se conservan 23 de sus 40 especies anteriores, más la Garza de la Lluvia de Shiranui: 24 en total. La abundancia relativa es inferior a Bergheim. Se retiraron los siguientes registros, recuperables desde la historia Git: Kitsune de Nueve Colas, Okuri-inu, Nozuchi, Jorōgumo, Komainu, Yamawaro, Yamabiko, Kudan, Jubokko, Kodama, Nuppeppō, Oni de Montaña, Ushi-oni, Umibōzu, Ningyo, Hōnengyo y Wani de Arrecife. Se priorizaron nichos concretos y criaturas anatómicamente reconocibles; Kappa pasa a acuáticos por su vida fundamentalmente sumergida.
 
@@ -37,7 +37,7 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 - `data/bestiario/<region>/tomo-{1,2,3}.json`: un tomo por terrestre/aéreo/acuático, con texto, rasgos y nota del explorador.
 - `assets/bestiario/<region>/`: cubierta, doble página, sello, tres ornamentos de tomo y botones regionales para los cinco libros añadidos.
 - `assets/bestiario/<region>/criaturas/*.svg`: láminas vectoriales estilizadas propias de especies nuevas; las láminas previas conservan sus ilustraciones originales de Imgur.
-- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 245 especies.
+- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 244 especies.
 - `foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js`: cargador v3, sin cantidades fijas por volumen o región.
 - `js/bestiario/motor.js`: visor v3 con índice dinámico, navegación y notas.
 - `css/bestiario.css`: siete motivos visuales y biblioteca escalable.
