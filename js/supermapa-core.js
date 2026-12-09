@@ -763,6 +763,11 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
     if(civic.districts.length)entries.push(['districts','Distritos']);
     if(place.id==='place-010'&&civic.circle?.sections?.length)entries.push(['faeandir','Círculo de Faëandir']);
+    // Eirae: no mostrar porcentajes editoriales sin respaldo en el texto fuente.
+    if(place.id==='place-059'&&!Object.values(civic.indicators).some(v=>typeof v==='number'&&Number.isFinite(v))){
+      const i=entries.findIndex(([key])=>key==='metrics');
+      if(i!==-1)entries.splice(i,1);
+    }
     return entries;
   }
 
