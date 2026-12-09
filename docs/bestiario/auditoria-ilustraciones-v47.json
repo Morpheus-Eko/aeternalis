@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-09-pictorico-v47-amarant-12",
+  "revision": "2026-12-09-pictorico-v47-amarant-18",
   "sourceCommit": "916abbbaedf5028a3ab7599b194b32f245451278",
   "region": "amarant",
   "expectedReplacements": 28,
@@ -79,6 +79,42 @@
       "sha256": "3148d3e4266801fbedee874ae46fc534991e5ac47576a736ec0c9f559fcc12f5"
     },
     {
+      "id": "amarant-07",
+      "name": "Corzo de las Brumas Cálidas",
+      "old": "assets/bestiario/amarant/criaturas/07.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-07-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 324378,
+      "sha256": "0095e1b6de844a1aaa1a45d5736030ed70a51a43df0b4a991a8767bc02dfcbf1"
+    },
+    {
+      "id": "amarant-08",
+      "name": "Rana de Corteza Esmeralda",
+      "old": "assets/bestiario/amarant/criaturas/08.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-08-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 322994,
+      "sha256": "9b79a41f09dfe299b5ad489e8ac48c0a0187acf32645b22d10449e55e84c7b2e"
+    },
+    {
+      "id": "amarant-09",
+      "name": "Víbora de la Hoja Dormida",
+      "old": "assets/bestiario/amarant/criaturas/09.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-09-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 343378,
+      "sha256": "6fc7604b079d0634990bc1406ff30513598faee4822079c31e434043323d66b9"
+    },
+    {
       "id": "amarant-11",
       "name": "Mariposa de Cobre de Alandra",
       "old": "assets/bestiario/amarant/criaturas/11.svg",
@@ -127,6 +163,30 @@
       "sha256": "7a24a19352f5aebbb29e2c3cb43330d0d91de6a8c4de39f117e3157a12c050b8"
     },
     {
+      "id": "amarant-15",
+      "name": "Escarabajo Coraza de Surkei",
+      "old": "assets/bestiario/amarant/criaturas/15.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-15-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 362666,
+      "sha256": "a49a94579ac932fd00798bce4470762483e86997123158899100ce6f1a53ad60"
+    },
+    {
+      "id": "amarant-16",
+      "name": "Águila Harpía de Veridia",
+      "old": "assets/bestiario/amarant/criaturas/16.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-16-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 348596,
+      "sha256": "f946e2e395dfb3c0c119fd681390f9863f08b7ea7ec78c4e7f7c92afce9edc0f"
+    },
+    {
       "id": "amarant-20",
       "name": "Murciélago Frutero de Punta Veneno",
       "old": "assets/bestiario/amarant/criaturas/20.svg",
@@ -149,6 +209,18 @@
       ],
       "bytes": 284478,
       "sha256": "4eaec582ee6b91629c636baa25ca41aad5f8efd225991cdb3a8dfa0ee5d1e5c2"
+    },
+    {
+      "id": "amarant-22",
+      "name": "Caimán del Río Negro",
+      "old": "assets/bestiario/amarant/criaturas/22.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-22-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 296554,
+      "sha256": "f9047cf8c3a1386c83d7fd2cfc37e0b0c00c650d9cb4e18d875053e0bf0c646b"
     }
   ],
   "regions": {
@@ -173,8 +245,8 @@
       "imgur": 0
     },
     "amarant": {
-      "webp": 15,
-      "svg": 16,
+      "webp": 21,
+      "svg": 10,
       "imgur": 0
     },
     "humanos": {
@@ -418,40 +490,10 @@
       "image": "assets/bestiario/elfos/criaturas/lamprea-saltos-eledhyn.svg"
     },
     {
-      "id": "amarant-07",
-      "name": "Corzo de las Brumas Cálidas",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/07.svg"
-    },
-    {
-      "id": "amarant-08",
-      "name": "Rana de Corteza Esmeralda",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/08.svg"
-    },
-    {
-      "id": "amarant-09",
-      "name": "Víbora de la Hoja Dormida",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/09.svg"
-    },
-    {
       "id": "amarant-10",
       "name": "Hormiga de los Puentes de Liana",
       "tome": "data/bestiario/amarant/tomo-1.json",
       "image": "assets/bestiario/amarant/criaturas/10.svg"
-    },
-    {
-      "id": "amarant-15",
-      "name": "Escarabajo Coraza de Surkei",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/15.svg"
-    },
-    {
-      "id": "amarant-16",
-      "name": "Águila Harpía de Veridia",
-      "tome": "data/bestiario/amarant/tomo-2.json",
-      "image": "assets/bestiario/amarant/criaturas/16.svg"
     },
     {
       "id": "amarant-17",
@@ -470,12 +512,6 @@
       "name": "Colibrí Lanza de Alandra",
       "tome": "data/bestiario/amarant/tomo-2.json",
       "image": "assets/bestiario/amarant/criaturas/19.svg"
-    },
-    {
-      "id": "amarant-22",
-      "name": "Caimán del Río Negro",
-      "tome": "data/bestiario/amarant/tomo-3.json",
-      "image": "assets/bestiario/amarant/criaturas/22.svg"
     },
     {
       "id": "amarant-23",
