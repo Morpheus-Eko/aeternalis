@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-biblioteca-bestiario-v04",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "status": "vigente",
   "sourceManifest": "https://morpheus-eko.github.io/aeternalis/data/bestiario/manifest.json",
   "notes": [
@@ -313,16 +313,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Lagos fríos y profundos, canales de desagüe y orillas boscosas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
-    },
-    {
-      "id": "bergheim-27",
-      "name": "Afanc Glacial",
-      "region": "bergheim",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Lagos glaciares con aguas profundas, deltas fríos y canales de descarga",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 34
     },
     {
       "id": "bergheim-28",
@@ -331,7 +323,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos de montaña, rápidos boscosos y desembocaduras frías",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 35
     },
     {
       "id": "bergheim-29",
@@ -340,7 +333,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos glaciares profundos, cavernas inundadas y gargantas sumergidas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 36
     },
     {
       "id": "bergheim-30",
@@ -349,7 +343,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Turberas, pantanos fríos, arroyos lentos y bosques inundados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 37
     },
     {
       "id": "bergheim-31",
@@ -358,7 +353,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Fiordos profundos y gargantas marinas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 38
     },
     {
       "id": "bergheim-32",
@@ -367,7 +363,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Aguas abiertas y frías, fuera de los fiordos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 39
     },
     {
       "id": "bergheim-33",
@@ -376,7 +373,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bahías profundas, fiordos abiertos y rutas de migración",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 40
     },
     {
       "id": "bergheim-34",
@@ -385,7 +383,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bordes del mar polar, fosas y canales submarinos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 41
     },
     {
       "id": "bergheim-35",
@@ -394,7 +393,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Islotes, rompientes y playas de grava",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 42
     },
     {
       "id": "bergheim-36",
@@ -403,7 +403,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Caletas tranquilas, fiordos brumosos y roquedos costeros",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 43
     },
     {
       "id": "bergheim-37",
@@ -412,7 +413,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Fosas oceánicas y grietas submarinas profundas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 44
     },
     {
       "id": "yugen-01",
