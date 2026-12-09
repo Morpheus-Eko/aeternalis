@@ -1052,6 +1052,109 @@
       ],
       "explorerNote": "«No vimos caer el rayo. Vimos un animal menudo abrirse como una vela entre dos árboles y, al llegar al otro lado, el cielo empezó a rugir. Quienes lo llamaron hechicería no habían aprendido a escuchar el bosque». — Informe de un explorador de Iwagiri.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "yugen-42",
+      "number": 0,
+      "name": "Shika del Cedro Ceremonial",
+      "subtitle": "El ciervo que conoce los lindes de los templos",
+      "imgurId": null,
+      "imgurPage": null,
+      "image": "assets/bestiario/yugen/criaturas/shika-cedro-ceremonial.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Cérvido forestal de montaña · herbívoro rumiante"
+        ],
+        [
+          "Hábitat",
+          "Cedrales maduros, collados templados, laderas de Hanamori e Iwagiri"
+        ],
+        [
+          "Tamaño",
+          "1,25–1,55 m a la cruz; 150–245 kg en machos adultos"
+        ],
+        [
+          "Dieta",
+          "Brotes de cedro, herbáceas, hojas, líquenes y frutos del sotobosque"
+        ],
+        [
+          "Organización",
+          "Hembras y juveniles en rebaños de 5–18; machos solitarios o pequeños grupos"
+        ],
+        [
+          "Reproducción",
+          "Una cría habitual; nacimientos tras la estación de lluvia"
+        ],
+        [
+          "Longevidad",
+          "14–21 años en libertad"
+        ],
+        [
+          "Peligrosidad",
+          "Baja la mayor parte del año; alta en celo y durante la defensa de crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Los pasos que permanecen bajo el cedro"
+        },
+        {
+          "type": "p",
+          "text": "En los montes de Hanamori, donde la lluvia deja los troncos oscuros durante días, el Shika del Cedro Ceremonial abre senderos que después utilizan leñadores y monjes. No es un animal sagrado por naturaleza: ha ganado ese trato porque generaciones de aldeanos han observado su memoria de las rutas y su prudencia ante laderas inestables. El macho adulto parece más pesado que el ciervo de los campos; su grupa alta y sus pezuñas abiertas le permiten sostenerse en tierra mojada. Los individuos más viejos regresan a los mismos claros incluso cuando los caminos humanos han cambiado."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía, pelaje y cornamenta"
+        },
+        {
+          "type": "p",
+          "text": "Su pelaje tiene tonos de pardo ahumado en invierno y rojizos bajo el pelo de verano, con una banda clara en la garganta y el vientre. Las orejas grandes giran de forma independiente, buscando el crujido de ramas y los pasos de depredadores. Los machos desarrollan astas irregulares, a veces asimétricas por lesiones de antiguas disputas, cuya superficie se oscurece al rozar la corteza húmeda. Una marcada musculatura cervical sostiene la cornamenta durante la época reproductiva. La pezuña posee un borde resistente sobre roca y una planta que se abre ligeramente en suelo blando; esta combinación explica su presencia desde las crestas de bosque hasta las terrazas abandonadas."
+        },
+        {
+          "type": "h",
+          "text": "Territorio y movimientos estacionales"
+        },
+        {
+          "type": "p",
+          "text": "No ocupa los arrozales inundados ni los islotes costeros desnudos. Prefiere cedrales viejos con claros de hierba, barrancos donde nace agua y pasos forestales que conservan sombra incluso en verano. Durante lluvias persistentes las manadas descienden a laderas protegidas; en épocas secas ascienden en busca de brotes tiernos. Los corredores tradicionales no son casuales: evitan cantiles de roca quebradiza, se acercan a manantiales y permiten que las hembras conduzcan crías sin grandes saltos. El corte de un bosque continuo en franjas pequeñas puede aislar rebaños que antes se encontraban cada estación."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y equilibrio del bosque"
+        },
+        {
+          "type": "p",
+          "text": "Pasa buena parte del día ramoneando hojas, semillas caídas, hongos y tallos herbáceos. Su mordida no derriba árboles, pero la concentración excesiva cerca de un santuario puede impedir la regeneración de árboles jóvenes. Las manadas dispersan semillas con el pelaje y transportan nutrientes entre claros. El animal prefiere brotes blandos, aunque soporta períodos pobres consumiendo cortezas y líquenes. Un bosque sin depredadores puede albergar más shika de los que sus plantas resisten; los guardabosques que los veneran deben comprender también cuándo conviene proteger la vegetación."
+        },
+        {
+          "type": "h",
+          "text": "Rebaños, celo y crianza"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras adultas forman grupos estables que reconocen pequeñas rutas y abrevaderos. Los machos jóvenes viven separados casi todo el año; al comenzar el celo disputan claros mediante bramidos graves, exhibiciones laterales y choques de astas. La mayor parte de los encuentros acaba con la retirada de uno, pero las heridas profundas atraen carroñeros y pueden causar infecciones. La hembra se separa de la manada para parir en vegetación alta y mantiene oculta a su cría durante los primeros días. Las madres regresan por ella siguiendo recorridos discretos que no deben confundirse con abandono."
+        },
+        {
+          "type": "h",
+          "text": "Amenazas y señales de campo"
+        },
+        {
+          "type": "p",
+          "text": "Pocas criaturas del bosque buscan al ser humano como presa, pero un shika acorralado puede embestir y desgarrar con las astas. Los cazadores distinguen sus huellas por la abertura de la pezuña posterior y reconocen los lugares de celo por troncos pulidos y tierra removida. Los mayores peligros para la especie son la pérdida de corredores, los perros asilvestrados que persiguen crías y la caza indiscriminada durante el invierno. Los santuarios protegen algunos rebaños, aunque alimentar ciervos junto a escalinatas convierte animales prudentes en visitantes demasiado confiados."
+        },
+        {
+          "type": "h",
+          "text": "Los clanes y la antigua senda"
+        },
+        {
+          "type": "p",
+          "text": "Hanamori conserva tablillas donde la cornamenta simboliza la renovación y el retorno de las estaciones. En Iwagiri los exploradores prefieren leer una senda de shika antes que trazar un camino recto entre rocas que parecen firmes desde lejos. Los cuidadores de templos se sirven de sus rutas para conocer nacimientos de agua y claros que deben permanecer abiertos. No hay acuerdo sobre prohibir toda caza: algunas aldeas autorizan capturas reguladas lejos de los santuarios, mientras otras establecen vedas temporales. El respeto más útil es conservar el bosque del que depende."
+        }
+      ],
+      "explorerNote": "«Un ciervo no necesita conocer nuestro nombre para enseñarnos por dónde no se derrumba una montaña». — Anotación de una guardiana de los cedrales de Hanamori.",
+      "habitatClass": "terrestres"
     }
   ]
 }
