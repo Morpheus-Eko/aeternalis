@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-siete-regiones-tres-tomos-v3",
-  "totalCreatures": 203,
+  "revision": "2026-12-09-regiones-proporcionadas-arte-v31",
+  "totalCreatures": 245,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -130,7 +130,7 @@
           "emblem": "assets/bestiario/elfos/sello.svg"
         }
       ],
-      "creatures": 25,
+      "creatures": 38,
       "tomes": 3
     },
     "amarant": {
@@ -194,7 +194,7 @@
           "emblem": "assets/bestiario/humanos/sello.svg"
         }
       ],
-      "creatures": 36,
+      "creatures": 65,
       "tomes": 3
     },
     "enanos": {
@@ -314,7 +314,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/elfos/tomo-1.json",
-      "creatures": 14
+      "creatures": 21
     },
     {
       "region": "elfos",
@@ -322,7 +322,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/elfos/tomo-2.json",
-      "creatures": 5
+      "creatures": 8
     },
     {
       "region": "elfos",
@@ -330,7 +330,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/elfos/tomo-3.json",
-      "creatures": 6
+      "creatures": 9
     },
     {
       "region": "amarant",
@@ -362,7 +362,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/humanos/tomo-1.json",
-      "creatures": 20
+      "creatures": 38
     },
     {
       "region": "humanos",
@@ -370,7 +370,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/humanos/tomo-2.json",
-      "creatures": 7
+      "creatures": 11
     },
     {
       "region": "humanos",
@@ -378,7 +378,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/humanos/tomo-3.json",
-      "creatures": 9
+      "creatures": 16
     },
     {
       "region": "enanos",
