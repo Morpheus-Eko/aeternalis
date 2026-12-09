@@ -1,3 +1,11 @@
+/*
+ * AVISO EDITORIAL 2026-12-09 — GENERADOR DE SILUETAS VECTORIALES DEPRECADO
+ * Estas siluetas SVG solo fueron prototipos: NO son ilustraciones finales.
+ * No utilizar ni ejecutar este generador para añadir imágenes al bestiario público.
+ * Las imágenes definitivas deben ser pinturas naturalistas individuales en WebP,
+ * almacenadas en assets/bestiario/<region>/criaturas/, con su ruta en creature.image.
+ * Consultar docs/bestiario/auditoria-ilustraciones-v41.md.
+ */
 (function bestiaryToolkitV35(){
   const palettes={
     bergheim:{label:"BERGHEIM",sub:"CRÓNICAS DE LA VENTISCA",paper:"#e0dfd3",edge:"#9aa8a6",ink:"#354957",mid:"#5d777f",light:"#c8d8d6",gold:"#976f52",mark:"ᚱ"},
