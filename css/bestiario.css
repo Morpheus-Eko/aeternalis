@@ -195,3 +195,37 @@
 
 /* Enlace al suplemento documental (no altera los ocho tomos regionales) */
 .aeb-host .aeb-supplement-portal{text-align:center;margin:24px 0 12px}.aeb-host .aeb-supplement-portal a{display:inline-block;padding:12px 20px;border:1px solid #b69c68;border-radius:6px;color:#f1d8ae;background:#493037;text-decoration:none}.aeb-host .aeb-supplement-portal a:hover{background:#6b4242}
+
+/* BESTIARIO V3 · SIETE REGIONES, TRES TOMOS Y CUADERNO DEL EXPLORADOR
+   Extiende el visor original; conserva botones, libro abierto y paso de página. */
+#aeb-bestiary .aeb-launch-covers{min-width:0}
+#aeb-bestiary .aeb-launch-covers .aeb-mini-cover{width:31%!important;height:90%!important;object-fit:contain}
+#aeb-bestiary .aeb-launch-covers .aeb-mini-cover:last-child{transform:rotate(12deg) translateX(-7px)}
+#aeb-bestiary .aeb-shelf{max-height:calc(100dvh - 154px);overflow-y:auto;justify-content:flex-start;scrollbar-width:thin;scrollbar-color:#987c5b #161a1e}
+#aeb-bestiary .aeb-shelf-volumes{display:grid;width:100%;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:17px;max-height:none;min-height:0}
+#aeb-bestiary .aeb-region-card{min-width:0;min-height:260px;padding:13px 10px;border-radius:10px;transition:transform .15s,box-shadow .15s}
+#aeb-bestiary .aeb-region-card .aeb-cover-frame{height:187px;min-height:0}
+#aeb-bestiary .aeb-region-card strong{font:normal clamp(17px,1.8vw,23px)/1.2 Georgia,serif;text-align:center;overflow-wrap:anywhere}
+#aeb-bestiary .aeb-region-card small{text-align:center;letter-spacing:.055em}
+#aeb-bestiary .aeb-region-card[data-region="norin"]{background:linear-gradient(155deg,#334b31,#171d1a);border-color:#96aa70}
+#aeb-bestiary .aeb-region-card[data-region="elfos"]{background:linear-gradient(155deg,#2a4c62,#121d30);border-color:#91bdc8}
+#aeb-bestiary .aeb-region-card[data-region="amarant"]{background:linear-gradient(155deg,#63343b,#18251f);border-color:#c48871}
+#aeb-bestiary .aeb-region-card[data-region="humanos"]{background:linear-gradient(155deg,#673b39,#2b2226);border-color:#d2a474}
+#aeb-bestiary .aeb-region-card[data-region="enanos"]{background:linear-gradient(155deg,#57483e,#222126);border-color:#c59d63}
+#aeb-bestiary .aeb-overlay[data-region="norin"]{--aeb-ink:#3b452c;--aeb-paper:#eee5c9;--aeb-accent:#aac887;background:radial-gradient(ellipse at 40% 10%,#3c4c34,#1b2521 59%,#121919)}
+#aeb-bestiary .aeb-overlay[data-region="elfos"]{--aeb-ink:#2b4253;--aeb-paper:#e4e9e2;--aeb-accent:#b2dbe3;background:radial-gradient(ellipse at 40% 10%,#314963,#15253b 59%,#101a2a)}
+#aeb-bestiary .aeb-overlay[data-region="amarant"]{--aeb-ink:#503a32;--aeb-paper:#eadcc6;--aeb-accent:#d7a28b;background:radial-gradient(ellipse at 40% 10%,#55383a,#20352b 59%,#161d1c)}
+#aeb-bestiary .aeb-overlay[data-region="humanos"]{--aeb-ink:#4b332d;--aeb-paper:#e9ddc4;--aeb-accent:#e0ba80;background:radial-gradient(ellipse at 40% 10%,#503b38,#272229 59%,#171a20)}
+#aeb-bestiary .aeb-overlay[data-region="enanos"]{--aeb-ink:#4d3b2b;--aeb-paper:#e7dac2;--aeb-accent:#d9b17b;background:radial-gradient(ellipse at 40% 10%,#49443e,#272729 59%,#181a20)}
+#aeb-bestiary .aeb-overlay:is([data-region="norin"],[data-region="elfos"],[data-region="amarant"],[data-region="humanos"],[data-region="enanos"]) .aeb-book{border-color:#514334;outline-color:var(--aeb-accent);box-shadow:0 16px 55px #000b,0 0 23px #b7a07921}
+#aeb-bestiary .aeb-page-image[src$=".svg"]{opacity:.89!important}
+#aeb-bestiary .aeb-volume-grid{grid-template-columns:1fr;gap:9px;margin:15px 0 0}
+#aeb-bestiary .aeb-volume-grid .aeb-volume-item{min-width:0}
+#aeb-bestiary .aeb-volume-grid button{min-height:59px;max-width:100%;overflow-wrap:anywhere}
+#aeb-bestiary .aeb-explorer-note{margin:21px 0 9px;padding:14px 16px;border:1px solid #af8b5e70;border-left:4px solid #9a7651;background:linear-gradient(100deg,#eddbc5a8,#e5d1b480)}
+#aeb-bestiary .aeb-explorer-note strong{display:block;margin:0 0 8px;color:#624329;font:700 11px/1.5 Georgia,serif;letter-spacing:.07em;text-transform:uppercase}
+#aeb-bestiary .aeb-explorer-note p{font:italic 14px/1.72 Georgia,serif!important;color:#4b3a2e!important;margin:0!important}
+#aeb-bestiary .aeb-creature-image[src$=".svg"]{object-fit:contain;background:#eadcc3}
+#aeb-bestiary .aeb-prologue-image[src$=".svg"]{width:100%;max-height:56%!important}
+@media(max-width:980px){#aeb-bestiary .aeb-shelf-volumes{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}#aeb-bestiary .aeb-region-card{min-height:224px}#aeb-bestiary .aeb-region-card .aeb-cover-frame{height:151px}}
+@media(max-width:690px){#aeb-bestiary .aeb-shelf{max-height:none;overflow:visible;padding:12px}#aeb-bestiary .aeb-shelf-volumes{grid-template-columns:repeat(2,minmax(0,1fr))}#aeb-bestiary .aeb-region-card{min-height:176px;padding:8px 5px}#aeb-bestiary .aeb-region-card .aeb-cover-frame{height:116px}#aeb-bestiary .aeb-region-card strong{font-size:17px}#aeb-bestiary .aeb-volume-grid button{min-height:48px;padding:8px}#aeb-bestiary .aeb-launch-covers .aeb-mini-cover{width:32%!important}}
