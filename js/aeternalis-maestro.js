@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.11';
+  var RELEASE='1.10.12';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -100,7 +100,7 @@
   modules.bestiario={
     root:'#aeb-bestiary',
     guard:function(){return !!window.__AEB_BESTIARY_GITHUB_LOADING__||!!window.__AEB_BESTIARY_ENGINE_GITHUB_V2__||!!window.__AEB_BESTIARY_ENGINE_V11__;},
-    start:function(){return js('foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js','ae-master-bestiario-loader','3.0.0');}
+    start:function(){return js('foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js','ae-master-bestiario-loader','3.1.0');}
   };
   // Gabinete patológico de Aeternalis. No depende del Atlas, Astillero ni Bestiario.
   // Sólo carga CSS/JS cuando una publicación incluye #ae-pestilencias.

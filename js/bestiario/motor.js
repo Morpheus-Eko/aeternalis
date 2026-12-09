@@ -73,7 +73,7 @@ function fetchStyles(){
  if(document.getElementById(STYLE_ID))return Promise.resolve();
  return new Promise((resolve,reject)=>{
   const link=document.createElement('link');link.rel='stylesheet';link.id=STYLE_ID;
-  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v=3.0.0';
+  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v=3.1.0';
   link.onload=resolve;link.onerror=()=>{link.remove();reject(Error('No fue posible cargar el CSS del Bestiario desde GitHub.'));};
   (document.head||document.documentElement).appendChild(link);
  });

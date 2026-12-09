@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-maestro-v1",
-  "release": "1.10.11",
+  "release": "1.10.12",
   "description": "Activar o desactivar módulos cambiando solo este JSON. El maestro detecta los contenedores HTML y descarga exclusivamente los scripts necesarios para cada publicación.",
   "modules": {
     "tablillasRol": true,
@@ -55,6 +55,7 @@
     "relatosRol: colección nueva especializada para el rol; módulos css/tablillas-rol-narrativas.css y js/tablillas-rol-narrativas.js solo cargados si hay .aet-rp. No modifica .trolus, .tama ni .ae-tablilla.",
     "tablillasEspeciales v1.1: Pergamino sellado y Folio de las sombras. CSS exclusivo de .aet-special, cargado bajo demanda; no necesita JS propio ni modifica las demás tablillas.",
     "relatosEdiciones v1.0: siete tablillas independientes (enanas, Nórin, humanas, altos elfos, Amarant, pirata y cazador); CSS solo si hay .aet-rp--edition. Reutiliza el botón YouTube de relatosRol.",
-    "Bestiario v3: 7 regiones, 3 tomos por cada una (terrestres/aéreos/acuáticos), 203 fichas, notas del explorador; CSS y motor independientes en GitHub."
+    "Bestiario v3: 7 regiones, 3 tomos por cada una (terrestres/aéreos/acuáticos), 245 fichas, notas del explorador; CSS y motor independientes en GitHub.",
+    "Reequilibrio naturalista: Verdanteyl 50 especies entre Ennor y Elenya; Isilme 38; Ávalon 65. Estilos regionales propios y 42 nuevas láminas SVG."
   ]
 }

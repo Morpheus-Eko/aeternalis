@@ -9,11 +9,11 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 | Bergheim | 24 | 9 | 12 | 45 |
 | Amatsura · Yūgen | 11 | 3 | 10 | 24 |
 | Ennor · Nórin | 12 | 4 | 6 | 22 |
-| Isilme · Altos Elfos | 14 | 5 | 6 | 25 |
+| Isilme · Altos Elfos | 21 | 8 | 9 | 38 |
 | Elenya · Amarant | 15 | 6 | 7 | 28 |
-| Ávalon · Humanos | 20 | 7 | 9 | 36 |
+| Ávalon · Humanos | 38 | 11 | 16 | 65 |
 | Kargast · Enanos | 14 | 4 | 5 | 23 |
-| **Total** | **110** | **38** | **55** | **203** |
+| **Total** | **135** | **45** | **65** | **245** |
 
 ## Distribución y decisiones
 
@@ -23,11 +23,11 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 
 **Ennor:** llanuras templadas, huertos, Molino Blanco, Comarca Esmeralda y estuarios de Eirae. Predominan animales de huertos, cultivos, acequias y ribazos.
 
-**Isilme:** praderas de Galanor, mesetas de Fallenor, bosques antiguos y valle litoral de Ithar’iamil. Gran diversidad entre bosque, montaña y agua dulce.
+**Isilme:** praderas de Galanor, mesetas de Fallenor, bosques antiguos y valle litoral de Ithar’iamil. Con 38 especies, alcanza una escala coherente con una superficie aproximadamente un 15 % menor que Bergheim, distribuidas entre bosque, montaña y agua dulce.
 
 **Elenya:** Infierno Verde cálido y lluvioso, tierras Surkei de Punta Veneno y bosques Avari. Incluye fauna del dosel, jaguar, grandes herbívoros, ríos, anfibios de bosque y aves selváticas. La colección no presupone que cualquier especie habite toda la selva.
 
-**Ávalon:** amplitud territorial, bosques lluviosos, valles agrícolas del Hylain, Bosqueniebla e Isla Zafiro. El tomo terrestre contiene 20 fichas, en su mayoría herbívoros libres o domésticos.
+**Ávalon:** amplitud territorial, bosques lluviosos, valles agrícolas del Hylain, Bosqueniebla e Isla Zafiro. El tomo terrestre contiene 38 fichas, con numerosos herbívoros libres y domésticos; también se amplía el repertorio aéreo, lacustre y marino.
 
 **Kargast:** altas cumbres, galerías y valles, fauna cavernaria y de riberas, animales de carga y Craneopiedra de Rinnos.
 
@@ -37,7 +37,7 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 - `data/bestiario/<region>/tomo-{1,2,3}.json`: un tomo por terrestre/aéreo/acuático, con texto, rasgos y nota del explorador.
 - `assets/bestiario/<region>/`: cubierta, doble página, sello, tres ornamentos de tomo y botones regionales para los cinco libros añadidos.
 - `assets/bestiario/<region>/criaturas/*.svg`: láminas vectoriales estilizadas propias de especies nuevas; las láminas previas conservan sus ilustraciones originales de Imgur.
-- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 203 especies.
+- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 245 especies.
 - `foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js`: cargador v3, sin cantidades fijas por volumen o región.
 - `js/bestiario/motor.js`: visor v3 con índice dinámico, navegación y notas.
 - `css/bestiario.css`: siete motivos visuales y biblioteca escalable.
