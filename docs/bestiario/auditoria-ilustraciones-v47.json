@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-09-pictorico-v47-amarant-06",
+  "revision": "2026-12-09-pictorico-v47-amarant-12",
   "sourceCommit": "916abbbaedf5028a3ab7599b194b32f245451278",
   "region": "amarant",
   "expectedReplacements": 28,
@@ -43,6 +43,42 @@
       "sha256": "4db5314c3f03c6c3e7de7419ad1cdc35fa87d450d28db8fe51d8ab085f257634"
     },
     {
+      "id": "amarant-04",
+      "name": "Carpincho de los Bajíos",
+      "old": "assets/bestiario/amarant/criaturas/04.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-04-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 348132,
+      "sha256": "afd2f5dae4dec8db08ba60c6e6ca7ee36adeec401da5c522b77701a1244c7f8b"
+    },
+    {
+      "id": "amarant-05",
+      "name": "Mono Aullador del Dosel",
+      "old": "assets/bestiario/amarant/criaturas/05.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-05-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 285336,
+      "sha256": "e9719d5e736fb9f74d14249e0697010c621c0a374794f49a19b81b3933a79e6b"
+    },
+    {
+      "id": "amarant-06",
+      "name": "Armadillo de Raíz de Hierro",
+      "old": "assets/bestiario/amarant/criaturas/06.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-06-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 327562,
+      "sha256": "3148d3e4266801fbedee874ae46fc534991e5ac47576a736ec0c9f559fcc12f5"
+    },
+    {
       "id": "amarant-11",
       "name": "Mariposa de Cobre de Alandra",
       "old": "assets/bestiario/amarant/criaturas/11.svg",
@@ -67,6 +103,30 @@
       "sha256": "d18027f9b7a1cbbac42e0c6ee44051db65b65cc183000b434346bc5879275bfc"
     },
     {
+      "id": "amarant-13",
+      "name": "Oso Hormiguero de los Estoraques",
+      "old": "assets/bestiario/amarant/criaturas/13.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-13-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 367280,
+      "sha256": "03a822d01fa7f292f01e20cf5b3823574c355f977086e2a3e0a249506f9a0484"
+    },
+    {
+      "id": "amarant-14",
+      "name": "Tarántula de la Raíz Tinta",
+      "old": "assets/bestiario/amarant/criaturas/14.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-14-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 276224,
+      "sha256": "7a24a19352f5aebbb29e2c3cb43330d0d91de6a8c4de39f117e3157a12c050b8"
+    },
+    {
       "id": "amarant-20",
       "name": "Murciélago Frutero de Punta Veneno",
       "old": "assets/bestiario/amarant/criaturas/20.svg",
@@ -77,6 +137,18 @@
       ],
       "bytes": 290464,
       "sha256": "a15e7bbdd34df09f0c6e4cf078ddb1b0951095ac4fc9cd3d58562e53ecd15980"
+    },
+    {
+      "id": "amarant-21",
+      "name": "Vencejo del Gran Dosel",
+      "old": "assets/bestiario/amarant/criaturas/21.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-21-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 284478,
+      "sha256": "4eaec582ee6b91629c636baa25ca41aad5f8efd225991cdb3a8dfa0ee5d1e5c2"
     }
   ],
   "regions": {
@@ -101,8 +173,8 @@
       "imgur": 0
     },
     "amarant": {
-      "webp": 9,
-      "svg": 22,
+      "webp": 15,
+      "svg": 16,
       "imgur": 0
     },
     "humanos": {
@@ -346,24 +418,6 @@
       "image": "assets/bestiario/elfos/criaturas/lamprea-saltos-eledhyn.svg"
     },
     {
-      "id": "amarant-04",
-      "name": "Carpincho de los Bajíos",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/04.svg"
-    },
-    {
-      "id": "amarant-05",
-      "name": "Mono Aullador del Dosel",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/05.svg"
-    },
-    {
-      "id": "amarant-06",
-      "name": "Armadillo de Raíz de Hierro",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/06.svg"
-    },
-    {
       "id": "amarant-07",
       "name": "Corzo de las Brumas Cálidas",
       "tome": "data/bestiario/amarant/tomo-1.json",
@@ -386,18 +440,6 @@
       "name": "Hormiga de los Puentes de Liana",
       "tome": "data/bestiario/amarant/tomo-1.json",
       "image": "assets/bestiario/amarant/criaturas/10.svg"
-    },
-    {
-      "id": "amarant-13",
-      "name": "Oso Hormiguero de los Estoraques",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/13.svg"
-    },
-    {
-      "id": "amarant-14",
-      "name": "Tarántula de la Raíz Tinta",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/14.svg"
     },
     {
       "id": "amarant-15",
@@ -428,12 +470,6 @@
       "name": "Colibrí Lanza de Alandra",
       "tome": "data/bestiario/amarant/tomo-2.json",
       "image": "assets/bestiario/amarant/criaturas/19.svg"
-    },
-    {
-      "id": "amarant-21",
-      "name": "Vencejo del Gran Dosel",
-      "tome": "data/bestiario/amarant/tomo-2.json",
-      "image": "assets/bestiario/amarant/criaturas/21.svg"
     },
     {
       "id": "amarant-22",
