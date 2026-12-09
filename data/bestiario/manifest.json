@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-fauna-regional-v32",
-  "totalCreatures": 244,
+  "revision": "2026-12-09-yugen-expansion-v33",
+  "totalCreatures": 248,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -66,7 +66,7 @@
           "emblem": 55
         }
       ],
-      "creatures": 24,
+      "creatures": 28,
       "tomes": 3
     },
     "norin": {
@@ -266,7 +266,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/yugen/tomo-1.json",
-      "creatures": 11
+      "creatures": 12
     },
     {
       "region": "yugen",
@@ -274,7 +274,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/yugen/tomo-2.json",
-      "creatures": 3
+      "creatures": 4
     },
     {
       "region": "yugen",
@@ -282,7 +282,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/yugen/tomo-3.json",
-      "creatures": 10
+      "creatures": 12
     },
     {
       "region": "norin",
