@@ -1,15 +1,14 @@
 {
   "region": "yugen",
   "volume": 1,
-  "title": "Yūgen",
-  "source": "Bestiario_Yugen_Tomo_V(1).docx",
+  "title": "Amatsura · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno naturalista del territorio",
   "preface": [
-    "Primer registro de diez criaturas terrestres y de montaña del mar de Ithar’iamil, elaborado como propuesta de historia natural para Aeternalis.",
-    "«El guerrero conoce el camino de su espada. El naturalista aprende primero a reconocer el camino de aquello que aún no ha desenvainado nada».",
-    "Propuesta editorial — Las medidas, distribuciones, ciclos vitales y observaciones siguientes son desarrollos originales para el bestiario. Los nombres se inspiran libremente en relatos japoneses; no se presentan como descripciones científicas del mundo real. La adaptación debe armonizarse con las reglas de maná y la continuidad definitiva de Aeternalis.",
-    "En el centro del mar de Ithar’iamil se extiende una isla demasiado habitada para la extensión de sus campos. Las montañas del dominio Iwagiri se elevan sobre costas difíciles, los valles Hanamori contienen arrozales, caminos de riego y bosques de cerezos, y las tierras peninsulares de Shiranui se fragmentan en bahías, estuarios e islotes batidos por los temporales. El clima alterna estaciones de lluvias intensas con periodos cálidos, y la abundancia de agua dulce permite que muchas especies prosperen muy cerca de las aldeas.",
-    "Este paisaje no alberga monstruos aislados en un vacío. Cada criatura consume, caza, descompone o desplaza a otra. Los kitsune protegen rutas y disputan presas a otros cánidos; los tanuki y tsuchinoko limitan a los roedores que amenazan graneros; los grandes baku dispersan semillas y destruyen bancales por simple necesidad de alimento; el nue, mucho menos abundante, revela hasta qué punto una isla pequeña puede sostener un depredador extraordinario cuando todavía conserva montes cerrados.",
-    "Para un pueblo que ha construido su historia alrededor del Kushidō, la observación de estas criaturas se mezcla con el deber y la superstición. Hay monturas asociadas al prestigio de casas guerreras, animales protegidos por santuarios y presencias que los campesinos culpan de enfermedades o derrotas que nada tienen que ver con ellas. Los tres clanes se enfrentan por tierra y tributos, pero comparten el mismo clima, las mismas crecidas de los ríos y la necesidad de comprender a las bestias que atraviesan sus fronteras."
+    "Los senderos del bosque y el arrozal",
+    "Amatsura es una isla de superficie limitada donde los valles de Hanamori, las montañas de Iwagiri y la península de Shiranui comparten lluvia estacional, bosques fragmentados y tierras de cultivo.",
+    "Los grandes animales persisten sobre todo en refugios forestales; los pequeños aprovechan canales, huertos y márgenes de los caminos. Los anfibios que cazan o reposan principalmente en ribazos y arrozales pertenecen a este tomo.",
+    "Las criaturas excepcionales no forman manadas numerosas. Su rareza, el espacio disponible y la presión de las poblaciones Yūgen condicionan el tamaño de sus territorios."
   ],
   "creatures": [
     {
@@ -97,108 +96,14 @@
         {
           "type": "p",
           "text": "Los tres clanes desean buenos animales de silla, aunque los emplean de manera distinta: Hanamori para mensajeros y supervisión de canales, Iwagiri para patrullas de montaña y Shiranui para recorrer la península entre puertos. La crianza es una fuente de orgullo y rivalidad; ciertas casas prohíben vender sus mejores reproductores a un clan enemigo. Los templos toleran su presencia en patios exteriores durante ceremonias funerarias, pues algunas tradiciones dicen que los kitsune recuerdan el camino a casa incluso cuando su jinete no regresa. La amenaza real para las personas suele nacer del trato negligente, no de una voluntad predatoria. Un animal herido o arrinconado puede romper huesos con una mordida y derribar a un hombre armado."
-        },
-        {
-          "type": "p",
-          "text": "«Si aparta las orejas y se niega a pisar una tabla, escuchadlo. Nadie necesita ser más orgulloso que la criatura que conoce el camino». — Nota de un maestro de posta de Hanamori."
         }
-      ]
-    },
-    {
-      "id": "yugen-02",
-      "number": 2,
-      "name": "Kitsune de Nueve Colas",
-      "subtitle": "",
-      "imgurId": "sdfpnXr",
-      "imgurPage": "https://imgur.com/sdfpnXr",
-      "facts": [
-        [
-          "Clasificación",
-          "Bestia excepcional · cánido de maná · no domesticable"
-        ],
-        [
-          "Distribución",
-          "Bosques antiguos, laderas de montaña preservadas y bosquetes próximos a santuarios remotos"
-        ],
-        [
-          "Dimensiones y longevidad",
-          "Hasta 1,45 m a la cruz; gran masa caudal; longevidad posiblemente superior a 60 años"
-        ],
-        [
-          "Organización social",
-          "Solitario; parejas muy breves durante época reproductiva"
-        ],
-        [
-          "Peligrosidad",
-          "Alta si se acosa; encuentros extremadamente poco frecuentes"
-        ]
       ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El zorro antiguo de los santuarios olvidados"
-        },
-        {
-          "type": "p",
-          "text": "Los Yugen sostienen que ciertos bosques sólo envejecen porque un zorro de nueve colas permite que el tiempo pase entre sus árboles. El viajero que tropieza con uno no ve una montura de gran tamaño, sino un animal cubierto de pelaje claro y rodeado de una corona de colas tan ancha que transforma su contorno. Una aparición semejante puede cambiar la suerte de una aldea: los guardias cierran senderos, los monjes registran el lugar y los cazadores veteranos discuten si aquello que han visto pertenece a la naturaleza o a una vieja historia."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "Las nueve colas son estructuras anatómicas reales de su extraordinaria línea de crianza natural, no simples ilusiones: nacen en una región caudal de soporte ensanchado, irrigada por una red compleja de músculos y nervios. La estructura exige enorme inversión metabólica y reduce su velocidad en terreno estrecho. El resto del cuerpo es más fino que el del kitsune de silla, con hocico alargado, pupilas sensibles a la penumbra y pelo de tonalidad marfil, humo o rojo desvaído. En ejemplares ancianos se observan mechones casi plateados. Su presencia puede coincidir con anomalías menores de maná, aunque la especie no ejecuta Kuro: esa bendición pertenece a los Yugen, no a los animales."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Prefiere bosques con arbolado centenario, abundantes cuevas superficiales, agua permanente y escasa presencia humana. Las laderas húmedas de Iwagiri ofrecen refugios más seguros que los valles sobrepoblados, pero algunos ejemplares cruzan hacia Hanamori cuando florecen frutales y aumenta la fauna menor. Se desplaza por corredores discretos donde puede desaparecer entre niebla y piedra. Sus zonas de descanso suelen mostrar tierra perfectamente removida, pelo claro en ramas bajas y una ausencia inusual de pequeños carroñeros. Los templos protegen ciertos bosquetes por motivos religiosos, creando involuntariamente las pocas reservas donde la especie puede sobrevivir."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y papel ecológico"
-        },
-        {
-          "type": "p",
-          "text": "Como otros cánidos, combina carne con frutos y raíces, pero su tamaño exige presas considerables: liebres, aves, roedores, pequeñas crías de ungulado y, ocasionalmente, animales domésticos extraviados. Se han descrito individuos que consumen peces durante migraciones de río. Los numerosos apéndices caudales requieren abundantes nutrientes para mantener un pelaje denso y regenerarlo tras la muda; por ello evita los inviernos de escasez extrema y se mueve siguiendo la productividad del bosque. No hay pruebas de que se alimente de almas, sueños o sacrificios. Tales relatos nacen del miedo que produce su rareza."
-        },
-        {
-          "type": "h",
-          "text": "Comportamiento y vida social"
-        },
-        {
-          "type": "p",
-          "text": "Es cauteloso, inteligente y notablemente territorial con otros adultos. Evita ataques innecesarios; una criatura que ha sobrevivido décadas no arriesga su cuerpo por curiosidad. Puede permanecer observando una aldea desde un borde de bosque sin entrar jamás. Los testimonios sobre su capacidad para reconocer rostros después de años son difíciles de verificar, pero coherentes con su memoria espacial. Frente a un intruso, despliega las colas para aumentar visualmente su tamaño y emite llamadas graves. Si tiene salida, huye; si alguien descubre una madriguera, puede convertirse en un adversario peligroso. Los relatos de apariciones simultáneas son casi siempre errores de identificación entre colas y siluetas reflejadas por la niebla."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción y ciclo vital"
-        },
-        {
-          "type": "p",
-          "text": "No existen observaciones continuas de una camada completa. Se supone que las hembras paren muy pocas crías y que la maduración es lenta; la morfología de las colas podría desarrollarse progresivamente durante la juventud y no estar plenamente diferenciada al nacer. Los largos intervalos entre nacimientos y la mortalidad infantil explican su rareza mejor que cualquier maldición. Se presume una vida extensa, quizá de varias generaciones humanas, aunque las edades propuestas derivan más de registros familiares que de una medición fiable."
-        },
-        {
-          "type": "h",
-          "text": "Relación con las poblaciones Yugen"
-        },
-        {
-          "type": "p",
-          "text": "Para los templos Yugen es una criatura de contemplación, no de caza. Algunos santuarios señalan con cuerdas trenzadas los bosques donde han aparecido rastros; otros mantienen silencio para evitar que visitantes ambiciosos destruyan el refugio. Las casas de Iwagiri consideran honorable escoltar una expedición de observación y deshonroso matar al animal por su piel. En los valles, en cambio, una desaparición de ganado puede desencadenar persecuciones, incluso cuando no existe prueba de culpabilidad. La especie refleja una contradicción Yugen: se venera aquello que no se comprende y se teme lo que no puede someterse a las jerarquías del clan."
-        },
-        {
-          "type": "p",
-          "text": "«Nueve colas vi en la ladera. No saqué el arco. Por primera vez entendí que un cazador puede regresar con la aljaba llena y haber aprendido más que en una guerra». — Fragmento atribuido a un guardabosques de Iwagiri."
-        }
-      ]
+      "explorerNote": "«Si aparta las orejas y se niega a pisar una tabla, escuchadlo. Nadie necesita ser más orgulloso que la criatura que conoce el camino». — Nota de un maestro de posta de Hanamori.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-03",
-      "number": 3,
+      "number": 2,
       "name": "Tanuki de los Arrozales",
       "subtitle": "",
       "imgurId": "eRpsjRl",
@@ -281,16 +186,14 @@
         {
           "type": "p",
           "text": "En el folclore campesino el tanuki es un engañador, símbolo de la abundancia mal administrada y de la necesidad de reírse de la propia solemnidad. Las figuras talladas en puertas de posadas recuerdan esa tradición, pero los animales reales no poseen capacidad de transformarse en personas. La mayor tensión surge cuando un señor de la tierra ordena exterminarlos tras una mala cosecha y los agricultores protestan porque saben que, sin tanukis, las ratas volverán. La especie permite narrar la vida cotidiana Yugen sin convertir cada criatura del bestiario en una amenaza de muerte."
-        },
-        {
-          "type": "p",
-          "text": "«El tanuki robó tres huevos y devoró cuarenta ratones. El recaudador lo llamó ladrón; el molinero pidió que se quedara». — Dicho de los canales orientales de Hanamori."
         }
-      ]
+      ],
+      "explorerNote": "«El tanuki robó tres huevos y devoró cuarenta ratones. El recaudador lo llamó ladrón; el molinero pidió que se quedara». — Dicho de los canales orientales de Hanamori.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-04",
-      "number": 4,
+      "number": 3,
       "name": "Kamaitachi",
       "subtitle": "",
       "imgurId": "hMXDypm",
@@ -373,108 +276,14 @@
         {
           "type": "p",
           "text": "Los practicantes del Kushidō comparan a veces la técnica del kamaitachi con la espada bien trazada: un movimiento breve, decisivo y sin ruido innecesario. Los maestros más prudentes advierten, sin embargo, que imitar su agresividad sin comprender su prudencia es una forma de vanidad. Los agricultores lo toleran cuando disminuye las plagas, pero colocan cerramientos en gallineros. Sus pieles raramente justifican una cacería deliberada. Una ruta donde aparezcan varios animales hambrientos puede resultar molesta para viajeros menores, aunque su leyenda exagera ampliamente el peligro real."
-        },
-        {
-          "type": "p",
-          "text": "«Vi la hierba abrirse y luego sentí el arañazo. No era el viento. Era algo que sabía aprovecharlo mejor que nosotros». — Testimonio de un explorador de paso alto."
         }
-      ]
-    },
-    {
-      "id": "yugen-05",
-      "number": 5,
-      "name": "Okuri-inu",
-      "subtitle": "",
-      "imgurId": "YxkFwpr",
-      "imgurPage": "https://imgur.com/YxkFwpr",
-      "facts": [
-        [
-          "Clasificación",
-          "Gran cánido depredador · amenaza de sendero · no domesticable"
-        ],
-        [
-          "Distribución",
-          "Bosques sombríos, caminos entre clanes y gargantas poco transitadas"
-        ],
-        [
-          "Dimensiones y longevidad",
-          "Altura a la cruz 85–110 cm; 65–105 kg; vida de 12–18 años"
-        ],
-        [
-          "Organización social",
-          "Parejas y pequeñas manadas familiares de 2–5, con largos periodos de rastreo individual"
-        ],
-        [
-          "Peligrosidad",
-          "Alta ante viajeros caídos o aislados; muy elevada al defender cachorros"
-        ]
       ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El perro que acompaña sin ser invitado"
-        },
-        {
-          "type": "p",
-          "text": "Los caminantes de la isla conocen un tipo de silencio que no anuncia paz, sino acompañamiento. Primero se percibe una rama que cruje detrás, después unas patas que no adelantan al viajero y finalmente una sombra oscura que mantiene siempre la misma distancia. Es el okuri-inu, un cánido montañés que ha convertido el seguimiento paciente de presas vulnerables en un modo de vida. A diferencia del huargo montaraz, no busca dominar un territorio mediante una manada numerosa; prefiere estudiar a quien cruza sus pasos y esperar el error."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "De cuerpo más estrecho y alto que un perro de guerra, el okuri-inu presenta pecho profundo, extremidades largas y una musculatura de resistencia. El pelaje es negro o pardo muy oscuro, salpicado de pelos grises que rompen su contorno bajo la lluvia. Tiene ojos adaptados a la penumbra y almohadillas silenciosas, capaces de caminar sobre hojarasca húmeda con ruido sorprendentemente reducido. Sus mandíbulas son robustas, pero su peligro principal es la capacidad de mantener presión constante sobre la presa. Una criatura que huye presa del pánico suele cansarse mucho antes que él."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Prefiere caminos encajonados, linderos de bosque, pasos sombreados y rutas comerciales secundarias donde los viajeros deben caminar despacio. En Iwagiri es más común cerca de los puertos montañosos; en Hanamori aparece en bosques de transición que separan aldeas y pequeños cultivos. Los islotes de Shiranui sostienen poblaciones muy pequeñas o ninguna, salvo cuando los animales han sido transportados involuntariamente. Sus territorios pueden solaparse con los de grandes kitsune y nekomata, lo que produce disputas silenciosas en horas nocturnas."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y papel ecológico"
-        },
-        {
-          "type": "p",
-          "text": "Depreda pequeños y medianos mamíferos, crías de ungulado, aves terrestres, animales domésticos perdidos y carroña. Puede perseguir durante largo tiempo a una presa herida antes de arriesgar una lucha. Cuando caza en pareja, uno de los animales hostiga y el otro busca la salida probable. Los ataques contra viajeros son infrecuentes cuando éstos avanzan en grupo, pero la especie ha aprendido a reconocer tropiezos, agotamiento y lesiones. Esto alimenta la superstición según la cual el okuri-inu sólo muerde a quien cae."
-        },
-        {
-          "type": "h",
-          "text": "Comportamiento y vida social"
-        },
-        {
-          "type": "p",
-          "text": "La especie es reservada, metódica y curiosamente disciplinada. Un individuo puede seguir una caravana durante horas sin lanzarse al ataque, recogiendo restos de comida y evaluando la reacción de perros o guardianes. Los aullidos son bajos y escasos, mientras que la comunicación entre miembros de un grupo depende de olores, gestos y sonidos casi imperceptibles. Frente a una escolta armada suele retirarse; contra un solo caminante exhausto puede mantener una vigilancia que se vuelve psicológicamente devastadora. No debe confundirse este comportamiento con una intención sobrenatural de castigo."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción y ciclo vital"
-        },
-        {
-          "type": "p",
-          "text": "Las parejas ocupan madrigueras profundas, a menudo en pendientes secas o bajo grandes árboles. Las camadas son pequeñas y el cuidado prolongado. Los jóvenes aprenden a seguir presas mucho antes de estar preparados para derribarlas, razón por la cual se observan animales inmaduros acompañando viajeros sin atacarlos. Los adultos se vuelven muy agresivos cerca del refugio de cría. Su esperanza de vida depende de la disponibilidad de presas y de los conflictos con humanos, que suelen perseguirlos después de un ataque al ganado."
-        },
-        {
-          "type": "h",
-          "text": "Relación con las poblaciones Yugen"
-        },
-        {
-          "type": "p",
-          "text": "La tradición dice que un viajero que mantiene el paso y conserva la compostura puede llegar a casa sano, mientras el que se deja dominar por el miedo termina devorado. Es una lección moral conveniente para el Kushidō, aunque no constituye una regla infalible: un okuri-inu hambriento ataca cuando las condiciones le favorecen. En épocas de guerra se vuelve más audaz al hallar caminos llenos de heridos y cadáveres. Los capitanes de posta recomiendan avanzar en grupos, iluminar la retaguardia y nunca abandonar a un rezagado. El animal se ha convertido así en metáfora de una sociedad donde perder el paso significa exponerse a los demás."
-        },
-        {
-          "type": "p",
-          "text": "«No me perseguía. Esperaba mi cansancio. Cuando llegué a ver la puerta del puesto, comprendí que el monstruo había caminado conmigo desde el primer recodo». — Carta de un mensajero de Iwagiri."
-        }
-      ]
+      "explorerNote": "«Vi la hierba abrirse y luego sentí el arañazo. No era el viento. Era algo que sabía aprovecharlo mejor que nosotros». — Testimonio de un explorador de paso alto.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-06",
-      "number": 6,
+      "number": 4,
       "name": "Nekomata",
       "subtitle": "",
       "imgurId": "DJamT9d",
@@ -557,16 +366,14 @@
         {
           "type": "p",
           "text": "En la cultura Yugen se le atribuyen presagios de abandono, resentimiento y ruptura de juramentos. Algunos ancianos interpretan que las dos colas representan dos lealtades imposibles de conciliar, una imagen potente en una isla dividida en tres clanes. Los templos más pragmáticos rechazan la idea de que el animal transporte maldiciones y recomiendan simplemente reparar cercos y evitar dejar carne en patios nocturnos. El nekomata recuerda que la guerra no sólo mata personas: también crea pueblos vacíos, jardines abandonados y nuevas oportunidades para los depredadores."
-        },
-        {
-          "type": "p",
-          "text": "«En la casa sin señor había una lámpara rota, tres huesos limpios y dos colas que desaparecieron tras el muro. La criatura no habitaba las ruinas: las ruinas se habían convertido en su bosque». — Registro de un rastreador de Hanamori."
         }
-      ]
+      ],
+      "explorerNote": "«En la casa sin señor había una lámpara rota, tres huesos limpios y dos colas que desaparecieron tras el muro. La criatura no habitaba las ruinas: las ruinas se habían convertido en su bosque». — Registro de un rastreador de Hanamori.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-07",
-      "number": 7,
+      "number": 5,
       "name": "Baku",
       "subtitle": "",
       "imgurId": "H2Tn7Mb",
@@ -649,16 +456,14 @@
         {
           "type": "p",
           "text": "Los templos de Hanamori veneran al baku como símbolo de un sueño que se vuelve soportable, pero esa reverencia convive con disputas por los cultivos. Algunos señores mantienen corredores protegidos y compensan a campesinos por las pérdidas; otros autorizan batidas que reducen la especie a unas pocas quebradas. Su carne no es común en mesas nobles, tanto por tabú como por dificultad para transportarla, aunque el cuero se aprovecha en momentos de hambruna. La mayor paradoja es que un animal que simboliza descanso vive rodeado de una civilización incapaz de dejar de guerrear."
-        },
-        {
-          "type": "p",
-          "text": "«El baku no cruzó nuestras zanjas para desafiarnos. Las zanjas estaban tendidas sobre un camino que ya conocían sus madres antes de que existiera el castillo». — Memoria de un agricultor de Hanamori."
         }
-      ]
+      ],
+      "explorerNote": "«El baku no cruzó nuestras zanjas para desafiarnos. Las zanjas estaban tendidas sobre un camino que ya conocían sus madres antes de que existiera el castillo». — Memoria de un agricultor de Hanamori.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-08",
-      "number": 8,
+      "number": 6,
       "name": "Nue",
       "subtitle": "",
       "imgurId": "pASQtUc",
@@ -741,16 +546,14 @@
         {
           "type": "p",
           "text": "Para los tres clanes, abatir un nue es una hazaña digna de canto. Pero los maestros de Kushidō más severos consideran vergonzoso organizar una cacería multitudinaria para buscar gloria con una criatura que sólo defiende su territorio. Los habitantes de aldeas cercanas desean seguridad y rara vez comparten esa prudencia. Los informes sobre nue suelen mezclar observación y superstición, de modo que los cartógrafos deben indicar qué marcas fueron vistas personalmente y cuáles proceden del testimonio de campesinos asustados. Su figura representa la frontera entre el orgullo de los guerreros y la necesidad real de proteger un ecosistema."
-        },
-        {
-          "type": "p",
-          "text": "«Tres voces escuchamos en la noche; la huella que hallamos al alba pertenecía a un solo animal. La montaña conoce formas de engañarnos que no necesitan magia». — Anotación de un cazador de Iwagiri."
         }
-      ]
+      ],
+      "explorerNote": "«Tres voces escuchamos en la noche; la huella que hallamos al alba pertenecía a un solo animal. La montaña conoce formas de engañarnos que no necesitan magia». — Anotación de un cazador de Iwagiri.",
+      "habitatClass": "terrestres"
     },
     {
       "id": "yugen-09",
-      "number": 9,
+      "number": 7,
       "name": "Tsuchinoko",
       "subtitle": "",
       "imgurId": "mkxrNZw",
@@ -833,50 +636,52 @@
         {
           "type": "p",
           "text": "Los agricultores desconfían del tsuchinoko porque su forma anómala parece presagio de malas cosechas. Al mismo tiempo, algunas aldeas ofrecen recompensas por capturar uno vivo, creyendo que su rareza atrae fortuna. Los templos piden respeto por los animales del campo, pero no pueden impedir que cada temporada se produzcan heridas por manipulación imprudente. Los sanadores aconsejan inmovilizar la extremidad mordida y evitar remedios violentos sin identificación de la especie. En términos ecológicos, el tsuchinoko no es una calamidad: es uno de los pequeños equilibrios que impiden al valle ser devorado por sus propios roedores."
-        },
-        {
-          "type": "p",
-          "text": "«De los diez monstruos que dijeron haber visto junto al arrozal, nueve eran troncos y el décimo comía un ratón. Era el más útil de todos». — Cuaderno de una inspectora de canales de Hanamori."
         }
-      ]
+      ],
+      "explorerNote": "«De los diez monstruos que dijeron haber visto junto al arrozal, nueve eran troncos y el décimo comía un ratón. Era el más útil de todos». — Cuaderno de una inspectora de canales de Hanamori.",
+      "habitatClass": "terrestres"
     },
     {
-      "id": "yugen-10",
-      "number": 10,
-      "name": "Nozuchi",
+      "id": "yugen-11",
+      "number": 8,
+      "name": "Ōmukade",
       "subtitle": "",
-      "imgurId": "kfWuPTT",
-      "imgurPage": "https://imgur.com/kfWuPTT",
+      "imgurId": "mJckZqD",
+      "imgurPage": "https://imgur.com/mJckZqD",
       "facts": [
         [
-          "Clasificación",
-          "Invertebrado excavador de gran tamaño · detritívoro y oportunista"
+          "Territorio",
+          "Barrancos húmedos, taludes boscosos y cavernas superficiales de Iwagiri"
         ],
         [
-          "Distribución",
-          "Suelos húmedos, bosques de ribera, taludes y terrazas agrícolas con abundante materia orgánica"
+          "Dimensiones",
+          "2,0–3,5 m de longitud; ocasionalmente más en ejemplares antiguos"
         ],
         [
-          "Dimensiones y longevidad",
-          "Longitud de 0,9–1,8 m; cuerpo cilíndrico de 10–25 cm de diámetro; vida estimada 10–16 años"
+          "Alimentación",
+          "Carnívoro: pequeños mamíferos, reptiles, aves de suelo y carroña fresca"
         ],
         [
-          "Organización social",
-          "Solitario; numerosos individuos pueden coincidir en suelos fértiles"
+          "Organización",
+          "Solitario, con encuentros breves durante el periodo reproductivo"
+        ],
+        [
+          "Longevidad",
+          "8–15 años estimados"
         ],
         [
           "Peligrosidad",
-          "Baja para personas; importante riesgo indirecto por derrumbes de taludes o canales"
+          "Muy alta en espacios estrechos"
         ]
       ],
       "blocks": [
         {
           "type": "h",
-          "text": "El excavador ciego de la tierra mojada"
+          "text": "El ciempiés de las gargantas rojas"
         },
         {
           "type": "p",
-          "text": "Si el tsuchinoko es una serpiente demasiado gruesa, el nozuchi parece una raíz que decidió desplazarse por sí misma. Su cuerpo está cubierto por anillos coriáceos de tonalidad terrosa, carece de ojos visibles y avanza mediante contracciones lentas que deforman el barro antes de que la superficie termine por ceder. Muchos Yugen nunca han visto uno entero: conocen la criatura por el sonido sordo de sus galerías y por las paredes de acequia que se desmoronan después de una lluvia fuerte."
+          "text": "En los barrancos de Iwagiri, donde los árboles hunden las raíces entre piedras mojadas y los torrentes cubren cualquier ruido, hay un crujido que los leñadores aprenden a distinguir del viento. Primero suena como una cadena arrastrada sobre la grava; después, como cientos de uñas golpeando la roca. Quien mira hacia el origen encuentra una armadura viva avanzando entre helechos: el Ōmukade, un ciempiés de tamaño monstruoso cuya presencia transforma un sendero aparentemente seguro en un lugar de caza. Los habitantes del archipiélago lo asocian a antiguos castigos de la montaña, pero su conducta ofrece indicios de un depredador especializado, no de una voluntad sobrenatural."
         },
         {
           "type": "h",
@@ -884,7 +689,7 @@
         },
         {
           "type": "p",
-          "text": "Su cuerpo cilíndrico carece de extremidades y posee anillos musculares que actúan como puntos de anclaje durante la excavación. La piel, gruesa y húmeda, está protegida por secreciones que evitan la pérdida de agua y facilitan el desplazamiento entre partículas de suelo. La cabeza apenas se distingue del tronco, salvo por una abertura bucal ancha provista de pequeñas estructuras raspadoras. No tiene colmillos visibles ni grandes órganos sensoriales externos; percibe vibraciones, humedad y cambios químicos a través de la superficie del cuerpo. Puede parecer una serpiente desde lejos, pero su anatomía y su forma de alimentarse corresponden a una línea de grandes excavadores prácticamente independiente."
+          "text": "Su cuerpo está compuesto por numerosos segmentos superpuestos, protegidos por placas oscuras de tonos ferruginosos. Cada sección porta un par de patas articuladas con extremos curvos, capaces de aferrarse a cortezas, grietas y superficies inclinadas. Los apéndices anteriores constituyen su principal arma: estructuras ganchudas que sujetan a la presa mientras las piezas bucales inoculan una secreción tóxica. Las antenas detectan vibraciones de animales y movimientos del agua; por ello, el Ōmukade rara vez necesita ver claramente a su objetivo. Aunque su longitud intimida, su cuerpo es bajo y flexible, y puede desaparecer en una hendidura que parece insuficiente para albergarlo."
         },
         {
           "type": "h",
@@ -892,69 +697,455 @@
         },
         {
           "type": "p",
-          "text": "Prospera donde el suelo conserva humedad durante gran parte del año: bosques de ribera, terrazas abandonadas, bordes de humedal y laderas suaves cubiertas por hojas en descomposición. No soporta bien el frío extremo ni los sustratos secos de la montaña alta. La densidad de población Yugen ha transformado enormemente sus hábitats. Los canales de riego ofrecen agua estable y materia orgánica, pero las obras de piedra y el tránsito constante alteran sus galerías. Después de tormentas intensas es frecuente encontrar individuos sobre el suelo, expulsados de refugios inundados."
+          "text": "Es frecuente encontrarlo en laderas sombreadas, bajo árboles caídos y cerca de cavidades que conservan temperatura estable durante las estaciones lluviosas. No tolera demasiado bien la exposición prolongada al sol de los valles cultivados, donde su humedad corporal se pierde con rapidez. Aprovecha madrigueras abandonadas y canales naturales para recorrer distancias sin quedar a la vista. Las zonas de presencia suelen mostrar marcas paralelas en el barro, pequeños animales desaparecidos de sus nidos y restos de quitina depositados junto a la entrada de cuevas. Los exploradores más hábiles se detienen ante esas señales: la piel mudada de un Ōmukade puede seguir pareciendo un animal vivo."
         },
         {
           "type": "h",
-          "text": "Dieta y papel ecológico"
+          "text": "Dieta y función ecológica"
         },
         {
           "type": "p",
-          "text": "Consume restos vegetales, hongos, raíces blandas y pequeños organismos del suelo. También aprovecha carroña diminuta y animales atrapados en galerías, aunque no está construido para perseguir presas grandes. Su digestión transforma materia vegetal en suelo removido, por lo que aumenta la aireación y facilita el retorno de nutrientes a capas superficiales. En bosques naturales cumple un papel importante; en campos cultivados puede ser un problema si consume raíces tiernas o desestabiliza terrazas de riego. La convivencia depende menos del animal que de cuánto territorio se le ha dejado."
+          "text": "Caza mediante emboscadas cortas y persecuciones explosivas. Prefiere mamíferos pequeños, reptiles, aves que descansan en el suelo y animales heridos; en épocas de escasez acepta carroña reciente. Su veneno incapacita a presas de tamaño moderado y puede causar dolor intenso en criaturas grandes, aunque no conviene presentarlo como una muerte instantánea inevitable. Lejos de ser un consumidor indiscriminado, controla poblaciones de pequeños depredadores y carroñeros de los bosques bajos. Allí donde desaparece, los campesinos a veces observan una proliferación de roedores, aunque pocos aceptarían conservar deliberadamente semejante vecino."
         },
         {
           "type": "h",
-          "text": "Comportamiento y vida social"
+          "text": "Conducta, territorialidad y ferocidad"
         },
         {
           "type": "p",
-          "text": "Es lento y solitario, con actividad muy influida por temperatura y humedad. Durante periodos cálidos y lluviosos excava cerca de la superficie; cuando el suelo se seca desciende a cámaras más profundas. Evita vibraciones fuertes y puede permanecer inmóvil durante horas al detectar pasos. No persigue personas ni animales domésticos, pero sus secreciones pueden irritar la piel, y sus túneles debilitan pequeños muros o acequias. La fama de criatura devoradora de cadáveres deriva probablemente de los individuos hallados junto a materia orgánica enterrada y no de una preferencia por restos humanos."
+          "text": "Es territorial y evita a sus congéneres fuera del apareamiento. Durante las lluvias intensas puede desplazarse a plena luz del día, pero habitualmente es crepuscular. Si se le deja un camino de huida, intentará esconderse; si una compañía lo encierra contra una pared, atacará de manera repetida y feroz. Los huargos de paso y los kitsune de silla suelen mostrar inquietud ante el olor del Ōmukade antes de que sus jinetes lo descubran. Sus ataques se concentran en piernas, hocicos y extremidades: busca derribar a la presa para después rodearla con el cuerpo."
         },
         {
           "type": "h",
-          "text": "Reproducción y ciclo vital"
+          "text": "Reproducción, crianza y longevidad"
         },
         {
           "type": "p",
-          "text": "La reproducción parece producirse en cámaras húmedas donde los adultos depositan pequeñas masas de huevos protegidos por una sustancia gelatinosa. Las crías son mucho más delgadas y permanecen en capas altas del suelo, consumiendo hongos y detritos. La mortalidad juvenil es elevada por insectos depredadores, inundaciones repentinas y labores agrícolas. Los individuos que alcanzan gran tamaño pueden vivir más de una década, renovando lentamente sus galerías. No se observan colonias organizadas, aunque un área muy fértil puede albergar varios ejemplares sin conflicto aparente."
+          "text": "Tras el apareamiento, la hembra deposita un conjunto reducido de huevos en una cámara cálida y húmeda. Puede permanecer durante semanas protegiéndolos y limpiando su superficie para evitar hongos. Las crías poseen un tamaño relativamente pequeño y atraviesan numerosas mudas antes de alcanzar su anatomía adulta. La pérdida de humedad, los depredadores más grandes y el canibalismo juvenil limitan el número de individuos que llega a reproducirse. Su longevidad es difícil de medir porque los ejemplares mayores rara vez pueden seguirse durante años sin correr riesgos."
         },
         {
           "type": "h",
-          "text": "Relación con las poblaciones Yugen"
+          "text": "Relación con los pueblos Yugen"
         },
         {
           "type": "p",
-          "text": "Los constructores de terrazas odian al nozuchi cuando sus túneles socavan un muro que lleva años sosteniendo agua y grano. Los monjes dedicados a jardines, en cambio, conocen su utilidad para renovar tierras compactadas y advierten contra exterminarlo sin criterio. Algunas aldeas mantienen franjas sin cultivar junto a bosques de ribera para reducir su aparición en bancales. El nozuchi no representa el horror de un monstruo colosal, pero sí la incomodidad de una verdad ecológica: hasta una criatura casi invisible puede alterar la estabilidad de una civilización que construye su riqueza sobre la tierra húmeda."
-        },
-        {
-          "type": "p",
-          "text": "«La acequia cedió sin enemigo a la vista. Bajo la piedra encontramos galerías, raíces cortadas y una bestia que sólo intentaba respirar». — Registro de reparación de terrazas, Hanamori."
-        },
-        {
-          "type": "h",
-          "text": "Apéndice · Cadenas de vida en una isla disputada"
-        },
-        {
-          "type": "p",
-          "text": "El equilibrio ecológico de los valles no depende de una especie extraordinaria, sino de la coexistencia de muchas criaturas ordinarias y unas pocas verdaderamente peligrosas. En tierras cultivadas, tanuki, tsuchinoko y kamaitachi limitan poblaciones de roedores, insectos y pequeños vertebrados; a su vez, grandes nekomata y okuri-inu se benefician de algunos animales atraídos por la abundancia humana. Los kitsune de silla criados por los clanes alteran ese equilibrio mediante el pastoreo, la protección de caminos y la competencia con depredadores silvestres."
-        },
-        {
-          "type": "p",
-          "text": "Los grandes herbívoros son un punto especialmente frágil. El baku requiere extensiones continuas y agua permanente, pero los campos Hanamori y las fortificaciones Iwagiri cortan lentamente sus rutas. Si los señores confunden toda incursión sobre un cultivo con una declaración de guerra de la naturaleza, podrían exterminar la especie y perder con ella la dispersión de semillas, la renovación de claros y otros servicios invisibles del bosque."
-        },
-        {
-          "type": "p",
-          "text": "En lo alto de la cadena, el nue debe ser escaso. Un solo ejemplar adulto puede necesitar una extensión considerable de bosque productivo, y una hembra con crías multiplica la presión sobre herbívoros y otros carnívoros. Si una historia menciona varios nue atacando la misma aldea, conviene tratarlo como una anomalía que exige explicación —un incendio, una hambruna, el desplazamiento por una guerra— y no como conducta habitual de la especie."
-        },
-        {
-          "type": "p",
-          "text": "La principal amenaza para la fauna de las islas quizá no sea la magia ni la espada, sino la fragmentación del hábitat. Canales, murallas, arrozales y caminos alimentan a la población Yugen pero expulsan o confinan especies enteras. La guerra entre clanes puede destruir depósitos de grano y quemar sotos; también puede dejar aldeas abandonadas que en pocos años se convierten en territorios de nekomata y okuri-inu. De esas alternancias nace la geografía viva de Aeternalis."
-        },
-        {
-          "type": "p",
-          "text": "Criterio de magia: ninguna de las diez especies utiliza Kuro. La Bendición de Eko pertenece al pueblo Yugen; la relación de las bestias excepcionales con el maná deberá definirse individualmente y respetando el sistema de Aeternalis."
+          "text": "Los clanes de Iwagiri mantienen turnos de inspección cerca de almacenes montañosos y puentes de madera, y recomiendan no introducir la mano en grietas desconocidas. Su quitina se utiliza ocasionalmente como elemento decorativo y sus secreciones interesan a ciertos alquimistas, aunque su extracción es peligrosa. En relatos del Kushidō, vencer a un Ōmukade con una sola espada representa la victoria de la disciplina sobre el horror; los cazadores reales prefieren lanzas largas, fuego controlado y retirada ordenada. Nadie que conozca su biología confunde la valentía con acercarse innecesariamente a sus mandíbulas."
         }
-      ]
+      ],
+      "explorerNote": "«No escuchamos sus patas hasta que dejó de sonar el arroyo. La montaña no calló: alguien más había comenzado a caminar por ella». — Informe de un guardasendas de Iwagiri.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "yugen-12",
+      "number": 9,
+      "name": "Tsuchigumo",
+      "subtitle": "",
+      "imgurId": "vCmfQRa",
+      "imgurPage": "https://imgur.com/vCmfQRa",
+      "facts": [
+        [
+          "Territorio",
+          "Bosques de raíz profunda, terrazas de piedra y cuevas secas de Iwagiri"
+        ],
+        [
+          "Dimensiones",
+          "1,5–2,8 m de envergadura entre las patas"
+        ],
+        [
+          "Alimentación",
+          "Insectos gigantes, roedores, reptiles y pequeños mamíferos"
+        ],
+        [
+          "Organización",
+          "Solitario; territorial alrededor de la madriguera"
+        ],
+        [
+          "Longevidad",
+          "10–18 años"
+        ],
+        [
+          "Peligrosidad",
+          "Alta cerca de madrigueras activas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "La excavadora que espera bajo las raíces"
+        },
+        {
+          "type": "p",
+          "text": "Los caminos viejos de Iwagiri están llenos de trampas que no construyó mano alguna. Bajo la costra de hojas y tierra húmeda se abren galerías discretas, cubiertas por tapas de seda y barro que imitan el suelo del bosque. Allí espera la Tsuchigumo, una araña excavadora tan grande que puede arrastrar a un animal de carga pequeño dentro de su guarida. Los campesinos la consideran una enemiga de los caminos; los naturalistas, en cambio, ven en ella a una cazadora de paciencia extrema, adaptada a gastar muy poca energía mientras la presa se acerca por sí sola."
+        },
+        {
+          "type": "h",
+          "text": "Morfología y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Su cuerpo es compacto, con un abdomen voluminoso y cubierto por vellosidades pardas que retienen partículas de tierra. Las patas anteriores son fuertes, cortas en comparación con las arañas tejedoras y provistas de espinas apropiadas para excavar y sujetar. Los ojos, pequeños y múltiples, detectan cambios de luz; el principal sentido de caza se encuentra en las sedas sensitivas extendidas alrededor de la entrada. Las quelíceras están diseñadas para atravesar pieles y pequeñas corazas, mientras que los pedipalpos colaboran en la manipulación de tierra y alimento. Sus movimientos parecen torpes fuera de la madriguera, pero el primer salto desde la trampa puede superar cualquier reacción humana desprevenida."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Excava en taludes estables y secos por debajo de la capa superficial húmeda. Prefiere bosques antiguos, raíces gruesas y suelos donde una galería no se derrumbe con la primera tormenta. Un ejemplar adulto puede ampliar su sistema de túneles durante muchos años, creando cámaras para descanso, alimentación y puesta. Las madrigueras se identifican por la ausencia de insectos alrededor de una zona aparentemente fértil, pequeñas líneas de seda mezcladas con barro y depresiones circulares casi invisibles. Las aldeas que construyen nuevas sendas suelen inspeccionar primero la base de los árboles próximos."
+        },
+        {
+          "type": "h",
+          "text": "Dieta y función ecológica"
+        },
+        {
+          "type": "p",
+          "text": "La Tsuchigumo consume roedores, lagartos, pequeños cánidos, aves de suelo y grandes insectos de bosque. Captura a la presa al sentir vibraciones sobre la tapa, la aferra con sus patas delanteras y la arrastra hacia abajo. Su veneno comienza a inmovilizar tejidos mientras enzimas digestivas facilitan la alimentación posterior. No suele atacar presas mayores que ella a menos que una parte del animal quede atrapada en la entrada. En el ecosistema es un regulador silencioso de animales que prosperan entre las raíces; su especialización la vuelve vulnerable a la desaparición de bosques maduros."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, territorialidad y ferocidad"
+        },
+        {
+          "type": "p",
+          "text": "Es solitaria y muestra poca tolerancia hacia otras arañas adultas. La actividad más intensa se produce durante noches cálidas y después de lluvias moderadas. No persigue a viajeros a campo abierto: por norma general, defenderá la guarida y abandonará la persecución a pocos metros. Eso no la vuelve inofensiva. Una persona que coloque el pie sobre la tapa puede perder el equilibrio antes de comprender qué sucede. Los ejemplares viejos tienden a conservar rutas de emboscada estables, lo que permite a rastreadores experimentados marcar terrenos de riesgo y mantener a salvo las caravanas."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción, crianza y longevidad"
+        },
+        {
+          "type": "p",
+          "text": "La hembra crea una cámara separada donde custodia un saco de huevos. Durante la crianza reduce su actividad y puede mostrarse extraordinariamente agresiva ante vibraciones próximas. Los juveniles permanecen un tiempo en la misma galería antes de dispersarse, una etapa en la que muchos son devorados por otros depredadores o por sus propios congéneres. La maduración es lenta, y los individuos grandes son resultado de años de mudas bien alimentadas. Su reproducción irregular explica que un bosque pueda albergar varias madrigueras durante décadas sin convertirse en un océano de arañas."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos Yugen"
+        },
+        {
+          "type": "p",
+          "text": "En Iwagiri se utilizan varas de sondeo y perros pequeños para reconocer terreno antes de abrir caminos de obra. Algunos cazadores arrancan seda de galerías abandonadas para cordajes finos o trampas, pero la fibra recién producida pierde calidad si se manipula de forma brusca. Los monjes de montaña enseñan que la Tsuchigumo es una lección sobre la paciencia y el riesgo de caminar sin mirar; los guerreros la detestan porque ningún espadachín puede lucir su técnica mientras cae dentro de un agujero. Los clanes buscan exterminarla cerca de aldeas, pero suelen dejarla en paz en bosques remotos."
+        }
+      ],
+      "explorerNote": "«El suelo estaba entero, hasta que dejó de estarlo. La araña no salió de la tierra: fue la tierra la que se abrió para recibirnos». — Advertencia de un maestro de caminos.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "yugen-14",
+      "number": 10,
+      "name": "Kirin",
+      "subtitle": "",
+      "imgurId": "dD1Sgwn",
+      "imgurPage": "https://imgur.com/dD1Sgwn",
+      "facts": [
+        [
+          "Territorio",
+          "Praderas altas y bosques claros de montaña, lejos de asentamientos densos"
+        ],
+        [
+          "Dimensiones",
+          "1,8–2,2 m a la cruz; cuerpo comparable a un gran cérvido"
+        ],
+        [
+          "Alimentación",
+          "Herbívoro selectivo: brotes, hojas, hierbas y corteza tierna"
+        ],
+        [
+          "Organización",
+          "Solitario o en parejas, con encuentros estacionales"
+        ],
+        [
+          "Longevidad",
+          "25–40 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El caminante escamado de los valles altos"
+        },
+        {
+          "type": "p",
+          "text": "En las fronteras entre bosque y niebla se conserva la memoria del Kirin, un herbívoro tan escaso que muchos guardabosques envejecen sin cruzarse con él. Su presencia parece contradecir el ruido cotidiano de las islas: allí donde la guerra abre caminos, el Kirin los evita; donde los arrozales ocupan cada palmo de tierra, busca claros altos donde todavía crecen árboles viejos. Los Yugen lo consideran un presagio de gobernantes justos. Los naturalistas prefieren una explicación menos solemne: se trata de una especie vulnerable, de hábitos discretos y reproducción lenta, cuya supervivencia depende de refugios muy poco alterados."
+        },
+        {
+          "type": "h",
+          "text": "Morfología y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Posee un cuerpo largo y elegante, miembros de gran resistencia, pezuñas anchas y un cuello musculoso que le permite alcanzar ramas elevadas. Algunas placas epidérmicas endurecidas cubren cuello, hombros y parte de los flancos, formando un dibujo semejante a escamas. La cornamenta, de estructura compleja, se desarrolla en los adultos y puede presentar puntas retorcidas; en los ejemplares jóvenes es corta y fácil de confundir con ramas adheridas a la cabeza. Sus ojos son grandes y su oído extremadamente fino. La combinación de agilidad y armadura parcial le permite cruzar terrenos pedregosos sin exponerse constantemente a heridas."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Prefiere bosques abiertos, laderas templadas y praderas de altitud donde la niebla proporciona cobertura. No tolera bien las llanuras más pobladas, y suele abandonar una zona en cuanto se abren carreteras, se talan árboles de refugio o aumentan los perros ferales. Una pareja puede usar durante años los mismos corredores entre manantiales y pastos estacionales. Sus huellas recuerdan a las de un cérvido grande, pero las separaciones de los dedos y la profundidad del apoyo permiten reconocer su paso a ojos experimentados. Los lugares de descanso suelen estar protegidos por vegetación espesa y tener buena visibilidad sobre los accesos."
+        },
+        {
+          "type": "h",
+          "text": "Dieta y función ecológica"
+        },
+        {
+          "type": "p",
+          "text": "Come hojas tiernas, brotes estacionales, hierbas de altura y corteza de ciertos árboles, especialmente al final del invierno. Su dieta selectiva obliga a recorrer grandes áreas y mantiene abiertos pequeños claros al ramonear arbustos invasores. No posee capacidades mágicas para fertilizar el terreno ni sanar plantas, aunque las aldeas atribuyan prosperidad a sus visitas. La coincidencia tiene una base ecológica: un valle capaz de alimentar a un Kirin suele disponer de agua limpia, vegetación diversa y escaso disturbio. Protegerlo implica conservar también los paisajes de los que dependen otras especies."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, territorialidad y ferocidad"
+        },
+        {
+          "type": "p",
+          "text": "Es cauteloso y evita el conflicto, pero puede ejecutar una carga devastadora si se encuentra sin salida. En época de celo, los machos realizan combates ritualizados con la cornamenta y señales olfativas; las heridas graves son infrecuentes porque suelen retirarse antes de agotarse. La especie se desplaza lentamente al amanecer y conserva largas horas de reposo en zonas de sombra. Cuando percibe una amenaza, primero permanece inmóvil, confiando en su coloración y en el relieve. Sólo huye cuando el peligro se aproxima demasiado."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción, crianza y longevidad"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras paren una cría tras una gestación prolongada y dedican meses a ocultarla entre hierbas altas. Los juveniles tardan años en alcanzar el tamaño adulto, de modo que las poblaciones crecen con lentitud y no pueden reponerse rápidamente tras una cacería. Su longevidad aparente es considerable, especialmente en terrenos donde el clima y la alimentación permanecen estables. Los cachorros son vulnerables a grandes félidos y caninos, pero los adultos tienen pocos enemigos naturales aparte de los mayores monstruos de montaña."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Algunos templos prohíben explícitamente cazar al Kirin. La posesión de un asta caída puede bastar para otorgar prestigio ritual, siempre que se demuestre que no procede de un animal abatido. Las familias guerreras lo incorporan a estandartes como símbolo de mesura y legitimidad, una elección paradójica en una isla atravesada por disputas constantes. Para los cuidadores del bosque, proteger un Kirin significa limitar las talas y defender nacientes de agua. Su utilidad práctica es escasa; su valor como indicador del estado del hábitat es enorme."
+        }
+      ],
+      "explorerNote": "«No inclinó la cabeza ante mi espada. La alzó para escuchar el viento y siguió caminando. Comprendí entonces cuánto ruido produce un hombre que busca gloria». — Poema de una escuela del Kushidō.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "yugen-23",
+      "number": 11,
+      "name": "Kappa",
+      "subtitle": "",
+      "imgurId": "uU5QKF4",
+      "imgurPage": "https://imgur.com/uU5QKF4",
+      "facts": [
+        [
+          "Hábitat",
+          "Ríos, arrozales inundados, canales y lagunas interiores"
+        ],
+        [
+          "Dimensiones",
+          "0,9–1,3 m de largo; 35–75 kg"
+        ],
+        [
+          "Dieta",
+          "Omnívoro acuático: peces, cangrejos, anfibios, algas y vegetales"
+        ],
+        [
+          "Organización",
+          "Colonias de 4–15; parejas estacionales"
+        ],
+        [
+          "Longevidad",
+          "18–28 años"
+        ],
+        [
+          "Peligrosidad",
+          "Media; alta cerca de nidos en canales estrechos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El habitante de los canales y los estanques"
+        },
+        {
+          "type": "p",
+          "text": "Los canales de Hanamori están llenos de manos invisibles. Algunas pertenecen a raíces sumergidas, otras a corrientes traicioneras; unas pocas son las extremidades palmeadas de un Kappa. Este anfibio de caparazón dorsal habita las aguas lentas y los recodos donde los agricultores construyen compuertas. Los antiguos cuentos le adjudican modales de ladrón y una extraña ceremonia con agua en la cabeza. La observación propone una explicación más terrenal: es una criatura territorial, inteligente en la búsqueda de alimento y dependiente de la humedad para regular su temperatura."
+        },
+        {
+          "type": "h",
+          "text": "Morfología y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Tiene tronco compacto, piel verde oliva, ojos altos y manos de dedos palmeados muy flexibles. El caparazón, formado por placas endurecidas, protege el dorso contra golpes y mordeduras. En la parte superior de la cabeza se encuentra una depresión húmeda rodeada por tejido sensible; los campesinos creen que contiene su fuerza, pero parece desempeñar una función de termorregulación e hidratación. Sus extremidades posteriores son especialmente potentes, lo que le permite impulsarse bajo el agua y sujetarse a piedras frente a corrientes moderadas."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en estanques rodeados de vegetación, zanjas de riego, pozas de río y canales donde abundan peces y refugios. Prefiere aguas relativamente templadas; cuando el caudal se enfría desciende hacia remansos o se oculta bajo lodo espeso. Excava cavidades entre raíces y usa antiguos muros de piedra como guarida. La expansión de cultivos crea refugios artificiales, pero el dragado de los canales destruye puestas y obliga a las colonias a desplazarse. Donde aparece uno suele haber más: no conviene asumir que un estanque es seguro tras ahuyentar al primero."
+        },
+        {
+          "type": "h",
+          "text": "Dieta y función ecológica"
+        },
+        {
+          "type": "p",
+          "text": "Consume peces pequeños, renacuajos, cangrejos, moluscos, insectos acuáticos y brotes tiernos. Su dieta cambia según la estación y la disponibilidad de agua. En años secos roba peces atrapados en acequias y aprovecha los arrozales inundados, por lo que se convierte en competidor directo de granjas de cultivo acuático. Sin embargo, también reduce poblaciones de ciertos insectos y pequeños animales que perjudican los campos. Es cazador de emboscada y carroñero ocasional, no un depredador especializado en humanos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, territorialidad y ferocidad"
+        },
+        {
+          "type": "p",
+          "text": "Las colonias mantienen territorios acuáticos conectados por canales. Se comunican mediante golpes cortos sobre el agua, silbidos y movimientos de la cabeza. Los ejemplares jóvenes se acercan a personas por curiosidad y esperan alimentos junto a puentes, conducta que los adultos pueden interpretar como una invitación peligrosa a aproximarse. Si un viajero cae al agua y se agita, el Kappa puede sujetarlo por instinto de defensa territorial, causando ahogamiento sin intención de alimentarse. Los ataques se intensifican durante la crianza y en remansos con visibilidad pobre."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción, crianza y longevidad"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras depositan huevos en cámaras protegidas por limo y raíces; ambos progenitores colaboran en vigilar el acceso. Los juveniles son acuáticos casi por completo y dependen durante meses de pequeños invertebrados. La mortalidad aumenta cuando se secan las zanjas o los agricultores vacían estanques. Alcanzan madurez relativamente pronto comparados con los grandes monstruos de las islas. Una colonia estable puede persistir durante generaciones dentro del mismo sistema de riego."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Los Yugen sostienen una relación ambigua con ellos. Los campesinos construyen rejillas para impedir su entrada a los depósitos de pesca y los niños aprenden a no jugar cerca de pozas profundas. En algunos templos se dejan pepinos y pescado junto a un arroyo como ofrenda simbólica, no porque los sacerdotes acepten una divinidad acuática, sino como gesto de reconciliación con las fuerzas del territorio. Los cazadores que entienden su conducta prefieren trasladar compuertas y cercar nidos a emprender exterminios que dañen el equilibrio de los humedales."
+        }
+      ],
+      "explorerNote": "«El agua parecía inmóvil, pero una mano apareció donde ninguna persona podía mantenerse en pie». — Registro de un cuidador de canales.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "yugen-40",
+      "number": 12,
+      "name": "Raijū de Tormenta",
+      "subtitle": "La bestia que anticipa las tormentas",
+      "imgurId": "9Rg9PzU",
+      "imgurPage": "https://imgur.com/9Rg9PzU",
+      "facts": [
+        [
+          "Inspiración",
+          "Raijū (folclore japonés)"
+        ],
+        [
+          "Clasificación",
+          "Mamífero arborícola planeador"
+        ],
+        [
+          "Hábitat",
+          "Bosques altos, barrancos húmedos y árboles expuestos a tormentas"
+        ],
+        [
+          "Tamaño",
+          "0,6–1,1 m de cuerpo; membrana planeadora de hasta 1,8 m extendida"
+        ],
+        [
+          "Organización",
+          "Solitario o parejas, grupos familiares temporales"
+        ],
+        [
+          "Alimentación",
+          "Insectos, roedores, huevos, frutos y pequeños reptiles"
+        ],
+        [
+          "Peligrosidad",
+          "Media; mordeduras y descargas defensivas"
+        ],
+        [
+          "Longevidad",
+          "15–22 años"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y anatomía"
+        },
+        {
+          "type": "p",
+          "text": "El Raijū de Tormenta combina rasgos de mustélido, ardilla planeadora y pequeño felino arborícola. Tiene cuerpo flexible, patas fuertes, cola larga y orejas sensibles a sonidos de baja frecuencia. Entre las extremidades desarrolla membranas que le permiten deslizarse de un árbol a otro sin un vuelo verdadero. Su pelaje oscuro muestra una franja brillante a lo largo de los flancos; bajo la piel existen órganos capaces de acumular pequeñas diferencias de potencial, quizá alimentados por procesos bioquímicos aún mal comprendidos. No invoca rayos del cielo, pero cuando está excitado produce chasquidos, eriza el pelo y puede descargar una sacudida dolorosa al contacto cercano."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Vive en bosques altos situados por encima de los valles agrícolas, donde la lluvia frecuente mantiene ramas cargadas de humedad y abundantes insectos. Construye refugios en huecos de árboles grandes, separados del suelo por varios metros. Sale sobre todo durante el crepúsculo y las noches nubladas para capturar insectos, roedores, huevos y pequeños reptiles. También come frutos y resinas. Su dieta cambia con la estación: en época de lluvias sigue a las concentraciones de insectos; cuando escasean se vuelve cazador de pequeños vertebrados, utilizando el planeo para sorprender presas en ramas distantes."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Es activo, curioso y difícil de observar durante mucho tiempo. Puede pasar horas inmóvil en una horcadura y luego cruzar un barranco en un planeo silencioso. Suelen vivir solos, aunque las parejas conservan contacto mediante llamados graves durante la reproducción. Las hembras paren pocas crías en nidos de fibras vegetales y las transportan cuando cambia el refugio. Los juveniles practican saltos cortos antes de aprender a extender completamente la membrana. La mortalidad aumenta tras grandes vendavales que destruyen árboles viejos; la supervivencia de la especie depende de corredores forestales continuos y de troncos con cavidades estables."
+        },
+        {
+          "type": "h",
+          "text": "Peligrosidad, rastros y encuentro"
+        },
+        {
+          "type": "p",
+          "text": "La fama de mensajero de los truenos nace de su actividad antes de las tormentas. Percibe variaciones de presión, electricidad atmosférica y vibraciones que los humanos apenas advierten; entonces se desplaza buscando refugio y a menudo cruza de una rama a otra en plena oscuridad. Los chasquidos que acompañan ese movimiento son interpretados como relámpagos diminutos. La descarga puede aturdir momentáneamente a una presa o a una mano que intenta sujetarlo, pero no alcanza el poder destructivo de un hechizo. Los árboles marcados por arañazos finos, los nidos elevados y las pequeñas pelotas de pelo gris son señales de su presencia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Los campesinos de Hanamori creen que escuchar un Raijū en el bosque próximo anuncia lluvia intensa y refuerzan diques y tejados cuando sus llamadas se repiten. En Iwagiri algunos monjes lo consideran un maestro de la retirada oportuna: percibe el peligro antes de que estalle y cambia de refugio sin enfrentarse a él. Los niños cuentan historias de criaturas que duermen en los truenos y despiertan cuando relampaguea. Su captura como mascota es poco aconsejable, pues necesita árboles altos, libertad de movimiento y espacios amplios. Un ejemplar encerrado se vuelve agresivo, pierde musculatura planeadora y puede dañarse contra los barrotes."
+        },
+        {
+          "type": "h",
+          "text": "Nota de campo"
+        },
+        {
+          "type": "p",
+          "text": "«No vimos caer el rayo. Vimos un animal menudo abrirse como una vela entre dos árboles y, al llegar al otro lado, el cielo empezó a rugir. Quienes lo llamaron hechicería no habían aprendido a escuchar el bosque». — Informe de un explorador de Iwagiri."
+        },
+        {
+          "type": "h",
+          "text": "Epílogo · El mar que mantuvo viva a la isla"
+        },
+        {
+          "type": "p",
+          "text": "Los Yugen se han sostenido durante generaciones en una isla demasiado poblada, cultivando valles fértiles, aprovechando lluvias estacionales y enviando barcos a un océano que ofrece alimento a cambio de peligro. La ecología de los arrecifes no es un simple decorado: la desaparición de un depredador puede multiplicar una presa, la alteración de un canal puede desplazar a un Wani y la destrucción de bosques costeros puede privar al Basan y al Raijū de los refugios que necesitan para sobrevivir."
+        },
+        {
+          "type": "p",
+          "text": "El clan de Shiranui controla los islotes y los accesos a muchos de los caladeros, pero eso no convierte a la fauna marina en patrimonio exclusivo suyo. Las corrientes transportan peces hacia puertos rivales, las lluvias de Iwagiri alimentan estuarios y los campos de Hanamori reciben recursos del intercambio pesquero. Cada criatura del tomo participa indirectamente en conflictos de impuestos, derechos de pesca, límites entre clanes, rituales templarios y decisiones de guerra."
+        },
+        {
+          "type": "p",
+          "text": "La tentación de resolver cualquier crisis mediante la bendición de Eko debe contrastarse con el conocimiento del entorno. Un nido bien cartografiado, una migración observada a tiempo o una bahía declarada zona de crianza pueden salvar tantas vidas como una manifestación desesperada de Kuro. Este bestiario propone así otra clase de heroísmo Yugen: el de quien aprende a comprender su tierra y sus aguas para que nadie tenga que sacrificar su esencia en vano."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones ecológicas resumidas"
+        },
+        {
+          "type": "p",
+          "text": "En el mar abierto, los Hōnengyo y los grandes bancos de peces ocupan corredores alimentarios que también atraen al Bake-kujira. El Isonade patrulla los bordes de esas rutas y aprovecha a los animales heridos. El Koromodako, por su parte, reina en los recovecos donde la corriente pierde fuerza: es el cazador que transforma cada cueva en una trampa."
+        },
+        {
+          "type": "p",
+          "text": "En los arrecifes, el Sazae-oni consume algas y carroña, pero sus conchas también ofrecen refugio a organismos pequeños. El Ningyo aprovecha los mismos fondos sin perseguir las mismas presas. El Wani cruza entre estuario y mar y conecta las cadenas alimentarias del interior con las de la costa."
+        },
+        {
+          "type": "p",
+          "text": "Sobre la línea de rocas y árboles, el Tengu observa las corrientes aéreas, mientras el Basan ocupa el sotobosque cálido y el Raijū recorre copas y barrancos antes de la lluvia. Ninguno compite exactamente por las mismas presas; su coexistencia depende de la conservación de diferentes estratos del paisaje."
+        },
+        {
+          "type": "p",
+          "text": "Fin del primer ciclo zoológico Yugen: 40 especies en los tomos V, VI, VII y VIII."
+        }
+      ],
+      "explorerNote": "«No vimos caer el rayo. Vimos un animal menudo abrirse como una vela entre dos árboles y, al llegar al otro lado, el cielo empezó a rugir. Quienes lo llamaron hechicería no habían aprendido a escuchar el bosque». — Informe de un explorador de Iwagiri.",
+      "habitatClass": "terrestres"
     }
   ]
 }
