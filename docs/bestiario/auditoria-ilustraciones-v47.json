@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-09-pictorico-v47-amarant-18",
+  "revision": "2026-12-09-pictorico-v47-amarant-24",
   "sourceCommit": "916abbbaedf5028a3ab7599b194b32f245451278",
   "region": "amarant",
   "expectedReplacements": 28,
@@ -115,6 +115,18 @@
       "sha256": "6fc7604b079d0634990bc1406ff30513598faee4822079c31e434043323d66b9"
     },
     {
+      "id": "amarant-10",
+      "name": "Hormiga de los Puentes de Liana",
+      "old": "assets/bestiario/amarant/criaturas/10.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-10-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 319752,
+      "sha256": "9123865fb56567523911fe17a34d910ffb76a9ce7f6ca00c154df23d91b0e7de"
+    },
+    {
       "id": "amarant-11",
       "name": "Mariposa de Cobre de Alandra",
       "old": "assets/bestiario/amarant/criaturas/11.svg",
@@ -187,6 +199,18 @@
       "sha256": "f946e2e395dfb3c0c119fd681390f9863f08b7ea7ec78c4e7f7c92afce9edc0f"
     },
     {
+      "id": "amarant-17",
+      "name": "Guacamayo del Estandarte Rojo",
+      "old": "assets/bestiario/amarant/criaturas/17.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-17-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 376994,
+      "sha256": "c8b4b221987267a9cbb356cedcf29a0dbfec024c7708c3a65de4e54e4b14225a"
+    },
+    {
       "id": "amarant-20",
       "name": "Murciélago Frutero de Punta Veneno",
       "old": "assets/bestiario/amarant/criaturas/20.svg",
@@ -221,6 +245,54 @@
       ],
       "bytes": 296554,
       "sha256": "f9047cf8c3a1386c83d7fd2cfc37e0b0c00c650d9cb4e18d875053e0bf0c646b"
+    },
+    {
+      "id": "amarant-23",
+      "name": "Pez Diente de Piranha",
+      "old": "assets/bestiario/amarant/criaturas/23.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-23-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 262686,
+      "sha256": "89369e231bf9051773ff710269dd7d176e8768d6267054f86f4bd17b45956931"
+    },
+    {
+      "id": "amarant-24",
+      "name": "Anguila del Trueno Bajo",
+      "old": "assets/bestiario/amarant/criaturas/24.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-24-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 225578,
+      "sha256": "591866555e00f38b4324d5ef0d8162b27a60b39cdeab66de3cf9b499523a75c8"
+    },
+    {
+      "id": "amarant-25",
+      "name": "Raya de Arcilla del Estuario",
+      "old": "assets/bestiario/amarant/criaturas/25.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-25-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 214882,
+      "sha256": "455c8cfdb6eb047ae5f52e7df1cfe8f573264d5622bf4a0ab78ad489d0fa7ac6"
+    },
+    {
+      "id": "amarant-26",
+      "name": "Nutria de la Cascada Esmeralda",
+      "old": "assets/bestiario/amarant/criaturas/26.svg",
+      "image": "assets/bestiario/amarant/criaturas/amarant-26-pictorico-v47.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 339042,
+      "sha256": "7bc5bf01dc99a629e0ad6be950dc3daeccd33f17a9faddc285fa7280a162d93b"
     }
   ],
   "regions": {
@@ -245,8 +317,8 @@
       "imgur": 0
     },
     "amarant": {
-      "webp": 21,
-      "svg": 10,
+      "webp": 27,
+      "svg": 4,
       "imgur": 0
     },
     "humanos": {
@@ -490,18 +562,6 @@
       "image": "assets/bestiario/elfos/criaturas/lamprea-saltos-eledhyn.svg"
     },
     {
-      "id": "amarant-10",
-      "name": "Hormiga de los Puentes de Liana",
-      "tome": "data/bestiario/amarant/tomo-1.json",
-      "image": "assets/bestiario/amarant/criaturas/10.svg"
-    },
-    {
-      "id": "amarant-17",
-      "name": "Guacamayo del Estandarte Rojo",
-      "tome": "data/bestiario/amarant/tomo-2.json",
-      "image": "assets/bestiario/amarant/criaturas/17.svg"
-    },
-    {
       "id": "amarant-18",
       "name": "Tucán de la Hoja Lunar",
       "tome": "data/bestiario/amarant/tomo-2.json",
@@ -512,30 +572,6 @@
       "name": "Colibrí Lanza de Alandra",
       "tome": "data/bestiario/amarant/tomo-2.json",
       "image": "assets/bestiario/amarant/criaturas/19.svg"
-    },
-    {
-      "id": "amarant-23",
-      "name": "Pez Diente de Piranha",
-      "tome": "data/bestiario/amarant/tomo-3.json",
-      "image": "assets/bestiario/amarant/criaturas/23.svg"
-    },
-    {
-      "id": "amarant-24",
-      "name": "Anguila del Trueno Bajo",
-      "tome": "data/bestiario/amarant/tomo-3.json",
-      "image": "assets/bestiario/amarant/criaturas/24.svg"
-    },
-    {
-      "id": "amarant-25",
-      "name": "Raya de Arcilla del Estuario",
-      "tome": "data/bestiario/amarant/tomo-3.json",
-      "image": "assets/bestiario/amarant/criaturas/25.svg"
-    },
-    {
-      "id": "amarant-26",
-      "name": "Nutria de la Cascada Esmeralda",
-      "tome": "data/bestiario/amarant/tomo-3.json",
-      "image": "assets/bestiario/amarant/criaturas/26.svg"
     },
     {
       "id": "amarant-27",
