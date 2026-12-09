@@ -8,5 +8,627 @@
     "La clasificación de anfibios depende del hábitat predominante. No se repiten especies entre regiones.",
     "Los cuadernos contienen anotaciones del explorador y referencias de hábitat documentadas en cada tomo."
   ],
-  "creatures": []
+  "creatures": [
+    {
+      "id": "bergheim-01",
+      "name": "Huargo de Valgard",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques fríos de Valgard, pasos entre valles y lindes de los corrales de cría.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-02",
+      "name": "Amarok de las Cumbres",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Altas mesetas, tundras de altura y collados próximos a glaciares.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-03",
+      "name": "Garm del Desfiladero",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Desfiladeros sombríos, minas abandonadas y cañones con poca luz.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-04",
+      "name": "Lobo de Sköll",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Mesetas de altura, tundras secas y praderas azotadas por el viento.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-05",
+      "name": "Oso Jötunn",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques subalpinos, cabeceras de ríos, morrenas y glaciares estacionales.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-06",
+      "name": "Oso Berserkr",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales fríos, bosques pedregosos y laderas bajas de las montañas.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-07",
+      "name": "Lince de Yule",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques de coníferas, pedregales y bordes de nieve estable.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-08",
+      "name": "Cù-Sìth Montaraz",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques musgosos, umbrías lluviosas y gargantas occidentales.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-09",
+      "name": "Jabalí de Gullin",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales, valles de cultivo, bosques mixtos y linderos de pradera.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-10",
+      "name": "Verraco de Sæhrímnir",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales remotos, valles de niebla y laderas con grandes madrigueras.",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-11",
+      "name": "Alce de Eikþyrnir",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Lagos, saucedales y claros de coníferas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-12",
+      "name": "Cabra de Heiðrún",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Farallones, praderas alpinas y laderas soleadas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-13",
+      "name": "Uro de Auðumbla",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Valles amplios, praderas subalpinas y humedales de altura",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-15",
+      "name": "Tatzelwurm",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Desprendimientos, cuevas soleadas y laderas geotérmicas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-16",
+      "name": "Lindwurm de las Grietas",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Grandes fallas, túneles cálidos y mesetas de roca",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-17",
+      "name": "Zmey de Tres Fauces",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Fumarolas, laderas térmicas y valles volcánicos aislados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-18",
+      "name": "Nidógrido de las Raíces",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cavernas húmedas, vetas minerales y túneles profundos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-19",
+      "name": "Grendel de las Turberas",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Turberas frías, bosques anegados y refugios abandonados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-20",
+      "name": "Trol de Pedernal",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Gargantas pedregosas, cuevas amplias y bosques altos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-21",
+      "name": "Wolpertinger Alpino",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastizales subalpinos, laderas soleadas y matorrales de límite forestal",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-22",
+      "name": "Ratatosk de Corteza",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques maduros de coníferas, gargantas húmedas y franjas de abedul",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-23",
+      "name": "Krampus de los Riscos",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Gargantas rocosas, pinares altos y cavernas de invierno",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-24",
+      "name": "Basilisco de Caverna",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cuevas húmedas, minas abandonadas y galerías geotérmicas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-25",
+      "name": "Fáfnir de las Vetas",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cavernas mineralizadas, barrancos profundos y redes de fumarolas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+    },
+    {
+      "id": "bergheim-14",
+      "name": "Cuervo Arpía",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Paredones, riscos costeros y gargantas de alta montaña",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-38",
+      "name": "Valravn",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Cornisas boscosas y desfiladeros próximos a rutas de guerra",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-39",
+      "name": "Águila de Hræsvelgr",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Picos altos, farallones y desfiladeros ventosos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-40",
+      "name": "Murciélago de la Mare",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Cuevas protegidas, grietas tibias y valles crepusculares",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-41",
+      "name": "Búho de la Nieve Velada",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Pinares sombríos de Jorundathr y bosques fríos bajo el límite de nieve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-42",
+      "name": "Quebrantahuesos de Grimskar",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Farallones de Grimskar y pasos de montaña con térmicas ascendentes",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-43",
+      "name": "Albatros de Rabenfjord",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Mares occidentales y entradas abiertas de fiordos; nidifica en islotes inaccesibles",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-44",
+      "name": "Halcón de Valgard",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Cornisas soleadas, canchales y valles despejados de Valgard",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-45",
+      "name": "Polilla de Escarcha",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Bosques de alerce y zonas geotérmicas protegidas de las Cuatro Montañas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+    },
+    {
+      "id": "bergheim-26",
+      "name": "Nøkk de los Lagos",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagos fríos y profundos, canales de desagüe y orillas boscosas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-27",
+      "name": "Afanc Glacial",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagos glaciares con aguas profundas, deltas fríos y canales de descarga",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-28",
+      "name": "Dobharchú",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos de montaña, rápidos boscosos y desembocaduras frías",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-29",
+      "name": "Gusano de Jörmund",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos glaciares profundos, cavernas inundadas y gargantas sumergidas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-30",
+      "name": "Vodian de Turbera",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Turberas, pantanos fríos, arroyos lentos y bosques inundados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-31",
+      "name": "Kraken de los Fiordos",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Fiordos profundos y gargantas marinas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-32",
+      "name": "Hafgufa",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Aguas abiertas y frías, fuera de los fiordos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-33",
+      "name": "Lyngbakr",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bahías profundas, fiordos abiertos y rutas de migración",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-34",
+      "name": "Iku-Turso",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bordes del mar polar, fosas y canales submarinos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-35",
+      "name": "Akhlut",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Islotes, rompientes y playas de grava",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-36",
+      "name": "Selkie de Fiordo",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Caletas tranquilas, fiordos brumosos y roquedos costeros",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "bergheim-37",
+      "name": "Jörmundr Abisal",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Fosas oceánicas y grietas submarinas profundas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json"
+    },
+    {
+      "id": "yugen-01",
+      "name": "Kitsune de Silla",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Valles cultivados, bosques de ribera y corredores de piedemonte; especialmente Hanamori",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-03",
+      "name": "Tanuki de los Arrozales",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Valles irrigados, límites de aldeas, bosques secundarios y campos de cultivo de Hanamori",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-04",
+      "name": "Kamaitachi",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas de montaña, linderos de bosque, pasos ventosos y cultivos abandonados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-06",
+      "name": "Nekomata",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques densos, márgenes de aldeas abandonadas y arboledas junto a barrancos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-07",
+      "name": "Baku",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques húmedos, praderas de piedemonte y corredores fluviales ricos en vegetación",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-08",
+      "name": "Nue",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques montañosos antiguos, quebradas profundas y franjas de selva templada muy húmeda",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-09",
+      "name": "Tsuchinoko",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Linderos agrícolas, ribazos, matorrales y suelos pedregosos de valles templados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-11",
+      "name": "Ōmukade",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-12",
+      "name": "Tsuchigumo",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-14",
+      "name": "Kirin",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-40",
+      "name": "Raijū de Tormenta",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques altos, barrancos húmedos y árboles expuestos a tormentas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+    },
+    {
+      "id": "yugen-38",
+      "name": "Tengu de Acantilado",
+      "region": "yugen",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Acantilados costeros y barrancos forestales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+    },
+    {
+      "id": "yugen-39",
+      "name": "Basan",
+      "region": "yugen",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Bosques de bambú, matorrales cálidos y laderas volcánicas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+    },
+    {
+      "id": "yugen-41",
+      "name": "Garza de la Lluvia de Shiranui",
+      "region": "yugen",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Estuarios de Shiranui, arrozales abandonados y bordes de manglar templado",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+    },
+    {
+      "id": "yugen-23",
+      "name": "Kappa",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos, arrozales inundados, canales y lagunas interiores",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-24",
+      "name": "Suiko",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Desembocaduras, estuarios rocosos y ríos profundos del litoral",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-25",
+      "name": "Ōnamazu",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Grandes ríos, pozas interiores y fondos blandos de lagunas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-26",
+      "name": "Kawauso",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos rápidos, arroyos de montaña y desembocaduras con vegetación",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-27",
+      "name": "Mizuchi",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagos profundos, brazos fluviales, estuarios y cavernas sumergidas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-30",
+      "name": "Shachihoko",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bahías, canales entre islotes y arrecifes con corrientes moderadas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-31",
+      "name": "Bake-kujira",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Frentes oceánicos y canales entre islas; apariciones estacionales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-32",
+      "name": "Koromodako",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Arrecifes, paredes sumergidas y entradas de cuevas costeras",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-33",
+      "name": "Isonade",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Canales exteriores y fondos oceánicos abruptos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    },
+    {
+      "id": "yugen-35",
+      "name": "Sazae-oni",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Arrecifes rocosos, pozas intermareales y cuevas batidas por olas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+    }
+  ]
 }
