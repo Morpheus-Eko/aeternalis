@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-maestro-v1",
-  "release": "1.10.10",
+  "release": "1.10.11",
   "description": "Activar o desactivar módulos cambiando solo este JSON. El maestro detecta los contenedores HTML y descarga exclusivamente los scripts necesarios para cada publicación.",
   "modules": {
     "tablillasRol": true,
@@ -54,6 +54,7 @@
     "Atlas territorial definitivo: todas las fichas y la Biblioteca se sirven desde la revisión 2026-12-08-atlas-unificado-canon-v2; el antiguo contenido editorial se conserva solo en historial Git.",
     "relatosRol: colección nueva especializada para el rol; módulos css/tablillas-rol-narrativas.css y js/tablillas-rol-narrativas.js solo cargados si hay .aet-rp. No modifica .trolus, .tama ni .ae-tablilla.",
     "tablillasEspeciales v1.1: Pergamino sellado y Folio de las sombras. CSS exclusivo de .aet-special, cargado bajo demanda; no necesita JS propio ni modifica las demás tablillas.",
-    "relatosEdiciones v1.0: siete tablillas independientes (enanas, Nórin, humanas, altos elfos, Amarant, pirata y cazador); CSS solo si hay .aet-rp--edition. Reutiliza el botón YouTube de relatosRol."
+    "relatosEdiciones v1.0: siete tablillas independientes (enanas, Nórin, humanas, altos elfos, Amarant, pirata y cazador); CSS solo si hay .aet-rp--edition. Reutiliza el botón YouTube de relatosRol.",
+    "Bestiario v3: 7 regiones, 3 tomos por cada una (terrestres/aéreos/acuáticos), 203 fichas, notas del explorador; CSS y motor independientes en GitHub."
   ]
 }
