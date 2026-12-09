@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "humanos-28",
-      "number": 50,
+      "number": 56,
       "name": "Trucha de Reeve",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "humanos-29",
-      "number": 51,
+      "number": 57,
       "name": "Salmón del Lago Verde",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "humanos-30",
-      "number": 52,
+      "number": 58,
       "name": "Lamprea del Río Hylain",
       "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "humanos-31",
-      "number": 53,
+      "number": 59,
       "name": "Carpa del Lago Verde",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "humanos-32",
-      "number": 54,
+      "number": 60,
       "name": "Esturión de los Muelles Viejos",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "humanos-33",
-      "number": 55,
+      "number": 61,
       "name": "Anguila del Zafiro Sur",
       "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "humanos-34",
-      "number": 56,
+      "number": 62,
       "name": "Pulpo de Puerto del Sol",
       "subtitle": "cefalópodo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -628,7 +628,7 @@
     },
     {
       "id": "humanos-35",
-      "number": 57,
+      "number": 63,
       "name": "Delfín de Puerto de la Luna",
       "subtitle": "cetáceo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -716,7 +716,7 @@
     },
     {
       "id": "humanos-36",
-      "number": 58,
+      "number": 64,
       "name": "Cangrejo del Estrecho Almíbar",
       "subtitle": "crustáceo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -804,7 +804,7 @@
     },
     {
       "id": "humanos-59",
-      "number": 59,
+      "number": 65,
       "name": "Orca del Estrecho Brumoso",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -880,7 +880,7 @@
     },
     {
       "id": "humanos-60",
-      "number": 60,
+      "number": 66,
       "name": "Tiburón Azul del Mar del Invierno",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -956,7 +956,7 @@
     },
     {
       "id": "humanos-61",
-      "number": 61,
+      "number": 67,
       "name": "Foca de los Islotes de la Reina",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -1032,7 +1032,7 @@
     },
     {
       "id": "humanos-62",
-      "number": 62,
+      "number": 68,
       "name": "Perca del Lago Verde",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "humanos-63",
-      "number": 63,
+      "number": 69,
       "name": "Lucio de los Remansos del Hylain",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -1184,7 +1184,7 @@
     },
     {
       "id": "humanos-64",
-      "number": 64,
+      "number": 70,
       "name": "Cangrejo de las Rocas de Puerto Volker",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -1260,7 +1260,7 @@
     },
     {
       "id": "humanos-65",
-      "number": 65,
+      "number": 71,
       "name": "Salamandra Lacustre de Villalago",
       "subtitle": "Ávalon · fauna acuática",
       "imgurId": "",
@@ -1333,6 +1333,285 @@
         }
       ],
       "explorerNote": "«Si la laguna pierde oxígeno y se pudren las plantas, la salamandra abandona sus lugares de cría.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-72",
+      "number": 72,
+      "name": "Sardina Plateada del Estrecho Brumoso",
+      "subtitle": "El pez diminuto que sostiene gigantes",
+      "image": "assets/bestiario/humanos/criaturas/sardina-plateada-estrecho-brumoso.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pez pelágico gregario de aguas templadas-frescas"
+        ],
+        [
+          "Distribución",
+          "Cardúmenes del Estrecho Brumoso y mar abierto próximo"
+        ],
+        [
+          "Longitud",
+          "15–27 cm; masa de 50–180 g"
+        ],
+        [
+          "Dieta",
+          "Plancton y pequeños crustáceos"
+        ],
+        [
+          "Organización",
+          "Cardúmenes de miles o decenas de miles"
+        ],
+        [
+          "Reproducción",
+          "Desove pelágico estacional"
+        ],
+        [
+          "Longevidad",
+          "4–8 años"
+        ],
+        [
+          "Peligrosidad",
+          "Nula para humanos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La sardina plateada de Ávalon no impresiona por tamaño, sino por la forma en que millares de cuerpos reflejan una sola franja de luz bajo el agua. Posee flancos brillantes, dorso azul verdoso y boca pequeña adaptada a capturar alimento suspendido. Su musculatura favorece giros rápidos y desplazamientos continuos, pero ningún individuo controla el cardumen entero. Los pescadores describen sus movimientos como una tela viva que cambia de forma cuando una sombra oscurece el mar."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita zonas costeras productivas y aguas del Estrecho Brumoso donde las corrientes arrastran nutrientes. Se mueve según temperatura, alimento y presión de depredadores, entrando a bahías cuando allí prospera el plancton. No permanece adherida al fondo ni desova en los ríos. Los cambios de viento pueden concentrar cardúmenes contra una costa y ofrecer jornadas de pesca abundante, pero esa aparición no garantiza que el recurso sea inagotable."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Filtra o captura pequeñas presas planctónicas y convierte la energía de organismos microscópicos en alimento accesible para peces grandes, aves marinas, focas y cetáceos. Sin sardinas, muchas criaturas espectaculares del bestiario perderían su alimento principal o deberían desplazarse. Los cardúmenes también distribuyen materia orgánica entre capas de agua. Su abundancia depende de ciclos de nutrientes y de temperatura; una red demasiado fina que captura juveniles puede perjudicar varias temporadas futuras."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Al ser atacadas, las sardinas se compactan y giran formando nubes brillantes que dificultan a un depredador escoger una presa. En superficie saltan algunas cuando las persiguen atunes o aves. No tienen defensas ofensivas contra personas. Los pescadores reconocen su presencia por cambios en el agua, actividad de alcatraces y pequeños destellos bajo la quilla. La abundancia aparente junto a la costa puede ser una concentración temporal provocada por el mismo peligro que las empuja."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras liberan huevos al agua durante estaciones favorables; la fecundación ocurre externamente y las larvas dependen del plancton disponible. La supervivencia varía mucho entre años, porque corrientes adversas y depredación destruyen gran parte de las primeras etapas. Los ejemplares juveniles forman grupos pequeños y crecen hasta incorporarse a cardúmenes mayores. Las clases de edad diferentes explican por qué una pesca abundante de adultos puede preceder a varios años pobres."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En los puertos de Ávalon su carne salada alimenta tripulaciones y trabajadores, y los barriles viajan más lejos que muchos peces de alto valor. Los pilotos observan las aves marinas para ubicar cardúmenes, mientras los capataces discuten temporadas de veda durante desoves. La sardina apenas figura en los escudos nobiliarios, pero los naturalistas sostienen que su importancia ecológica supera con mucho la fama de criaturas que la devoran."
+        }
+      ],
+      "explorerNote": "«La orca que admiraron los capitanes había seguido toda la mañana un mar lleno de peces pequeños». — Registro de un piloto de Ávalon.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "humanos-73",
+      "number": 73,
+      "name": "Morena de los Arrecifes de Zafiro",
+      "subtitle": "La cazadora de grietas volcánicas",
+      "image": "assets/bestiario/humanos/criaturas/morena-arrecifes-zafiro.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pez anguiliforme predador de arrecife"
+        ],
+        [
+          "Distribución",
+          "Cuevas litorales y arrecifes rocosos de Isla Zafiro"
+        ],
+        [
+          "Longitud",
+          "70–160 cm; algunas hembras mayores"
+        ],
+        [
+          "Alimentación",
+          "Cangrejos, pulpos pequeños y peces de roca"
+        ],
+        [
+          "Organización",
+          "Solitarias, con guaridas duraderas"
+        ],
+        [
+          "Reproducción",
+          "Huevos y larvas pelágicas dispersadas por corriente"
+        ],
+        [
+          "Longevidad",
+          "10–20 años"
+        ],
+        [
+          "Peligrosidad",
+          "Media; mordidas profundas ante manipulación"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La morena de Zafiro tiene cuerpo largo y musculoso, piel lisa con manchas oscuras y mandíbulas llenas de dientes curvados hacia atrás. Asoma la cabeza desde fisuras de roca, abriendo y cerrando la boca para hacer circular agua sobre las branquias, gesto que los buzos suelen malinterpretar como amenaza. Sus ojos son relativamente pequeños y dependen mucho del olfato para localizar alimento. La fuerza de su cuerpo permite arrastrar presas hacia galerías donde la luz casi no llega."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Frecuenta arrecifes de lava antigua, cuevas someras y bloques sumergidos de Isla Zafiro. Necesita grietas donde ocultar el cuerpo, por lo que es escasa en arenales extensos y fondos de lodo sin refugio. Los juveniles pueden ocupar pozas que conservan comunicación con el mar, pero los adultos dominantes suelen mantenerse en entradas de cuevas. Los temporales cambian la distribución de piedras y pueden obligarla a establecer nuevas guaridas en zonas cercanas a muelles."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Caza peces de roca, crustáceos y cefalópodos menores, siguiendo su olor en aguas de poca visibilidad. Su mordida sujeta con firmeza la presa para que no escape en una grieta estrecha; el animal no necesita perseguirla en mar abierto. La morena reduce ciertas poblaciones de presas que consumen organismos del arrecife, y a su vez es alimento de grandes depredadores. No representa una amenaza ecológica por su aspecto temible: ocupa un lugar normal en la cadena de vida litoral."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "De noche abandona parcialmente la guarida y recorre pasillos entre piedras. Puede morder si se introduce la mano en su refugio o alguien intenta sacarla con un gancho, pero evita perseguir buzos que se apartan. Los restos de caparazones y pequeñas marcas de dientes revelan puntos de alimentación. Los pescadores deben retirar anzuelos con herramientas largas, pues un ejemplar atrapado conserva fuerza suficiente para lastimar incluso fuera del agua."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Su reproducción ocurre en el mar y las larvas transparentes pueden viajar grandes distancias antes de transformarse y ocupar un arrecife. Los jóvenes se dispersan hasta encontrar grietas libres, lo que limita la densidad adulta. El crecimiento es lento respecto de peces de cardumen y la captura de ejemplares grandes puede vaciar un punto de arrecife durante años. Una costa con buenas cuevas no alberga morenas si desaparecen las presas que sostienen su dieta."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los habitantes de Zafiro la llaman a veces serpiente de piedra, aunque los naturalistas enseñan a reconocer branquias y aletas de pez. Los buzos experimentados marcan sus guaridas para impedir que aprendices introduzcan manos en ellas al recoger conchas. En los relatos de puerto se la transforma en guardiana de tesoros sumergidos, pero no protege monedas ni joyas; protege un lugar apropiado para cazar y reproducirse. Su presencia indica arrecifes con refugios y alimento."
+        }
+      ],
+      "explorerNote": "«Creí que la piedra tenía dientes; luego entendí que había metido mi mano en la casa de otro». — Diario de buzo de Zafiro.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "humanos-74",
+      "number": 74,
+      "name": "Cangrejo Nadador de Puerto del Sol",
+      "subtitle": "El oportunista de los fondos arenosos",
+      "image": "assets/bestiario/humanos/criaturas/cangrejo-nadador-puerto-sol.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Crustáceo decápodo costero de patas palmeadas"
+        ],
+        [
+          "Distribución",
+          "Bahías arenosas, praderas marinas y estuarios de Puerto del Sol"
+        ],
+        [
+          "Tamaño",
+          "Caparazón 12–23 cm; anchura con patas 45–60 cm"
+        ],
+        [
+          "Alimentación",
+          "Moluscos, restos de peces y pequeños invertebrados"
+        ],
+        [
+          "Organización",
+          "Solitarios fuera del celo; concentraciones estacionales"
+        ],
+        [
+          "Reproducción",
+          "Huevos transportados bajo el abdomen"
+        ],
+        [
+          "Longevidad",
+          "5–9 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja a media; pinzas capaces de cortar dedos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El cangrejo nadador de Puerto del Sol tiene caparazón aplanado, ojos móviles y último par de patas ensanchado como pequeñas paletas. Esa característica lo distingue de los cangrejos de roca de Puerto Volker, que se aferran mejor a grietas pero nadan peor. Su coloración varía entre verde grisáceo y arena dorada, con manchas que rompen la silueta sobre fondos someros. Las pinzas tienen bordes duros para quebrar caparazones y defenderse de peces predadores."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita bahías arenosas protegidas, praderas marinas y estuarios donde encuentra alimento y puede enterrarse parcialmente. Los adultos se desplazan entre arena y vegetación según la marea; las corrientes fuertes los obligan a buscar refugio. No prospera en paredes verticales batidas todo el año por grandes olas. Los muelles crean zonas de sombra y alimento ocasional, pero las redes perdidas y los residuos atrapan animales que de otro modo completarían sus movimientos entre aguas someras."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Come pequeños moluscos, crustáceos menores, restos de peces y organismos que encuentra al remover arena. Su dieta oportunista ayuda a reciclar materia orgánica y a controlar presas de caparazón duro. Muchos peces lo devoran durante la muda, cuando la coraza nueva permanece blanda. Los huevos y larvas forman parte del plancton y sostienen animales de la bahía. La pérdida de praderas marinas reduce tanto refugios juveniles como la cantidad de invertebrados que necesita para alimentarse."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Puede caminar de lado con rapidez y nadar tramos cortos usando las patas posteriores. Si un buzo lo acorrala alza pinzas y busca una grieta antes de atacar. Los rastros incluyen surcos finos en arena, conchas quebradas y caparazones vacíos que quedan tras mudas. No persigue personas ni captura animales de gran tamaño; sin embargo una pinza puede producir heridas dolorosas. Los pescadores lo recogen con guantes y evitan manipular hembras que transportan huevos."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras liberan larvas en mareas adecuadas y éstas atraviesan fases libres antes de asentarse sobre fondos poco profundos. Los juveniles necesitan vegetación y pequeñas piedras para esconderse; al crecer ocupan áreas abiertas de arena. Las poblaciones oscilan mucho según tormentas, alimento y supervivencia larvaria. Un año de capturas abundantes puede reflejar condiciones excepcionales y no una expansión estable, por lo que los pescadores experimentados evitan agotar los bancos reproductores."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En Puerto del Sol sus pinzas y su carne se venden en el mercado, pero la abundancia estacional ha llevado a discutir tamaños mínimos de captura. Los niños lo conocen por su capacidad de nadar de costado y los carpinteros de ribera por la facilidad con que entra en redes abandonadas. En las colecciones naturalistas se expone una pata posterior para mostrar la adaptación al agua, recordando que dos cangrejos de aspecto parecido pueden ocupar hábitats muy distintos."
+        }
+      ],
+      "explorerNote": "«Se movía sobre el fondo como una hoja arrastrada por la marea, hasta que abrió las dos pinzas». — Cuaderno de Puerto del Sol.",
+      "habitatClass": "acuaticas"
     }
   ]
 }

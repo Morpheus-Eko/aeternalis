@@ -3137,6 +3137,285 @@
         }
       ],
       "explorerNote": "«El molinero lo culpa del derrumbe; a menudo la verdadera causa es una compuerta sin mantenimiento.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-66",
+      "number": 39,
+      "name": "Oso Pardo de las Laderas de Engerfrost",
+      "subtitle": "El gran omnívoro de los hayedos del norte",
+      "image": "assets/bestiario/humanos/criaturas/oso-pardo-engerfrost.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Gran mamífero omnívoro"
+        ],
+        [
+          "Distribución",
+          "Hayedos fríos, barrancos y laderas de Engerfrost"
+        ],
+        [
+          "Tamaño",
+          "1,7–2,4 m de longitud; 140–370 kg"
+        ],
+        [
+          "Dieta",
+          "Raíces, frutos, insectos, peces y carroña"
+        ],
+        [
+          "Organización",
+          "Solitario, salvo hembras con crías"
+        ],
+        [
+          "Reproducción",
+          "Una a tres crías durante el reposo invernal"
+        ],
+        [
+          "Longevidad",
+          "20–30 años"
+        ],
+        [
+          "Peligrosidad",
+          "Alta si se sorprende a una osa con crías o se aborda una carroña"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El oso pardo de Engerfrost posee hombros elevados, garras curvas y un pelaje espeso que varía del castaño oscuro al gris dorado. Su tamaño impone respeto, aunque no es un cazador exclusivo: los dientes y la musculatura de la mandíbula están adaptados tanto a desgarrar carne como a triturar vegetales. Las patas anchas dejan huellas semejantes a pequeñas manos sobre barro húmedo. Un adulto puede correr con sorprendente rapidez durante un tramo corto, y su fuerza vuelve imprudente cualquier intento de ahuyentarlo desde cerca."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa bosques fríos, barrancos con bayas y laderas que conectan los hayedos con los cursos de agua. Durante la primavera aprovecha raíces y animales debilitados por el invierno; en otoño se desplaza hacia zonas donde abundan frutos y semillas. Necesita refugios amplios y tranquilos, especialmente para la crianza. Los caminos nuevos que cortan bosques en parcelas pequeñas lo obligan a acercarse a granjas, y la eliminación de sus fuentes de alimento silvestre aumenta los encuentros peligrosos con habitantes."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Come frutos, tubérculos, hongos, hormigas, larvas, peces de temporada y carroña. También puede capturar crías de ungulados o animales domésticos mal resguardados, pero gran parte de su dieta es vegetal. Al dispersar semillas y remover troncos caídos contribuye a renovar el bosque, mientras su aprovechamiento de cadáveres reduce la acumulación de materia orgánica. En los ríos intercepta peces agotados después de la puesta y transporta nutrientes hacia las laderas donde descansa."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Es generalmente solitario y evita rutas concurridas, aunque visita los mismos pasos durante años. Se comunica con marcas en troncos, olores y huellas muy reconocibles. Si se siente cercado puede erguirse para observar, gesto que no equivale necesariamente a un ataque; el peligro aumenta ante crías o una presa protegida. Los exploradores encuentran piedras vueltas, corteza desgarrada y grandes camas de hierba en sus áreas de descanso. Al verlo, conviene conservar distancia y una vía clara de retirada."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras escogen cuevas poco accesibles, raíces profundas o barrancos protegidos para pasar el invierno y criar. Las crías nacen pequeñas y permanecen junto a la madre durante más de una estación, aprendiendo rutas de alimento y señales de peligro. El intervalo entre camadas puede ser largo, por lo que una pérdida de hembras adultas reduce la población durante años. Los inviernos excepcionalmente cálidos alteran la duración del reposo y pueden aumentar desplazamientos cerca de aldeas antes del deshielo."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los guardabosques de Engerfrost distinguen al oso de los depredadores que persiguen rebaños de manera habitual. Las ordenanzas de algunas aldeas aconsejan guardar carne, miel y desperdicios lejos de las casas, para evitar atraerlo a poblaciones. Su figura aparece en escudos de montaña como símbolo de fuerza contenida, pero esa admiración no elimina el riesgo real. Los exploradores más veteranos enseñan a identificar sus rastros y a no acercarse a las oseras durante la crianza."
+        }
+      ],
+      "explorerNote": "«No nos siguió por hambre; atravesamos sin saberlo el camino por el que llevaba años bajando al río». — Guardabosques de Engerfrost.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "humanos-67",
+      "number": 40,
+      "name": "Castor de los Meandros del Hylain",
+      "subtitle": "El carpintero de los sauces fluviales",
+      "image": "assets/bestiario/humanos/criaturas/castor-meandros-hylain.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Roedor semiacuático herbívoro"
+        ],
+        [
+          "Distribución",
+          "Saucedales y afluentes lentos del Hylain"
+        ],
+        [
+          "Tamaño",
+          "1,0–1,3 m incluyendo cola; 17–34 kg"
+        ],
+        [
+          "Alimentación",
+          "Ramas, corteza, rizomas y vegetación acuática"
+        ],
+        [
+          "Organización",
+          "Grupos familiares estables en cada tramo"
+        ],
+        [
+          "Reproducción",
+          "Dos a cuatro crías por camada"
+        ],
+        [
+          "Longevidad",
+          "12–18 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; mordida severa si se captura"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El castor de Hylain es un roedor macizo, de pelaje oscuro y cola aplanada cubierta de escamas pequeñas. Sus incisivos crecen continuamente y dejan cortes oblicuos en las ramas tiernas. No debe confundirse con la nutria de río: el castor come plantas, construye refugios y modifica la corriente; la nutria captura peces y rara vez altera un cauce de manera duradera. Las patas traseras palmeadas lo impulsan bajo el agua, mientras sus manos anteriores sujetan ramitas con precisión."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita afluentes lentos, recodos del Hylain y bosques de ribera con sauces abundantes. En los meandros anchos puede excavar madrigueras en taludes; donde el cauce es somero construye pequeños diques de ramas y barro. Las obras retienen agua durante veranos secos, pero pueden inundar caminos agrícolas, de modo que el beneficio depende del lugar. No coloniza bien los ríos de torrente ni las orillas entubadas, porque necesita materiales y espacios donde entrar al agua sin quedar expuesto."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de corteza, hojas, raíces y plantas acuáticas. Los árboles cortados dejan entrar luz al sotobosque y los remansos creados facilitan la reproducción de anfibios, insectos y peces. El castor transforma su entorno más que consumir sus recursos, pero una colonia muy concentrada puede destruir árboles de un mismo tramo si no dispone de vegetación diversa. Los peces aprovechan ciertas pozas profundas aunque los diques también obstaculizan movimientos de especies que necesitan corriente libre."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos marcan territorios y pueden avisar de peligro con golpes secos de cola sobre la superficie del agua. La entrada de sus refugios suele quedar sumergida, dificultando la llegada de zorros y perros. Los rastros incluyen tocones en punta, canales estrechos en el barro y pilas de ramas cuidadosamente apoyadas. No persigue humanos, pero un animal atrapado puede morder con enorme fuerza. Destruir un dique de manera súbita puede producir una crecida peligrosa aguas abajo."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las crías aprenden a nadar pronto, aunque dependen de la familia para reparar refugios y recolectar comida. Los jóvenes de mayor edad colaboran en trabajos de la colonia y se dispersan por canales conectados cuando encuentran territorios propios. Las crecidas excepcionales destruyen construcciones y obligan a recolonizar márgenes. Las colonias aisladas por canales secos o por obras de mampostería pueden desaparecer pese a tener árboles cerca."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los campesinos del Hylain alternan admiración y conflicto ante su actividad. Algunas comunidades protegen saucedales para mantener humedad, mientras otras instalan pasos de alivio en puntos donde el agua amenaza cultivos. Los constructores de puentes estudian la manera en que el castor distribuye ramas y barro, aunque sus diques no son modelos suficientes para resistir grandes crecidas. En refranes de Reeve se llama castor al vecino que trabaja sin ruido hasta que toda la ribera ha cambiado."
+        }
+      ],
+      "explorerNote": "«No pidió permiso al molinero ni al señor del valle; sólo siguió la corriente y levantó su casa». — Crónica de los meandros del Hylain.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "humanos-68",
+      "number": 41,
+      "name": "Ratón Campesino de los Graneros de Kyder",
+      "subtitle": "El pequeño oportunista de la cosecha",
+      "image": "assets/bestiario/humanos/criaturas/raton-campesino-kyder.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Roedor granívoro de agroecosistemas"
+        ],
+        [
+          "Distribución",
+          "Graneros, setos y terrazas cerealistas de Kyder"
+        ],
+        [
+          "Tamaño",
+          "7–11 cm de cuerpo; 16–35 g"
+        ],
+        [
+          "Alimentación",
+          "Semillas, insectos y desperdicios vegetales"
+        ],
+        [
+          "Organización",
+          "Pequeñas colonias con refugios comunicados"
+        ],
+        [
+          "Reproducción",
+          "Varias camadas en estaciones favorables"
+        ],
+        [
+          "Longevidad",
+          "Uno a dos años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; puede contaminar reservas de grano"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El ratón campesino de Kyder es pequeño, pardo grisáceo y de vientre claro, con cola larga y ojos atentos. Sus incisivos dejan muescas muy finas sobre grano y madera, suficientes para distinguirlo de insectos de despensa. En los campos se mueve bajo las espigas, pero en invierno aprovecha grietas de muros y montones de paja. No posee cualidades mágicas ni tamaños extraordinarios: su éxito proviene de una reproducción rápida y de entender mejor que muchos viajeros dónde se conserva alimento."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en las terrazas cerealistas, lindes de setos y graneros que comunican con cobertizos de Kyder. Prefiere refugios secos, a resguardo de lluvia y depredadores, y se desplaza entre campos y almacenes según la cosecha. Las construcciones con muros agrietados ofrecen innumerables entradas. En zonas de montaña expuestas al frío se vuelve escaso fuera de poblados, pero en granjas bien abastecidas puede persistir incluso durante inviernos rigurosos."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Come semillas y restos de espiga, añade insectos pequeños a su dieta y almacena grano en cavidades ocultas. Su consumo individual es reducido, aunque una colonia grande daña sacos y contamina alimentos. También constituye presa fundamental para lechuzas y mustélidos, de modo que eliminar a todos los pequeños roedores del paisaje modifica la dieta de los depredadores. La solución de los graneros consiste en cerrar accesos y proteger el almacenamiento, no en destruir cada seto de los alrededores."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Actúa sobre todo de noche y reconoce recorridos entre vigas, piedra y suelo. Un pequeño ruido tras un tabique puede revelar la presencia de varios ejemplares que comparten un nido. Los rastros son excrementos diminutos, cortezas roídas y semillas ocultas en grietas. No agrede a personas, aunque un animal manipulado puede morder. Los granjeros prudentes evitan esparcir venenos sin control, pues las aves que comen roedores intoxicados también pueden morir."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Construye nidos con paja y fibras en espacios estrechos y aprovecha la abundancia de granos para reproducirse rápidamente. Las crías nacen indefensas y crecen en pocas semanas, pero la mortalidad por frío y depredación es elevada. La población fluctúa según la cosecha; un verano de abundancia no garantiza que sobreviva igual número hasta la primavera siguiente. Cuando un granero se vacía, parte de la colonia busca nuevos refugios por los bordes de los campos."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En Kyder se atribuye a veces su proliferación a la mala suerte, pero los maestros de almacén saben reconocer causas concretas: sacos abiertos, desperdicios y muros sin mantenimiento. Los niños lo dibujan en cuentos como ladrón de grano, mientras los cazadores de lechuzas reconocen que sostiene muchas crías de rapaces. La experiencia local recomienda reparar depósitos, mantener gatos bien atendidos sin soltarlos sobre toda la fauna y conservar setos que alojan depredadores naturales."
+        }
+      ],
+      "explorerNote": "«Encontró un agujero del tamaño de una moneda donde nosotros jurábamos que había un muro». — Inspector de graneros de Kyder.",
+      "habitatClass": "terrestres"
     }
   ]
 }
