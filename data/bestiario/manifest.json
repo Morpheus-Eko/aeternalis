@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-regiones-proporcionadas-arte-v31",
-  "totalCreatures": 245,
+  "revision": "2026-12-09-fauna-regional-v32",
+  "totalCreatures": 244,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -34,7 +34,7 @@
           "emblem": 23
         }
       ],
-      "creatures": 45,
+      "creatures": 44,
       "tomes": 3
     },
     "yugen": {
@@ -258,7 +258,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/bergheim/tomo-3.json",
-      "creatures": 12
+      "creatures": 11
     },
     {
       "region": "yugen",
