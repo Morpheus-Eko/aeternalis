@@ -1118,3 +1118,13 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__npc-source{
   display:block;font-size:11px;font-style:italic;line-height:1.4;color:#ae9369
 }
+
+/* Eirae · revisión editorial 2026-12-09: párrafos legibles y ordenanzas en una columna.
+   Se limita al panel de la capital; no altera el resto del Supermapa. */
+#aeternalis-atlas #ae-city-place-059-panel-strategic .ae-atlas__strategic-intro p{line-height:1.95;margin:0}
+#aeternalis-atlas #ae-city-place-059-panel-strategic .ae-atlas__strategic-intro p+p{margin-top:1.25em}
+#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__strategic-row{display:block;padding:22px 24px}
+#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__source-category{display:block;margin:0 0 8px}
+#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__strategic-row h4{margin:0 0 12px;font-size:16px;line-height:1.45}
+#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__prose p{line-height:1.9;margin:0;text-align:justify}
+#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__prose p+p{margin-top:1.1em}
