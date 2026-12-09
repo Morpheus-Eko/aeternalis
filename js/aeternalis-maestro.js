@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.9';
+  var RELEASE='1.10.10';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -81,6 +81,11 @@
   modules.tablillasEspeciales={
     root:'.aet-special',
     start:function(){return css('css/tablillas-rol-especiales.css','ae-rp-especiales-css-v11','1.1.0');}
+  };
+  // Colección nueva: cinco razas y dos oficios. CSS aislado, motor musical compartido con relatosRol.
+  modules.relatosEdiciones={
+    root:'.aet-rp--edition',
+    start:function(){return css('css/tablillas-rol-ediciones.css','ae-rp-ediciones-css-v10','1.0.0');}
   };
   modules.tablillasRol={
     root:'.ae-tablilla',
