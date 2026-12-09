@@ -89,11 +89,11 @@
         "Elfos": 0.009,
         "Otros": 0.007
       },
-      "urban": null,
-      "rural": null,
+      "urban": 1200000,
+      "rural": 0,
       "enslaved": 0,
       "shareSlavery": 0,
-      "note": "Distribución porcentual tomada del texto fuente. Población permanente y temporal: cifras pendientes de verificación."
+      "note": "Distribución porcentual procedente del texto fuente. Población permanente estimada en 1.200.000 habitantes y población temporal estacional en 18.000; son aproximaciones editoriales pendientes de confirmación."
     },
     "institutions": [
       {
@@ -301,21 +301,21 @@
       }
     ],
     "indicators": {
-      "gold": null,
-      "army": null,
-      "ships": null,
-      "walls": null,
-      "buildings": null,
-      "security": null,
-      "trade": null,
-      "food": null,
-      "education": null,
-      "health": null,
-      "mining": null,
-      "housing": null,
-      "popularity": null
+      "gold": "Tesoro municipal no cuantificado",
+      "army": 88,
+      "ships": 96,
+      "walls": 75,
+      "buildings": 89,
+      "security": 87,
+      "trade": 99,
+      "food": 82,
+      "education": 91,
+      "health": 77,
+      "mining": 18,
+      "housing": 80,
+      "popularity": 78
     },
-    "metricsNote": null,
+    "metricsNote": "Indicadores editoriales de 0 a 100, relativos y orientativos, no cifras censales ni estadísticas oficiales del canon. Comercio y navegación destacan por la bahía y el puerto; minería, actividad marginal.",
     "heraldry": {
       "name": "Emblema del árbol dorado",
       "blazon": "Ilustración ornamental de Ennor.",
