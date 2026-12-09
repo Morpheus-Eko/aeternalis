@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "enanos-15",
-      "number": 15,
+      "number": 17,
       "name": "Buitre del Valle de Reddas",
       "subtitle": "ave rapaz · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "enanos-16",
-      "number": 16,
+      "number": 18,
       "name": "Vencejo de Las Rocas",
       "subtitle": "ave insectívora · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "enanos-17",
-      "number": 17,
+      "number": 19,
       "name": "Murciélago de las Galerías de Dürnag",
       "subtitle": "quiróptero · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "enanos-18",
-      "number": 18,
+      "number": 20,
       "name": "Cuervo de Rhoslekk",
       "subtitle": "córvido · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -361,6 +361,192 @@
         }
       ],
       "explorerNote": "«Llamadas graves y plumas negras sobre canteras. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-26",
+      "number": 21,
+      "name": "Lechuza de los Umbrales de Neithem",
+      "subtitle": "La guardiana de los silos y las torres",
+      "image": "assets/bestiario/enanos/criaturas/lechuza-umbrales-neithem.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Ave rapaz nocturna de montaña"
+        ],
+        [
+          "Distribución",
+          "Torres, cornisas y umbrales de Neithem"
+        ],
+        [
+          "Envergadura",
+          "88–115 cm; 450–900 g"
+        ],
+        [
+          "Dieta",
+          "Topillos, ratones, musarañas y pequeños lagartos"
+        ],
+        [
+          "Organización",
+          "Parejas territoriales durante la cría"
+        ],
+        [
+          "Reproducción",
+          "Tres a cinco huevos en huecos rocosos"
+        ],
+        [
+          "Longevidad",
+          "10–16 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; picotazos y garras junto a nidos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La lechuza de Neithem tiene un disco facial pálido que concentra sonidos en los oídos, alas anchas de vuelo silencioso y plumaje de tonos calizos. Su mirada fija parece seguir a cada viajero desde las puertas de una fortaleza, pero en realidad calcula movimientos de presas pequeñas. Las plumas de vuelo poseen bordes finos que reducen el ruido al batir alas. En las patas lleva garras cortas y poderosas para sujetar roedores entre piedras, y un pico curvo para desgarrar sin necesidad de perseguir grandes animales."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita cornisas secas, torres con grietas y cavernas ventiladas que comunican con laderas habitadas por presas. No permanece en las galerías más profundas porque allí faltan animales de superficie, sino que caza en el borde entre campos, roquedos y poblados. Los silos atraen ratones, que a su vez atraen lechuzas. Las restauraciones de murallas pueden cerrar nidos antiguos si se sellan todas las cavidades, mientras unas pocas repisas protegidas permiten conservar parejas útiles."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Caza topillos, ratones y musarañas, detectándolos por sonido incluso cuando se mueven bajo hierba seca. Regurgita egagrópilas compuestas por huesos y pelo, valiosas para conocer los pequeños animales de la región. Su dieta ayuda a limitar poblaciones que consumen semillas almacenadas, aunque no sustituye un buen cuidado de los silos. También sirve de presa ocasional a grandes rapaces y compite con otros cazadores nocturnos por las zonas más abundantes."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Abandona su posadero al anochecer y vuela cerca del suelo, utilizando bordes de muros para sorprender presas. Durante la cría emite reclamos ásperos y puede golpear a quien sube a una cornisa con polluelos. Fuera de esa situación evita el contacto humano. Los signos de su presencia son plumas suaves, egagrópilas y manchas blancas de excremento bajo repisas. Quien encuentra una muda no debe suponer que la pareja ha abandonado el sitio."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Deposita huevos sobre material existente en huecos protegidos, sin construir nidos complejos de ramas. Los padres aportan alimento durante semanas hasta que los jóvenes dominan el vuelo silencioso y la caza. Los años con muchos topillos permiten sacar adelante varias crías; una temporada pobre puede reducir la puesta. La longevidad depende de refugios estables y de la ausencia de venenos en las presas, peligro que los graneros descuidados a menudo no consideran."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los vigilantes de Neithem la llaman guardiana de los umbrales porque aparece sobre portones cuando el resto de la ciudad duerme. No anuncia muertes ni descubre intrusos por voluntad sobrenatural: sigue roedores que rondan los almacenes. Los maestros de silos mantienen algunas entradas para lechuzas y enseñan a distinguir sus restos de los de cuervos. Sus plumas se reproducen en grabados de roca como símbolo de atención sin ruido."
+        }
+      ],
+      "explorerNote": "«Nos dijeron que miraba el portón por nosotros. Miraba, más bien, el ratón que cruzaba bajo él». — Capataz de Neithem.",
+      "habitatClass": "aereas"
+    },
+    {
+      "id": "enanos-27",
+      "number": 22,
+      "name": "Polilla de la Escoria de Rhoslekk",
+      "subtitle": "Alas cenicientas sobre las forjas apagadas",
+      "image": "assets/bestiario/enanos/criaturas/polilla-escoria-rhoslekk.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Lepidóptero nocturno de ambientes rocosos"
+        ],
+        [
+          "Distribución",
+          "Laderas de escoria, matorrales y galerías ventiladas de Rhoslekk"
+        ],
+        [
+          "Envergadura",
+          "6–10 cm"
+        ],
+        [
+          "Dieta",
+          "Néctar y savia en adultos; líquenes y plantas resistentes en larvas"
+        ],
+        [
+          "Organización",
+          "Solitarias; congregación en fuentes de luz"
+        ],
+        [
+          "Reproducción",
+          "Huevos en grietas protegidas sobre roca"
+        ],
+        [
+          "Longevidad",
+          "Meses, incluyendo fase larval"
+        ],
+        [
+          "Peligrosidad",
+          "Inofensiva; escamas irritantes en personas sensibles"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La polilla de Rhoslekk parece una hoja de ceniza cuando descansa sobre basalto. Sus alas muestran círculos pálidos, bordes grises y reflejos de cobre que se distinguen bajo luz cálida de forja. La cabeza posee antenas plumosas y una espiritrompa delgada para tomar líquidos. Los ejemplares recién emergidos tienen escamas brillantes que se desprenden al rozarlos. Las leyendas mineras le atribuyen afinidad con las brasas, aunque el animal busca calor moderado y refugio, no fuego ni metal fundido."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en escombreras antiguas donde crecen líquenes, matorrales bajos y flores resistentes. Puede entrar en galerías ventiladas y talleres al caer la noche, atraída por luces, pero no se reproduce en hornos activos. Los lugares con piedra totalmente estéril no ofrecen alimento para orugas. La especie depende de una franja ecológica muy concreta: roca caliente durante el día, humedad en hendiduras y vegetación suficiente para cerrar su ciclo vital."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos visitan flores nocturnas y exudados vegetales, transportando polen entre plantas que florecen donde pocos insectos lo hacen. Las larvas aprovechan hojas pequeñas y superficies cubiertas por ciertos líquenes, según la etapa. Los murciélagos de galerías capturan muchas polillas durante vuelos próximos a faroles. Aunque aparecen en talleres, no comen carbón, hierro ni cobre; la energía de su ciclo procede de plantas que crecen alrededor de las explotaciones."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Su vuelo es irregular, alternando planeos cortos y cambios súbitos de dirección cuando detecta un depredador. Al descansar pliega las alas y se confunde con la superficie de escoria. Los naturalistas la reconocen por un pequeño dibujo circular sobre las alas traseras y por los capullos sujetos a piedra bajo vegetación. No muerde ni pica, pero las escamas desprendidas pueden irritar ojos al manipularla. Las lámparas muy calientes provocan numerosas muertes de adultos."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "La hembra deposita huevos cerca de plantas que servirán a las orugas. Éstas pasan varias mudas antes de formar un capullo resguardado de lluvia y viento; la polilla adulta vive apenas una parte del ciclo. Una temporada de excavación que elimina todos los matorrales puede suprimir la siguiente generación. Las lluvias violentas también afectan capullos expuestos, de modo que las grietas estables de roca son tan importantes como la presencia de flores."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Entre los herreros de Rhoslekk existe la costumbre de liberar las polillas que entran en talleres antes de encender hornos. En algunas placas funerarias aparece una silueta de ala cenicienta, usada como imagen de aquello que se transforma sin dejar de pertenecer a la piedra. Los naturalistas explican que sus colores son camuflaje y no señal de espíritus. Conservan plantas en las orillas de escoria para mantener poblaciones de insectos y pequeños cazadores nocturnos."
+        }
+      ],
+      "explorerNote": "«De día era parte de la roca; de noche cruzó la luz del horno como una chispa que hubiese elegido no arder». — Notas de Rhoslekk.",
+      "habitatClass": "aereas"
     }
   ]
 }

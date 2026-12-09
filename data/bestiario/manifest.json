@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-humanos-regional-v38",
-  "totalCreatures": 271,
+  "revision": "2026-12-09-enanos-regional-v39",
+  "totalCreatures": 277,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -226,7 +226,7 @@
           "emblem": "assets/bestiario/enanos/sello.svg"
         }
       ],
-      "creatures": 23,
+      "creatures": 29,
       "tomes": 3
     }
   },
@@ -386,7 +386,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/enanos/tomo-1.json",
-      "creatures": 14
+      "creatures": 16
     },
     {
       "region": "enanos",
@@ -394,7 +394,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/enanos/tomo-2.json",
-      "creatures": 4
+      "creatures": 6
     },
     {
       "region": "enanos",
@@ -402,7 +402,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/enanos/tomo-3.json",
-      "creatures": 5
+      "creatures": 7
     }
   ],
   "engine": "js/bestiario/motor.js",

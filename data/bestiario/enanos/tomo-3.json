@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "enanos-19",
-      "number": 19,
+      "number": 23,
       "name": "Trucha del Valle de Reddas",
       "subtitle": "pez · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "enanos-20",
-      "number": 20,
+      "number": 24,
       "name": "Pez Ciego de Dürnag",
       "subtitle": "pez cavernícola · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "enanos-21",
-      "number": 21,
+      "number": 25,
       "name": "Cangrejo del Manantial Vorhel",
       "subtitle": "crustáceo · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "enanos-22",
-      "number": 22,
+      "number": 26,
       "name": "Anguila de la Veta Azul",
       "subtitle": "pez de cuerpo alargado · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "enanos-23",
-      "number": 23,
+      "number": 27,
       "name": "Tritón del Lago de Piedra",
       "subtitle": "anfibio · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -449,6 +449,192 @@
         }
       ],
       "explorerNote": "«Huevos bajo piedras y pequeñas huellas en limo. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-28",
+      "number": 28,
+      "name": "Caracol de los Minerales de Dürnag",
+      "subtitle": "La espiral de las aguas bajo piedra",
+      "image": "assets/bestiario/enanos/criaturas/caracol-minerales-durnag.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Gasterópodo acuático cavernícola"
+        ],
+        [
+          "Distribución",
+          "Pozas calcáreas y canales subterráneos ventilados de Dürnag"
+        ],
+        [
+          "Tamaño",
+          "Concha de 2–6 cm"
+        ],
+        [
+          "Alimentación",
+          "Biopelículas, algas de entrada y materia orgánica arrastrada"
+        ],
+        [
+          "Organización",
+          "Individuos dispersos; agregaciones en superficies nutritivas"
+        ],
+        [
+          "Reproducción",
+          "Pequeñas puestas adheridas a piedra"
+        ],
+        [
+          "Longevidad",
+          "4–8 años"
+        ],
+        [
+          "Peligrosidad",
+          "Inofensivo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "Este caracol presenta una concha espiral gruesa de color gris marfil, a menudo recubierta por depósitos minerales que la hacen parecer una pequeña piedra tallada. El cuerpo pálido se desplaza mediante un pie ancho y dos tentáculos exploran la oscuridad. Los adultos de pozas profundas tienen pigmentación menor que sus parientes de superficie. La concha no es cristal vivo ni contiene gemas; incorpora minerales disueltos en el agua junto a los materiales que produce su propio organismo."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita pozas alimentadas por manantiales y canales lentos de Dürnag, donde el agua conserva temperatura y minerales relativamente estables. No sobrevive en ríos violentos ni en las galerías completamente secas. Algunas poblaciones aparecen cerca de aberturas donde llega materia orgánica desde la superficie, y otras dependen de microorganismos que prosperan con escasos nutrientes. Las obras mineras que cambian el flujo del acuífero pueden vaciar una poza en días y eliminar poblaciones de larga duración."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Raspa películas microscópicas adheridas a piedra y aprovecha restos vegetales arrastrados por filtraciones. Su actividad recicla nutrientes en un ambiente donde cada aporte de alimento es valioso. Peces ciegos y pequeños crustáceos pueden consumir juveniles, mientras los adultos más grandes resisten gracias a su concha. Una acumulación de conchas vacías permite reconstruir cambios antiguos en el nivel del agua, pero no demuestra que una poza todavía esté habitada."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza despacio sobre superficies húmedas, evitando corrientes fuertes y espacios expuestos cuando el nivel del agua desciende. Ante vibraciones se retrae y sella parcialmente la abertura de la concha. Sus rastros son surcos finos en biopelículas y pequeñas agrupaciones sobre rocas de corriente lenta. Es completamente inofensivo para personas, aunque su extracción indiscriminada para fabricar adornos puede destruir poblaciones que apenas se renuevan por reproducción lenta."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Deposita huevos en pequeños grupos adheridos a roca protegida, de los que salen juveniles con conchas frágiles. El crecimiento es lento a temperaturas bajas y con alimento escaso. Las poblaciones aisladas pueden mantenerse durante muchas estaciones sin expandirse por galerías secas, por lo que cada acuífero alberga variantes locales. Una contaminación breve por labores mineras puede afectar huevos y juveniles antes de que el cambio sea visible en adultos."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los canteros de Dürnag solían recoger conchas mineralizadas como curiosidades, pensando que se formaban directamente de la roca. Los naturalistas demostraron que pertenecen a animales vivos y convencieron a varias cuadrillas de mantener pozas sin remover durante trabajos de drenaje. La espiral aparece ahora dibujada en inventarios de acuíferos como señal de agua que debe conservarse, no como prueba de un filón precioso."
+        }
+      ],
+      "explorerNote": "«Pensé que la roca crecía; bastó observarla una hora para descubrir que caminaba». — Registro del acuífero de Dürnag.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "enanos-29",
+      "number": 29,
+      "name": "Barbo de los Remansos de Reddas",
+      "subtitle": "El pez de fondo entre piedras templadas",
+      "image": "assets/bestiario/enanos/criaturas/barbo-remansos-reddas.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pez bentónico de agua dulce"
+        ],
+        [
+          "Distribución",
+          "Remansos y tramos medios de los ríos del Valle de Reddas"
+        ],
+        [
+          "Longitud",
+          "25–58 cm; 300 g–2,8 kg"
+        ],
+        [
+          "Alimentación",
+          "Larvas, pequeños moluscos, detritos y plantas blandas"
+        ],
+        [
+          "Organización",
+          "Grupos pequeños en fondos de grava"
+        ],
+        [
+          "Reproducción",
+          "Desove en lechos de grava con corriente moderada"
+        ],
+        [
+          "Longevidad",
+          "8–14 años"
+        ],
+        [
+          "Peligrosidad",
+          "Nula para personas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El barbo de Reddas es un pez de cuerpo alargado y escamas color bronce con vientre claro. Bajo la boca tiene apéndices sensibles que exploran el fondo de los ríos, distinguiéndolo de las truchas que persiguen presas en corriente rápida. Sus aletas robustas le permiten mantenerse cerca de grava y piedras, donde remueve sedimentos en busca de alimento. El hocico inferior y los labios carnosos están adaptados a esa labor, y los machos desarrollan pequeños puntos ásperos durante el desove."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita tramos de río templado y corriente moderada del Valle de Reddas, especialmente pozas profundas al pie de rápidos y remansos conectados con cauces oxigenados. Evita las aguas demasiado frías de las cumbres, ocupadas por otras especies, y no prospera en acuíferos totalmente oscuros sin suficiente alimento. En verano busca sombras bajo puentes o raíces, mientras en invierno se agrupa en pozas estables. Las canteras que vierten sedimentos finos pueden cubrir sus zonas de desove."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Consume larvas de insectos, pequeños caracoles, fragmentos vegetales y materia orgánica depositada entre piedras. Su búsqueda constante remueve sedimento superficial y transforma pequeños invertebrados en biomasa aprovechable para nutrias, aves pescadoras y humanos. Una población numerosa puede competir por alimento con juveniles de otros peces, pero también limita ciertas larvas. Su abundancia depende de que el río conserve tanto pozas lentas como tramos de grava limpia."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Se mueve en grupos reducidos y busca alimento cerca del fondo, especialmente al amanecer. Al sentir vibraciones se refugia bajo piedras grandes o desciende hacia el tramo profundo de la poza. Los pescadores reconocen su presencia por pequeñas nubes de sedimento levantadas junto a bancos de grava. No muerde a nadadores ni representa un peligro, aunque sus aletas pueden enganchar redes abandonadas. La pesca excesiva de adultos reproductores reduce la puesta de temporadas siguientes."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "La hembra libera numerosos huevos sobre grava con corriente suficiente para oxigenarlos. Los juveniles ocupan orillas poco profundas y se desplazan gradualmente hacia remansos de adulto. La supervivencia depende de que los sedimentos no cubran completamente los huevos y de que las crecidas no destruyan todos los refugios. Los peces pueden vivir varios años, por lo que una recuperación después de contaminación requiere proteger tanto reproductores como áreas de crianza."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los habitantes del Valle de Reddas aprecian su carne en guisos sencillos y conocen la diferencia entre su pesca en remansos y la de truchas de torrente. Algunos maestros de canalización han propuesto dejar pasos de grava libres junto a puentes mineros para permitir la reproducción. En los cuadernos de los guías aparece un pez pequeño dibujado bajo la piedra, recordatorio de que los ríos de Kargast no terminan donde empieza una montaña."
+        }
+      ],
+      "explorerNote": "«La trucha cruzó el agua y se fue. El barbo permaneció donde la piedra le ofrecía sombra». — Cuaderno de los ríos de Reddas.",
+      "habitatClass": "acuaticas"
     }
   ]
 }

@@ -1241,6 +1241,192 @@
         }
       ],
       "explorerNote": "«Golpecitos secos nocturnos y serrín fino. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-24",
+      "number": 15,
+      "name": "Liebre del Pedregal de Neithem",
+      "subtitle": "Las patas ligeras de los pasos altos",
+      "image": "assets/bestiario/enanos/criaturas/liebre-pedregal-neithem.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Lagomorfo herbívoro de montaña"
+        ],
+        [
+          "Distribución",
+          "Pedregales, prados subalpinos y collados de Neithem"
+        ],
+        [
+          "Longitud",
+          "46–62 cm; 2,1–4,0 kg"
+        ],
+        [
+          "Dieta",
+          "Hierbas cortas, líquenes y corteza de arbustos"
+        ],
+        [
+          "Organización",
+          "Solitarias o parejas temporales"
+        ],
+        [
+          "Reproducción",
+          "Dos a cuatro lebratos en nidos protegidos"
+        ],
+        [
+          "Longevidad",
+          "5–9 años"
+        ],
+        [
+          "Peligrosidad",
+          "Muy baja; patadas defensivas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La liebre del pedregal posee orejas relativamente cortas, patas traseras muy largas y un pelaje gris pizarra salpicado de blanco que se confunde con los canchales de Neithem. Sus pies cubiertos de pelo se afirman en gravilla y nieve ligera, y el cuerpo flexible permite cambios bruscos de dirección entre piedras. No cava madrigueras profundas como los conejos de tierras bajas, sino que se encama en depresiones resguardadas. Al correr parece desaparecer y reaparecer tras cada bloque de roca."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita las franjas donde el pedregal limita con prados subalpinos, especialmente en collados que reciben sol durante parte del día. Evita los túneles oscuros y los pisos de caverna, pues necesita vegetación fresca. En invierno desciende a laderas protegidas por arbustos y usa pequeñas cornisas barridas por el viento para alcanzar hierba. Las canteras y derrumbes crean piedras nuevas, pero si destruyen el matorral vecino dejan un paisaje en el que el animal carece de alimento y refugio."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Consume gramíneas, brotes y raíces tiernas; en épocas pobres roe cortezas y líquenes. Es presa de zorros, armiños, glotones y rapaces que patrullan las laderas. Su paso distribuye semillas adheridas al pelo y constituye parte importante de la cadena alimentaria de los pedregales. La falta de herbívoros pequeños obliga a algunos depredadores a acercarse a corrales, razón por la cual las liebres son más relevantes para los pastos de lo que sugieren las pequeñas huellas que dejan."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Es más activa al alba y al anochecer, cuando alterna largos periodos de inmovilidad con carreras explosivas. Sus rastros son grupos de cuatro huellas, con las traseras adelantadas respecto de las delanteras durante el salto. Una liebre puede fingir distancia de seguridad y seguir quieta hasta que un excursionista se encuentra muy cerca. No ataca personas, pero perseguirla por cantiles expone a ambos a caídas y desprendimientos. Sus principales enemigos son aves de presa y carnívoros ágiles."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras paren crías cubiertas de pelo y capaces de ocultarse entre piedras desde sus primeras horas. No permanecen junto a ellas todo el tiempo, sino que regresan a alimentarlas para reducir la atención de depredadores. Los juveniles maduran antes de que llegue el invierno siguiente, aunque las tormentas de primavera pueden destruir camadas enteras. La disponibilidad de hierba tras la nieve determina si una población mantiene más de una temporada de reproducción favorable."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los guías de Neithem la consideran un indicio de laderas con hierba suficiente para el paso de animales de carga. Su carne se aprovecha ocasionalmente, pero no justifica batidas cuando las crías están ocultas entre las piedras. Los niños de pueblos mineros aprenden a reconocer sus huellas junto a las de la cabra escarpada, y los naturalistas enanos la describen como la criatura que conoce el paso más estrecho sin derribar una sola roca."
+        }
+      ],
+      "explorerNote": "«La vimos detenerse en una grieta de dos dedos. Nosotros necesitábamos una jornada para dar la vuelta». — Cuaderno de un guía de Neithem.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "enanos-25",
+      "number": 16,
+      "name": "Topillo de la Grieta de Vorhel",
+      "subtitle": "El recolector del matorral rocoso",
+      "image": "assets/bestiario/enanos/criaturas/topillo-grieta-vorhel.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pequeño roedor de pie de monte"
+        ],
+        [
+          "Distribución",
+          "Grietas abiertas, escombreras antiguas y matas de Vorhel"
+        ],
+        [
+          "Longitud",
+          "10–17 cm de cuerpo; 30–95 g"
+        ],
+        [
+          "Dieta",
+          "Raíces, semillas, brotes y hongos"
+        ],
+        [
+          "Organización",
+          "Grupos familiares con galerías poco profundas"
+        ],
+        [
+          "Reproducción",
+          "Tres a cinco crías por camada en estaciones templadas"
+        ],
+        [
+          "Longevidad",
+          "1,5–3 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; puede consumir semillas guardadas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El topillo de Vorhel presenta un cuerpo compacto y pelaje pardo oscuro con una banda clara en los costados, ventaja para ocultarse entre piedras húmedas. Las patas delanteras remueven tierra blanda y las vibrisas recorren hendiduras antes de entrar. A diferencia de los animales ciegos de cavernas profundas, conserva ojos y oído adaptados a la superficie. Su cola es corta y casi no utiliza rutas expuestas, de modo que muchos mineros sólo lo conocen por bolsas de semillas roídas junto a antiguas galerías."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en márgenes de canteras antiguas, laderas cubiertas de piedras pequeñas y franjas de arbustos próximos a manantiales de Vorhel. Las grietas profundas le ofrecen protección, pero no se adentra normalmente en galerías sin vegetación. En inviernos fríos usa túneles cercanos a raíces y rocas donde la temperatura cambia lentamente. Las escombreras recientes, compuestas sólo de grava limpia, carecen de alimento y tardan años en reunir suelo suficiente para convertirse en refugio."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de semillas, brotes, raíces, pequeños hongos e insectos ocasionales. Guarda provisiones en cámaras secas y transporta semillas entre grietas; algunas germinan cuando los depósitos se abandonan. Los zorros, lechuzas y serpientes de basalto lo capturan con frecuencia. En áreas mineras reduce restos vegetales acumulados, aunque puede dañar sacos de semillas almacenados sin protección. Su relevancia ecológica consiste en unir la vegetación dispersa con la dieta de depredadores de roca."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Es prudente y realiza recorridos cortos de noche o bajo cielo cubierto. Los ruidos fuertes de herramientas lo hacen retirarse al fondo de las grietas; por ello un área puede parecer deshabitada mientras hay familias enteras bajo las piedras. Deja pequeños excrementos, marcas de dientes y corredores en el polvo. Un ejemplar atrapado muerde, pero no representa una amenaza real para un adulto. Las trampas colocadas sin cuidado también capturan animales que controlan insectos en las escombreras."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Construye nidos de hierba seca y pelo en cámaras próximas a la superficie, siempre con varias salidas. En estaciones cálidas puede reproducirse más de una vez, aunque la mortalidad por depredación es elevada. Las crías permanecen bajo techo hasta poder regular su temperatura y reconocer las entradas. Si una cantera se reabre durante la crianza pueden desaparecer varias familias en una sola jornada; las colonias tardan en regresar cuando se pierde el matorral."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los guardianes de Vorhel distinguen este topillo de la rata de la mina vieja, más grande y ligada a desperdicios humanos. Algunos canteros lo consideran una señal de que una escombrera abandonada vuelve a tener suelo y vegetación. Los niños de las laderas le atribuyen la costumbre de esconder pequeñas gemas, pero las observaciones sólo registran semillas, raíces y objetos que utiliza para reforzar el nido. Su presencia importa como parte de la lenta recuperación del terreno trabajado."
+        }
+      ],
+      "explorerNote": "«La piedra estaba vacía por dentro; la vida que encontramos no buscaba oro, sino tres semillas». — Registro de Vorhel.",
+      "habitatClass": "terrestres"
     }
   ]
 }
