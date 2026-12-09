@@ -13,7 +13,7 @@
   "creatures": [
     {
       "id": "bergheim-26",
-      "number": 34,
+      "number": 36,
       "name": "Nøkk de los Lagos",
       "subtitle": "",
       "imgurId": "bEN0R2p",
@@ -123,7 +123,7 @@
     },
     {
       "id": "bergheim-28",
-      "number": 35,
+      "number": 37,
       "name": "Dobharchú",
       "subtitle": "",
       "imgurId": "L6NyJju",
@@ -233,7 +233,7 @@
     },
     {
       "id": "bergheim-29",
-      "number": 36,
+      "number": 38,
       "name": "Gusano de Jörmund",
       "subtitle": "",
       "imgurId": "aVwdzCD",
@@ -343,7 +343,7 @@
     },
     {
       "id": "bergheim-30",
-      "number": 37,
+      "number": 39,
       "name": "Vodian de Turbera",
       "subtitle": "",
       "imgurId": "SOuamNh",
@@ -453,7 +453,7 @@
     },
     {
       "id": "bergheim-31",
-      "number": 38,
+      "number": 40,
       "name": "Kraken de los Fiordos",
       "subtitle": "Kraken ancestral del fiordo helado",
       "imgurId": "rhcqQOv",
@@ -559,7 +559,7 @@
     },
     {
       "id": "bergheim-32",
-      "number": 39,
+      "number": 41,
       "name": "Hafgufa",
       "subtitle": "Coloso de la boca abierta",
       "imgurId": "79RP4bG",
@@ -665,7 +665,7 @@
     },
     {
       "id": "bergheim-33",
-      "number": 40,
+      "number": 42,
       "name": "Lyngbakr",
       "subtitle": "La ballena-isla · llamada Hvaløy en algunos puertos",
       "imgurId": "azxPF65",
@@ -775,7 +775,7 @@
     },
     {
       "id": "bergheim-34",
-      "number": 41,
+      "number": 43,
       "name": "Iku-Turso",
       "subtitle": "Leviatán del mar polar",
       "imgurId": "Z2cok17",
@@ -881,7 +881,7 @@
     },
     {
       "id": "bergheim-35",
-      "number": 42,
+      "number": 44,
       "name": "Akhlut",
       "subtitle": "Depredador anfibio de la costa helada",
       "imgurId": "IuvsTq9",
@@ -987,7 +987,7 @@
     },
     {
       "id": "bergheim-36",
-      "number": 43,
+      "number": 45,
       "name": "Selkie de Fiordo",
       "subtitle": "Pinnípedo de las nieblas",
       "imgurId": "YruOkLS",
@@ -1093,7 +1093,7 @@
     },
     {
       "id": "bergheim-37",
-      "number": 44,
+      "number": 46,
       "name": "Jörmundr Abisal",
       "subtitle": "Serpiente marina de las fosas",
       "imgurId": "AI1yubu",
@@ -1195,6 +1195,95 @@
         }
       ],
       "explorerNote": "«No todas las serpientes se enroscan alrededor del mundo. Basta con que una abrace el barco.»",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "bergheim-48",
+      "number": 47,
+      "name": "Salmón del Deshielo de Ulfvik",
+      "subtitle": "El pez que asciende contra la primavera",
+      "image": "assets/bestiario/bergheim/criaturas/salmon-deshielo-ulfvik.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pez migrador anádromo"
+        ],
+        [
+          "Hábitat",
+          "Fiordos fríos y ríos de deshielo que desembocan cerca de Ulfvik"
+        ],
+        [
+          "Longitud",
+          "65–115 cm; 4–17 kg"
+        ],
+        [
+          "Dieta",
+          "Crustáceos y peces en mar; invertebrados durante juventud fluvial"
+        ],
+        [
+          "Organización",
+          "Migraciones en cardúmenes; adultos dispersos en mar abierto"
+        ],
+        [
+          "Reproducción",
+          "Desove en grava oxigenada de ríos fríos"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; golpes de cola y anzuelos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El salmón del deshielo luce flancos plateados mientras vive en aguas saladas y adquiere manchas cobrizas al remontar ríos. La cola ancha y el cuerpo musculoso están hechos para impulsos breves contra corrientes fuertes; una capa de escamas pequeñas lo protege sin impedir flexibilidad. Los machos maduros muestran mandíbula algo curvada durante el desove. A pesar de su tamaño, no es una bestia marina ni ataca a los bañistas: su fuerza responde a una migración exigente."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Nace en tramos de grava limpia de los ríos próximos a Ulfvik, pasa parte de su juventud bajo refugios de orilla y desciende hacia fiordos donde crece con alimento abundante. Al alcanzar la madurez regresa desde el mar siguiendo señales químicas del agua natal. Los derrumbes, muros sin paso para peces y extracciones de grava pueden cerrar una ruta que ha funcionado durante generaciones. La crecida de primavera facilita su ascenso, pero también arrastra alevines cuando los ríos pierden vegetación protectora."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Los juveniles comen larvas de insectos y pequeños crustáceos de río. En mar abierto capturan peces menores y camarones, acumulando reservas que gastarán durante la reproducción. Sus huevos alimentan insectos, otros peces y aves acuáticas; los adultos exhaustos aportan nutrientes marinos a bosques y riberas. Las focas y los grandes depredadores de fiordo aprovechan la concentración de salmones, de modo que una buena temporada de pesca revela también la abundancia que sostiene a otros animales."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Los bancos esperan en pozas profundas antes de subir un rápido. Saltan obstáculos cortos, pero un dique liso y alto acaba por impedir su avance. Los pescadores reconocen una subida reciente por destellos bajo la espuma y surcos en la grava limpia. En presencia de redes pueden quedar atrapados y morir antes de reproducirse. Su peligro físico para una persona es escaso; el riesgo mayor al seguirlos consiste en atravesar ríos de deshielo sin medir la corriente."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "La hembra excava una depresión en la grava y deposita huevos que el macho fecunda; después cubre la puesta con piedras pequeñas. La supervivencia depende de agua fría, limpia y bien oxigenada. Parte de los adultos muere agotada y otros vuelven al mar para una nueva temporada. Los alevines permanecen ocultos hasta que consumen sus reservas iniciales y empiezan a buscar invertebrados. Una contaminación breve en el momento de eclosión puede acabar con toda una generación local."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En Ulfvik la llegada del salmón marca el abastecimiento de los meses templados, pero los ancianos distinguen entre pescar para alimentar una aldea y cerrar por completo el río. Las redes se levantan en las horas de mayor desove en ciertos tramos y se conservan pasos libres junto a las pozas. El pez aparece grabado en remos y cajas de sal como símbolo del regreso, no porque conozca reinos o juramentos, sino porque insiste en volver a las aguas que lo vieron nacer."
+        }
+      ],
+      "explorerNote": "«Remontó el salto donde yo no hubiese podido mantenerme en pie. No era orgullo: era la urgencia de regresar». — Notas de un pescador de Ulfvik.",
       "habitatClass": "acuaticas"
     }
   ]

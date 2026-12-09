@@ -13,7 +13,7 @@
   "creatures": [
     {
       "id": "bergheim-14",
-      "number": 25,
+      "number": 26,
       "name": "Cuervo Arpía",
       "subtitle": "",
       "imgurId": "YcZnWOj",
@@ -119,7 +119,7 @@
     },
     {
       "id": "bergheim-38",
-      "number": 26,
+      "number": 27,
       "name": "Valravn",
       "subtitle": "Cuervo de la tormenta y los campos de batalla",
       "imgurId": "byaU9Hx",
@@ -225,7 +225,7 @@
     },
     {
       "id": "bergheim-39",
-      "number": 27,
+      "number": 28,
       "name": "Águila de Hræsvelgr",
       "subtitle": "Gran rapaz de las cumbres nevadas",
       "imgurId": "8MMEtl3",
@@ -331,7 +331,7 @@
     },
     {
       "id": "bergheim-40",
-      "number": 28,
+      "number": 29,
       "name": "Murciélago de la Mare",
       "subtitle": "Gran quiróptero de los valles nevados",
       "imgurId": "jRr4mmr",
@@ -449,7 +449,7 @@
     },
     {
       "id": "bergheim-41",
-      "number": 29,
+      "number": 30,
       "name": "Búho de la Nieve Velada",
       "subtitle": "Ave nocturna de los pinares altos · cazadora silenciosa",
       "imgurId": "",
@@ -541,7 +541,7 @@
     },
     {
       "id": "bergheim-42",
-      "number": 30,
+      "number": 31,
       "name": "Quebrantahuesos de Grimskar",
       "subtitle": "Gran carroñera de los riscos · trituradora de huesos",
       "imgurId": "",
@@ -633,7 +633,7 @@
     },
     {
       "id": "bergheim-43",
-      "number": 31,
+      "number": 32,
       "name": "Albatros de Rabenfjord",
       "subtitle": "Viajero oceánico · planeador de aguas frías",
       "imgurId": "",
@@ -725,7 +725,7 @@
     },
     {
       "id": "bergheim-44",
-      "number": 32,
+      "number": 33,
       "name": "Halcón de Valgard",
       "subtitle": "Rapaz veloz · guardián de los pasos de roca",
       "imgurId": "",
@@ -817,7 +817,7 @@
     },
     {
       "id": "bergheim-45",
-      "number": 33,
+      "number": 34,
       "name": "Polilla de Escarcha",
       "subtitle": "Insecto de los claros nevados · especie de aparición breve",
       "imgurId": "",
@@ -905,6 +905,95 @@
         }
       ],
       "explorerNote": "«Lo llamaron milagro de invierno; yo lo anoté como una primavera que llegó por una grieta». — Naturalista de Jorundathr.",
+      "habitatClass": "aereas"
+    },
+    {
+      "id": "bergheim-47",
+      "number": 35,
+      "name": "Perdiz de la Ventisca de Valgard",
+      "subtitle": "El ave blanca que se refugia bajo la nieve",
+      "image": "assets/bestiario/bergheim/criaturas/perdiz-ventisca-valgard.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Ave galliforme de alta montaña"
+        ],
+        [
+          "Hábitat",
+          "Matorral de cota alta, canchales y tundra nevada de Valgard"
+        ],
+        [
+          "Tamaño",
+          "37–45 cm; 480–800 g"
+        ],
+        [
+          "Dieta",
+          "Brotes, bayas, semillas, yemas e insectos estivales"
+        ],
+        [
+          "Organización",
+          "Bandos invernales; parejas territoriales al criar"
+        ],
+        [
+          "Ciclo vital",
+          "Puestas de 5–10 huevos; vida de 5–9 años"
+        ],
+        [
+          "Peligrosidad",
+          "Muy baja; picotazos defensivos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "Esta perdiz se vuelve casi invisible después de las primeras nevadas: el plumaje pardo de verano muda hacia una cobertura blanca, rota apenas por una línea oscura junto al ojo. Las patas emplumadas sirven como pequeñas raquetas y preservan calor al caminar sobre costras ligeras. El pico corto corta brotes duros sin necesidad de perseguir insectos. Al levantar vuelo produce un estallido de alas que a veces alarma más al caminante que la propia ave."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita matorrales enanos, bordes de pedregal y pequeñas depresiones de tundra. Evita los bosques densos donde pierde la ventaja de camuflaje; tampoco permanece sobre el glaciar desnudo, porque allí no encuentra alimento. En nevadas profundas excava cámaras superficiales para dormir bajo una capa que la protege del viento. Una cuadrilla que acampa sobre nieve aparentemente vacía puede descubrir al amanecer pequeñas salidas redondas muy cerca de su refugio."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "En verano consume semillas, bayas, flores e insectos abundantes en deshielo; en invierno depende de yemas y tallos bajos. Sus deposiciones aportan nutrientes a matorrales pobres y sus cuerpos alimentan armiños, zorros y rapaces. Un bando numeroso indica que todavía hay cubierta vegetal bajo la nieve, pero no que el camino sea seguro. Las aves pueden congregarse en laderas donde la nieve cubre grietas hondas."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Su primera defensa es la inmovilidad y el mimetismo, seguida de una carrera breve entre piedras. Cuando despega lo hace a baja altura y suele aterrizar tras un quiebro del terreno. La hembra puede fingir una lesión para distraer a un intruso que se aproxima a los polluelos. Las marcas más útiles son huellas menudas y canales bajo el manto de nieve. Rara vez hiere, pero perseguirla obliga a los viajeros a abandonar rutas conocidas."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Los machos delimitan pequeñas áreas al retirarse el hielo y ejecutan vuelos cortos acompañados de reclamos guturales. La hembra esconde la puesta entre hierba seca y gravilla; los polluelos siguen a la madre desde muy jóvenes para capturar pequeños insectos. Lluvias tardías y nevadas fuera de estación pueden destruir nidadas enteras. En años benignos varias familias vuelven a congregarse antes del invierno."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los cazadores de Valgard valoran sus plumas y su carne, pero los guías que dependen de ella como señal del clima prefieren vedar la captura al comienzo de la cría. En algunas casas se guarda una pluma blanca para recordar que la protección más eficaz del invierno puede ser pasar inadvertido. Las aldeas cercanas a los pasos han aprendido a dejar franjas de matorral sin cortar y a evitar perros sueltos en los días de nidificación."
+        }
+      ],
+      "explorerNote": "«Me miró desde la nieve y no la vi hasta que la montaña echó a volar». — Registro de un guardia de Valgard.",
       "habitatClass": "aereas"
     }
   ]

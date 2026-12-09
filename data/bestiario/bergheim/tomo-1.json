@@ -2454,6 +2454,95 @@
       ],
       "explorerNote": "«La mina prometía oro; el mapa nos exigió cerrar la puerta. Entre ambas decisiones estaba la vida de cien hombres». — Registro de una expedición a las vetas profundas.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "bergheim-46",
+      "number": 25,
+      "name": "Reno de las Laderas de Jorundathr",
+      "subtitle": "Las manadas bajo las torres de roca",
+      "image": "assets/bestiario/bergheim/criaturas/reno-laderas-jorundathr.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Cérvido gregario de clima subalpino"
+        ],
+        [
+          "Hábitat",
+          "Laderas abiertas, tundra y pasos de piedra alrededor de Jorundathr"
+        ],
+        [
+          "Tamaño",
+          "1,1–1,35 m a la cruz; entre 90 y 190 kg"
+        ],
+        [
+          "Dieta",
+          "Líquenes, gramíneas, sauces enanos y hierbas del deshielo"
+        ],
+        [
+          "Organización",
+          "Rebaños de 12–60; agrupaciones mayores durante el desplazamiento"
+        ],
+        [
+          "Ciclo vital",
+          "Una cría frecuente por primavera; hasta 18 años"
+        ],
+        [
+          "Peligrosidad",
+          "Moderada si queda acorralado o durante el celo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El reno de las laderas tiene el pecho profundo, patas relativamente cortas y una cornamenta amplia que ayuda a reconocerlo entre la ventisca. El pelaje cambia de pardo ceniza a gris claro en invierno; sus pezuñas se ensanchan sobre nieve blanda y ofrecen borde cortante sobre costras de hielo. Los individuos más pesados caminan delante del grupo al cruzar neveros, pero son las hembras adultas las que conocen los refugios estacionales."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Prospera en mesetas abiertas y corredores de tundra donde los alces de bosque apenas encuentran alimento. Durante el deshielo asciende tras las hierbas nuevas; cuando llega la primera nevada desciende por sendas entre roquedos, sin acercarse necesariamente a las murallas. Sus manadas requieren rutas amplias y pueden quedar aisladas por empalizadas, derrumbes o minas. Los grupos de exploradores observaron que siguen pasos curvos sobre suelo firme, no la línea aparentemente más corta."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Arranca líquenes de las piedras, desentierra raíces y aprovecha brotes de sauces bajos. Su rumia le permite convertir fibras pobres en energía, por lo que sostiene a manadas de lobos y grandes rapaces durante épocas en que apenas hay otras presas. Las huellas y excrementos distribuyen semillas y nutrientes entre laderas. Si la nieve se hiela durante semanas, no puede romper la costra y el hambre mata a ejemplares jóvenes aunque haya vegetación enterrada."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Los rebaños se agrupan para reducir el riesgo de ataque, aunque una huida desordenada puede conducirlos hacia cornisas peligrosas. El macho en celo raspa la nieve y choca sus astas con rivales, a veces hasta quebrarlas. El caminante distingue un paso reciente por la doble marca ancha de la pezuña y el barro removido bajo nieve fresca. Es peligroso colocarse entre una hembra y su cría o intentar conducir un rebaño hacia un paso estrecho."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Tras la primavera las hembras buscan depresiones protegidas del viento para parir. Las crías pueden sostenerse pronto, pero dependen del grupo para encontrar terreno transitable. La cornamenta se renueva anualmente y su desarrollo refleja alimento y estado corporal. Los inviernos de lluvia seguida de helada producen mortalidad masiva; la recuperación requiere varios ciclos reproductivos, porque una hembra no sustituye de golpe las pérdidas de varias temporadas."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los montaraces lo conocen como un indicador de la salud de los caminos altos. Sus cuernos se utilizan en mangos y pequeñas piezas, mientras cuero y carne sostienen puestos fronterizos durante nevadas largas. Los viejos guías advierten que cazar hembras al inicio del deshielo puede dejar una manada sin relevo. En los senderos próximos a Jorundathr se han colocado piedras señaladas para mantener abiertos corredores de paso y evitar que los animales terminen atrapados contra un muro."
+        }
+      ],
+      "explorerNote": "«La montaña conserva rutas más antiguas que nuestras calzadas. Las manadas las recuerdan cuando nosotros sólo vemos nieve». — Diario de un explorador montaraz.",
+      "habitatClass": "terrestres"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-yugen-elenya-expansion-v34",
-  "totalCreatures": 251,
+  "revision": "2026-12-09-bergheim-regional-v35",
+  "totalCreatures": 254,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -34,7 +34,7 @@
           "emblem": 23
         }
       ],
-      "creatures": 44,
+      "creatures": 47,
       "tomes": 3
     },
     "yugen": {
@@ -242,7 +242,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/bergheim/tomo-1.json",
-      "creatures": 24
+      "creatures": 25
     },
     {
       "region": "bergheim",
@@ -250,7 +250,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/bergheim/tomo-2.json",
-      "creatures": 9
+      "creatures": 10
     },
     {
       "region": "bergheim",
@@ -258,7 +258,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/bergheim/tomo-3.json",
-      "creatures": 11
+      "creatures": 12
     },
     {
       "region": "yugen",
