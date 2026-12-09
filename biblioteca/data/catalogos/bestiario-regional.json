@@ -1,12 +1,12 @@
 {
   "schema": "aeternalis-biblioteca-bestiario-v04",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "status": "vigente",
   "sourceManifest": "https://morpheus-eko.github.io/aeternalis/data/bestiario/manifest.json",
   "notes": [
-    "Siete colecciones territoriales, cada una dividida en terrestres, aéreos y acuáticos.",
-    "La clasificación de anfibios depende del hábitat predominante. No se repiten especies entre regiones.",
-    "Los cuadernos contienen anotaciones del explorador y referencias de hábitat documentadas en cada tomo."
+    "Los siete bestiarios regionales conservan su clasificación en tres tomos por hábitat.",
+    "Verdanteyl, representado en el catálogo por Ennor y Elenya, tiene un repertorio superior al de Bergheim; Isilme corresponde aproximadamente al 85% de su superficie.",
+    "Ávalon abarca montañas, valles, bosques, praderas, lagos, ríos y sistemas insulares, con mayor representación de herbívoros y fauna acuática."
   ],
   "creatures": [
     {
@@ -1081,330 +1081,6 @@
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
     },
     {
-      "id": "humanos-01",
-      "name": "Uro Dorado del Hylain",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas abiertas del río Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-02",
-      "name": "Caballo de Archlond",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Pastizales y cuadras de Archlond",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-03",
-      "name": "Corzo de la Lluvia de Reeve",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosque Lluvioso y claros de Nyde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-04",
-      "name": "Bisonte del Trigo Viejo",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas marginales y estepas del Ducado de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-05",
-      "name": "Gamo Blanco de Alto Reeve",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Parques boscosos y jardines de los alrededores de Alto Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-06",
-      "name": "Oveja de los Prados de Liff",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Pastos fríos de Liff y Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-07",
-      "name": "Cabra de Engerlass",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Laderas de alta montaña y canteras de Bosqueniebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-08",
-      "name": "Asno de las Caravanas",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Caminos interiores entre fortalezas y aldeas de Ávalon",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-09",
-      "name": "Liebre de la Braña",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Brezales abiertos del interior humano",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-10",
-      "name": "Jabalí de Reeve",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Robledales lluviosos y suelos blandos del Ducado de Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-11",
-      "name": "Ciervo de la Bruma de Lothom",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosqueniebla y claros de coníferas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-12",
-      "name": "Caballo Salvaje de la Llanura Roja",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas marginales fuera de los campos del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-13",
-      "name": "Toro de los Viñedos de Zafiro",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Colinas cultivadas de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-14",
-      "name": "Muflón de la Isla de la Reina",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Farallones ventosos y pastos de Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-15",
-      "name": "Zorro Negro de Colinabruma",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques cubiertos de niebla cerca de Colinabruma",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-16",
-      "name": "Tejón de las Raíces de Reeve",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Suelo húmedo del bosque junto a Alto Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-17",
-      "name": "Erizo de la Calzada",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Campos, setos y viejos muros del Ducado de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-18",
-      "name": "Lagarto del Viñedo Azul",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Rocas tibias y muros de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-19",
-      "name": "Tortuga del Terraplén de Hylain",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Laderas secas por encima de las riberas del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-20",
-      "name": "Ciervo Enano de las Islas Zafiro",
-      "region": "humanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Matorrales forestales de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
-    },
-    {
-      "id": "humanos-21",
-      "name": "Grulla del Hylain",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Llanuras inundables del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-22",
-      "name": "Águila de la Compañía Solaria",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Montes volcánicos de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-23",
-      "name": "Cuervo de Bosqueniebla",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Árboles altos y acantilados envueltos en niebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-24",
-      "name": "Alondra del Trigal",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Campos de trigo y laderas abiertas de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-25",
-      "name": "Lechuza de los Bardos",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Graneros de Reeve y ruinas cerca del Colegio de Bardos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-26",
-      "name": "Halcón del Estrecho Brumoso",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Acantilados de Isla Negra y costa de Bosqueniebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-27",
-      "name": "Golondrina de Marina",
-      "region": "humanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Muelles y pueblos de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
-    },
-    {
-      "id": "humanos-28",
-      "name": "Trucha de Reeve",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Afluentes fríos del río Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-29",
-      "name": "Salmón del Lago Verde",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Ríos que comunican con Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-30",
-      "name": "Lamprea del Río Hylain",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Cauces lentos y tramo bajo del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-31",
-      "name": "Carpa del Lago Verde",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Ensenadas quietas y canales del Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-32",
-      "name": "Esturión de los Muelles Viejos",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Estuario profundo y grandes ríos de Ávalon",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-33",
-      "name": "Anguila del Zafiro Sur",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Canales salobres y costas de Puerto de la Luna",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-34",
-      "name": "Pulpo de Puerto del Sol",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Arrecifes rocosos y paredes sumergidas de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-35",
-      "name": "Delfín de Puerto de la Luna",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Aguas abiertas y rutas costeras de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
-      "id": "humanos-36",
-      "name": "Cangrejo del Estrecho Almíbar",
-      "region": "humanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Pozas intermareales y piedras de la costa sur de Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
-    },
-    {
       "id": "enanos-01",
       "name": "Cabra Escarpada de Neithem",
       "region": "enanos",
@@ -1952,6 +1628,591 @@
       "habitatClass": "acuaticas",
       "habitat": "Lagunas boscosas y pozas de agua limpia cerca de Baelwyn",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "humanos-01",
+      "name": "Uro Dorado del Hylain",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas abiertas del río Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-02",
+      "name": "Caballo de Archlond",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastizales y cuadras de Archlond",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-03",
+      "name": "Corzo de la Lluvia de Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosque Lluvioso y claros de Nyde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-04",
+      "name": "Bisonte del Trigo Viejo",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas marginales y estepas del Ducado de las Llanuras",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-05",
+      "name": "Gamo Blanco de Alto Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Parques boscosos y jardines de los alrededores de Alto Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-06",
+      "name": "Oveja de los Prados de Liff",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastos fríos de Liff y Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-07",
+      "name": "Cabra de Engerlass",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas de alta montaña y canteras de Bosqueniebla",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-08",
+      "name": "Asno de las Caravanas",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Caminos interiores entre fortalezas y aldeas de Ávalon",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-09",
+      "name": "Liebre de la Braña",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Brezales abiertos del interior humano",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-10",
+      "name": "Jabalí de Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales lluviosos y suelos blandos del Ducado de Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-11",
+      "name": "Ciervo de la Bruma de Lothom",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosqueniebla y claros de coníferas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-12",
+      "name": "Caballo Salvaje de la Llanura Roja",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas marginales fuera de los campos del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-13",
+      "name": "Toro de los Viñedos de Zafiro",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Colinas cultivadas de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-14",
+      "name": "Muflón de la Isla de la Reina",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Farallones ventosos y pastos de Isla de la Reina",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-15",
+      "name": "Zorro Negro de Colinabruma",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques cubiertos de niebla cerca de Colinabruma",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-16",
+      "name": "Tejón de las Raíces de Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelo húmedo del bosque junto a Alto Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-17",
+      "name": "Erizo de la Calzada",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Campos, setos y viejos muros del Ducado de las Llanuras",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-18",
+      "name": "Lagarto del Viñedo Azul",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Rocas tibias y muros de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-19",
+      "name": "Tortuga del Terraplén de Hylain",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas secas por encima de las riberas del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-20",
+      "name": "Ciervo Enano de las Islas Zafiro",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Matorrales forestales de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-37",
+      "name": "Alce de los Bajíos de Belluart",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Saucedales del tramo bajo del Reeve, cerca de Belluart",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-38",
+      "name": "Gacela de los Prados de Atanner",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastizales secos y claros cerealistas de Atanner",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-39",
+      "name": "Cierva Roja de la Isla de la Reina",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques ventosos de la Isla de la Reina",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-40",
+      "name": "Búfalo de los Juncales del Hylain",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Humedales interiores y pastos inundables del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-41",
+      "name": "Marmota de las Canteras de Engerlass",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pedregales soleados por encima de Engerlass",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-42",
+      "name": "Carpincho de los Remansos de Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastizales de orilla y pequeñas islas fluviales del bosque lluvioso de Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-43",
+      "name": "Conejo de las Terrazas de Kyder",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cultivos escalonados y cercas de piedra de Kyder",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-44",
+      "name": "Gamo de los Prados de Lothom",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastos abiertos y bosque de niebla periférico de Lothom",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-45",
+      "name": "Cabra de los Riscos de Nurtac",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas pedregosas alrededor del Fuerte Nurtac",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-46",
+      "name": "Muflón de las Calizas de Zafiro",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Colinas interiores y pastos altos de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-47",
+      "name": "Corcel de las Brumas de la Reina",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Valles abiertos y brezales costeros de la Isla de la Reina",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-48",
+      "name": "Lirón de los Robledales de Nyde",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robles viejos y setos frutales del Ducado de Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-49",
+      "name": "Liebre de los Pastos de Decamino",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Terrazas herbosas y campos altos de Decamino",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-50",
+      "name": "Lince del Bosque Lluvioso de Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales cerrados y pequeñas gargantas próximas a Alto Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-51",
+      "name": "Lobo Gris de los Montes del Norte",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques de altura en los confines septentrionales de Ávalon",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-52",
+      "name": "Marta de las Hayedas de Engerfrost",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Hayedos fríos y abedules de Engerfrost",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-53",
+      "name": "Sapo de la Niebla de Colinabruma",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelos húmedos, hojarasca y charcas temporales de Colinabruma",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-54",
+      "name": "Topo de los Canales de Alto Reeve",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas aluviales y suelo blando del alto valle del Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+    },
+    {
+      "id": "humanos-21",
+      "name": "Grulla del Hylain",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Llanuras inundables del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-22",
+      "name": "Águila de la Compañía Solaria",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Montes volcánicos de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-23",
+      "name": "Cuervo de Bosqueniebla",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Árboles altos y acantilados envueltos en niebla",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-24",
+      "name": "Alondra del Trigal",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Campos de trigo y laderas abiertas de las Llanuras",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-25",
+      "name": "Lechuza de los Bardos",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Graneros de Reeve y ruinas cerca del Colegio de Bardos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-26",
+      "name": "Halcón del Estrecho Brumoso",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Acantilados de Isla Negra y costa de Bosqueniebla",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-27",
+      "name": "Golondrina de Marina",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Muelles y pueblos de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-55",
+      "name": "Águila Pescadora de Villalago",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Árboles altos y orillas del Lago Verde junto a Villalago",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-56",
+      "name": "Milano de las Torres del Alba",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Campos y murallas periféricas de Fortaleza del Alba",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-57",
+      "name": "Abubilla de los Viñedos de Decamino",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Viñedos cálidos, pastizales y huertas de Decamino",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-58",
+      "name": "Cormorán del Estrecho Brumoso",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Farallones marítimos de Isla Negra y el Estrecho Brumoso",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+    },
+    {
+      "id": "humanos-28",
+      "name": "Trucha de Reeve",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Afluentes fríos del río Reeve",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-29",
+      "name": "Salmón del Lago Verde",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos que comunican con Lago Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-30",
+      "name": "Lamprea del Río Hylain",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Cauces lentos y tramo bajo del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-31",
+      "name": "Carpa del Lago Verde",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ensenadas quietas y canales del Lago Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-32",
+      "name": "Esturión de los Muelles Viejos",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Estuario profundo y grandes ríos de Ávalon",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-33",
+      "name": "Anguila del Zafiro Sur",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Canales salobres y costas de Puerto de la Luna",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-34",
+      "name": "Pulpo de Puerto del Sol",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Arrecifes rocosos y paredes sumergidas de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-35",
+      "name": "Delfín de Puerto de la Luna",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Aguas abiertas y rutas costeras de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-36",
+      "name": "Cangrejo del Estrecho Almíbar",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas intermareales y piedras de la costa sur de Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-59",
+      "name": "Orca del Estrecho Brumoso",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Canales oceánicos profundos entre Isla Negra y la Isla de la Reina",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-60",
+      "name": "Tiburón Azul del Mar del Invierno",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Aguas frías y profundas al este de Bosqueniebla",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-61",
+      "name": "Foca de los Islotes de la Reina",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Rocas y bancos costeros de la Isla de la Reina",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-62",
+      "name": "Perca del Lago Verde",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bajíos de vegetación y aguas medias del Lago Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-63",
+      "name": "Lucio de los Remansos del Hylain",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas profundas y canales laterales del Río Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-64",
+      "name": "Cangrejo de las Rocas de Puerto Volker",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Grietas del intermareal y dársenas exteriores de Puerto Volker",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+    },
+    {
+      "id": "humanos-65",
+      "name": "Salamandra Lacustre de Villalago",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas profundas y márgenes vegetadas del Lago Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
     }
   ]
 }
