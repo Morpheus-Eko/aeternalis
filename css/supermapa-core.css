@@ -1119,12 +1119,53 @@ body.ae-map-dialog-open { overflow:hidden !important; }
   display:block;font-size:11px;font-style:italic;line-height:1.4;color:#ae9369
 }
 
-/* Eirae · revisión editorial 2026-12-09: párrafos legibles y ordenanzas en una columna.
-   Se limita al panel de la capital; no altera el resto del Supermapa. */
-#aeternalis-atlas #ae-city-place-059-panel-strategic .ae-atlas__strategic-intro p{line-height:1.95;margin:0}
-#aeternalis-atlas #ae-city-place-059-panel-strategic .ae-atlas__strategic-intro p+p{margin-top:1.25em}
-#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__strategic-row{display:block;padding:22px 24px}
-#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__source-category{display:block;margin:0 0 8px}
-#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__strategic-row h4{margin:0 0 12px;font-size:16px;line-height:1.45}
-#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__prose p{line-height:1.9;margin:0;text-align:justify}
-#aeternalis-atlas #ae-city-place-059-panel-ordinances .ae-atlas__prose p+p{margin-top:1.1em}
+/* ATLAS · 2026-12-09 · Layout común de fichas cívicas (TODAS las localidades).
+   La antigua cuadrícula de dos columnas desordenaba las fichas de leyes (tres hijos).
+   Cabeceras, clasificación y texto ocupan líneas completas en todas las regiones. */
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row{
+  display:block;
+  min-width:0;
+  padding:clamp(17px,2.25vw,25px);
+}
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row > .ae-atlas__source-category{
+  display:block;
+  margin:0 0 8px;
+  line-height:1.5;
+}
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row > h4{
+  display:block;
+  margin:0 0 12px;
+  font:600 clamp(16px,1.6vw,20px)/1.45 Georgia,serif;
+  color:#e5c797;
+  overflow-wrap:anywhere;
+}
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row > .ae-atlas__prose{
+  width:100%;
+  min-width:0;
+  max-width:none;
+}
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row .ae-atlas__prose p{
+  font:normal 14px/1.9 Georgia,serif;
+  color:#dfd2c2;
+  margin:0;
+  text-align:left;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row .ae-atlas__prose p+p{
+  margin-top:1.15em;
+}
+#aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-intro{
+  margin:0 0 18px;
+}
+#aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-intro p{
+  font:italic 15px/1.95 Georgia,serif;
+  color:#e1d7c9;
+  margin:0;
+}
+#aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-intro p+p{
+  margin-top:1.25em;
+}
+@media(max-width:650px){
+  #aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row{padding:17px 15px}
+}
