@@ -1,0 +1,218 @@
+@charset "UTF-8";
+/* AETERNALIS — SIETE TABLILLAS DE ROL, RACIALES Y DE OFICIO — v1.0
+   Módulo aislado: SOLO .aet-rp.aet-rp--edition.
+   Reutiliza el reproductor voluntario de js/tablillas-rol-narrativas.js.
+   No cambia .ae-tablilla, .aet-special ni las variantes .aet-rp preexistentes. */
+.aet-rp.aet-rp--edition{
+  --ed-paper:linear-gradient(145deg,#292725,#171819);
+  --ed-header:linear-gradient(180deg,rgba(9,12,13,.2),rgba(13,17,18,.92));
+  --ed-pattern:linear-gradient(125deg,rgba(224,187,137,.045),transparent 55%);
+  --ed-frame-shadow:rgba(0,0,0,.32);
+  --ed-icon-bg:rgba(23,22,21,.72);
+  --ed-icon-line:rgba(207,182,142,.5);
+  font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;
+  width:min(100%,820px);
+  margin:24px auto 34px;
+}
+.aet-rp.aet-rp--edition .aet-rp__frame{
+  border:1px solid var(--aet-rp-border);background:var(--ed-paper);
+  box-shadow:0 16px 40px var(--ed-frame-shadow),inset 0 0 38px rgba(10,10,10,.15);
+}
+.aet-rp.aet-rp--edition .aet-rp__head{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:224px;padding:29px 45px 26px;background:var(--ed-header);
+  border-bottom:1px solid var(--aet-rp-border);
+}
+.aet-rp.aet-rp--edition .aet-rp__head::before{
+  background:var(--aet-rp-art) center 38% / cover no-repeat;
+  opacity:.26;filter:grayscale(.16) sepia(.2) saturate(.75);
+}
+.aet-rp.aet-rp--edition .aet-rp__head::after{background:var(--ed-header)}
+.aet-rp.aet-rp--edition .aet-rp__sigil{
+  display:grid;place-items:center;flex:none;width:60px;height:60px;
+  margin:0 auto 13px;border:1px solid var(--ed-icon-line);
+  border-radius:50%;background:var(--ed-icon-bg);color:var(--aet-rp-accent);
+  font:32px/1 Georgia,serif;box-shadow:0 4px 16px rgba(0,0,0,.16);
+  text-align:center;
+}
+.aet-rp.aet-rp--edition .aet-rp__kicker{margin-bottom:9px;color:var(--aet-rp-accent);letter-spacing:2.1px}
+.aet-rp.aet-rp--edition .aet-rp__title{font-size:clamp(27px,4vw,39px)!important;line-height:1.18!important}
+.aet-rp.aet-rp--edition .aet-rp__subtitle{margin-top:11px!important;font-size:13px}
+.aet-rp.aet-rp--edition .aet-rp__main{
+  padding:27px clamp(25px,6.6%,58px) 31px;
+  background:var(--ed-pattern),var(--ed-paper);
+}
+.aet-rp.aet-rp--edition .aet-rp__ornament{height:23px;opacity:.5;margin-bottom:18px}
+.aet-rp.aet-rp--edition .aet-rp__story{line-height:1.95;padding-bottom:24px}
+.aet-rp.aet-rp--edition .aet-rp__story p{line-height:1.95;margin:0 0 1.3em}
+.aet-rp.aet-rp--edition .aet-rp__facts{border-color:var(--aet-rp-border)}
+.aet-rp.aet-rp--edition .aet-rp__fact{font-size:12px;color:var(--aet-rp-secondary)}
+.aet-rp.aet-rp--edition .aet-rp__fact-label{color:var(--aet-rp-accent)}
+.aet-rp.aet-rp--edition .aet-rp__closing{opacity:.8;font-size:22px}
+
+/* 01 — ENANAS. Basalto, remaches, cobre de fragua y talla rúnica. */
+.aet-rp.aet-rp--edition.aet-rp--enanos{
+  --aet-rp-ink:#f1e3ce;--aet-rp-secondary:#cdb79b;
+  --aet-rp-accent:#efba73;--aet-rp-accent-soft:#ab7148;
+  --aet-rp-border:rgba(201,133,72,.49);
+  --ed-paper:linear-gradient(135deg,#302a27,#191b1f 60%,#302620);
+  --ed-header:linear-gradient(100deg,rgba(43,26,22,.8),rgba(23,22,26,.72) 72%,rgba(80,39,14,.35));
+  --ed-icon-bg:linear-gradient(150deg,#51392b,#211e20);
+  --ed-icon-line:#b47c49;
+  --ed-pattern:repeating-linear-gradient(0deg,transparent 0 45px,rgba(231,160,81,.035) 46px 47px);
+}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__frame{border:3px double #966a45;outline:1px solid #946b4a;outline-offset:5px}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__head{
+  display:grid;grid-template-columns:75px minmax(0,1fr);grid-template-rows:auto auto auto;
+  column-gap:22px;align-content:center;justify-content:start;min-height:188px;
+  text-align:left;padding:32px clamp(24px,6%,55px);
+}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__sigil{grid-row:1/4;width:72px;height:72px;margin:0;border-radius:8px;transform:rotate(45deg)}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__sigil::first-letter{color:#f2c589}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__title,
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__subtitle,
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__kicker{text-align:left!important;justify-self:start}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__main{border-top:5px solid #764629}
+.aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__fact{border-left:1px solid rgba(211,153,81,.17)}
+
+/* 02 — NÓRIN. Cuaderno de viaje, papel de fibras, flores y costura lateral. */
+.aet-rp.aet-rp--edition.aet-rp--norin{
+  --aet-rp-ink:#3f3f32;--aet-rp-secondary:#676a4a;
+  --aet-rp-accent:#657e4c;--aet-rp-accent-soft:#8b9369;
+  --aet-rp-border:rgba(97,117,72,.35);
+  --ed-paper:linear-gradient(140deg,rgba(238,232,205,.98),rgba(216,214,175,.97));
+  --ed-header:linear-gradient(180deg,rgba(234,228,199,.28),rgba(233,225,186,.94));
+  --ed-icon-bg:rgba(245,236,205,.9);--ed-icon-line:#83916b;
+  --ed-pattern:repeating-linear-gradient(0deg,transparent 0 37px,rgba(84,106,60,.075) 38px 39px);
+}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__frame{border:1px solid #8b9b77;border-left:11px double #82946a;border-radius:2px 21px 21px 2px;box-shadow:0 10px 26px #1118,inset 0 0 60px #807b4e1a}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__head{min-height:210px;border-bottom:3px double #a6b18b}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__head::before{opacity:.21;filter:sepia(.3) saturate(.6)}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__head::after{background:var(--ed-header)}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__title{color:#3f5139!important;text-shadow:none}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__main{background:var(--ed-pattern),var(--ed-paper)}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__story{font-style:normal}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__facts{border-top:2px dotted #9b9f7b}
+.aet-rp.aet-rp--edition.aet-rp--norin .aet-rp__fact{color:#555b42}
+
+/* 03 — HUMANAS. Carta de gobierno: granate, heráldica y lacre. */
+.aet-rp.aet-rp--edition.aet-rp--humanos{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/humanos/pagina_20.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/filigrana_dorada_01.webp");
+  --aet-rp-ink:#f2e3c9;--aet-rp-secondary:#d0bda7;
+  --aet-rp-accent:#e4bf7f;--aet-rp-accent-soft:#a37b4f;
+  --aet-rp-border:rgba(195,151,89,.42);
+  --ed-paper:linear-gradient(125deg,#32272a,#231d20 55%,#312425);
+  --ed-header:linear-gradient(120deg,rgba(92,23,38,.71),rgba(39,20,26,.84));
+  --ed-icon-bg:radial-gradient(circle,#8b3448,#41232c);--ed-icon-line:#d3af77;
+  --ed-pattern:linear-gradient(90deg,rgba(111,44,54,.12),transparent 20%,transparent 80%,rgba(111,44,54,.12));
+}
+.aet-rp.aet-rp--edition.aet-rp--humanos .aet-rp__frame{border:1px solid #9f7652;outline:5px solid rgba(87,33,38,.26);outline-offset:0}
+.aet-rp.aet-rp--edition.aet-rp--humanos .aet-rp__head{border-top:11px solid #702e3c;min-height:219px}
+.aet-rp.aet-rp--edition.aet-rp--humanos .aet-rp__sigil{border-radius:3px;box-shadow:0 0 0 4px rgba(217,180,116,.13)}
+.aet-rp.aet-rp--edition.aet-rp--humanos .aet-rp__main{border-left:6px double rgba(155,85,92,.35);border-right:6px double rgba(155,85,92,.35)}
+.aet-rp.aet-rp--edition.aet-rp--humanos .aet-rp__closing{color:#b34f59}
+
+/* 04 — ALTOS ELFOS. Plata, medianoche, arco y astronomía. */
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos{
+  --aet-rp-art:url("../assets/codex/ilustraciones-v144/elfos/pagina_04.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/fases_lunares_01.webp");
+  --aet-rp-ink:#e2edf5;--aet-rp-secondary:#b7cdda;
+  --aet-rp-accent:#c4e6f4;--aet-rp-accent-soft:#7daabf;
+  --aet-rp-border:rgba(152,196,211,.43);
+  --ed-paper:radial-gradient(ellipse at 48% 0%,#253a4b,#121c2b 74%);
+  --ed-header:linear-gradient(180deg,rgba(20,45,66,.33),rgba(13,23,40,.92));
+  --ed-icon-bg:radial-gradient(circle,rgba(96,158,182,.38),rgba(22,41,63,.86));
+  --ed-icon-line:#94bfca;
+  --ed-pattern:radial-gradient(ellipse at 50% 0%,rgba(100,151,178,.12),transparent 70%);
+}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__frame{border-radius:75px 75px 5px 5px;overflow:hidden;border:1px solid rgba(159,220,230,.5);box-shadow:0 0 31px rgba(70,131,164,.19),0 18px 35px #080e1a}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__head{min-height:263px;padding-top:49px;background:var(--ed-header)}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__head::before{opacity:.37;filter:saturate(.55) hue-rotate(14deg)}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__sigil{width:68px;height:68px;font-size:35px;box-shadow:0 0 22px rgba(149,218,239,.21);border-radius:50%}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__head::after{background:linear-gradient(180deg,rgba(17,34,61,.34),rgba(14,24,43,.96))}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__title{letter-spacing:1px!important;font-weight:400!important}
+.aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__main{border-top:1px solid #79b4c557}
+
+/* 05 — AMARANT. Placa de juramento militar, escudo rojo y bronce. */
+.aet-rp.aet-rp--edition.aet-rp--amarant{
+  --aet-rp-ink:#f4e1d7;--aet-rp-secondary:#d8b6aa;
+  --aet-rp-accent:#f1be9b;--aet-rp-accent-soft:#ba655a;
+  --aet-rp-border:rgba(202,105,93,.48);
+  --ed-paper:linear-gradient(155deg,#35252b,#191a20 67%,#312127);
+  --ed-header:linear-gradient(115deg,rgba(99,32,43,.8),rgba(23,23,27,.8));
+  --ed-icon-bg:linear-gradient(145deg,#893f49,#2c2328);--ed-icon-line:#df9c84;
+  --ed-pattern:linear-gradient(90deg,rgba(149,56,62,.11),transparent 16%,transparent 84%,rgba(149,56,62,.11));
+}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__frame{border:2px solid #92544a;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__head{
+  display:grid;grid-template-columns:78px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:20px;align-content:center;min-height:205px;text-align:left;
+}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__sigil{grid-row:1/4;align-self:center;justify-self:start;margin:0;width:74px;height:80px;border-radius:5px 5px 34px 34px}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__kicker,
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__title,
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__subtitle{text-align:left!important}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__main{border-top:5px solid #893f48}
+.aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__fact{border-bottom:1px solid #9c615052}
+
+/* 06 — PIRATAS. Bitácora de mareas y carta náutica desgastada. */
+.aet-rp.aet-rp--edition.aet-rp--pirata{
+  --aet-rp-art:url("../assets/naval/navegacion/mapa_busqueda_tesoro.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/estrella_brujula_01.webp");
+  --aet-rp-ink:#e9e1c9;--aet-rp-secondary:#b8c4bd;
+  --aet-rp-accent:#dfc08a;--aet-rp-accent-soft:#6f9e9f;
+  --aet-rp-border:rgba(115,151,141,.5);
+  --ed-paper:repeating-linear-gradient(135deg,rgba(137,177,154,.025) 0 2px,transparent 2px 14px),linear-gradient(135deg,#2b3837,#14262f 70%,#222e2c);
+  --ed-header:linear-gradient(100deg,rgba(11,35,43,.73),rgba(12,28,32,.87));
+  --ed-icon-bg:radial-gradient(circle,#355e61,#1a353b);--ed-icon-line:#b2b68e;
+  --ed-pattern:radial-gradient(circle at 80% 10%,rgba(108,157,151,.12),transparent 53%);
+}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__frame{border:2px dashed #9e8c65;outline:2px solid rgba(60,100,105,.35);outline-offset:5px}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__head{min-height:220px;align-items:flex-start;text-align:left;padding-left:clamp(30px,8%,70px)}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__sigil{border-radius:50%;margin:0 0 12px}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__title,
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__kicker,
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__subtitle{text-align:left!important;padding-left:0!important}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__head::before{opacity:.32;filter:grayscale(.4) sepia(.3)}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__main{border-top:5px double #93825b}
+.aet-rp.aet-rp--edition.aet-rp--pirata .aet-rp__facts{border-top:1px dashed #96a49a}
+
+/* 07 — CAZADORES. Expediente de campo y marcas de contrato. */
+.aet-rp.aet-rp--edition.aet-rp--cazador{
+  --aet-rp-art:url("../assets/bestiario/bergheim/02-portada-bestiario-bergheim.webp");
+  --aet-rp-ornament:url("../assets/codex/separadores/craneo_astrolabio_01.webp");
+  --aet-rp-ink:#e5ddcf;--aet-rp-secondary:#b8b6aa;
+  --aet-rp-accent:#d5b78a;--aet-rp-accent-soft:#a15c56;
+  --aet-rp-border:rgba(157,127,101,.55);
+  --ed-paper:repeating-linear-gradient(0deg,transparent 0 41px,rgba(162,135,105,.045) 42px 43px),linear-gradient(130deg,#292729,#1a1c1d);
+  --ed-header:linear-gradient(90deg,rgba(37,29,29,.88),rgba(22,22,23,.74));
+  --ed-icon-bg:#352c2b;--ed-icon-line:#ad7d65;
+  --ed-pattern:linear-gradient(90deg,rgba(131,53,50,.08),transparent 25%);
+}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__frame{border:1px solid #876d60;border-left:7px solid #915b50}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__head{min-height:204px;align-items:flex-start;text-align:left;padding:26px clamp(28px,7%,59px)}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__sigil{margin:0 0 10px;border-radius:6px;transform:rotate(-7deg)}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__title,
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__subtitle,
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__kicker{text-align:left!important;padding-left:0!important}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__main{border-top:4px solid #6e4942}
+.aet-rp.aet-rp--edition.aet-rp--cazador .aet-rp__fact{background:rgba(95,69,57,.12)}
+
+/* Espaciado seguro para mensajes Foroactivo, sin scroll interior y sin estilizar otros posts. */
+@media(max-width:680px){
+ .aet-rp.aet-rp--edition{width:100%;margin:18px auto 25px}
+ .aet-rp.aet-rp--edition .aet-rp__head{padding:31px 27px 25px}
+ .aet-rp.aet-rp--edition .aet-rp__main{padding:24px 24px 26px}
+ .aet-rp.aet-rp--edition .aet-rp__title{font-size:clamp(23px,5vw,32px)!important}
+ .aet-rp.aet-rp--edition .aet-rp__facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__head,
+ .aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__head{grid-template-columns:57px minmax(0,1fr);gap:12px}
+ .aet-rp.aet-rp--edition.aet-rp--enanos .aet-rp__sigil,
+ .aet-rp.aet-rp--edition.aet-rp--amarant .aet-rp__sigil{width:55px;height:58px;font-size:26px}
+ .aet-rp.aet-rp--edition.aet-rp--altos-elfos .aet-rp__frame{border-radius:39px 39px 4px 4px}
+}
+@media(max-width:420px){
+ .aet-rp.aet-rp--edition .aet-rp__head{padding:26px 18px 22px}
+ .aet-rp.aet-rp--edition .aet-rp__main{padding:22px 18px}
+ .aet-rp.aet-rp--edition .aet-rp__kicker{font-size:9px;letter-spacing:1px}
+}
