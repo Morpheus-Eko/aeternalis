@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-09-pictorico-v46-ennor-07",
+  "revision": "2026-12-09-pictorico-v46-ennor-13",
   "sourceCommit": "732f007b7d39eaf3d80d38a4505d2a873b2759a9",
   "creatures": 277,
   "volumes": 21,
@@ -15,6 +15,42 @@
       ],
       "bytes": 320640,
       "sha256": "af9353faff99cfac2a2bb83f9f8d1d443f21e4d070e96dd592d8d54d6c80c55a"
+    },
+    {
+      "id": "norin-02",
+      "name": "Zorro de la Espiga",
+      "old": "assets/bestiario/norin/criaturas/02.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-02-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 292962,
+      "sha256": "555cf02544a654545a4020331e8008a687398bd6f05f2b83e43ab674b4c22f30"
+    },
+    {
+      "id": "norin-03",
+      "name": "Tejón del Terraplén",
+      "old": "assets/bestiario/norin/criaturas/03.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-03-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 327254,
+      "sha256": "1ce30395589a48d8676f52d5aabfbb48d4c67f1ed27a830fde575faec45ffb04"
+    },
+    {
+      "id": "norin-04",
+      "name": "Liebre de Rocío",
+      "old": "assets/bestiario/norin/criaturas/04.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-04-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 315826,
+      "sha256": "f02522ba9fc5b86e0ed8c2ffb5cc4b2634447d1fca089f059e3d5844b4962228"
     },
     {
       "id": "norin-09",
@@ -39,6 +75,30 @@
       ],
       "bytes": 339966,
       "sha256": "0cb56c078ee1d26c63b5f9dd18f9b526872368f0fde85c75d93db0f752812e00"
+    },
+    {
+      "id": "norin-11",
+      "name": "Lirón de las Parras",
+      "old": "assets/bestiario/norin/criaturas/11.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-11-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 275610,
+      "sha256": "7ece125f30acc7cc09a7c04a2bfb949504870866fffacbc1ec575f116db98af1"
+    },
+    {
+      "id": "norin-12",
+      "name": "Tortuga de la Piedra Tibia",
+      "old": "assets/bestiario/norin/criaturas/12.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-12-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 393814,
+      "sha256": "1903fb10d78bc8482891066abc6c56c91ba98305e379e072dbcc63625fd60b60"
     },
     {
       "id": "norin-17",
@@ -87,6 +147,18 @@
       ],
       "bytes": 268288,
       "sha256": "b8178be4d9e8a4c16fc4d2002d49e1824bae523e97e6663890ccbba983cc9c55"
+    },
+    {
+      "id": "norin-21",
+      "name": "Cangrejo de las Acequias",
+      "old": "assets/bestiario/norin/criaturas/21.svg",
+      "image": "assets/bestiario/norin/criaturas/norin-21-pictorico-v46.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 278002,
+      "sha256": "baff62c2a1567c3d9505285ae28b979230256d63aefa804bb8b93e7931207751"
     }
   ],
   "regions": {
@@ -101,8 +173,8 @@
       "imgur": 17
     },
     "norin": {
-      "webp": 12,
-      "svg": 15,
+      "webp": 18,
+      "svg": 9,
       "imgur": 0
     },
     "elfos": {
@@ -128,24 +200,6 @@
   },
   "pendingSvg": [
     {
-      "id": "norin-02",
-      "name": "Zorro de la Espiga",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/02.svg"
-    },
-    {
-      "id": "norin-03",
-      "name": "Tejón del Terraplén",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/03.svg"
-    },
-    {
-      "id": "norin-04",
-      "name": "Liebre de Rocío",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/04.svg"
-    },
-    {
       "id": "norin-05",
       "name": "Carnero de la Vega",
       "tome": "data/bestiario/norin/tomo-1.json",
@@ -170,18 +224,6 @@
       "image": "assets/bestiario/norin/criaturas/08.svg"
     },
     {
-      "id": "norin-11",
-      "name": "Lirón de las Parras",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/11.svg"
-    },
-    {
-      "id": "norin-12",
-      "name": "Tortuga de la Piedra Tibia",
-      "tome": "data/bestiario/norin/tomo-1.json",
-      "image": "assets/bestiario/norin/criaturas/12.svg"
-    },
-    {
       "id": "norin-13",
       "name": "Lechuza del Molino",
       "tome": "data/bestiario/norin/tomo-2.json",
@@ -204,12 +246,6 @@
       "name": "Abejaruco del Manzanal",
       "tome": "data/bestiario/norin/tomo-2.json",
       "image": "assets/bestiario/norin/criaturas/16.svg"
-    },
-    {
-      "id": "norin-21",
-      "name": "Cangrejo de las Acequias",
-      "tome": "data/bestiario/norin/tomo-3.json",
-      "image": "assets/bestiario/norin/criaturas/21.svg"
     },
     {
       "id": "norin-22",

@@ -1,18 +1,24 @@
 # Bestiario pictórico v46 — Ennor
 
-Se han incorporado 7 de las 22 pinturas pendientes de Ennor; el resto figura en la auditoría por ID. Las cinco ilustraciones pictóricas que existían antes de este lote se conservan.
+Se han incorporado 13 de las 22 pinturas pendientes de Ennor; el resto figura en la auditoría por ID. Las cinco ilustraciones pictóricas que existían antes de este lote se conservan.
 
 Las nuevas imágenes son obras individuales en tinta y acuarela naturalista, con encuadre vertical y estética de campos, setos, huertos y aguas templadas. Cada prompt se deriva de la ficha canónica. Se conservan los textos, el lore, los IDs, la numeración y las 277 criaturas de los 21 tomos. Los archivos WebP tienen 768 píxeles de ancho y preservan las proporciones de los originales.
 
 ## Incorporaciones de Ennor
 
 - **Ciervo de los Setos Dorados** (`norin-01`).
+- **Zorro de la Espiga** (`norin-02`).
+- **Tejón del Terraplén** (`norin-03`).
+- **Liebre de Rocío** (`norin-04`).
 - **Jabalí de la Cañada Verde** (`norin-09`).
 - **Comadreja de los Graneros** (`norin-10`).
+- **Lirón de las Parras** (`norin-11`).
+- **Tortuga de la Piedra Tibia** (`norin-12`).
 - **Nutria de Eirae** (`norin-17`).
 - **Barbo de Molino Blanco** (`norin-18`).
 - **Anguila de la Media Luna** (`norin-19`).
 - **Carpa de la Pradera Lluviosa** (`norin-20`).
+- **Cangrejo de las Acequias** (`norin-21`).
 
 ## Estado de todos los tomos regionales
 
@@ -20,12 +26,12 @@ Las nuevas imágenes son obras individuales en tinta y acuarela naturalista, con
 | --- | ---: | ---: | ---: |
 | Bergheim | 13 | 0 | 34 |
 | Amatsura · Yūgen | 11 | 0 | 17 |
-| Ennor · Nórin | 12 | 15 | 0 |
+| Ennor · Nórin | 18 | 9 | 0 |
 | Isilme · Altos Elfos | 3 | 38 | 0 |
 | Elenya · Amarant | 3 | 28 | 0 |
 | Ávalon · Humanos | 1 | 73 | 0 |
 | Kargast · Enanos | 6 | 23 | 0 |
-| **Total** | **49** | **177** | **51** |
+| **Total** | **55** | **171** | **51** |
 
 La auditoría completa por criatura está en `auditoria-ilustraciones-v46.json`; los prompts y archivos asignados figuran en `prompts-pictoricos-v46.json`. Las siete portadas ilustradas y las cuatro pinturas del suplemento general siguen presentes; el suplemento se cuenta por separado de las 277 criaturas regionales.
 
