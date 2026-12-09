@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-biblioteca-bestiario-v04",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "status": "vigente",
   "sourceManifest": "https://morpheus-eko.github.io/aeternalis/data/bestiario/manifest.json",
   "notes": [
@@ -829,231 +829,6 @@
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
     },
     {
-      "id": "elfos-01",
-      "name": "Ciervo de la Corteza Plateada",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques de Aurelith y árboles antiguos de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-02",
-      "name": "Gamo de las Praderas de Galanor",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas despejadas y setos de Galanor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-03",
-      "name": "Corza del Alba de Rhori’len",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Jardines antiguos, colinas y valles resguardados de la capital",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-04",
-      "name": "Marta de Eledhyn",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Robledales maduros y copas conectadas por lianas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-05",
-      "name": "Zorro de Fallenor",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Mesetas arboladas y borde de los caminos de Elorian",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-06",
-      "name": "Carnero de Thalindor",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Piedemontes rocosos y praderas alpinas de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-07",
-      "name": "Lince del Arco Blanco",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques altos y collados de la Meseta de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-08",
-      "name": "Jabalí de los Hayales",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques de haya al pie de Galanor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-09",
-      "name": "Armiño del Paso Nevado",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Valles frescos próximos a Inlyria",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-10",
-      "name": "Tortuga de las Terrazas",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Taludes secos y terrazas soleadas de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-11",
-      "name": "Lobo de los Sauces",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Ribazos boscosos y llanos remotos del valle de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-12",
-      "name": "Escarabajo de Nácar de Isilme",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Suelos húmedos de jardines protegidos y robledales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-13",
-      "name": "Liebre del Espejo",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Laderas bajas de Galathir y prados con rocío matinal",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-14",
-      "name": "Gato de los Sauces de Sylvanis",
-      "region": "elfos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques ribereños y jardines no habitados de Sylvanis",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
-    },
-    {
-      "id": "elfos-15",
-      "name": "Águila de Galanor",
-      "region": "elfos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Riscos abiertos que dominan las praderas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
-    },
-    {
-      "id": "elfos-16",
-      "name": "Halcón de los Balcones de Rhori’len",
-      "region": "elfos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Torres altas y acantilados cercanos a Rhori’len",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
-    },
-    {
-      "id": "elfos-17",
-      "name": "Lechuza de las Vidrieras",
-      "region": "elfos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Bosques viejos y edificios abandonados de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
-    },
-    {
-      "id": "elfos-18",
-      "name": "Abeja Dorada de Aurelith",
-      "region": "elfos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Jardines y praderas floridas de Aurelith",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
-    },
-    {
-      "id": "elfos-19",
-      "name": "Luciérnaga de la Voz",
-      "region": "elfos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Bosques húmedos de baja altura próximos a archivos de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
-    },
-    {
-      "id": "elfos-20",
-      "name": "Trucha de Cristal de Thalindor",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Arroyos helados de montaña y surgencias de grava",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
-      "id": "elfos-21",
-      "name": "Nutria de la Plata de Ithar’iamil",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Ríos boscosos y lagunas interiores del valle",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
-      "id": "elfos-22",
-      "name": "Esturión del Valle Velado",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Cauces profundos y estuarios de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
-      "id": "elfos-23",
-      "name": "Anguila de las Raíces",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Afluentes bajo grandes árboles y cuevas inundadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
-      "id": "elfos-24",
-      "name": "Salamandra de Agua de Elorian",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Pozas frías bajo cascadas sombreadas de Elorian",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
-      "id": "elfos-25",
-      "name": "Gobio de los Puentes de Er’yelia",
-      "region": "elfos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Bajos de grava y pilares sumergidos de los caminos fluviales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
-    },
-    {
       "id": "amarant-01",
       "name": "Jaguar de la Corteza Negra",
       "region": "amarant",
@@ -1835,6 +1610,348 @@
       "habitatClass": "acuaticas",
       "habitat": "Lagos sombríos bajo cavernas ventiladas de Kargast",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
+    },
+    {
+      "id": "elfos-01",
+      "name": "Ciervo de la Corteza Plateada",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques de Aurelith y árboles antiguos de Fallenor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-02",
+      "name": "Gamo de las Praderas de Galanor",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas despejadas y setos de Galanor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-03",
+      "name": "Corza del Alba de Rhori’len",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Jardines antiguos, colinas y valles resguardados de la capital",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-04",
+      "name": "Marta de Eledhyn",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales maduros y copas conectadas por lianas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-05",
+      "name": "Zorro de Fallenor",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Mesetas arboladas y borde de los caminos de Elorian",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-06",
+      "name": "Carnero de Thalindor",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Piedemontes rocosos y praderas alpinas de Isilme",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-07",
+      "name": "Lince del Arco Blanco",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques altos y collados de la Meseta de Fallenor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-08",
+      "name": "Jabalí de los Hayales",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques de haya al pie de Galanor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-09",
+      "name": "Armiño del Paso Nevado",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Valles frescos próximos a Inlyria",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-10",
+      "name": "Tortuga de las Terrazas",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Taludes secos y terrazas soleadas de Fallenor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-11",
+      "name": "Lobo de los Sauces",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Ribazos boscosos y llanos remotos del valle de Ithar’iamil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-12",
+      "name": "Escarabajo de Nácar de Isilme",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelos húmedos de jardines protegidos y robledales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-13",
+      "name": "Liebre del Espejo",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas bajas de Galathir y prados con rocío matinal",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-14",
+      "name": "Gato de los Sauces de Sylvanis",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques ribereños y jardines no habitados de Sylvanis",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-26",
+      "name": "Sarrio de los Farallones de Fallenor",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Repisas de la Meseta de Fallenor y laderas próximas a Salones Dorados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-27",
+      "name": "Zorro Níveo de Inlyria",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pinares fríos y neveros periféricos de Inlyria",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-28",
+      "name": "Buey Almizclero de los Pasos Altos",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pastos pedregosos entre Galanor y las cumbres septentrionales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-29",
+      "name": "Tejón de los Sauces Claros",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Taludes de arroyos de Sylvanis y márgenes del valle de Ithar’iamil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-30",
+      "name": "Ardilla de la Corteza Azul",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Robledales de Aurelith y árboles antiguos de Elorian",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-31",
+      "name": "Gato Montés de Galathir",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques bajos y roquedos de Galathir",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-32",
+      "name": "Escarabajo del Roble de la Voz",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Árboles muertos de los bosques custodios de Isilme",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+    },
+    {
+      "id": "elfos-15",
+      "name": "Águila de Galanor",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Riscos abiertos que dominan las praderas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-16",
+      "name": "Halcón de los Balcones de Rhori’len",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Torres altas y acantilados cercanos a Rhori’len",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-17",
+      "name": "Lechuza de las Vidrieras",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Bosques viejos y edificios abandonados de Isilme",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-18",
+      "name": "Abeja Dorada de Aurelith",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Jardines y praderas floridas de Aurelith",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-19",
+      "name": "Luciérnaga de la Voz",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Bosques húmedos de baja altura próximos a archivos de Isilme",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-33",
+      "name": "Azor de los Arcos de Ithar’iamil",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Galerías forestales y pasos sobre los ríos de Ithar’iamil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-34",
+      "name": "Martín Pescador de Er’yelia",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Canales limpios y orillas escarpadas de Er’yelia",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-35",
+      "name": "Mariposa Cometa de Sylvanis",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Claros floridos y jardines sombreados de Sylvanis",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+    },
+    {
+      "id": "elfos-20",
+      "name": "Trucha de Cristal de Thalindor",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Arroyos helados de montaña y surgencias de grava",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-21",
+      "name": "Nutria de la Plata de Ithar’iamil",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos boscosos y lagunas interiores del valle",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-22",
+      "name": "Esturión del Valle Velado",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Cauces profundos y estuarios de Ithar’iamil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-23",
+      "name": "Anguila de las Raíces",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Afluentes bajo grandes árboles y cuevas inundadas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-24",
+      "name": "Salamandra de Agua de Elorian",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas frías bajo cascadas sombreadas de Elorian",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-25",
+      "name": "Gobio de los Puentes de Er’yelia",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bajos de grava y pilares sumergidos de los caminos fluviales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-36",
+      "name": "Carpa de las Terrazas de Aurelith",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Estanques conectados a arroyos de los jardines de Aurelith",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-37",
+      "name": "Cangrejo del Estuario de Calad",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bajos salobres y piedras de Bahía Calad",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+    },
+    {
+      "id": "elfos-38",
+      "name": "Tritón de la Laguna de Baelwyn",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagunas boscosas y pozas de agua limpia cerca de Baelwyn",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
     }
   ]
 }
