@@ -1,0 +1,806 @@
+{
+  "region": "humanos",
+  "volume": 3,
+  "title": "Ávalon · Bestiario de los Humanos · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "Ávalon alberga paisajes extensos y muy distintos: bosques húmedos, praderas cerealistas, riberas y lagos, acantilados brumosos e islas de origen volcánico. El predominio de herbívoros en los valles se debe a sus pastos y a la ganadería humana; no constituye una fauna uniforme en todos los ducados.",
+    "Tomo III · Fauna acuáticos. Los organismos acuáticos dependen de agua dulce o salada concreta; los anfibios se clasifican según el tiempo y la función de su vida sumergida.",
+    "Los apuntes de guardabosques, caballerizos y pilotos de Ávalon reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "humanos-28",
+      "number": 28,
+      "name": "Trucha de Reeve",
+      "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/28.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Afluentes fríos del río Reeve"
+        ],
+        [
+          "DIETA",
+          "larvas y pequeños crustáceos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo moteado y cola firme de corriente"
+        ],
+        [
+          "PRESENCIA",
+          "Común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Saltos en las pozas transparentes. En afluentes fríos del río reeve, quien viaje sin prisa puede descubrir al trucha de reeve y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo moteado y cola firme de corriente. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a afluentes fríos del río reeve. Se alimenta de larvas y pequeños crustáceos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Remonta tramos rápidos durante desove. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Saltos en las pozas transparentes. Su presencia es común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Saltos en las pozas transparentes. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-29",
+      "number": 29,
+      "name": "Salmón del Lago Verde",
+      "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/29.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Ríos que comunican con Lago Verde"
+        ],
+        [
+          "DIETA",
+          "peces pequeños y crustáceos en fase adulta"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Flancos plateados y músculo de fuerte natación"
+        ],
+        [
+          "PRESENCIA",
+          "Estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Saltos junto a cascadas y escamas en grava. En ríos que comunican con lago verde, quien viaje sin prisa puede descubrir al salmón del lago verde y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Flancos plateados y músculo de fuerte natación. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a ríos que comunican con lago verde. Se alimenta de peces pequeños y crustáceos en fase adulta y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Viaja entre lago y ríos según estación, evitando grandes presas artificiales. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Saltos junto a cascadas y escamas en grava. Su presencia es estacional; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Saltos junto a cascadas y escamas en grava. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-30",
+      "number": 30,
+      "name": "Lamprea del Río Hylain",
+      "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/humanos/criaturas/30.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez de cuerpo alargado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Cauces lentos y tramo bajo del Hylain"
+        ],
+        [
+          "DIETA",
+          "residuos orgánicos en fase larvaria; sangre de peces en adultos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Boca circular de fijación y cuerpo sin escamas"
+        ],
+        [
+          "PRESENCIA",
+          "Local"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas heridas redondas en peces grandes. En cauces lentos y tramo bajo del hylain, quien viaje sin prisa puede descubrir al lamprea del río hylain y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Boca circular de fijación y cuerpo sin escamas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a cauces lentos y tramo bajo del hylain. Se alimenta de residuos orgánicos en fase larvaria; sangre de peces en adultos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Remonta río para reproducirse en gravas profundas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas heridas redondas en peces grandes. Su presencia es local; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pequeñas heridas redondas en peces grandes. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-31",
+      "number": 31,
+      "name": "Carpa del Lago Verde",
+      "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/31.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Ensenadas quietas y canales del Lago Verde"
+        ],
+        [
+          "DIETA",
+          "algas, larvas y raíces sumergidas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas bronce y barbillas cortas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Nubes de sedimento en orillas someras. En ensenadas quietas y canales del lago verde, quien viaje sin prisa puede descubrir al carpa del lago verde y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Escamas bronce y barbillas cortas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a ensenadas quietas y canales del lago verde. Se alimenta de algas, larvas y raíces sumergidas y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forma bancos en aguas templadas y remueve fango. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Nubes de sedimento en orillas someras. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Nubes de sedimento en orillas someras. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-32",
+      "number": 32,
+      "name": "Esturión de los Muelles Viejos",
+      "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/32.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Estuario profundo y grandes ríos de Ávalon"
+        ],
+        [
+          "DIETA",
+          "moluscos y gusanos de fondo"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Placas óseas dorsales y hocico inferior"
+        ],
+        [
+          "PRESENCIA",
+          "Muy raro"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos en fondos blandos de río. En estuario profundo y grandes ríos de ávalon, quien viaje sin prisa puede descubrir al esturión de los muelles viejos y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Placas óseas dorsales y hocico inferior. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a estuario profundo y grandes ríos de ávalon. Se alimenta de moluscos y gusanos de fondo y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Crecimiento lento y migración anual de desove. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos en fondos blandos de río. Su presencia es muy raro; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Surcos en fondos blandos de río. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-33",
+      "number": 33,
+      "name": "Anguila del Zafiro Sur",
+      "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/humanos/criaturas/33.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez de cuerpo alargado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Canales salobres y costas de Puerto de la Luna"
+        ],
+        [
+          "DIETA",
+          "cangrejos y peces pequeños"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo fuerte, piel mucosa y ojos adaptados a poca luz"
+        ],
+        [
+          "PRESENCIA",
+          "Común en estuarios"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos entre piedras bajo muelles. En canales salobres y costas de puerto de la luna, quien viaje sin prisa puede descubrir al anguila del zafiro sur y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo fuerte, piel mucosa y ojos adaptados a poca luz. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a canales salobres y costas de puerto de la luna. Se alimenta de cangrejos y peces pequeños y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia de día en escolleras y sale por la noche. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos entre piedras bajo muelles. Su presencia es común en estuarios; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Surcos entre piedras bajo muelles. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-34",
+      "number": 34,
+      "name": "Pulpo de Puerto del Sol",
+      "subtitle": "cefalópodo · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "octopus",
+      "image": "assets/bestiario/humanos/criaturas/34.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cefalópodo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Arrecifes rocosos y paredes sumergidas de Isla Zafiro"
+        ],
+        [
+          "DIETA",
+          "cangrejos y bivalvos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Ocho brazos con ventosas y coloración camuflada"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Conchas acumuladas frente a una sola roca. En arrecifes rocosos y paredes sumergidas de isla zafiro, quien viaje sin prisa puede descubrir al pulpo de puerto del sol y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Ocho brazos con ventosas y coloración camuflada. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a arrecifes rocosos y paredes sumergidas de isla zafiro. Se alimenta de cangrejos y bivalvos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Permanece oculto en grietas y usa conchas como refugio. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Conchas acumuladas frente a una sola roca. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Conchas acumuladas frente a una sola roca. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-35",
+      "number": 35,
+      "name": "Delfín de Puerto de la Luna",
+      "subtitle": "cetáceo · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "dolphin",
+      "image": "assets/bestiario/humanos/criaturas/35.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cetáceo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Aguas abiertas y rutas costeras de Isla Zafiro"
+        ],
+        [
+          "DIETA",
+          "peces de cardumen y calamares"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Lomo gris azulado y aleta dorsal curvada"
+        ],
+        [
+          "PRESENCIA",
+          "Estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Aletas a intervalos regulares cerca de barcos. En aguas abiertas y rutas costeras de isla zafiro, quien viaje sin prisa puede descubrir al delfín de puerto de la luna y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Lomo gris azulado y aleta dorsal curvada. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a aguas abiertas y rutas costeras de isla zafiro. Se alimenta de peces de cardumen y calamares y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Viaja en grupos familiares y cambia de ruta con cardúmenes. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Aletas a intervalos regulares cerca de barcos. Su presencia es estacional; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Aletas a intervalos regulares cerca de barcos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-36",
+      "number": 36,
+      "name": "Cangrejo del Estrecho Almíbar",
+      "subtitle": "crustáceo · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crab",
+      "image": "assets/bestiario/humanos/criaturas/36.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "crustáceo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas intermareales y piedras de la costa sur de Zafiro"
+        ],
+        [
+          "DIETA",
+          "algas, restos y moluscos pequeños"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pinzas asimétricas y caparazón ocre duro"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Exuvias y montículos de arena junto a charcas. En pozas intermareales y piedras de la costa sur de zafiro, quien viaje sin prisa puede descubrir al cangrejo del estrecho almíbar y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pinzas asimétricas y caparazón ocre duro. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a pozas intermareales y piedras de la costa sur de zafiro. Se alimenta de algas, restos y moluscos pequeños y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se oculta bajo rocas al subir la marea. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Exuvias y montículos de arena junto a charcas. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Exuvias y montículos de arena junto a charcas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    }
+  ]
+}

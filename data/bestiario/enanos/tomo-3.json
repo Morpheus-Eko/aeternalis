@@ -1,0 +1,454 @@
+{
+  "region": "enanos",
+  "volume": 3,
+  "title": "Kargast · Bestiario Enano · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "El Reino de Kargast se extiende por cumbres de invierno extremo, macizos rocosos con galerías profundas y valles de montaña templados. La vida subterránea es menos diversa en especies grandes, pero abundan organismos discretos adaptados a fisuras, agua mineral y oscuridad.",
+    "Tomo III · Fauna acuáticos. Los organismos acuáticos dependen de agua dulce o salada concreta; los anfibios se clasifican según el tiempo y la función de su vida sumergida.",
+    "Los apuntes de los guías de Neithem y los maestros de Reddas reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "enanos-19",
+      "number": 19,
+      "name": "Trucha del Valle de Reddas",
+      "subtitle": "pez · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/enanos/criaturas/19.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Ríos fríos de Reddas y pozas de deshielo"
+        ],
+        [
+          "DIETA",
+          "larvas y pequeños peces"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo plateado moteado y cola musculosa"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Salpicaduras en rápidos pequeños. En ríos fríos de reddas y pozas de deshielo, quien viaje sin prisa puede descubrir al trucha del valle de reddas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo plateado moteado y cola musculosa. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a ríos fríos de reddas y pozas de deshielo. Se alimenta de larvas y pequeños peces y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia bajo rocas durante crecidas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Salpicaduras en rápidos pequeños. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Salpicaduras en rápidos pequeños. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-20",
+      "number": 20,
+      "name": "Pez Ciego de Dürnag",
+      "subtitle": "pez cavernícola · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "cavefish",
+      "image": "assets/bestiario/enanos/criaturas/20.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez cavernícola"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Manantiales y lagos subterráneos de Dürnag"
+        ],
+        [
+          "DIETA",
+          "larvas y materia orgánica arrastrada"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Ojos reducidos y piel pálida sin pigmento"
+        ],
+        [
+          "PRESENCIA",
+          "Muy raro"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Siluetas blancas sobre fondos oscuros. En manantiales y lagos subterráneos de dürnag, quien viaje sin prisa puede descubrir al pez ciego de dürnag y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Ojos reducidos y piel pálida sin pigmento. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a manantiales y lagos subterráneos de dürnag. Se alimenta de larvas y materia orgánica arrastrada y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Nada lentamente siguiendo vibraciones del agua. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Siluetas blancas sobre fondos oscuros. Su presencia es muy raro; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Siluetas blancas sobre fondos oscuros. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-21",
+      "number": 21,
+      "name": "Cangrejo del Manantial Vorhel",
+      "subtitle": "crustáceo · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crab",
+      "image": "assets/bestiario/enanos/criaturas/21.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "crustáceo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Agua mineral de pozas y canales de Las Rocas"
+        ],
+        [
+          "DIETA",
+          "algas y larvas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Caparazón pequeño de tono ceniza y pinzas finas"
+        ],
+        [
+          "PRESENCIA",
+          "Local"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Exuvias claras bajo pedruscos mojados. En agua mineral de pozas y canales de las rocas, quien viaje sin prisa puede descubrir al cangrejo del manantial vorhel y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón pequeño de tono ceniza y pinzas finas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a agua mineral de pozas y canales de las rocas. Se alimenta de algas y larvas y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia bajo piedra y pasa la mayor parte del tiempo sumergido. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Exuvias claras bajo pedruscos mojados. Su presencia es local; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Exuvias claras bajo pedruscos mojados. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-22",
+      "number": 22,
+      "name": "Anguila de la Veta Azul",
+      "subtitle": "pez de cuerpo alargado · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/enanos/criaturas/22.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez de cuerpo alargado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Corrientes subterráneas conectadas al Valle de Reddas"
+        ],
+        [
+          "DIETA",
+          "crustáceos diminutos y peces jóvenes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo flexible con manchas azules tenues"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Ondas de sedimento en pozas sin luz. En corrientes subterráneas conectadas al valle de reddas, quien viaje sin prisa puede descubrir al anguila de la veta azul y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo flexible con manchas azules tenues. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a corrientes subterráneas conectadas al valle de reddas. Se alimenta de crustáceos diminutos y peces jóvenes y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Busca grietas inundadas sin salir a galerías secas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Ondas de sedimento en pozas sin luz. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Ondas de sedimento en pozas sin luz. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-23",
+      "number": 23,
+      "name": "Tritón del Lago de Piedra",
+      "subtitle": "anfibio · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/enanos/criaturas/23.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "anfibio"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Lagos sombríos bajo cavernas ventiladas de Kargast"
+        ],
+        [
+          "DIETA",
+          "larvas acuáticas y pequeños crustáceos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cola aplanada y piel moteada de gris oscuro"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huevos bajo piedras y pequeñas huellas en limo. En lagos sombríos bajo cavernas ventiladas de kargast, quien viaje sin prisa puede descubrir al tritón del lago de piedra y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cola aplanada y piel moteada de gris oscuro. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a lagos sombríos bajo cavernas ventiladas de kargast. Se alimenta de larvas acuáticas y pequeños crustáceos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Vive sumergido casi todo el año y sale brevemente a roca durante el celo. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huevos bajo piedras y pequeñas huellas en limo. Su presencia es escaso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huevos bajo piedras y pequeñas huellas en limo. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    }
+  ]
+}

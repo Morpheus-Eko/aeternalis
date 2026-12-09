@@ -1,0 +1,366 @@
+{
+  "region": "enanos",
+  "volume": 2,
+  "title": "Kargast · Bestiario Enano · Aéreos",
+  "habitatClass": "aereas",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "El Reino de Kargast se extiende por cumbres de invierno extremo, macizos rocosos con galerías profundas y valles de montaña templados. La vida subterránea es menos diversa en especies grandes, pero abundan organismos discretos adaptados a fisuras, agua mineral y oscuridad.",
+    "Tomo II · Fauna aéreos. Los registros de las especies aéreas distinguen nidificación, presas y corrientes; un cielo compartido no significa una única población.",
+    "Los apuntes de los guías de Neithem y los maestros de Reddas reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "enanos-15",
+      "number": 15,
+      "name": "Buitre del Valle de Reddas",
+      "subtitle": "ave rapaz · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/enanos/criaturas/15.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Riscos elevados sobre el valle fértil"
+        ],
+        [
+          "DIETA",
+          "carroña y restos de ungulados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Alas anchas de planeo y cuello parcialmente desnudo"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Plumas pardas junto a huesos. En riscos elevados sobre el valle fértil, quien viaje sin prisa puede descubrir al buitre del valle de reddas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Alas anchas de planeo y cuello parcialmente desnudo. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a riscos elevados sobre el valle fértil. Se alimenta de carroña y restos de ungulados y su abundancia cambia con la disponibilidad de estos recursos. El uso de corrientes, perchas o vuelos de búsqueda determina su vida, aunque repose o anide sobre tierra firme."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Busca térmicas y nidifica en cornisas inaccesibles. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Plumas pardas junto a huesos. Su presencia es escaso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Plumas pardas junto a huesos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-16",
+      "number": 16,
+      "name": "Vencejo de Las Rocas",
+      "subtitle": "ave insectívora · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "swift",
+      "image": "assets/bestiario/enanos/criaturas/16.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave insectívora"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Paredes abruptas de Vruhm y Vallepiedra"
+        ],
+        [
+          "DIETA",
+          "mosquitos y pequeños insectos del aire"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Alas falcadas y patas diminutas"
+        ],
+        [
+          "PRESENCIA",
+          "Estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Chillidos bajo puentes de piedra al atardecer. En paredes abruptas de vruhm y vallepiedra, quien viaje sin prisa puede descubrir al vencejo de las rocas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Alas falcadas y patas diminutas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a paredes abruptas de vruhm y vallepiedra. Se alimenta de mosquitos y pequeños insectos del aire y su abundancia cambia con la disponibilidad de estos recursos. El uso de corrientes, perchas o vuelos de búsqueda determina su vida, aunque repose o anide sobre tierra firme."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Pasa casi todo el día en vuelo y anida en rendijas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Chillidos bajo puentes de piedra al atardecer. Su presencia es estacional; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Chillidos bajo puentes de piedra al atardecer. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-17",
+      "number": 17,
+      "name": "Murciélago de las Galerías de Dürnag",
+      "subtitle": "quiróptero · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bat",
+      "image": "assets/bestiario/enanos/criaturas/17.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "quiróptero"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Cavernas húmedas con entradas ventiladas"
+        ],
+        [
+          "DIETA",
+          "polillas e insectos voladores"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Oído fino y alas cortas para maniobrar en pasajes"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en cavernas sanas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Guano seco bajo grietas altas. En cavernas húmedas con entradas ventiladas, quien viaje sin prisa puede descubrir al murciélago de las galerías de dürnag y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Oído fino y alas cortas para maniobrar en pasajes. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a cavernas húmedas con entradas ventiladas. Se alimenta de polillas e insectos voladores y su abundancia cambia con la disponibilidad de estos recursos. El uso de corrientes, perchas o vuelos de búsqueda determina su vida, aunque repose o anide sobre tierra firme."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forma pequeñas colonias en bóvedas y sale de noche. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Guano seco bajo grietas altas. Su presencia es habitual en cavernas sanas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Guano seco bajo grietas altas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-18",
+      "number": 18,
+      "name": "Cuervo de Rhoslekk",
+      "subtitle": "córvido · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raven",
+      "image": "assets/bestiario/enanos/criaturas/18.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "córvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Roquedos y torres mineras de Rhoslekk"
+        ],
+        [
+          "DIETA",
+          "carroña, frutos secos e insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pico fuerte y cola en cuña"
+        ],
+        [
+          "PRESENCIA",
+          "Común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Llamadas graves y plumas negras sobre canteras. En roquedos y torres mineras de rhoslekk, quien viaje sin prisa puede descubrir al cuervo de rhoslekk y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pico fuerte y cola en cuña. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a roquedos y torres mineras de rhoslekk. Se alimenta de carroña, frutos secos e insectos y su abundancia cambia con la disponibilidad de estos recursos. El uso de corrientes, perchas o vuelos de búsqueda determina su vida, aunque repose o anide sobre tierra firme."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Parejas vigilantes reutilizan el mismo nido año tras año. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Llamadas graves y plumas negras sobre canteras. Su presencia es común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Llamadas graves y plumas negras sobre canteras. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    }
+  ]
+}

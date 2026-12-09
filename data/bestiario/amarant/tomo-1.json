@@ -1,0 +1,1334 @@
+{
+  "region": "amarant",
+  "volume": 1,
+  "title": "Elenya · Bestiario Amarant · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "El Verdanteyl suroriental combina las selvas cálidas del Infierno Verde, barrancos de lluvia intensa, riberas profundas, estuarios y el litoral de Punta Veneno. Esta fauna pertenece a un medio diverso, pero no todo animal grande puede ocupar cada claro de la selva.",
+    "Tomo I · Fauna terrestres. La fauna terrestre está definida por su predominio sobre suelo firme, no por la incapacidad de atravesar agua.",
+    "Los apuntes de las rastreadoras Surkei y las domadoras Avari reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "amarant-01",
+      "number": 1,
+      "name": "Jaguar de la Corteza Negra",
+      "subtitle": "felino · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "cat",
+      "image": "assets/bestiario/amarant/criaturas/01.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "felino"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Selva alta de Veridia y umbrías del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "pecaríes y pequeños ungulados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Rosetas oscuras casi invisibles sobre pelaje bronce húmedo"
+        ],
+        [
+          "PRESENCIA",
+          "Raro, depredador territorial"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Garras profundas en corteza y huellas redondas sin uñas. En selva alta de veridia y umbrías del infierno verde, quien viaje sin prisa puede descubrir al jaguar de la corteza negra y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Rosetas oscuras casi invisibles sobre pelaje bronce húmedo. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a selva alta de veridia y umbrías del infierno verde. Se alimenta de pecaríes y pequeños ungulados y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Acecha a solas y evita los puestos de las guardianas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Garras profundas en corteza y huellas redondas sin uñas. Su presencia es raro, depredador territorial; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Garras profundas en corteza y huellas redondas sin uñas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-02",
+      "number": 2,
+      "name": "Tapir de las Raíces Rojas",
+      "subtitle": "tapírido · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "tapir",
+      "image": "assets/bestiario/amarant/criaturas/02.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "tapírido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosques inundables próximos a Ris’Veridan"
+        ],
+        [
+          "DIETA",
+          "hojas, frutos y plantas palustres"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico corto prensil y piel gruesa de color tierra rojiza"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en cauces tranquilos"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Paso ancho sobre barro y frutas mordidas. En bosques inundables próximos a ris’veridan, quien viaje sin prisa puede descubrir al tapir de las raíces rojas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Hocico corto prensil y piel gruesa de color tierra rojiza. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a bosques inundables próximos a ris’veridan. Se alimenta de hojas, frutos y plantas palustres y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Abre senderos entre raíces y deja semillas en claros húmedos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Paso ancho sobre barro y frutas mordidas. Su presencia es habitual en cauces tranquilos; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Paso ancho sobre barro y frutas mordidas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-03",
+      "number": 3,
+      "name": "Pecarí de la Punta Veneno",
+      "subtitle": "súido · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "boar",
+      "image": "assets/bestiario/amarant/criaturas/03.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "súido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Linderos de manglar y bosques de Punta Veneno"
+        ],
+        [
+          "DIETA",
+          "raíces, frutos caídos y pequeños invertebrados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo macizo y cerdas impermeables con banda pálida"
+        ],
+        [
+          "PRESENCIA",
+          "Numeroso en parcelas aisladas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras, olor almizclado y huellas agrupadas. En linderos de manglar y bosques de punta veneno, quien viaje sin prisa puede descubrir al pecarí de la punta veneno y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo macizo y cerdas impermeables con banda pálida. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a linderos de manglar y bosques de punta veneno. Se alimenta de raíces, frutos caídos y pequeños invertebrados y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Viaja en piaras compactas que se repliegan ante inundaciones. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras, olor almizclado y huellas agrupadas. Su presencia es numeroso en parcelas aisladas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Hozaduras, olor almizclado y huellas agrupadas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-04",
+      "number": 4,
+      "name": "Carpincho de los Bajíos",
+      "subtitle": "gran roedor · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "capybara",
+      "image": "assets/bestiario/amarant/criaturas/04.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "gran roedor"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Orillas de los ríos lentos y claros inundados de Avari"
+        ],
+        [
+          "DIETA",
+          "gramíneas de ribera y juncos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo barrilado, dedos parcialmente palmeados y ojos altos"
+        ],
+        [
+          "PRESENCIA",
+          "Común en humedales"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Herbazales recortados y senderos de entrada al agua. En orillas de los ríos lentos y claros inundados de avari, quien viaje sin prisa puede descubrir al carpincho de los bajíos y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo barrilado, dedos parcialmente palmeados y ojos altos. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a orillas de los ríos lentos y claros inundados de avari. Se alimenta de gramíneas de ribera y juncos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Pasta en grupos al crepúsculo y se sumerge ante depredadores. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Herbazales recortados y senderos de entrada al agua. Su presencia es común en humedales; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Herbazales recortados y senderos de entrada al agua. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-05",
+      "number": 5,
+      "name": "Mono Aullador del Dosel",
+      "subtitle": "primate · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "monkey",
+      "image": "assets/bestiario/amarant/criaturas/05.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "primate"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Copas de los grandes árboles del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "hojas, frutos y brotes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Garganta resonante y cola prensil de extremidad desnuda"
+        ],
+        [
+          "PRESENCIA",
+          "Frecuente en selva conservada"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Llamadas largas sobre las copas y cáscaras de fruta. En copas de los grandes árboles del infierno verde, quien viaje sin prisa puede descubrir al mono aullador del dosel y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Garganta resonante y cola prensil de extremidad desnuda. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a copas de los grandes árboles del infierno verde. Se alimenta de hojas, frutos y brotes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Familias pequeñas se anuncian al amanecer y casi nunca pisan el suelo. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Llamadas largas sobre las copas y cáscaras de fruta. Su presencia es frecuente en selva conservada; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Llamadas largas sobre las copas y cáscaras de fruta. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-06",
+      "number": 6,
+      "name": "Armadillo de Raíz de Hierro",
+      "subtitle": "mamífero acorazado · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "armadillo",
+      "image": "assets/bestiario/amarant/criaturas/06.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mamífero acorazado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Taludes de terra firme y bosques menos inundables"
+        ],
+        [
+          "DIETA",
+          "hormigas, termitas y larvas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Placas articuladas de tono cobre y uñas excavadoras"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeños pozos en hormigueros y huecos bajo troncos. En taludes de terra firme y bosques menos inundables, quien viaje sin prisa puede descubrir al armadillo de raíz de hierro y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Placas articuladas de tono cobre y uñas excavadoras. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a taludes de terra firme y bosques menos inundables. Se alimenta de hormigas, termitas y larvas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia en madrigueras secas y recorre caminos de noche. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeños pozos en hormigueros y huecos bajo troncos. Su presencia es disperso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pequeños pozos en hormigueros y huecos bajo troncos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-07",
+      "number": 7,
+      "name": "Corzo de las Brumas Cálidas",
+      "subtitle": "cérvido · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/amarant/criaturas/07.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Claros de bosque y herbazales junto a Loth’Veridan"
+        ],
+        [
+          "DIETA",
+          "hierbas, hojas tiernas y frutos caídos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje pardo rojizo y pezuñas abiertas sobre barro"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas menudas y ramas bajas descortezadas. En claros de bosque y herbazales junto a loth’veridan, quien viaje sin prisa puede descubrir al corzo de las brumas cálidas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje pardo rojizo y pezuñas abiertas sobre barro. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a claros de bosque y herbazales junto a loth’veridan. Se alimenta de hierbas, hojas tiernas y frutos caídos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras conducen grupos reducidos y se ocultan cuando pasan patrullas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas menudas y ramas bajas descortezadas. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pezuñas menudas y ramas bajas descortezadas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-08",
+      "number": 8,
+      "name": "Rana de Corteza Esmeralda",
+      "subtitle": "anfibio de dosel · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "frog",
+      "image": "assets/bestiario/amarant/criaturas/08.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "anfibio de dosel"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Troncos húmedos de selva y jardines abandonados"
+        ],
+        [
+          "DIETA",
+          "mosquitos y escarabajos diminutos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Discos adhesivos en dedos y piel verde moteada que imita musgo"
+        ],
+        [
+          "PRESENCIA",
+          "Localmente numerosa"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huevos sobre hojas colgantes y cantos breves en lluvia. En troncos húmedos de selva y jardines abandonados, quien viaje sin prisa puede descubrir al rana de corteza esmeralda y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Discos adhesivos en dedos y piel verde moteada que imita musgo. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a troncos húmedos de selva y jardines abandonados. Se alimenta de mosquitos y escarabajos diminutos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Descansa sobre hojas durante el día; desciende a charcas estacionales para criar. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huevos sobre hojas colgantes y cantos breves en lluvia. Su presencia es localmente numerosa; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huevos sobre hojas colgantes y cantos breves en lluvia. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-09",
+      "number": 9,
+      "name": "Víbora de la Hoja Dormida",
+      "subtitle": "reptil · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "snake",
+      "image": "assets/bestiario/amarant/criaturas/09.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "reptil"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Hojarasca y raíces de selva cálida del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "roedores y anfibios terrestres"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas oliva en zigzag y cabeza ancha que rompe la silueta"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa y venenosa"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Ondulaciones cortas sobre suelo seco y muda en raíces. En hojarasca y raíces de selva cálida del infierno verde, quien viaje sin prisa puede descubrir al víbora de la hoja dormida y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Escamas oliva en zigzag y cabeza ancha que rompe la silueta. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a hojarasca y raíces de selva cálida del infierno verde. Se alimenta de roedores y anfibios terrestres y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Acecha inmóvil entre hojas; no persigue a exploradoras. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Ondulaciones cortas sobre suelo seco y muda en raíces. Su presencia es escasa y venenosa; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Ondulaciones cortas sobre suelo seco y muda en raíces. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-10",
+      "number": 10,
+      "name": "Hormiga de los Puentes de Liana",
+      "subtitle": "insecto social · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ant",
+      "image": "assets/bestiario/amarant/criaturas/10.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "insecto social"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Suelos altos y raíces colgantes de Avari"
+        ],
+        [
+          "DIETA",
+          "restos vegetales, hongos y pequeños artrópodos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Mandíbulas grandes y cuerpo rojo oscuro resistente a humedad"
+        ],
+        [
+          "PRESENCIA",
+          "Común en colonias puntuales"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Puentes vivos de hormigas sobre arroyuelos. En suelos altos y raíces colgantes de avari, quien viaje sin prisa puede descubrir al hormiga de los puentes de liana y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Mandíbulas grandes y cuerpo rojo oscuro resistente a humedad. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a suelos altos y raíces colgantes de avari. Se alimenta de restos vegetales, hongos y pequeños artrópodos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Construye caminos elevados de hojas y transporta alimento en largas columnas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Puentes vivos de hormigas sobre arroyuelos. Su presencia es común en colonias puntuales; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Puentes vivos de hormigas sobre arroyuelos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-11",
+      "number": 11,
+      "name": "Mariposa de Cobre de Alandra",
+      "subtitle": "lepidóptero · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "butterfly",
+      "image": "assets/bestiario/amarant/criaturas/11.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "lepidóptero"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Claros de floración y riberas soleadas de Alandra"
+        ],
+        [
+          "DIETA",
+          "néctar y sales de suelos húmedos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Alas cobrizas con ocelos que disuaden aves"
+        ],
+        [
+          "PRESENCIA",
+          "Estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Alas caídas en pozas minerales y huevos bajo hojas. En claros de floración y riberas soleadas de alandra, quien viaje sin prisa puede descubrir al mariposa de cobre de alandra y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Alas cobrizas con ocelos que disuaden aves. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a claros de floración y riberas soleadas de alandra. Se alimenta de néctar y sales de suelos húmedos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos vuelan sobre claros; las orugas comen hojas de arbustos locales. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Alas caídas en pozas minerales y huevos bajo hojas. Su presencia es estacional; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Alas caídas en pozas minerales y huevos bajo hojas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-12",
+      "number": 12,
+      "name": "Culebra Liana de Zytheria",
+      "subtitle": "reptil · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "snake",
+      "image": "assets/bestiario/amarant/criaturas/12.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "reptil"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Dosel bajo y senderos húmedos de Guardia Zytheria"
+        ],
+        [
+          "DIETA",
+          "lagartos y pequeñas aves"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo delgado verde gris y cola fuerte para sujetar ramas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual lejos de patrullas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Escamas desprendidas en horquetas estrechas. En dosel bajo y senderos húmedos de guardia zytheria, quien viaje sin prisa puede descubrir al culebra liana de zytheria y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo delgado verde gris y cola fuerte para sujetar ramas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a dosel bajo y senderos húmedos de guardia zytheria. Se alimenta de lagartos y pequeñas aves y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se mueve principalmente entre lianas, bajando al suelo para mudar. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Escamas desprendidas en horquetas estrechas. Su presencia es habitual lejos de patrullas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Escamas desprendidas en horquetas estrechas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-13",
+      "number": 13,
+      "name": "Oso Hormiguero de los Estoraques",
+      "subtitle": "mamífero insectívoro · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "anteater",
+      "image": "assets/bestiario/amarant/criaturas/13.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mamífero insectívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Suelos firmes junto a termiteros del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "termitas y hormigas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico alargado, lengua pegajosa y garras capaces de abrir madera dura"
+        ],
+        [
+          "PRESENCIA",
+          "Raro"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Termiteros abiertos con cortes estrechos y huellas de garras. En suelos firmes junto a termiteros del infierno verde, quien viaje sin prisa puede descubrir al oso hormiguero de los estoraques y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Hocico alargado, lengua pegajosa y garras capaces de abrir madera dura. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a suelos firmes junto a termiteros del infierno verde. Se alimenta de termitas y hormigas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Recorre grandes distancias en solitario y evita nidos de felinos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Termiteros abiertos con cortes estrechos y huellas de garras. Su presencia es raro; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Termiteros abiertos con cortes estrechos y huellas de garras. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-14",
+      "number": 14,
+      "name": "Tarántula de la Raíz Tinta",
+      "subtitle": "arácnido · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "spider",
+      "image": "assets/bestiario/amarant/criaturas/14.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "arácnido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Suelos húmedos bajo raíces huecas de Veridia"
+        ],
+        [
+          "DIETA",
+          "insectos, pequeños roedores y lagartijas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelo oscuro repelente de agua y colmillos de corto alcance"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Boca de madriguera tapizada de seda y restos de alas. En suelos húmedos bajo raíces huecas de veridia, quien viaje sin prisa puede descubrir al tarántula de la raíz tinta y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelo oscuro repelente de agua y colmillos de corto alcance. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a suelos húmedos bajo raíces huecas de veridia. Se alimenta de insectos, pequeños roedores y lagartijas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Permanece en su túnel y sale a cazar con el crepúsculo. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Boca de madriguera tapizada de seda y restos de alas. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Boca de madriguera tapizada de seda y restos de alas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-15",
+      "number": 15,
+      "name": "Escarabajo Coraza de Surkei",
+      "subtitle": "coleóptero · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "beetle",
+      "image": "assets/bestiario/amarant/criaturas/15.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "coleóptero"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Troncos caídos y claros de selva de Punta Veneno"
+        ],
+        [
+          "DIETA",
+          "madera podrida y hongos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Élitros duros de bronce verdoso y mandíbula de excavador"
+        ],
+        [
+          "PRESENCIA",
+          "Común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Túneles anchos en madera húmeda y serrín oscuro. En troncos caídos y claros de selva de punta veneno, quien viaje sin prisa puede descubrir al escarabajo coraza de surkei y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Élitros duros de bronce verdoso y mandíbula de excavador. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a troncos caídos y claros de selva de punta veneno. Se alimenta de madera podrida y hongos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Las larvas reciclan troncos y los adultos emergen tras tormentas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Túneles anchos en madera húmeda y serrín oscuro. Su presencia es común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Túneles anchos en madera húmeda y serrín oscuro. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    }
+  ]
+}

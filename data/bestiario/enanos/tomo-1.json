@@ -1,0 +1,1246 @@
+{
+  "region": "enanos",
+  "volume": 1,
+  "title": "Kargast · Bestiario Enano · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "El Reino de Kargast se extiende por cumbres de invierno extremo, macizos rocosos con galerías profundas y valles de montaña templados. La vida subterránea es menos diversa en especies grandes, pero abundan organismos discretos adaptados a fisuras, agua mineral y oscuridad.",
+    "Tomo I · Fauna terrestres. La fauna terrestre está definida por su predominio sobre suelo firme, no por la incapacidad de atravesar agua.",
+    "Los apuntes de los guías de Neithem y los maestros de Reddas reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "enanos-01",
+      "number": 1,
+      "name": "Cabra Escarpada de Neithem",
+      "subtitle": "caprino · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "goat",
+      "image": "assets/bestiario/enanos/criaturas/01.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "caprino"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Riscos de las Sierras de Neithem"
+        ],
+        [
+          "DIETA",
+          "líquenes y matorrales alpinos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pezuñas duras con borde flexible y cuernos curvados"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en altura"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas hendidas en nieve dura. En riscos de las sierras de neithem, quien viaje sin prisa puede descubrir al cabra escarpada de neithem y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas duras con borde flexible y cuernos curvados. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a riscos de las sierras de neithem. Se alimenta de líquenes y matorrales alpinos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Grupos pequeños buscan sol sobre cornisas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas hendidas en nieve dura. Su presencia es habitual en altura; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas hendidas en nieve dura. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-02",
+      "number": 2,
+      "name": "Craneopiedra de Rinnos",
+      "subtitle": "herbívoro de cráneo reforzado · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "beast",
+      "image": "assets/bestiario/enanos/criaturas/02.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "herbívoro de cráneo reforzado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Terrazas secas y canteras del Valle de Reddas"
+        ],
+        [
+          "DIETA",
+          "hierbas duras, arbustos y brotes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Gran herbívoro de cráneo óseo engrosado y cuello musculoso"
+        ],
+        [
+          "PRESENCIA",
+          "Común en crianza, escaso salvaje"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos hondos de casco y marcas de fricción del cráneo. En terrazas secas y canteras del valle de reddas, quien viaje sin prisa puede descubrir al craneopiedra de rinnos y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Gran herbívoro de cráneo óseo engrosado y cuello musculoso. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a terrazas secas y canteras del valle de reddas. Se alimenta de hierbas duras, arbustos y brotes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Criadores de Rinnos seleccionan ejemplares mansos para carga; los asilvestrados se reúnen en parejas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos hondos de casco y marcas de fricción del cráneo. Su presencia es común en crianza, escaso salvaje; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Surcos hondos de casco y marcas de fricción del cráneo. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-03",
+      "number": 3,
+      "name": "Mula de Pedregal",
+      "subtitle": "équido herbívoro · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "horse",
+      "image": "assets/bestiario/enanos/criaturas/03.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "équido herbívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Senderos de carga entre Reddas y Vruhm"
+        ],
+        [
+          "DIETA",
+          "heno, hierbas resistentes y corteza"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Lomo corto, patas de tendones fuertes y orejas largas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual domesticada"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas pequeñas de casco y pelo en cercas. En senderos de carga entre reddas y vruhm, quien viaje sin prisa puede descubrir al mula de pedregal y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Lomo corto, patas de tendones fuertes y orejas largas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a senderos de carga entre reddas y vruhm. Se alimenta de heno, hierbas resistentes y corteza y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Animal de arriería criado en rutas enanas, se detiene ante piedra suelta. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas pequeñas de casco y pelo en cercas. Su presencia es habitual domesticada; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas pequeñas de casco y pelo en cercas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-04",
+      "number": 4,
+      "name": "Marmota de Vorhel",
+      "subtitle": "roedor alpino · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "marmot",
+      "image": "assets/bestiario/enanos/criaturas/04.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "roedor alpino"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas rocosas sobre los pasos de Vorhel"
+        ],
+        [
+          "DIETA",
+          "hierbas alpinas y semillas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo macizo con garras excavadoras y pelaje gris"
+        ],
+        [
+          "PRESENCIA",
+          "Localmente numerosa"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Madrigueras junto a pedregales y silbidos agudos. En praderas rocosas sobre los pasos de vorhel, quien viaje sin prisa puede descubrir al marmota de vorhel y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo macizo con garras excavadoras y pelaje gris. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a praderas rocosas sobre los pasos de vorhel. Se alimenta de hierbas alpinas y semillas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forma colonias que silban al detectar rapaces. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Madrigueras junto a pedregales y silbidos agudos. Su presencia es localmente numerosa; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Madrigueras junto a pedregales y silbidos agudos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-05",
+      "number": 5,
+      "name": "Armiño de Dhalgrim",
+      "subtitle": "mustélido · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "weasel",
+      "image": "assets/bestiario/enanos/criaturas/05.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Neveros y matorrales protegidos de Dhalgrim"
+        ],
+        [
+          "DIETA",
+          "topillos y pequeños pájaros"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje que blanquea en invierno y cuerpo flexible"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Saltos cortos entre rocas y huellas minúsculas. En neveros y matorrales protegidos de dhalgrim, quien viaje sin prisa puede descubrir al armiño de dhalgrim y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje que blanquea en invierno y cuerpo flexible. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a neveros y matorrales protegidos de dhalgrim. Se alimenta de topillos y pequeños pájaros y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Caza a solas bajo piedras y almacena presas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Saltos cortos entre rocas y huellas minúsculas. Su presencia es disperso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Saltos cortos entre rocas y huellas minúsculas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-06",
+      "number": 6,
+      "name": "Zorro del Carbón",
+      "subtitle": "cánido · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fox",
+      "image": "assets/bestiario/enanos/criaturas/06.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cánido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Linderos de túneles y valles fríos de Las Rocas"
+        ],
+        [
+          "DIETA",
+          "roedores, aves y fruta"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Manto gris casi negro con vientre claro"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas huellas y plumas bajo roquedos. En linderos de túneles y valles fríos de las rocas, quien viaje sin prisa puede descubrir al zorro del carbón y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Manto gris casi negro con vientre claro. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a linderos de túneles y valles fríos de las rocas. Se alimenta de roedores, aves y fruta y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Anida bajo matorrales y husmea alrededor de depósitos desocupados. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas huellas y plumas bajo roquedos. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pequeñas huellas y plumas bajo roquedos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-07",
+      "number": 7,
+      "name": "Salamandra de Piedra Seca",
+      "subtitle": "anfibio · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/enanos/criaturas/07.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "anfibio"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Galerías húmedas de las montañas y grietas fuera del agua"
+        ],
+        [
+          "DIETA",
+          "larvas terrestres y pequeños insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Piel oscura moteada y capacidad de refugiarse en fisuras mojadas"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Piel mudada junto a grietas y huevos ocultos en charcas. En galerías húmedas de las montañas y grietas fuera del agua, quien viaje sin prisa puede descubrir al salamandra de piedra seca y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Piel oscura moteada y capacidad de refugiarse en fisuras mojadas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a galerías húmedas de las montañas y grietas fuera del agua. Se alimenta de larvas terrestres y pequeños insectos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Vive principalmente en suelo húmedo, solo entra en charcas para reproducirse. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Piel mudada junto a grietas y huevos ocultos en charcas. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Piel mudada junto a grietas y huevos ocultos en charcas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-08",
+      "number": 8,
+      "name": "Escarabajo de la Veta de Cobre",
+      "subtitle": "coleóptero · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "beetle",
+      "image": "assets/bestiario/enanos/criaturas/08.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "coleóptero"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Cavidades minerales y madera de entibación vieja"
+        ],
+        [
+          "DIETA",
+          "hongos y restos de madera húmeda"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Élitros cobrizos que dispersan brillo bajo antorchas"
+        ],
+        [
+          "PRESENCIA",
+          "Común en depósitos"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Túneles ovales y polvillo de madera. En cavidades minerales y madera de entibación vieja, quien viaje sin prisa puede descubrir al escarabajo de la veta de cobre y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Élitros cobrizos que dispersan brillo bajo antorchas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a cavidades minerales y madera de entibación vieja. Se alimenta de hongos y restos de madera húmeda y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Las larvas reciclan tablones abandonados, sin alimentarse de roca. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Túneles ovales y polvillo de madera. Su presencia es común en depósitos; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Túneles ovales y polvillo de madera. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-09",
+      "number": 9,
+      "name": "Araña del Filón",
+      "subtitle": "arácnido · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "spider",
+      "image": "assets/bestiario/enanos/criaturas/09.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "arácnido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Grietas secas y galerías poco transitadas"
+        ],
+        [
+          "DIETA",
+          "insectos de cueva"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Patas largas, ojos reducidos y seda muy resistente"
+        ],
+        [
+          "PRESENCIA",
+          "Local"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Filamentos grises sobre caminos en desuso. En grietas secas y galerías poco transitadas, quien viaje sin prisa puede descubrir al araña del filón y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Patas largas, ojos reducidos y seda muy resistente. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a grietas secas y galerías poco transitadas. Se alimenta de insectos de cueva y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Teje redes horizontales entre hendiduras de la roca. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Filamentos grises sobre caminos en desuso. Su presencia es local; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Filamentos grises sobre caminos en desuso. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-10",
+      "number": 10,
+      "name": "Serpiente de Basalto",
+      "subtitle": "reptil · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "snake",
+      "image": "assets/bestiario/enanos/criaturas/10.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "reptil"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Laderas calentadas por el sol y galerías templadas"
+        ],
+        [
+          "DIETA",
+          "roedores y lagartijas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas mates negras que absorben calor"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Muda pegada a roca caliente. En laderas calentadas por el sol y galerías templadas, quien viaje sin prisa puede descubrir al serpiente de basalto y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Escamas mates negras que absorben calor. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a laderas calentadas por el sol y galerías templadas. Se alimenta de roedores y lagartijas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Pasa el invierno inmóvil en fisuras profundas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Muda pegada a roca caliente. Su presencia es escasa; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Muda pegada a roca caliente. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-11",
+      "number": 11,
+      "name": "Glotón de la Sierra Gris",
+      "subtitle": "mustélido · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "wolverine",
+      "image": "assets/bestiario/enanos/criaturas/11.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosques subalpinos y pasos montañosos entre Neithem y Reddas"
+        ],
+        [
+          "DIETA",
+          "carroña, roedores y huevos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Mandíbulas fuertes y garras que cortan nieve compacta"
+        ],
+        [
+          "PRESENCIA",
+          "Raro"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Restos ocultos bajo piedra y marcas de uña. En bosques subalpinos y pasos montañosos entre neithem y reddas, quien viaje sin prisa puede descubrir al glotón de la sierra gris y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Mandíbulas fuertes y garras que cortan nieve compacta. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a bosques subalpinos y pasos montañosos entre neithem y reddas. Se alimenta de carroña, roedores y huevos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Solitario; desplaza a otros carroñeros de presas pequeñas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Restos ocultos bajo piedra y marcas de uña. Su presencia es raro; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Restos ocultos bajo piedra y marcas de uña. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-12",
+      "number": 12,
+      "name": "Rata de la Mina Vieja",
+      "subtitle": "roedor · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "rat",
+      "image": "assets/bestiario/enanos/criaturas/12.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "roedor"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Túneles abandonados y almacenes de grano de Kargast"
+        ],
+        [
+          "DIETA",
+          "semillas, insectos y restos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Bigotes largos y dedos sensibles a vibraciones"
+        ],
+        [
+          "PRESENCIA",
+          "Común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos y surcos de cola en polvo. En túneles abandonados y almacenes de grano de kargast, quien viaje sin prisa puede descubrir al rata de la mina vieja y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Bigotes largos y dedos sensibles a vibraciones. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a túneles abandonados y almacenes de grano de kargast. Se alimenta de semillas, insectos y restos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Colonias pequeñas exploran galerías sin luz. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos y surcos de cola en polvo. Su presencia es común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Excrementos y surcos de cola en polvo. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-13",
+      "number": 13,
+      "name": "Carnero de Dürnag",
+      "subtitle": "ovino de montaña · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ram",
+      "image": "assets/bestiario/enanos/criaturas/13.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ovino de montaña"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas frías próximas a minas de Dürnag"
+        ],
+        [
+          "DIETA",
+          "hierbas y líquenes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuernos apretados al cráneo y vellón lanoso"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Vellón sobre espinas y huecos de descanso. En praderas frías próximas a minas de dürnag, quien viaje sin prisa puede descubrir al carnero de dürnag y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuernos apretados al cráneo y vellón lanoso. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a praderas frías próximas a minas de dürnag. Se alimenta de hierbas y líquenes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Manadas pequeñas siguen los deshielos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Vellón sobre espinas y huecos de descanso. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Vellón sobre espinas y huecos de descanso. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    },
+    {
+      "id": "enanos-14",
+      "number": 14,
+      "name": "Escarabajo Martillo de Rhoslekk",
+      "subtitle": "coleóptero · Fauna de Kargast · Bestiario Enano",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "beetle",
+      "image": "assets/bestiario/enanos/criaturas/14.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "coleóptero"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Madera vieja y depósitos húmedos de las minas de Rhoslekk"
+        ],
+        [
+          "DIETA",
+          "hongos y fibra de madera"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cabeza endurecida que golpea troncos para abrir galerías"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Golpecitos secos nocturnos y serrín fino. En madera vieja y depósitos húmedos de las minas de rhoslekk, quien viaje sin prisa puede descubrir al escarabajo martillo de rhoslekk y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cabeza endurecida que golpea troncos para abrir galerías. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a madera vieja y depósitos húmedos de las minas de rhoslekk. Se alimenta de hongos y fibra de madera y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se reúne en troncos podridos y no perfora mineral vivo. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los gremios y guardias de Kargast observan estas criaturas entre las Sierras de Neithem, las galerías de Las Rocas y el Valle de Reddas. Los animales de carga, los nidos cavernarios y la fauna de pozas deben estudiarse sin introducirlos en minas habitadas."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Golpecitos secos nocturnos y serrín fino. Su presencia es disperso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Golpecitos secos nocturnos y serrín fino. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de los guías de Neithem y los maestros de Reddas."
+    }
+  ]
+}

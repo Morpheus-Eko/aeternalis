@@ -1,0 +1,630 @@
+{
+  "region": "amarant",
+  "volume": 3,
+  "title": "Elenya · Bestiario Amarant · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "El Verdanteyl suroriental combina las selvas cálidas del Infierno Verde, barrancos de lluvia intensa, riberas profundas, estuarios y el litoral de Punta Veneno. Esta fauna pertenece a un medio diverso, pero no todo animal grande puede ocupar cada claro de la selva.",
+    "Tomo III · Fauna acuáticos. Los organismos acuáticos dependen de agua dulce o salada concreta; los anfibios se clasifican según el tiempo y la función de su vida sumergida.",
+    "Los apuntes de las rastreadoras Surkei y las domadoras Avari reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "amarant-22",
+      "number": 22,
+      "name": "Caimán del Río Negro",
+      "subtitle": "reptil acuático · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crocodile",
+      "image": "assets/bestiario/amarant/criaturas/22.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "reptil acuático"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Meandros cálidos y playas fangosas del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "peces, aves acuáticas y carroña"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico ancho y escudos dorsales oscuros"
+        ],
+        [
+          "PRESENCIA",
+          "Peligroso cerca de nidos"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Deslizaderos de barro y ojos brillantes al atardecer. En meandros cálidos y playas fangosas del infierno verde, quien viaje sin prisa puede descubrir al caimán del río negro y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Hocico ancho y escudos dorsales oscuros. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a meandros cálidos y playas fangosas del infierno verde. Se alimenta de peces, aves acuáticas y carroña y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Permanece sumergido durante el día y anida en montículos vegetales. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Deslizaderos de barro y ojos brillantes al atardecer. Su presencia es peligroso cerca de nidos; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Deslizaderos de barro y ojos brillantes al atardecer. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-23",
+      "number": 23,
+      "name": "Pez Diente de Piranha",
+      "subtitle": "pez · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/amarant/criaturas/23.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas calientes y brazos lentos de ríos Avari"
+        ],
+        [
+          "DIETA",
+          "peces debilitados, insectos y restos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Dientes triangulares y flancos plateados"
+        ],
+        [
+          "PRESENCIA",
+          "Localmente abundante"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas marcas en peces y remolinos entre juncos. En pozas calientes y brazos lentos de ríos avari, quien viaje sin prisa puede descubrir al pez diente de piranha y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Dientes triangulares y flancos plateados. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a pozas calientes y brazos lentos de ríos avari. Se alimenta de peces debilitados, insectos y restos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forma bancos que evitan corrientes rápidas; no atacan cada movimiento. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas marcas en peces y remolinos entre juncos. Su presencia es localmente abundante; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pequeñas marcas en peces y remolinos entre juncos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-24",
+      "number": 24,
+      "name": "Anguila del Trueno Bajo",
+      "subtitle": "pez de cuerpo alargado · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/amarant/criaturas/24.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez de cuerpo alargado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Aguas turbias de canales y pantanos interiores"
+        ],
+        [
+          "DIETA",
+          "peces pequeños y crustáceos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Órganos de descarga a lo largo del cuerpo"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa; riesgo eléctrico"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Movimiento lento entre raíces y peces aturdidos. En aguas turbias de canales y pantanos interiores, quien viaje sin prisa puede descubrir al anguila del trueno bajo y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Órganos de descarga a lo largo del cuerpo. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a aguas turbias de canales y pantanos interiores. Se alimenta de peces pequeños y crustáceos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Caza en agua dulce sumergida y emerge a respirar en tramos pobres en oxígeno. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Movimiento lento entre raíces y peces aturdidos. Su presencia es escasa; riesgo eléctrico; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Movimiento lento entre raíces y peces aturdidos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-25",
+      "number": 25,
+      "name": "Raya de Arcilla del Estuario",
+      "subtitle": "pez cartilaginoso · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ray",
+      "image": "assets/bestiario/amarant/criaturas/25.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez cartilaginoso"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Fondos arenosos de desembocaduras de Punta Veneno"
+        ],
+        [
+          "DIETA",
+          "moluscos y crustáceos del lecho"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Disco pardo aplanado con aguijón caudal de defensa"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en estuarios"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Siluetas circulares en arena de bajamar. En fondos arenosos de desembocaduras de punta veneno, quien viaje sin prisa puede descubrir al raya de arcilla del estuario y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Disco pardo aplanado con aguijón caudal de defensa. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a fondos arenosos de desembocaduras de punta veneno. Se alimenta de moluscos y crustáceos del lecho y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se entierra en fondos cálidos y sube por ríos salobres. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Siluetas circulares en arena de bajamar. Su presencia es habitual en estuarios; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Siluetas circulares en arena de bajamar. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-26",
+      "number": 26,
+      "name": "Nutria de la Cascada Esmeralda",
+      "subtitle": "mamífero semiacuático · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "otter",
+      "image": "assets/bestiario/amarant/criaturas/26.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mamífero semiacuático"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Rápidos del Infierno Verde y orillas boscosas"
+        ],
+        [
+          "DIETA",
+          "peces de corriente y cangrejos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cola poderosa y almohadillas rugosas de agarre"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos sobre piedras y restos de pinzas. En rápidos del infierno verde y orillas boscosas, quien viaje sin prisa puede descubrir al nutria de la cascada esmeralda y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cola poderosa y almohadillas rugosas de agarre. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a rápidos del infierno verde y orillas boscosas. Se alimenta de peces de corriente y cangrejos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Nada en familias pequeñas y duerme en refugios de roca sobre crecidas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos sobre piedras y restos de pinzas. Su presencia es poco frecuente; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Excrementos sobre piedras y restos de pinzas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-27",
+      "number": 27,
+      "name": "Ajolote del Pozo Sombrío",
+      "subtitle": "anfibio · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/amarant/criaturas/27.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "anfibio"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Lagunas subterráneas y pozas sombrías de selva"
+        ],
+        [
+          "DIETA",
+          "larvas acuáticas y crustáceos pequeños"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Branquias externas plumosas y piel moteada"
+        ],
+        [
+          "PRESENCIA",
+          "Raro"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huevos gelatinosos adheridos a troncos sumergidos. En lagunas subterráneas y pozas sombrías de selva, quien viaje sin prisa puede descubrir al ajolote del pozo sombrío y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Branquias externas plumosas y piel moteada. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a lagunas subterráneas y pozas sombrías de selva. Se alimenta de larvas acuáticas y crustáceos pequeños y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Permanece sumergido casi todo el ciclo y pone huevos sobre raíces bajo agua. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huevos gelatinosos adheridos a troncos sumergidos. Su presencia es raro; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huevos gelatinosos adheridos a troncos sumergidos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    },
+    {
+      "id": "amarant-28",
+      "number": 28,
+      "name": "Bagre de Raíz de Hierro",
+      "subtitle": "pez bentónico · Fauna de Elenya · Bestiario Amarant",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "catfish",
+      "image": "assets/bestiario/amarant/criaturas/28.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez bentónico"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Fondos profundos y entradas de cuevas fluviales"
+        ],
+        [
+          "DIETA",
+          "larvas, peces pequeños y detritos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Barbillones táctiles y placas endurecidas en la cabeza"
+        ],
+        [
+          "PRESENCIA",
+          "Frecuente bajo cauces"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Nubes localizadas de limo en pozas profundas. En fondos profundos y entradas de cuevas fluviales, quien viaje sin prisa puede descubrir al bagre de raíz de hierro y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Barbillones táctiles y placas endurecidas en la cabeza. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a fondos profundos y entradas de cuevas fluviales. Se alimenta de larvas, peces pequeños y detritos y su abundancia cambia con la disponibilidad de estos recursos. Su área principal de alimentación o refugio se encuentra bajo el agua; el contacto ocasional con las orillas no altera su clasificación."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Remueve sedimentos de noche y se oculta bajo troncos inundados. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei custodian Punta Veneno y los cauces hacia Fohn’Veridan; las Avari observan la cría y los desplazamientos en el Infierno Verde. Ningún registro supone que una criatura viva en toda la selva sin zonas de refugio."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Nubes localizadas de limo en pozas profundas. Su presencia es frecuente bajo cauces; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Nubes localizadas de limo en pozas profundas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de las rastreadoras Surkei y las domadoras Avari."
+    }
+  ]
+}

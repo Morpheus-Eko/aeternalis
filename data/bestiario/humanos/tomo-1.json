@@ -1,0 +1,1774 @@
+{
+  "region": "humanos",
+  "volume": 1,
+  "title": "Ávalon · Bestiario de los Humanos · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno naturalista de Aeternalis",
+  "preface": [
+    "Ávalon alberga paisajes extensos y muy distintos: bosques húmedos, praderas cerealistas, riberas y lagos, acantilados brumosos e islas de origen volcánico. El predominio de herbívoros en los valles se debe a sus pastos y a la ganadería humana; no constituye una fauna uniforme en todos los ducados.",
+    "Tomo I · Fauna terrestres. La fauna terrestre está definida por su predominio sobre suelo firme, no por la incapacidad de atravesar agua.",
+    "Los apuntes de guardabosques, caballerizos y pilotos de Ávalon reúnen anatomía, alimentación, rastros y experiencia local. La abundancia no se deduce de los relatos de marineros ni del número de nombres que aparezcan en canciones."
+  ],
+  "creatures": [
+    {
+      "id": "humanos-01",
+      "number": 1,
+      "name": "Uro Dorado del Hylain",
+      "subtitle": "bóvido herbívoro · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "aurochs",
+      "image": "assets/bestiario/humanos/criaturas/01.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "bóvido herbívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas abiertas del río Hylain"
+        ],
+        [
+          "DIETA",
+          "gramíneas y juncos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Toro macizo de pelaje ocre con cornamenta alta"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso en libertad; peligroso"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas pesadas y hierba arrasada a gran escala. En praderas abiertas del río hylain, quien viaje sin prisa puede descubrir al uro dorado del hylain y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Toro macizo de pelaje ocre con cornamenta alta. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a praderas abiertas del río hylain. Se alimenta de gramíneas y juncos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Pastan en manadas, dejando a los machos viejos en grupos separados. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas pesadas y hierba arrasada a gran escala. Su presencia es escaso en libertad; peligroso; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pezuñas pesadas y hierba arrasada a gran escala. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-02",
+      "number": 2,
+      "name": "Caballo de Archlond",
+      "subtitle": "équido herbívoro · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "horse",
+      "image": "assets/bestiario/humanos/criaturas/02.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "équido herbívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pastizales y cuadras de Archlond"
+        ],
+        [
+          "DIETA",
+          "hierba seca, avena y heno"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Tórax profundo, patas resistentes y crin oscura"
+        ],
+        [
+          "PRESENCIA",
+          "Muy común domesticado"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Cascos herrados en rutas de entrenamiento. En pastizales y cuadras de archlond, quien viaje sin prisa puede descubrir al caballo de archlond y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Tórax profundo, patas resistentes y crin oscura. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a pastizales y cuadras de archlond. Se alimenta de hierba seca, avena y heno y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Líneas criadas por caballerizos forman grupos estables y requieren descanso prolongado. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Cascos herrados en rutas de entrenamiento. Su presencia es muy común domesticado; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Cascos herrados en rutas de entrenamiento. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-03",
+      "number": 3,
+      "name": "Corzo de la Lluvia de Reeve",
+      "subtitle": "cérvido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/humanos/criaturas/03.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosque Lluvioso y claros de Nyde"
+        ],
+        [
+          "DIETA",
+          "brotes, hojas bajas y frutos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje pardo de corta densidad y orejas estrechas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en bosques protegidos"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas finas y hojas mordidas en senderos húmedos. En bosque lluvioso y claros de nyde, quien viaje sin prisa puede descubrir al corzo de la lluvia de reeve y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje pardo de corta densidad y orejas estrechas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a bosque lluvioso y claros de nyde. Se alimenta de brotes, hojas bajas y frutos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Vive en parejas y evita las rutas de tala. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas finas y hojas mordidas en senderos húmedos. Su presencia es habitual en bosques protegidos; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas finas y hojas mordidas en senderos húmedos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-04",
+      "number": 4,
+      "name": "Bisonte del Trigo Viejo",
+      "subtitle": "bóvido gregario · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bison",
+      "image": "assets/bestiario/humanos/criaturas/04.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "bóvido gregario"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas marginales y estepas del Ducado de las Llanuras"
+        ],
+        [
+          "DIETA",
+          "pastos duros y gramíneas altas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Joroba musculosa y cuello cubierto por lana densa"
+        ],
+        [
+          "PRESENCIA",
+          "Poco frecuente en poblaciones salvajes"
+        ],
+        [
+          "RIESGO",
+          "Elevado ante una provocación o acercamiento a crías"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas anchas y surcos de revolcaderos. En praderas marginales y estepas del ducado de las llanuras, quien viaje sin prisa puede descubrir al bisonte del trigo viejo y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Joroba musculosa y cuello cubierto por lana densa. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a praderas marginales y estepas del ducado de las llanuras. Se alimenta de pastos duros y gramíneas altas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Rebaños migran entre pastos, removiendo semillas y abriendo sendas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas anchas y surcos de revolcaderos. Su presencia es poco frecuente en poblaciones salvajes; elevado ante una provocación o acercamiento a crías. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas anchas y surcos de revolcaderos. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-05",
+      "number": 5,
+      "name": "Gamo Blanco de Alto Reeve",
+      "subtitle": "cérvido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/humanos/criaturas/05.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Parques boscosos y jardines de los alrededores de Alto Reeve"
+        ],
+        [
+          "DIETA",
+          "hierbas y ramillas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje pálido que no implica magia y astas palmeadas"
+        ],
+        [
+          "PRESENCIA",
+          "Local en fincas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas dobles y cortezas frotadas. En parques boscosos y jardines de los alrededores de alto reeve, quien viaje sin prisa puede descubrir al gamo blanco de alto reeve y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje pálido que no implica magia y astas palmeadas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a parques boscosos y jardines de los alrededores de alto reeve. Se alimenta de hierbas y ramillas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Pequeños rebaños se refugian tras muros antiguos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas dobles y cortezas frotadas. Su presencia es local en fincas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pezuñas dobles y cortezas frotadas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-06",
+      "number": 6,
+      "name": "Oveja de los Prados de Liff",
+      "subtitle": "ovino domesticado · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "sheep",
+      "image": "assets/bestiario/humanos/criaturas/06.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ovino domesticado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pastos fríos de Liff y Reeve"
+        ],
+        [
+          "DIETA",
+          "trébol, hierba y rastrojos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Lana larga y cuernos cortos en carneros adultos"
+        ],
+        [
+          "PRESENCIA",
+          "Numerosa domesticada"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Lana en cercas y huellas compactadas. En pastos fríos de liff y reeve, quien viaje sin prisa puede descubrir al oveja de los prados de liff y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Lana larga y cuernos cortos en carneros adultos. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a pastos fríos de liff y reeve. Se alimenta de trébol, hierba y rastrojos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "El rebaño domesticado se desplaza con pastores y perros. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Lana en cercas y huellas compactadas. Su presencia es numerosa domesticada; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Lana en cercas y huellas compactadas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-07",
+      "number": 7,
+      "name": "Cabra de Engerlass",
+      "subtitle": "caprino · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "goat",
+      "image": "assets/bestiario/humanos/criaturas/07.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "caprino"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Laderas de alta montaña y canteras de Bosqueniebla"
+        ],
+        [
+          "DIETA",
+          "brezos, brotes de arbustos y líquenes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pezuñas de borde cortante y pelaje áspero"
+        ],
+        [
+          "PRESENCIA",
+          "Local"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Raspaduras de pezuña y hierbas arrancadas en altura. En laderas de alta montaña y canteras de bosqueniebla, quien viaje sin prisa puede descubrir al cabra de engerlass y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas de borde cortante y pelaje áspero. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a laderas de alta montaña y canteras de bosqueniebla. Se alimenta de brezos, brotes de arbustos y líquenes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forman pequeños rebaños libres cerca de rocas soleadas. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Raspaduras de pezuña y hierbas arrancadas en altura. Su presencia es local; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Raspaduras de pezuña y hierbas arrancadas en altura. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-08",
+      "number": 8,
+      "name": "Asno de las Caravanas",
+      "subtitle": "équido domesticado · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "donkey",
+      "image": "assets/bestiario/humanos/criaturas/08.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "équido domesticado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Caminos interiores entre fortalezas y aldeas de Ávalon"
+        ],
+        [
+          "DIETA",
+          "heno, paja y pasto seco"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Lomo resistente y orejas largas de gran sensibilidad"
+        ],
+        [
+          "PRESENCIA",
+          "Común domesticado"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pasos regulares de herradura pequeña. En caminos interiores entre fortalezas y aldeas de ávalon, quien viaje sin prisa puede descubrir al asno de las caravanas y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Lomo resistente y orejas largas de gran sensibilidad. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a caminos interiores entre fortalezas y aldeas de ávalon. Se alimenta de heno, paja y pasto seco y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Animales de carga criados cerca de aldeas; no son fieras de monte. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pasos regulares de herradura pequeña. Su presencia es común domesticado; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Pasos regulares de herradura pequeña. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-09",
+      "number": 9,
+      "name": "Liebre de la Braña",
+      "subtitle": "lagomorfo · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "hare",
+      "image": "assets/bestiario/humanos/criaturas/09.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "lagomorfo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Brezales abiertos del interior humano"
+        ],
+        [
+          "DIETA",
+          "hierba, brotes y cortezas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje ceniciento moteado y patas largas"
+        ],
+        [
+          "PRESENCIA",
+          "Abundante en primavera"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Saltos pareados y nidos someros de hierba. En brezales abiertos del interior humano, quien viaje sin prisa puede descubrir al liebre de la braña y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje ceniciento moteado y patas largas. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a brezales abiertos del interior humano. Se alimenta de hierba, brotes y cortezas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Descansa en encames, huyendo en zigzag ante perros. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Saltos pareados y nidos someros de hierba. Su presencia es abundante en primavera; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Saltos pareados y nidos someros de hierba. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-10",
+      "number": 10,
+      "name": "Jabalí de Reeve",
+      "subtitle": "súido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "boar",
+      "image": "assets/bestiario/humanos/criaturas/10.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "súido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Robledales lluviosos y suelos blandos del Ducado de Reeve"
+        ],
+        [
+          "DIETA",
+          "raíces, bellotas y pequeños invertebrados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico ancho y cerdas negras que retienen barro"
+        ],
+        [
+          "PRESENCIA",
+          "Común lejos de ciudades"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras extensas y troncos frotados. En robledales lluviosos y suelos blandos del ducado de reeve, quien viaje sin prisa puede descubrir al jabalí de reeve y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Hocico ancho y cerdas negras que retienen barro. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a robledales lluviosos y suelos blandos del ducado de reeve. Se alimenta de raíces, bellotas y pequeños invertebrados y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Piaras matriarcales salen al crepúsculo; los machos son solitarios. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras extensas y troncos frotados. Su presencia es común lejos de ciudades; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Hozaduras extensas y troncos frotados. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-11",
+      "number": 11,
+      "name": "Ciervo de la Bruma de Lothom",
+      "subtitle": "cérvido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/humanos/criaturas/11.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosqueniebla y claros de coníferas"
+        ],
+        [
+          "DIETA",
+          "brezos, setas y hojas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Astas largas y capa gris de invierno"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Ramas desnudas a gran altura y marcas de astas. En bosqueniebla y claros de coníferas, quien viaje sin prisa puede descubrir al ciervo de la bruma de lothom y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Astas largas y capa gris de invierno. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a bosqueniebla y claros de coníferas. Se alimenta de brezos, setas y hojas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Desciende a valles húmedos cuando nieva en los montes. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Ramas desnudas a gran altura y marcas de astas. Su presencia es disperso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Ramas desnudas a gran altura y marcas de astas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-12",
+      "number": 12,
+      "name": "Caballo Salvaje de la Llanura Roja",
+      "subtitle": "équido herbívoro · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "horse",
+      "image": "assets/bestiario/humanos/criaturas/12.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "équido herbívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas marginales fuera de los campos del Hylain"
+        ],
+        [
+          "DIETA",
+          "gramíneas secas y brotes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Crin corta, capa rojiza y pezuñas muy duras"
+        ],
+        [
+          "PRESENCIA",
+          "Poco común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Senderos paralelos junto a charcas estacionales. En praderas marginales fuera de los campos del hylain, quien viaje sin prisa puede descubrir al caballo salvaje de la llanura roja y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Crin corta, capa rojiza y pezuñas muy duras. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a praderas marginales fuera de los campos del hylain. Se alimenta de gramíneas secas y brotes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Manadas familiares recorren grandes distancias y rehúyen establos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Senderos paralelos junto a charcas estacionales. Su presencia es poco común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Senderos paralelos junto a charcas estacionales. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-13",
+      "number": 13,
+      "name": "Toro de los Viñedos de Zafiro",
+      "subtitle": "bóvido de labor · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bull",
+      "image": "assets/bestiario/humanos/criaturas/13.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "bóvido de labor"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Colinas cultivadas de Isla Zafiro"
+        ],
+        [
+          "DIETA",
+          "pastos cortos y hojas bajas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo compacto y cuernos que curvan hacia afuera"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en granjas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de yugo y pezuñas anchas en tierra volcánica. En colinas cultivadas de isla zafiro, quien viaje sin prisa puede descubrir al toro de los viñedos de zafiro y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo compacto y cuernos que curvan hacia afuera. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a colinas cultivadas de isla zafiro. Se alimenta de pastos cortos y hojas bajas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Criado para el arado y el transporte, raramente salvaje. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de yugo y pezuñas anchas en tierra volcánica. Su presencia es habitual en granjas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Surcos de yugo y pezuñas anchas en tierra volcánica. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-14",
+      "number": 14,
+      "name": "Muflón de la Isla de la Reina",
+      "subtitle": "ovino de montaña · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ram",
+      "image": "assets/bestiario/humanos/criaturas/14.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ovino de montaña"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Farallones ventosos y pastos de Isla de la Reina"
+        ],
+        [
+          "DIETA",
+          "hierbas ralas y líquenes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuernos curvados y vellón denso contra salitre"
+        ],
+        [
+          "PRESENCIA",
+          "Local"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas hendidas y lana blanca en aulagas. En farallones ventosos y pastos de isla de la reina, quien viaje sin prisa puede descubrir al muflón de la isla de la reina y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuernos curvados y vellón denso contra salitre. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a farallones ventosos y pastos de isla de la reina. Se alimenta de hierbas ralas y líquenes y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Rebaños pequeños descansan lejos de acantilados abiertos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas hendidas y lana blanca en aulagas. Su presencia es local; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas hendidas y lana blanca en aulagas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-15",
+      "number": 15,
+      "name": "Zorro Negro de Colinabruma",
+      "subtitle": "cánido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fox",
+      "image": "assets/bestiario/humanos/criaturas/15.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cánido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosques cubiertos de niebla cerca de Colinabruma"
+        ],
+        [
+          "DIETA",
+          "roedores, aves y frutos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje oscuro de puntas plateadas y cola baja"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas finas sobre musgo y presas ocultas. En bosques cubiertos de niebla cerca de colinabruma, quien viaje sin prisa puede descubrir al zorro negro de colinabruma y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje oscuro de puntas plateadas y cola baja. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a bosques cubiertos de niebla cerca de colinabruma. Se alimenta de roedores, aves y frutos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Caza a solas y huye ante cualquier grupo humano. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas finas sobre musgo y presas ocultas. Su presencia es escaso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas finas sobre musgo y presas ocultas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-16",
+      "number": 16,
+      "name": "Tejón de las Raíces de Reeve",
+      "subtitle": "mustélido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "badger",
+      "image": "assets/bestiario/humanos/criaturas/16.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Suelo húmedo del bosque junto a Alto Reeve"
+        ],
+        [
+          "DIETA",
+          "lombrices, larvas y raíces"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Patas excavadoras con garras duras y máscara blanca"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Tierra fresca y latrinas alejadas de madrigueras. En suelo húmedo del bosque junto a alto reeve, quien viaje sin prisa puede descubrir al tejón de las raíces de reeve y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Patas excavadoras con garras duras y máscara blanca. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a suelo húmedo del bosque junto a alto reeve. Se alimenta de lombrices, larvas y raíces y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Colonias pequeñas mantienen túneles antiguos bajo raíces. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Tierra fresca y latrinas alejadas de madrigueras. Su presencia es habitual; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Tierra fresca y latrinas alejadas de madrigueras. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-17",
+      "number": 17,
+      "name": "Erizo de la Calzada",
+      "subtitle": "insectívoro · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "hedgehog",
+      "image": "assets/bestiario/humanos/criaturas/17.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "insectívoro"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Campos, setos y viejos muros del Ducado de las Llanuras"
+        ],
+        [
+          "DIETA",
+          "insectos y babosas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Púas ásperas y hocico corto"
+        ],
+        [
+          "PRESENCIA",
+          "Común"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas diminutas de cinco dedos y hojas removidas. En campos, setos y viejos muros del ducado de las llanuras, quien viaje sin prisa puede descubrir al erizo de la calzada y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Púas ásperas y hocico corto. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a campos, setos y viejos muros del ducado de las llanuras. Se alimenta de insectos y babosas y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Nocturno; cruza caminos cuando la humedad permite buscar alimento. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas diminutas de cinco dedos y hojas removidas. Su presencia es común; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Huellas diminutas de cinco dedos y hojas removidas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-18",
+      "number": 18,
+      "name": "Lagarto del Viñedo Azul",
+      "subtitle": "reptil · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "lizard",
+      "image": "assets/bestiario/humanos/criaturas/18.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "reptil"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Rocas tibias y muros de Isla Zafiro"
+        ],
+        [
+          "DIETA",
+          "grillos, hormigas y pequeños frutos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas azul verdoso que reflejan el calor del sol"
+        ],
+        [
+          "PRESENCIA",
+          "Común en laderas"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Colas mudadas y huellas finas sobre muros. En rocas tibias y muros de isla zafiro, quien viaje sin prisa puede descubrir al lagarto del viñedo azul y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Escamas azul verdoso que reflejan el calor del sol. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a rocas tibias y muros de isla zafiro. Se alimenta de grillos, hormigas y pequeños frutos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Toma sol en piedra volcánica y se refugia en fisuras. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Colas mudadas y huellas finas sobre muros. Su presencia es común en laderas; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Colas mudadas y huellas finas sobre muros. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-19",
+      "number": 19,
+      "name": "Tortuga del Terraplén de Hylain",
+      "subtitle": "quelonio · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "turtle",
+      "image": "assets/bestiario/humanos/criaturas/19.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "quelonio"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Laderas secas por encima de las riberas del Hylain"
+        ],
+        [
+          "DIETA",
+          "hierbas bajas y flores"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Caparazón abombado de tonos miel"
+        ],
+        [
+          "PRESENCIA",
+          "Rara"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Arrastre de caparazón en arena y pequeñas puestas. En laderas secas por encima de las riberas del hylain, quien viaje sin prisa puede descubrir al tortuga del terraplén de hylain y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón abombado de tonos miel. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a laderas secas por encima de las riberas del hylain. Se alimenta de hierbas bajas y flores y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se oculta bajo arbustos, poniendo huevos en suelos secos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Arrastre de caparazón en arena y pequeñas puestas. Su presencia es rara; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Arrastre de caparazón en arena y pequeñas puestas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-20",
+      "number": 20,
+      "name": "Ciervo Enano de las Islas Zafiro",
+      "subtitle": "cérvido · Fauna de Ávalon · Bestiario de los Humanos",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/humanos/criaturas/20.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Matorrales forestales de Isla Zafiro"
+        ],
+        [
+          "DIETA",
+          "ramillas, hierbas y higos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo pequeño de patas ágiles que reduce demanda de alimento"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo si se mantiene distancia"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Mordidas sobre hojas bajas y huellas diminutas. En matorrales forestales de isla zafiro, quien viaje sin prisa puede descubrir al ciervo enano de las islas zafiro y advertir que su presencia forma parte de un sistema de alimentación y refugio, no de una simple amenaza."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptación"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo pequeño de patas ágiles que reduce demanda de alimento. Estas adaptaciones responden a las exigencias del clima y del terreno y no requieren cualidades mágicas para resultar extraordinarias."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat, alimento y equilibrio"
+        },
+        {
+          "type": "p",
+          "text": "El registro se limita a matorrales forestales de isla zafiro. Se alimenta de ramillas, hierbas y higos y su abundancia cambia con la disponibilidad de estos recursos. Se desplaza y busca refugio mayoritariamente sobre suelo firme, aunque atraviese cauces o lugares húmedos."
+        },
+        {
+          "type": "h",
+          "text": "Comportamiento y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Grupos de pocas hembras ocupan claros dispersos. Durante el crecimiento, las crías necesitan rutas protegidas y refugios que permitan evitar depredadores y perturbaciones frecuentes."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los dominios humanos comprenden los bosques lluviosos de Reeve, los campos cerealistas del Hylain, la fría Bosqueniebla, los puertos de Isla de la Reina y los volcanes de Isla Zafiro. Las crónicas distinguen ganado domesticado, herbívoros libres y fauna marina."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Mordidas sobre hojas bajas y huellas diminutas. Su presencia es escaso; bajo si se mantiene distancia. El avistamiento aislado no debe confundirse con una colonia o una distribución regional continua."
+        }
+      ],
+      "explorerNote": "«Mordidas sobre hojas bajas y huellas diminutas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    }
+  ]
+}
