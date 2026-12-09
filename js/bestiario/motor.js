@@ -107,12 +107,12 @@ function renderLauncher(){
  app.className='aeb-host';
  const visible=REGION_KEYS.slice(0,3);
  app.innerHTML='<div class="aeb-launch"><div class="aeb-launch-covers">'+visible.map(key=>assetTag(REGION[key].cover,'aeb-mini-cover',REGION[key].name)).join('')+
- '</div><div class="aeb-launch-copy"><span>ARCHIVOS DE FAËANDIR</span><h2>Bestiario de Aeternalis</h2><p>'+BESTIARY_CONFIG.totalCreatures+
+ '</div><div class="aeb-launch-copy"><span>REGISTROS NATURALISTAS</span><h2>Bestiario de Aeternalis</h2><p>'+BESTIARY_CONFIG.totalCreatures+
  ' criaturas repartidas en '+REGION_KEYS.length+' libros regionales, cada uno con tres tomos por hábitat.</p><button type="button" data-action="open">Abrir el bestiario <b>✧</b></button></div></div>';
  bindImages(app);
 }
 function renderShelf(){
- return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DE FAËANDIR · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
+ return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DEL ATLAS · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
  '<div class="aeb-shelf-volumes">'+REGION_KEYS.map(k=>{
   const r=REGION[k],amount=totalRegion(k);
   return '<button type="button" class="aeb-region-card" data-action="choose-region" data-region="'+escapeHtml(k)+'"><span class="aeb-cover-frame">'+assetTag(r.cover,'aeb-cover-image','Cubierta de '+r.name)+'</span><strong>'+escapeHtml(r.name)+'</strong><small>'+amount+' criaturas · 3 tomos</small></button>';
@@ -132,7 +132,7 @@ function renderPrologue(){
  const r=REGION[state.region],themed=themeForVolume(state.region,state.volume);
  const paragraphs=(data.preface||[]).map(p=>'<p>'+escapeHtml(p)+'</p>').join('');
  const first=data.creatures[0]?.number||1;
- return '<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">TOMO '+romanTome(state.region,state.volume)+' · '+escapeHtml(r.name.toUpperCase())+'</p><h2>'+escapeHtml(r.descriptions[state.volume-1])+'</h2>'+assetTag(r.cover,'aeb-prologue-image','Cubierta del tomo')+'<div class="aeb-decor-frame aeb-divider">'+assetTag(themed.separator,'aeb-divider-image','Separador regional')+'</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">ARCHIVOS DE FAËANDIR · INTRODUCCIÓN</p><h2>Palabras del explorador</h2><div class="aeb-prologue-scroll"><p class="aeb-prologue-intro">'+escapeHtml(r.descriptions[state.volume-1])+'</p>'+paragraphs+'</div><button type="button" class="aeb-prologue-next" data-action="start-volume">Comenzar a leer · Lámina '+first+'</button></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>';
+ return '<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">TOMO '+romanTome(state.region,state.volume)+' · '+escapeHtml(r.name.toUpperCase())+'</p><h2>'+escapeHtml(r.descriptions[state.volume-1])+'</h2>'+assetTag(r.cover,'aeb-prologue-image','Cubierta del tomo')+'<div class="aeb-decor-frame aeb-divider">'+assetTag(themed.separator,'aeb-divider-image','Separador regional')+'</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">CUADERNO REGIONAL · INTRODUCCIÓN</p><h2>Palabras del explorador</h2><div class="aeb-prologue-scroll"><p class="aeb-prologue-intro">'+escapeHtml(r.descriptions[state.volume-1])+'</p>'+paragraphs+'</div><button type="button" class="aeb-prologue-next" data-action="start-volume">Comenzar a leer · Lámina '+first+'</button></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>';
 }
 function renderDetails(){
   const data=cache[state.region+'-'+state.volume];
@@ -170,7 +170,7 @@ function renderNav(){
 function renderFull(){
   if(!app)return;
   app.className='aeb-host is-open';
-  app.innerHTML=`<main class="aeb-overlay" data-region="${state.region}">${shellTop()}<div class="aeb-header"><span>EL BESTIARIO</span><strong>${state.view==='shelf'?'Biblioteca de las criaturas':state.view==='index'?REGION[state.region].chapter:'Registro de fauna'}</strong><span>FAËANDIR · AETERNALIS</span></div><div class="aeb-stage">${state.view==='shelf'?renderShelf():state.view==='index'?renderIndex():state.view==='prologue'?renderPrologue():renderDetails()}</div>${renderNav()}<p class="aeb-footnote">Registro de campo de Aeternalis · los ecosistemas y la distribución respetan las regiones del Atlas.</p></main>`;
+  app.innerHTML=`<main class="aeb-overlay" data-region="${state.region}">${shellTop()}<div class="aeb-header"><span>EL BESTIARIO</span><strong>${state.view==='shelf'?'Biblioteca de las criaturas':state.view==='index'?REGION[state.region].chapter:'Registro de fauna'}</strong><span>ARCHIVOS NATURALISTAS · AETERNALIS</span></div><div class="aeb-stage">${state.view==='shelf'?renderShelf():state.view==='index'?renderIndex():state.view==='prologue'?renderPrologue():renderDetails()}</div>${renderNav()}<p class="aeb-footnote">Registro de campo de Aeternalis · los ecosistemas y la distribución respetan las regiones del Atlas.</p></main>`;
   bindImages(app);
   if(state.view==='index'&&state.search)filterIndex(state.search);
 }
