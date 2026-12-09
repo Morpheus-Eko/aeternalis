@@ -1065,6 +1065,192 @@
         }
       ],
       "explorerNote": "«Surcos paralelos y marcas cortas de uñas sobre suelo suelto. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-23",
+      "number": 13,
+      "name": "Ratón Espiguero de la Comarca Esmeralda",
+      "subtitle": "El arquitecto de los nidos colgantes",
+      "image": "assets/bestiario/norin/criaturas/raton-espiguero-comarca-esmeralda.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Pequeño roedor granívoro e insectívoro"
+        ],
+        [
+          "Hábitat",
+          "Prados altos, cebadales y setos de Comarca Esmeralda"
+        ],
+        [
+          "Tamaño",
+          "6–9 cm de cuerpo; 5–11 g"
+        ],
+        [
+          "Dieta",
+          "Semillas, espigas inmaduras e insectos menudos"
+        ],
+        [
+          "Organización",
+          "Individuos con áreas de campeo superpuestas; hembras territoriales al criar"
+        ],
+        [
+          "Reproducción",
+          "Dos a seis crías en nidos tejidos"
+        ],
+        [
+          "Longevidad",
+          "1–3 años"
+        ],
+        [
+          "Peligrosidad",
+          "Inofensivo; puede consumir semilla almacenada"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El ratón espiguero es tan ligero que una espiga de avena puede sostenerlo sin quebrarse. Posee cola prensil, manos pequeñas y pelaje color trigo con el vientre claro; sus ojos grandes vigilan el movimiento entre tallos. Construye nidos esféricos suspendidos entre hierbas, tejidos con hojas finamente desgarradas y fibras secas. Cuando el cereal se mece a contraluz, el nido parece una pequeña mancha vegetal, difícil de detectar incluso para un agricultor que conoce bien su terreno."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Habita márgenes de cultivo, praderas húmedas y setos donde las gramíneas alcanzan altura suficiente para tender un refugio. No utiliza todos los campos: los segados antes de la cría y las parcelas sin lindes ofrecen poco amparo. Los nidos se multiplican en las orillas de la Comarca Esmeralda y alrededor de canales de Molino Blanco; en áreas inundables se eleva más entre las cañas. Tras la cosecha se desplaza hacia setos y matorral, donde busca semillas hasta que vuelve a crecer la hierba."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Consume granos, semillas de hierbas y pequeños insectos que encuentra sobre hojas y tallos. Aunque puede robar cereal, el volumen ingerido por un ejemplar es reducido y su presencia sostiene a lechuzas, cernícalos y comadrejas. Transporta semillas pequeñas entre setos y cultivos y contribuye a la descomposición del material vegetal que guarda en nidos temporales. Un paisaje agrícola demasiado limpio puede perderlo, privando de presas a las aves que antes controlaban otros roedores más destructivos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Es activo al crepúsculo y durante intervalos de luz, desplazándose entre tallos con la cola como quinto punto de apoyo. Ante una sombra se inmoviliza y luego se deja caer al suelo para esconderse. El viajero observa sus nidos mucho más fácilmente que al animal. No muerde por agresividad, pero cualquier roedor atrapado puede defenderse. Una roturación brusca de setos destruye refugios que tardarán meses en reconstruirse y expone a las crías a la lluvia."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras levantan nidos de crianza más densos y los ocultan entre dos o tres tallos resistentes. Los recién nacidos dependen del calor de una cámara seca; las lluvias prolongadas y la siega temprana son especialmente peligrosas. La reproducción es rápida, pero también lo es la mortalidad causada por depredadores y frío. No forma colonias estables como algunas ratas de almacén; cada temporada exige nuevos refugios y recorridos, por lo que una población numerosa puede desaparecer tras un cambio repentino en los campos."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "En Ennor los niños suelen descubrir un nido antes de conocer al ratón, y los maestros de huerta les enseñan a no deshacerlo por curiosidad. Los capataces distinguen su daño limitado del de las infestaciones de granero y prefieren conservar setos donde cazan lechuzas. Ciertos bordadores de la Comarca Esmeralda reproducen la pequeña esfera de hierba como emblema de paciencia: un hogar construido con materiales que cualquier persona habría pisado sin prestar atención."
+        }
+      ],
+      "explorerNote": "«La mies ocultaba una casa suspendida. No supe si admirar más el nido o la hierba que lo sostenía». — Libro de campo de Molino Blanco.",
+      "habitatClass": "terrestres"
+    },
+    {
+      "id": "norin-24",
+      "number": 14,
+      "name": "Castor de los Sauces de Ennor",
+      "subtitle": "El ingeniero de las aguas lentas",
+      "image": "assets/bestiario/norin/criaturas/castor-sauces-ennor.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Roedor semiacuático constructor de refugios"
+        ],
+        [
+          "Hábitat",
+          "Cursos lentos de Gran Llanura y arroyos con sauces de Ennor"
+        ],
+        [
+          "Tamaño",
+          "85–120 cm con cola; 14–31 kg"
+        ],
+        [
+          "Dieta",
+          "Corteza de sauce, hojas, raíces y plantas acuáticas"
+        ],
+        [
+          "Organización",
+          "Familias estables de tres a ocho individuos"
+        ],
+        [
+          "Reproducción",
+          "Dos a cuatro crías al final de la estación húmeda"
+        ],
+        [
+          "Longevidad",
+          "10–17 años"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; mordida fuerte si es arrinconado"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El castor de Ennor tiene cuerpo ancho, incisivos anaranjados y cola aplanada que utiliza como timón, reserva grasa y señal de alarma contra el agua. Su pelaje espeso permanece seco cerca de la piel aun después de nadar largos tramos. Las patas traseras son palmeadas y las anteriores manipulan ramas con sorprendente precisión. Desde lejos puede parecer una nutria robusta, pero basta observar una ribera con tocones cuidadosamente roídos para entender que su forma de vivir es muy distinta."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Prefiere arroyos de pendiente suave, remansos de la Gran Llanura y saucedales donde las crecidas no destruyen cada invierno los refugios. Construye diques pequeños con ramas, barro y piedras para mantener suficiente profundidad ante la entrada de su madriguera. No suele modificar grandes ríos navegables; trabaja cursos secundarios y acequias que ya poseen orillas vegetadas. Los nuevos estanques pueden beneficiar anfibios y aves, aunque también anegar caminos bajos, de modo que su llegada exige reconocer el comportamiento de cada cuenca."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de corteza, hojas, ramillas y plantas acuáticas; no devora peces ni caza aves. Al cortar árboles jóvenes abre claros ribereños que dejan entrar luz y favorecen plantas de humedal. Los diques retienen sedimentos y agua durante la sequía, pero en lugares mal escogidos pueden afectar molinos y campos. Su papel es el de un modificador del paisaje; allí donde permanece estable, aparecen pozas, juncales y pequeños canales que aprovechan muchas otras criaturas del bestiario."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "El grupo familiar mantiene un territorio que reconoce por olores depositados en puntos habituales. Al sentirse amenazado golpea el agua con la cola y se sumerge; si alguien intenta sujetarlo puede producir una herida grave con los incisivos. Son señales de actividad las ramas descortezadas, los senderos fangosos junto al agua y montones de barro fresco. Un dique roto en época de cría no se repara siempre a tiempo y puede dejar expuestos a los juveniles."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Las crías nacen cubiertas de pelo y pronto aprenden a nadar, pero dependen de adultos para conocer rutas seguras bajo los bancos de ramas. Los jóvenes mayores permanecen con sus padres durante una o dos estaciones y ayudan a reparar refugios. La dispersión ocurre por cursos conectados, no atravesando extensas llanuras secas. Los cambios bruscos de caudal, la caza y la pérdida de sauces impiden recuperar una colonia incluso cuando la ribera conserva agua."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los molineros de Ennor lo miran con una mezcla de respeto y disgusto: un castor puede conservar humedad en una sequía y al mismo tiempo desviar la corriente de una rueda. En vez de exterminar colonias completas, los vecinos más prudentes abren pasos de alivio y protegen árboles necesarios con fundas de madera. La tradición de la Comarca Esmeralda lo representa junto a un sauce, como recordatorio de que las obras duraderas también pueden construirse sin martillos."
+        }
+      ],
+      "explorerNote": "«Lo culpábamos de detener el agua, hasta que llegó el verano y fue su estanque el último que conservó peces». — Notas de un molinero nórin.",
+      "habitatClass": "terrestres"
     }
   ]
 }

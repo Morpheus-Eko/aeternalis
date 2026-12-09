@@ -1,7 +1,7 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-09-bergheim-regional-v35",
-  "totalCreatures": 254,
+  "revision": "2026-12-09-norin-regional-v36",
+  "totalCreatures": 259,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
   "regions": {
@@ -98,7 +98,7 @@
           "emblem": "assets/bestiario/norin/sello.svg"
         }
       ],
-      "creatures": 22,
+      "creatures": 27,
       "tomes": 3
     },
     "elfos": {
@@ -290,7 +290,7 @@
       "label": "Terrestres",
       "habitat": "terrestres",
       "path": "data/bestiario/norin/tomo-1.json",
-      "creatures": 12
+      "creatures": 14
     },
     {
       "region": "norin",
@@ -298,7 +298,7 @@
       "label": "Aéreos",
       "habitat": "aereas",
       "path": "data/bestiario/norin/tomo-2.json",
-      "creatures": 4
+      "creatures": 6
     },
     {
       "region": "norin",
@@ -306,7 +306,7 @@
       "label": "Acuáticos",
       "habitat": "acuaticas",
       "path": "data/bestiario/norin/tomo-3.json",
-      "creatures": 6
+      "creatures": 7
     },
     {
       "region": "elfos",

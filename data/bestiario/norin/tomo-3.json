@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "norin-17",
-      "number": 17,
+      "number": 21,
       "name": "Nutria de Eirae",
       "subtitle": "mamífero semiacuático · acuáticos de Ennor",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "norin-18",
-      "number": 18,
+      "number": 22,
       "name": "Barbo de Molino Blanco",
       "subtitle": "pez · acuáticos de Ennor",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "norin-19",
-      "number": 19,
+      "number": 23,
       "name": "Anguila de la Media Luna",
       "subtitle": "pez alargado · acuáticos de Ennor",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "norin-20",
-      "number": 20,
+      "number": 24,
       "name": "Carpa de la Pradera Lluviosa",
       "subtitle": "pez · acuáticos de Ennor",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "norin-21",
-      "number": 21,
+      "number": 25,
       "name": "Cangrejo de las Acequias",
       "subtitle": "crustáceo · acuáticos de Ennor",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "norin-22",
-      "number": 22,
+      "number": 26,
       "name": "Lamprea de las Compuertas",
       "subtitle": "pez alargado · acuáticos de Ennor",
       "imgurId": "",
@@ -537,6 +537,95 @@
         }
       ],
       "explorerNote": "«Pequeñas marcas circulares en peces y nidos de grava removida. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-27",
+      "number": 27,
+      "name": "Caracol de los Juncales de Molino Blanco",
+      "subtitle": "El limpiador lento de los remansos",
+      "image": "assets/bestiario/norin/criaturas/caracol-juncales-molino-blanco.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Gasterópodo de agua dulce"
+        ],
+        [
+          "Hábitat",
+          "Remansos, pozas y acequias de Molino Blanco"
+        ],
+        [
+          "Tamaño",
+          "Concha de 4–9 cm; cuerpo blando de hasta 13 cm"
+        ],
+        [
+          "Dieta",
+          "Algas, perifiton y materia vegetal en descomposición"
+        ],
+        [
+          "Organización",
+          "Solitario, agregaciones sobre piedras nutritivas"
+        ],
+        [
+          "Ciclo vital",
+          "Puestas gelatinosas sobre plantas acuáticas"
+        ],
+        [
+          "Peligrosidad",
+          "Muy baja; no manipular sin lavado posterior"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "El caracol de los juncales lleva una concha ancha, espiralada y de color pardo oliva, con líneas claras que muestran el crecimiento de estaciones pasadas. Extiende un pie musculoso bajo el agua y explora la superficie con tentáculos sensoriales. Su movimiento es pausado, pero puede recorrer una piedra completa durante la noche mientras raspa películas de algas casi invisibles. Los ejemplares viejos transportan pequeñas colonias vegetales sobre la concha, lo que los vuelve semejantes a guijarros sumergidos."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en aguas dulces de corriente lenta, con juncos, piedras firmes y oxigenación suficiente. Abunda en los canales secundarios de Molino Blanco y en remansos que los campesinos no vacían por completo. No tolera igual de bien los tramos con torrentes violentos ni la salinidad persistente de la costa. En periodos secos se retira a pozas profundas y reduce su actividad; si el agua desaparece durante demasiado tiempo, la concha deja de protegerlo de la desecación."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Raspa algas y microorganismos adheridos a hojas, madera y piedras, y aprovecha materia vegetal que comienza a descomponerse. Este hábito ayuda a transformar restos de plantas en nutrientes disponibles para insectos y peces. Es presa de barbos, aves de ribera y cangrejos de acequia. Su presencia no demuestra agua pura: puede sobrevivir a ciertos cambios moderados de calidad, pero desaparece cuando falta oxígeno o se acumulan sustancias tóxicas. Los naturalistas combinan su observación con la de otros organismos del remanso."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza principalmente de noche y permanece bajo hojas durante horas de luz intensa. Ante una perturbación retrae el cuerpo y se aferra a la superficie con el pie. Las conchas vacías en acumulaciones de grava permiten reconocer bancos de predación; los surcos finos sobre algas señalan sus zonas de alimentación. No es agresivo ni venenoso, aunque recoger animales de acequia sin lavarse puede transmitir microorganismos propios de aguas de cultivo."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Los huevos se depositan dentro de pequeñas masas transparentes fijadas a plantas y piedras. Los juveniles nacen con concha delgada y son vulnerables a corrientes repentinas y a peces que buscan alimento en la orilla. El crecimiento depende de temperatura, minerales y disponibilidad de algas. Las limpiezas radicales de canales destruyen tanto adultos como puestas; mantener una franja de vegetación permite que la población recolonice los tramos trabajados."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los molineros solían considerar al caracol una señal de agua estancada y lo retiraban sin distinción. Los observadores de la Comarca Esmeralda explicaron que su presencia junto a larvas y peces pequeños puede reflejar un remanso lleno de vida. Sus espirales aparecen en las marcas de algunos ceramistas de Molino Blanco, grabadas como símbolo del movimiento constante aunque parezca imperceptible. Las normas locales de limpieza recomiendan no raspar toda la vegetación de una acequia el mismo día."
+        }
+      ],
+      "explorerNote": "«Mientras discutíamos cómo corre el agua, el caracol había atravesado el muro del molino». — Apunte de un naturalista de Ennor.",
+      "habitatClass": "acuaticas"
     }
   ]
 }

@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "norin-13",
-      "number": 13,
+      "number": 15,
       "name": "Lechuza del Molino",
       "subtitle": "ave rapaz · aéreos de Ennor",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "norin-14",
-      "number": 14,
+      "number": 16,
       "name": "Cernícalo de la Gran Llanura",
       "subtitle": "ave rapaz · aéreos de Ennor",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "norin-15",
-      "number": 15,
+      "number": 17,
       "name": "Golondrina de los Lagares",
       "subtitle": "ave insectívora · aéreos de Ennor",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "norin-16",
-      "number": 16,
+      "number": 18,
       "name": "Abejaruco del Manzanal",
       "subtitle": "ave · aéreos de Ennor",
       "imgurId": "",
@@ -361,6 +361,184 @@
         }
       ],
       "explorerNote": "«Perchas con restos de alas de insectos y bocas redondas en arena. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-25",
+      "number": 19,
+      "name": "Garza Ceniza de la Bahía de Eirae",
+      "subtitle": "La paciencia de los bajos de marea",
+      "image": "assets/bestiario/norin/criaturas/garza-ceniza-bahia-eirae.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Ave zancuda piscívora"
+        ],
+        [
+          "Hábitat",
+          "Estuario de Eirae, praderas inundables y canales mareales"
+        ],
+        [
+          "Altura",
+          "85–112 cm; envergadura 1,5–1,9 m"
+        ],
+        [
+          "Alimentación",
+          "Peces pequeños, anfibios, crustáceos y roedores acuáticos"
+        ],
+        [
+          "Organización",
+          "Solitarias al cazar; colonias para anidar"
+        ],
+        [
+          "Reproducción",
+          "Tres a cinco huevos entre cañas o árboles de ribera"
+        ],
+        [
+          "Peligrosidad",
+          "Baja; pico punzante si es capturada"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "La garza ceniza permanece sobre una sola pata junto a los canales de Eirae, con el cuello plegado y el cuerpo del color de la niebla de amanecer. Su pico largo se hunde en agua somera con una precisión que engaña a quien la observa desde un puente. En vuelo extiende las alas amplias y recoge el cuello, a diferencia de las grullas que lo mantienen estirado. Las plumas de la cabeza forman un pequeño penacho oscuro que destaca sobre el plumaje gris claro."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Necesita aguas poco profundas donde pueda permanecer de pie: orillas de bahía, salinas abandonadas, esteros y acequias que conectan con los huertos. Puede desplazarse kilómetros entre un dormidero arbolado y los bancos de pesca. Evita mar abierto porque no está adaptada para posarse sobre olas continuas. Los cambios de marea descubren alimento y también obligan a moverse; una bahía dragada sin reposaderos reduce el número de garzas aunque conserve peces."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de alevines, ranas, camarones y pequeños animales que se acercan a la superficie. Captura con un golpe seco, traga presas enteras y regurgita restos que los naturalistas utilizan para conocer su dieta. Al limitar ciertos depredadores de insectos o peces de estanque puede entrar en conflicto con criaderos, pero también consume animales que prosperan en aguas descuidadas. Su función varía según la calidad del humedal y no puede describirse simplemente como útil o dañina."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Caza en silencio, avanzando con pasos tan lentos que parece inmóvil. Cuando otro animal entra en su espacio alza plumas y produce un grito áspero. El pico, inofensivo mientras mantiene distancia, puede alcanzar ojos y manos si un humano intenta sujetarla. Las marcas de sus dedos largos y los restos de escamas junto a un posadero muestran dónde se alimenta. No debe confundirse un grupo concentrado en una marea baja con una colonia social permanente."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "Durante la reproducción forma nidos de ramas sobre arbustos altos o árboles próximos al agua. Los adultos se turnan para incubar y aportar alimento; los polluelos crecen a ritmos desiguales y los temporales destruyen nidos expuestos. Los jóvenes comienzan a cazar en aguas fáciles antes de aventurarse en bancos de marea. La supervivencia depende de la continuidad entre humedal y vegetación leñosa, razón por la cual una ribera sin árboles puede dejar una bahía sin lugares de cría."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los pescadores de Eirae observan el regreso de las garzas para reconocer pozas que aún conservan alevines después de la bajamar. Algunos las culpan de capturas perdidas y otros las protegen por limpiar canales de peces enfermos. En los cuadernos de navegación aparece dibujada junto al borde de una media luna, señal de aguas someras y tránsito prudente. Los magistrados de Ennor han discutido más de una vez cómo proteger los árboles donde anidan sin prohibir la pesca tradicional."
+        }
+      ],
+      "explorerNote": "«No pescaba: esperaba a que el río revelara lo que parecía esconder». — Libro de guardia de Eirae.",
+      "habitatClass": "aereas"
+    },
+    {
+      "id": "norin-26",
+      "number": 20,
+      "name": "Mariposa de Sidra de Dulcesidra",
+      "subtitle": "La visitante dorada de los manzanares",
+      "image": "assets/bestiario/norin/criaturas/mariposa-sidra-dulcesidra.svg",
+      "facts": [
+        [
+          "Clasificación",
+          "Lepidóptero polinizador de huertos"
+        ],
+        [
+          "Hábitat",
+          "Manzanares, setos floridos y praderas de Dulcesidra"
+        ],
+        [
+          "Envergadura",
+          "7–11 cm; alas ámbar y verde oliva"
+        ],
+        [
+          "Alimentación",
+          "Néctar adulto; hojas de rosáceas silvestres en fase larval"
+        ],
+        [
+          "Organización",
+          "Solitarias; congregaciones estacionales en fruta caída"
+        ],
+        [
+          "Ciclo vital",
+          "Varias generaciones en años templados"
+        ],
+        [
+          "Peligrosidad",
+          "Inofensiva"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y rasgos diagnósticos"
+        },
+        {
+          "type": "p",
+          "text": "Sus alas parecen haber absorbido el color de una sidra recién prensada: ámbar claro hacia el centro, bordes verdes y pequeños ocelos pálidos que interrumpen la silueta. La mariposa extiende las alas en los caminos soleados y las pliega cuando descansa entre hojas secas. Su cuerpo estrecho posee antenas con extremos engrosados y una espiritrompa que desenrolla para libar flores. No contiene alcohol ni produce perfume por encantamiento; el aroma dulce que la acompaña procede de las frutas sobre las que suele posarse."
+        },
+        {
+          "type": "h",
+          "text": "Ambiente y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vuela por manzanares, perales y setos de Dulcesidra, especialmente donde hay franjas de flores silvestres. No abunda en los campos de cereal sin árboles ni puede atravesar largos tramos de costa con viento fuerte. Los adultos visitan flores abiertas desde la mañana y descansan en hojas protegidas durante aguaceros. Las orugas necesitan plantas huéspedes concretas, por lo que un huerto perfectamente desbrozado puede tener muchas flores pero pocas mariposas nacidas allí."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y papel ecológico"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos se alimentan de néctar, jugos de fruta madura y sales de charcos someros. Las orugas consumen hojas sin devorar un árbol sano, aunque brotes jóvenes concentrados pueden sufrir daños cuando hay numerosas puestas. En su movimiento transportan polen entre flores y sirven de alimento a arañas, aves pequeñas y murciélagos. La caída de fruta atrae grupos de individuos que parecen formar bandadas, pero no existe jerarquía ni cooperación entre ellos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, rastros y peligro"
+        },
+        {
+          "type": "p",
+          "text": "Durante el día alterna vuelo bajo y descansos sobre flores. Las marcas circulares de sus alas pueden distraer a un depredador hacia zonas menos vitales; algunos ejemplares presentan muescas por ataques fallidos de aves. No pica, no muerde y no debe confundirse con polillas nocturnas que frecuentan lagares cerrados. Quien quiera estudiar su presencia debería revisar plantas donde hubo orugas, pues contar sólo los adultos de un día soleado falsea la abundancia real."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción y ciclo de vida"
+        },
+        {
+          "type": "p",
+          "text": "La hembra deposita huevos sobre hojas tiernas de rosáceas silvestres. Las larvas comen durante varias mudas, forman una crisálida protegida por vegetación y emergen con alas húmedas que necesitan secarse. Un ciclo favorable permite más de una generación anual; un temporal tardío puede interrumpir la siguiente. Los jardines que conservan flores pequeñas y algunos setos sin podar proporcionan refugios sucesivos, mientras los tratamientos indiscriminados contra insectos destruyen tanto a la especie como a sus depredadores."
+        },
+        {
+          "type": "h",
+          "text": "Relaciones con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los vinateros y sidreros de Dulcesidra han utilizado su figura para marcar cántaros de buena cosecha. Algunos creen que su llegada anuncia una fermentación exitosa, aunque la conexión real es la abundancia compartida de fruta y flores. Los niños aprenden a distinguir sus alas de las de las polillas de granero y a no atrapar cada ejemplar que visita un patio. Las familias que cuidan huertos antiguos preservan también las plantas silvestres de las que dependen sus orugas."
+        }
+      ],
+      "explorerNote": "«No había sidra en sus alas, pero el sol las hizo parecer llenas de la cosecha». — Apunte de una recolectora de Dulcesidra.",
+      "habitatClass": "aereas"
     }
   ]
 }
