@@ -37,7 +37,7 @@ async function start(){
     book.creatures.forEach((c,position)=>{
       if(!c.id||!c.name||ids.has(c.id))throw Error('Identificador ausente o duplicado: '+conf.path);
       ids.add(c.id);
-      const canonical=c.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+      const canonical=c.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
       if(names.has(canonical))throw Error('Especie repetida: '+c.name+' ('+names.get(canonical)+')');
       names.set(canonical,conf.region);
       index[conf.region].push({id:c.id,number:c.number,name:c.name,volume:conf.volume,position,imgurId:c.imgurId,image:c.image||''});
