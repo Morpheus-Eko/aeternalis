@@ -11,22 +11,30 @@
 if (window.__AEB_BESTIARY_ENGINE_V11__ || window.__AEB_BESTIARY_ENGINE_GITHUB_V2__) return;
 window.__AEB_BESTIARY_ENGINE_GITHUB_V2__=true;
 const ROOT_ID='aeb-bestiary', STYLE_ID='aeb-bestiary-injected-css';
-const REGION={
-  bergheim:{name:'Bergheim',subtitle:'Cuatro montañas · Crónicas de los Ojopiedras',cover:4,paper:3,prev:20,next:13,separator:5,marker:24,emblem:21,chapter:'Cuadernos de las Cuatro Montañas',descriptions:['Fauna de bosques y montañas','Habitantes de los riscos','Ecos de piedra y aguas oscuras','Los fiordos, el abismo y los cielos']},
-  yugen:{name:'Yūgen',subtitle:'Bosques, santuarios, costas y tormentas',cover:2,paper:1,prev:59,next:60,separator:45,marker:53,emblem:54,chapter:'Cuadernos de las Islas Yūgen',descriptions:['Los senderos del cerezo, la piedra y el barro','Barrancos, bosques antiguos y santuarios','Turberas, ríos y monstruos del litoral','Mar abierto, arrecifes y cielos']}
-};
+const BESTIARY_CONFIG=window.__AEB_BESTIARY_CONFIG__||{};
+const REGION=BESTIARY_CONFIG.regions||{};
+const REGION_KEYS=Object.keys(REGION);
+const volumeEntries=region=>(BESTIARY_CONFIG.volumes||[]).filter(v=>v.region===region).sort((a,b)=>a.volume-b.volume);
+const totalRegion=region=>(window.__AEB_BESTIARY_INDEX__?.[region]?.length||0);
+const volumeInfo=(region,volume)=>volumeEntries(region).find(v=>v.volume===volume)||null;
 const ASSETS=window.__AEB_BESTIARY_ASSETS__;
 const INDEX=window.__AEB_BESTIARY_INDEX__;
 let app=null;
 let initialParent=null, initialNext=null, docScroll='';
 const cache={};
-let state={view:'closed',region:'bergheim',volume:1,creature:0,search:'',busy:false};
+let state={view:'closed',region:REGION_KEYS[0]||'bergheim',volume:1,creature:0,search:'',busy:false};
 const escapeHtml=s=>String(s===undefined||s===null?'':s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const dataAttr=s=>escapeHtml(s);
 const assetId=n=>ASSETS[n]&&ASSETS[n].id_imgur||'';
 // Usar versiones proporcionadas de Imgur: t=160px, m=320px, l=640px, h=1024px.
 const imgurExtensionCache=new Map();
-const assetTag=(n,cl,alt)=>`<img class="${cl||'aeb-art'}" data-aeb-img="${assetId(n)}" alt="${escapeHtml(alt||'Ornamento')}" loading="${/aeb-(?:page-image|cover-image|mini-cover)/.test(cl||'')?'eager':'lazy'}" decoding="async">`;
+const cdnPath=p=>/^(?:https?:)?\/\//i.test(p)?p:'https://morpheus-eko.github.io/aeternalis/'+String(p||'').replace(/^\//,'');
+const assetTag=(n,cl,alt)=>{
+ const name=cl||'aeb-art';
+ const loading=/aeb-(?:page-image|cover-image|mini-cover)/.test(name)?'eager':'lazy';
+ if(typeof n==='string'&&n)return '<img class="'+name+'" src="'+escapeHtml(cdnPath(n))+'" alt="'+escapeHtml(alt||'Ornamento')+'" loading="'+loading+'" decoding="async">';
+ return '<img class="'+name+'" data-aeb-img="'+assetId(n)+'" alt="'+escapeHtml(alt||'Ornamento')+'" loading="'+loading+'" decoding="async">';
+};
 const urlImgur=id=>'https://imgur.com/'+encodeURIComponent(id);
 function bindImages(scope){
   const local=window.__AEB_TEST_IMAGES__ || {};
@@ -65,7 +73,7 @@ function fetchStyles(){
  if(document.getElementById(STYLE_ID))return Promise.resolve();
  return new Promise((resolve,reject)=>{
   const link=document.createElement('link');link.rel='stylesheet';link.id=STYLE_ID;
-  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v=2.1.0';
+  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v=3.0.0';
   link.onload=resolve;link.onerror=()=>{link.remove();reject(Error('No fue posible cargar el CSS del Bestiario desde GitHub.'));};
   (document.head||document.documentElement).appendChild(link);
  });
@@ -77,46 +85,54 @@ async function loadVolume(region,volume){
   const tomes=window.__AEB_BESTIARY_DATA__;
   const data=tomes && tomes[region] && tomes[region][volume];
   if(!data)throw Error('No se pudo obtener el tomo '+volume+' de '+REGION[region].name+' desde GitHub.');
-  if(data.region!==region||Number(data.volume)!==Number(volume)||!Array.isArray(data.creatures)||data.creatures.length!==10){
+  if(data.region!==region||Number(data.volume)!==Number(volume)||!Array.isArray(data.creatures)||data.creatures.length!==(volumeInfo(region,volume)?.creatures||0)){
     throw Error('Los datos del tomo '+volume+' de '+REGION[region].name+' no son válidos.');
   }
   cache[key]=data;
   return data;
 }
-function romanTome(region,volume){return ['I','II','III','IV','V','VI','VII','VIII'][Math.max(0,Math.min(7,volume-1+(region==='yugen'?4:0)))];}
+function romanTome(region,volume){return ['I','II','III'][Math.max(0,Math.min(2,Number(volume)-1))]||'I';}
 function themeForVolume(region,volume){
-  const index=Math.max(0,Math.min(3,volume-1));
-  return region==='yugen'
-    ? {separator:[45,46,47,61][index],emblem:[54,53,55,58][index],corner:[49,50,51,52][index]}
-    : {separator:[5,15,6,5][index],emblem:[21,22,23,24][index],corner:7};
+ const r=REGION[region]||{};
+ return (r.themes&&r.themes[Math.max(0,Number(volume)-1)])||{separator:r.separator,emblem:r.emblem,corner:r.corner};
 }
-function imageFromSpecies(spec){return `<img class="aeb-creature-image" data-aeb-img="${dataAttr(spec.imgurId)}" alt="Ilustración: ${escapeHtml(spec.name)}" loading="eager" decoding="async" fetchpriority="high">`;}
+function imageFromSpecies(spec){
+ if(spec.image)return '<img class="aeb-creature-image" src="'+escapeHtml(cdnPath(spec.image))+'" alt="Ilustración de '+escapeHtml(spec.name)+'" loading="eager" decoding="async" fetchpriority="high">';
+ return '<img class="aeb-creature-image" data-aeb-img="'+dataAttr(spec.imgurId)+'" alt="Ilustración: '+escapeHtml(spec.name)+'" loading="eager" decoding="async" fetchpriority="high">';
+}
 function shellTop(){
   return `<div class="aeb-topline"><div><span class="aeb-sigil">✥</span> AETERNALIS <span class="aeb-top-muted">/ Registros naturalistas</span></div><button type="button" class="aeb-close" data-action="close" aria-label="Cerrar bestiario">✕ <span>Cerrar</span></button></div>`;
 }
 function renderLauncher(){
-  app.className='aeb-host';
-  app.innerHTML=`<div class="aeb-launch"><div class="aeb-launch-covers">${assetTag(4,'aeb-mini-cover','Bergheim')}${assetTag(2,'aeb-mini-cover','Yūgen')}</div><div class="aeb-launch-copy"><span>ARCHIVOS DE FAËANDIR</span><h2>Bestiario de Aeternalis</h2><p>Ochenta registros de fauna y criaturas de Bergheim y las Islas Yūgen.</p><button type="button" data-action="open">Abrir el bestiario <b>✧</b></button></div></div>`;
-  bindImages(app);
+ app.className='aeb-host';
+ const visible=REGION_KEYS.slice(0,3);
+ app.innerHTML='<div class="aeb-launch"><div class="aeb-launch-covers">'+visible.map(key=>assetTag(REGION[key].cover,'aeb-mini-cover',REGION[key].name)).join('')+
+ '</div><div class="aeb-launch-copy"><span>ARCHIVOS DE FAËANDIR</span><h2>Bestiario de Aeternalis</h2><p>'+BESTIARY_CONFIG.totalCreatures+
+ ' criaturas repartidas en '+REGION_KEYS.length+' libros regionales, cada uno con tres tomos por hábitat.</p><button type="button" data-action="open">Abrir el bestiario <b>✧</b></button></div></div>';
+ bindImages(app);
 }
 function renderShelf(){
-  return `<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DE FAËANDIR · VOLUMENES ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div><div class="aeb-shelf-volumes">${Object.entries(REGION).map(([k,r])=>`<button type="button" class="aeb-region-card" data-action="choose-region" data-region="${k}"><span class="aeb-cover-frame">${assetTag(r.cover,'aeb-cover-image','Cubierta del tomo '+r.name)}</span><strong>${r.name}</strong><small>40 criaturas · 4 tomos</small></button>`).join('')}</div><p class="aeb-supplement-portal"><a href="https://morpheus-eko.github.io/aeternalis/bestiario-suplemento-preview.html" target="_blank" rel="noopener noreferrer">✦ Abrir suplemento general · 4 criaturas nuevas ↗</a></p><p class="aeb-archive-note">Los ocho tomos originales se conservan íntegros. El suplemento documental se consulta por separado.</p></div>`;
+ return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DE FAËANDIR · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
+ '<div class="aeb-shelf-volumes">'+REGION_KEYS.map(k=>{
+  const r=REGION[k],amount=totalRegion(k);
+  return '<button type="button" class="aeb-region-card" data-action="choose-region" data-region="'+escapeHtml(k)+'"><span class="aeb-cover-frame">'+assetTag(r.cover,'aeb-cover-image','Cubierta de '+r.name)+'</span><strong>'+escapeHtml(r.name)+'</strong><small>'+amount+' criaturas · 3 tomos</small></button>';
+ }).join('')+'</div><p class="aeb-supplement-portal"><a href="https://morpheus-eko.github.io/aeternalis/bestiario-suplemento-preview.html" target="_blank" rel="noopener noreferrer">✦ Suplemento del explorador ↗</a></p></div>';
 }
 function indexList(region){
-  const names=INDEX[region];
-  return names.map((m,n)=>`<button type="button" class="aeb-creature-link" data-action="go-creature" data-region="${region}" data-volume="${Math.floor(n/10)+1}" data-number="${n%10}" data-search="${dataAttr(m.name.toLocaleLowerCase())}"><span class="aeb-index-number">${String(m.number).padStart(2,'0')}</span><span class="aeb-index-name">${escapeHtml(m.name)}</span><span class="aeb-link-ornament">✧</span></button>`).join('');
+ const names=INDEX[region]||[];
+ return names.map(m=>'<button type="button" class="aeb-creature-link" data-action="go-creature" data-region="'+escapeHtml(region)+'" data-volume="'+Number(m.volume)+'" data-number="'+Number(m.position)+'" data-search="'+dataAttr(m.name.toLocaleLowerCase())+'"><span class="aeb-index-number">'+String(m.number).padStart(2,'0')+'</span><span class="aeb-index-name">'+escapeHtml(m.name)+'</span><span class="aeb-link-ornament">✧</span></button>').join('');
 }
 function renderIndex(){
-  const r=REGION[state.region];
-  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel regional')}</div><div class="aeb-page-content"><p class="aeb-kicker">CÓDICE DE ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(r.chapter)}</h2><div class="aeb-decor-frame aeb-divider">${assetTag(r.separator,'aeb-divider-image','Separador')}</div><div class="aeb-intro"><p>${escapeHtml(r.subtitle)}</p><p>Este archivo reúne cuarenta especies repartidas en cuatro tomos. Elige el registro que deseas consultar.</p></div><div class="aeb-region-seal">${assetTag(r.emblem,'aeb-emblem','Sello regional')}</div><div class="aeb-volume-grid">${r.descriptions.map((description,i)=>`<div class="aeb-volume-item"><button type="button" data-action="open-volume" data-volume="${i+1}"><span>TOMO ${romanTome(state.region,i+1)}</span><small>${escapeHtml(description)}</small></button><button class="aeb-prologue-link" type="button" data-action="show-prologue" data-volume="${i+1}">Leer prólogo</button></div>`).join('')}</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel regional')}</div><div class="aeb-page-content aeb-index-content"><p class="aeb-kicker">ÍNDICE DE ESPECIES · ${escapeHtml(r.name.toUpperCase())}</p><h2>Registros de campo</h2><label class="aeb-search-label">Buscar una criatura <input id="aeb-search" type="search" placeholder="Nombre de la especie…" value="${dataAttr(state.search)}" autocomplete="off"></label><div class="aeb-creature-index" id="aeb-index-list">${indexList(state.region)}</div><p class="aeb-index-counter" id="aeb-index-counter">40 especies</p></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
+ const r=REGION[state.region],count=totalRegion(state.region),volumes=volumeEntries(state.region);
+ return '<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content"><p class="aeb-kicker">CÓDICE DE '+escapeHtml(r.name.toUpperCase())+'</p><h2>'+escapeHtml(r.chapter)+'</h2><div class="aeb-decor-frame aeb-divider">'+assetTag(r.separator,'aeb-divider-image','Separador')+'</div><div class="aeb-intro"><p>'+escapeHtml(r.subtitle)+'</p><p>Elige uno de los tres tomos — terrestres, aéreos o acuáticos — o busca una especie.</p></div><div class="aeb-region-seal">'+assetTag(r.emblem,'aeb-emblem','Sello regional')+'</div><div class="aeb-volume-grid">'+volumes.map(v=>'<div class="aeb-volume-item"><button type="button" data-action="open-volume" data-volume="'+v.volume+'"><span>TOMO '+romanTome(state.region,v.volume)+' · '+escapeHtml(v.label||'Fauna')+'</span><small>'+escapeHtml(r.descriptions[v.volume-1])+' · '+v.creatures+' especies</small></button><button class="aeb-prologue-link" type="button" data-action="show-prologue" data-volume="'+v.volume+'">Leer prólogo</button></div>').join('')+'</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-index-content"><p class="aeb-kicker">ÍNDICE DE ESPECIES · '+escapeHtml(r.name.toUpperCase())+'</p><h2>Registros de campo</h2><label class="aeb-search-label">Buscar una criatura <input id="aeb-search" type="search" placeholder="Nombre de la especie…" value="'+dataAttr(state.search)+'" autocomplete="off"></label><div class="aeb-creature-index" id="aeb-index-list">'+indexList(state.region)+'</div><p class="aeb-index-counter" id="aeb-index-counter">'+count+' especies</p></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>';
 }
 function renderPrologue(){
-  const data=cache[state.region+'-'+state.volume];
-  if(!data)return '<p class="aeb-waiting">Cargando prólogo…</p>';
-  const r=REGION[state.region];
-  const themed=themeForVolume(state.region,state.volume);
-  const paragraphs=(data.preface||[]).map(text=>'<p>'+escapeHtml(text)+'</p>').join('');
-  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel regional')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">TOMO ${romanTome(state.region,state.volume)} · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(r.descriptions[state.volume-1])}</h2>${assetTag(r.cover,'aeb-prologue-image','Cubierta del tomo')}<div class="aeb-decor-frame aeb-divider">${assetTag(themed.separator,'aeb-divider-image','Separador regional')}</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel regional')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">ARCHIVOS DE FAËANDIR · INTRODUCCIÓN</p><h2>Palabras del explorador</h2><div class="aeb-prologue-scroll"><p class="aeb-prologue-intro">${escapeHtml(r.descriptions[state.volume-1])}</p>${paragraphs||'<p>No se registró una introducción adicional en este tomo.</p>'}</div><button type="button" class="aeb-prologue-next" data-action="start-volume">Comenzar a leer · Lámina ${(state.volume-1)*10+1}</button></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
+ const data=cache[state.region+'-'+state.volume];
+ if(!data)return '<p class="aeb-waiting">Cargando prólogo…</p>';
+ const r=REGION[state.region],themed=themeForVolume(state.region,state.volume);
+ const paragraphs=(data.preface||[]).map(p=>'<p>'+escapeHtml(p)+'</p>').join('');
+ const first=data.creatures[0]?.number||1;
+ return '<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">TOMO '+romanTome(state.region,state.volume)+' · '+escapeHtml(r.name.toUpperCase())+'</p><h2>'+escapeHtml(r.descriptions[state.volume-1])+'</h2>'+assetTag(r.cover,'aeb-prologue-image','Cubierta del tomo')+'<div class="aeb-decor-frame aeb-divider">'+assetTag(themed.separator,'aeb-divider-image','Separador regional')+'</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">'+assetTag(r.paper,'aeb-page-image','Papel regional')+'</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">ARCHIVOS DE FAËANDIR · INTRODUCCIÓN</p><h2>Palabras del explorador</h2><div class="aeb-prologue-scroll"><p class="aeb-prologue-intro">'+escapeHtml(r.descriptions[state.volume-1])+'</p>'+paragraphs+'</div><button type="button" class="aeb-prologue-next" data-action="start-volume">Comenzar a leer · Lámina '+first+'</button></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>';
 }
 function renderDetails(){
   const data=cache[state.region+'-'+state.volume];
@@ -127,8 +143,9 @@ function renderDetails(){
   const themed=themeForVolume(state.region,state.volume);
   const icons=chooseTrophies(spec);
   const facts=spec.facts.map(([k,v])=>`<div class="aeb-fact"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('');
-  const blocks=spec.blocks.map(b=>b.type==='h'?`<h3>${escapeHtml(b.text)}</h3>`:`<p>${escapeHtml(b.text)}</p>`).join('');
-  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div><div class="aeb-trophy-row"><span class="aeb-trophy-label">Rastros del cazador</span><div class="aeb-trophies">${icons.map(k=>`<div class="aeb-trophy" title="${escapeHtml(ASSETS[k].nombre)}">${assetTag(k,'aeb-trophy-icon',ASSETS[k].nombre)}<span>${escapeHtml(shortTrophyName(ASSETS[k].nombre))}</span></div>`).join('')}</div></div><div class="aeb-notloot">Iconografía de estudio · no equivale a materiales obtenibles en el juego</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/40 · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
+  const blocks=(spec.blocks||[]).map(b=>b.type==='h'?'<h3>'+escapeHtml(b.text)+'</h3>':'<p>'+escapeHtml(b.text)+'</p>').join('');
+ const note=spec.explorerNote?'<aside class="aeb-explorer-note"><strong>✎ Nota del explorador</strong><p>'+escapeHtml(spec.explorerNote)+'</p></aside>':'';
+  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div><div class="aeb-trophy-row"><span class="aeb-trophy-label">Rastros del cazador</span><div class="aeb-trophies">${icons.map(k=>`<div class="aeb-trophy" title="${escapeHtml(ASSETS[k].nombre)}">${assetTag(k,'aeb-trophy-icon',ASSETS[k].nombre)}<span>${escapeHtml(shortTrophyName(ASSETS[k].nombre))}</span></div>`).join('')}</div></div><div class="aeb-notloot">Iconografía de estudio · no equivale a materiales obtenibles en el juego</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}'+note+'</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/'+totalRegion(state.region)+' · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
 }
 function chooseTrophies(spec){
   const t=(spec.name+' '+spec.subtitle+' '+spec.facts.map(a=>a.join(' ')).join(' ')).toLocaleLowerCase();
@@ -148,12 +165,12 @@ function renderNav(){
   const r=REGION[state.region];
   const canPrev=state.view==='detail';
   const canNext=state.view==='detail';
-  return `<nav class="aeb-nav"><button type="button" data-action="prev" ${canPrev?'':'disabled'} aria-label="Página anterior">${assetTag(r.prev,'aeb-nav-rune','Anterior')}<span>Anterior</span></button><div class="aeb-nav-center"><button data-action="to-shelf" type="button">✥ Regiones</button><button data-action="to-index" type="button" ${isShelf?'disabled':''}>☷ Índice</button><span>${state.view==='detail'?'Lámina '+(state.creature+1+10*(state.volume-1))+' de 40':state.view==='index'?r.name:state.view==='prologue'?'Prólogo del tomo '+state.volume:'Biblioteca'}</span></div><button type="button" data-action="next" ${canNext?'':'disabled'} aria-label="Página siguiente"><span>Siguiente</span>${assetTag(r.next,'aeb-nav-rune','Siguiente')}</button></nav>`;
+  return `<nav class="aeb-nav"><button type="button" data-action="prev" ${canPrev?'':'disabled'} aria-label="Página anterior">${assetTag(r.prev,'aeb-nav-rune','Anterior')}<span>Anterior</span></button><div class="aeb-nav-center"><button data-action="to-shelf" type="button">✥ Regiones</button><button data-action="to-index" type="button" ${isShelf?'disabled':''}>☷ Índice</button><span>${state.view==='detail'?'Lámina '+(cache[state.region+'-'+state.volume]?.creatures[state.creature]?.number||1)+' de '+totalRegion(state.region):state.view==='index'?r.name:state.view==='prologue'?'Prólogo del tomo '+state.volume:'Biblioteca'}</span></div><button type="button" data-action="next" ${canNext?'':'disabled'} aria-label="Página siguiente"><span>Siguiente</span>${assetTag(r.next,'aeb-nav-rune','Siguiente')}</button></nav>`;
 }
 function renderFull(){
   if(!app)return;
   app.className='aeb-host is-open';
-  app.innerHTML=`<main class="aeb-overlay" data-region="${state.region}">${shellTop()}<div class="aeb-header"><span>EL BESTIARIO</span><strong>${state.view==='shelf'?'Biblioteca de las criaturas':state.view==='index'?REGION[state.region].chapter:'Registro de fauna'}</strong><span>FAËANDIR · AETERNALIS</span></div><div class="aeb-stage">${state.view==='shelf'?renderShelf():state.view==='index'?renderIndex():state.view==='prologue'?renderPrologue():renderDetails()}</div>${renderNav()}<p class="aeb-footnote">Las cifras y descripciones proceden de los tomos aportados; el canon definitivo requiere revisión editorial.</p></main>`;
+  app.innerHTML=`<main class="aeb-overlay" data-region="${state.region}">${shellTop()}<div class="aeb-header"><span>EL BESTIARIO</span><strong>${state.view==='shelf'?'Biblioteca de las criaturas':state.view==='index'?REGION[state.region].chapter:'Registro de fauna'}</strong><span>FAËANDIR · AETERNALIS</span></div><div class="aeb-stage">${state.view==='shelf'?renderShelf():state.view==='index'?renderIndex():state.view==='prologue'?renderPrologue():renderDetails()}</div>${renderNav()}<p class="aeb-footnote">Registro de campo de Aeternalis · los ecosistemas y la distribución respetan las regiones del Atlas.</p></main>`;
   bindImages(app);
   if(state.view==='index'&&state.search)filterIndex(state.search);
 }
@@ -174,7 +191,7 @@ function open(){
   if(initialParent)initialParent.removeChild(app);
   document.body.appendChild(app);
   document.body.style.overflow='hidden';
-  state.view='shelf';state.region='bergheim';renderFull();
+  state.view='shelf';state.region=REGION_KEYS[0];renderFull();
 }
 function close(){
   if(state.view==='closed')return;
@@ -228,12 +245,13 @@ function registerEvents(){
     if(action==='go-creature')return selectCreature(b.dataset.region,Number(b.dataset.volume),Number(b.dataset.number),true);
     if(action==='prev'||action==='next'){
       if(state.view!=='detail'||state.busy)return;
-      const count=state.volume*10+state.creature-9;
+      const active=cache[state.region+'-'+state.volume]?.creatures[state.creature];
+      const count=active?.number||1;
       const target=action==='prev'?count-1:count+1;
       if(target<1){pageTurn(()=>{state.view='index';},'prev');return;}
-      if(target>40){pageTurn(()=>{state.view='index';},'next');return;}
-      const n=Math.ceil(target/10);const j=(target-1)%10;
-      return selectCreature(state.region,n,j,true);
+      if(target>totalRegion(state.region)){pageTurn(()=>{state.view='index';},'next');return;}
+      const next=(INDEX[state.region]||[])[target-1];
+      return next?selectCreature(state.region,next.volume,next.position,true):null;
     }
   });
   app.addEventListener('input',evt=>{if(evt.target.id==='aeb-search'){state.search=evt.target.value;filterIndex(state.search);}});
