@@ -1158,7 +1158,7 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 #aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-intro{
   margin:0 0 18px;
 }
-#aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-intro p{
+#aeternalis-atlas .ae-atlas__civic-panel[id$="-panel-strategic"] .ae-atlas__strategic-row .ae-atlas__prose .ae-atlas__strategic-intro p{
   font:italic 15px/1.95 Georgia,serif;
   color:#e1d7c9;
   margin:0;
