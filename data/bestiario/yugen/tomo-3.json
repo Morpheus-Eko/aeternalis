@@ -12,6 +12,100 @@
   ],
   "creatures": [
     {
+      "id": "yugen-23",
+      "number": 15,
+      "name": "Kappa",
+      "subtitle": "",
+      "imgurId": "uU5QKF4",
+      "imgurPage": "https://imgur.com/uU5QKF4",
+      "facts": [
+        [
+          "Hábitat",
+          "Ríos, arrozales inundados, canales y lagunas interiores"
+        ],
+        [
+          "Dimensiones",
+          "0,9–1,3 m de largo; 35–75 kg"
+        ],
+        [
+          "Dieta",
+          "Omnívoro acuático: peces, cangrejos, anfibios, algas y vegetales"
+        ],
+        [
+          "Organización",
+          "Colonias de 4–15; parejas estacionales"
+        ],
+        [
+          "Longevidad",
+          "18–28 años"
+        ],
+        [
+          "Peligrosidad",
+          "Media; alta cerca de nidos en canales estrechos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El habitante de los canales y los estanques"
+        },
+        {
+          "type": "p",
+          "text": "Los canales de Hanamori están llenos de manos invisibles. Algunas pertenecen a raíces sumergidas, otras a corrientes traicioneras; unas pocas son las extremidades palmeadas de un Kappa. Este anfibio de caparazón dorsal habita las aguas lentas y los recodos donde los agricultores construyen compuertas. Los antiguos cuentos le adjudican modales de ladrón y una extraña ceremonia con agua en la cabeza. La observación propone una explicación más terrenal: es una criatura territorial, inteligente en la búsqueda de alimento y dependiente de la humedad para regular su temperatura."
+        },
+        {
+          "type": "h",
+          "text": "Morfología y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Tiene tronco compacto, piel verde oliva, ojos altos y manos de dedos palmeados muy flexibles. El caparazón, formado por placas endurecidas, protege el dorso contra golpes y mordeduras. En la parte superior de la cabeza se encuentra una depresión húmeda rodeada por tejido sensible; los campesinos creen que contiene su fuerza, pero parece desempeñar una función de termorregulación e hidratación. Sus extremidades posteriores son especialmente potentes, lo que le permite impulsarse bajo el agua y sujetarse a piedras frente a corrientes moderadas."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Vive en estanques rodeados de vegetación, zanjas de riego, pozas de río y canales donde abundan peces y refugios. Prefiere aguas relativamente templadas; cuando el caudal se enfría desciende hacia remansos o se oculta bajo lodo espeso. Excava cavidades entre raíces y usa antiguos muros de piedra como guarida. La expansión de cultivos crea refugios artificiales, pero el dragado de los canales destruye puestas y obliga a las colonias a desplazarse. Donde aparece uno suele haber más: no conviene asumir que un estanque es seguro tras ahuyentar al primero."
+        },
+        {
+          "type": "h",
+          "text": "Dieta y función ecológica"
+        },
+        {
+          "type": "p",
+          "text": "Consume peces pequeños, renacuajos, cangrejos, moluscos, insectos acuáticos y brotes tiernos. Su dieta cambia según la estación y la disponibilidad de agua. En años secos roba peces atrapados en acequias y aprovecha los arrozales inundados, por lo que se convierte en competidor directo de granjas de cultivo acuático. Sin embargo, también reduce poblaciones de ciertos insectos y pequeños animales que perjudican los campos. Es cazador de emboscada y carroñero ocasional, no un depredador especializado en humanos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta, territorialidad y ferocidad"
+        },
+        {
+          "type": "p",
+          "text": "Las colonias mantienen territorios acuáticos conectados por canales. Se comunican mediante golpes cortos sobre el agua, silbidos y movimientos de la cabeza. Los ejemplares jóvenes se acercan a personas por curiosidad y esperan alimentos junto a puentes, conducta que los adultos pueden interpretar como una invitación peligrosa a aproximarse. Si un viajero cae al agua y se agita, el Kappa puede sujetarlo por instinto de defensa territorial, causando ahogamiento sin intención de alimentarse. Los ataques se intensifican durante la crianza y en remansos con visibilidad pobre."
+        },
+        {
+          "type": "h",
+          "text": "Reproducción, crianza y longevidad"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras depositan huevos en cámaras protegidas por limo y raíces; ambos progenitores colaboran en vigilar el acceso. Los juveniles son acuáticos casi por completo y dependen durante meses de pequeños invertebrados. La mortalidad aumenta cuando se secan las zanjas o los agricultores vacían estanques. Alcanzan madurez relativamente pronto comparados con los grandes monstruos de las islas. Una colonia estable puede persistir durante generaciones dentro del mismo sistema de riego."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Los Yugen sostienen una relación ambigua con ellos. Los campesinos construyen rejillas para impedir su entrada a los depósitos de pesca y los niños aprenden a no jugar cerca de pozas profundas. En algunos templos se dejan pepinos y pescado junto a un arroyo como ofrenda simbólica, no porque los sacerdotes acepten una divinidad acuática, sino como gesto de reconciliación con las fuerzas del territorio. Los cazadores que entienden su conducta prefieren trasladar compuertas y cercar nidos a emprender exterminios que dañen el equilibrio de los humedales."
+        }
+      ],
+      "explorerNote": "«El agua parecía inmóvil, pero una mano apareció donde ninguna persona podía mantenerse en pie». — Registro de un cuidador de canales.",
+      "habitatClass": "acuaticas"
+    },
+    {
       "id": "yugen-24",
       "number": 16,
       "name": "Suiko",
