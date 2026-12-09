@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "elfos-20",
-      "number": 20,
+      "number": 30,
       "name": "Trucha de Cristal de Thalindor",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-21",
-      "number": 21,
+      "number": 31,
       "name": "Nutria de la Plata de Ithar’iamil",
       "subtitle": "mamífero semiacuático · acuáticos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-22",
-      "number": 22,
+      "number": 32,
       "name": "Esturión del Valle Velado",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-23",
-      "number": 23,
+      "number": 33,
       "name": "Anguila de las Raíces",
       "subtitle": "pez alargado · acuáticos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-24",
-      "number": 24,
+      "number": 34,
       "name": "Salamandra de Agua de Elorian",
       "subtitle": "anfibio acuático · acuáticos de Isilme",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "elfos-25",
-      "number": 25,
+      "number": 35,
       "name": "Gobio de los Puentes de Er’yelia",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -537,6 +537,210 @@
         }
       ],
       "explorerNote": "«Bandadas pegadas a piedras oscuras. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-36",
+      "number": 36,
+      "name": "Carpa de las Terrazas de Aurelith",
+      "subtitle": "Registro naturalista de Isilme · aguas",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/elfos/criaturas/elfos-36.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Estanques conectados a arroyos de los jardines de Aurelith"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Algas, semillas sumergidas y larvas"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Escamas gris doradas y boca inferior para remover sedimentos"
+        ],
+        [
+          "HÁBITOS",
+          "Forma bancos que se reúnen en remansos sombreados y desova entre juncos"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Nubes suaves de limo delatan su alimentación sobre el fondo. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Escamas gris doradas y boca inferior para remover sedimentos. Su distribución está ligada a estanques conectados a arroyos de los jardines de aurelith y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de algas, semillas sumergidas y larvas. Forma bancos que se reúnen en remansos sombreados y desova entre juncos. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Nubes suaves de limo delatan su alimentación sobre el fondo. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«Los estanques ornamentales necesitan conexión con aguas sanas; un pez no vive solo de reflejos.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-37",
+      "number": 37,
+      "name": "Cangrejo del Estuario de Calad",
+      "subtitle": "Registro naturalista de Isilme · aguas",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crab",
+      "image": "assets/bestiario/elfos/criaturas/elfos-37.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Bajos salobres y piedras de Bahía Calad"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Bivalvos pequeños, algas y detritos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Caparazón ancho de tonalidad verde cobre y pinza derecha robusta"
+        ],
+        [
+          "HÁBITOS",
+          "Permanece sumergido durante el ciclo mareal y se esconde en grietas al bajar el agua"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Conchas vacías agrupadas junto a una roca señalan un comedor recurrente. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón ancho de tonalidad verde cobre y pinza derecha robusta. Su distribución está ligada a bajos salobres y piedras de bahía calad y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de bivalvos pequeños, algas y detritos. Permanece sumergido durante el ciclo mareal y se esconde en grietas al bajar el agua. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Conchas vacías agrupadas junto a una roca señalan un comedor recurrente. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«La pesca descuidada de juveniles altera el fondo donde crecen moluscos y peces de costa.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-38",
+      "number": 38,
+      "name": "Tritón de la Laguna de Baelwyn",
+      "subtitle": "Registro naturalista de Isilme · aguas",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/elfos/criaturas/elfos-38.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Lagunas boscosas y pozas de agua limpia cerca de Baelwyn"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Larvas de mosquito y pequeños crustáceos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cola lateralmente comprimida, piel lisa de oliva profundo y abdomen jaspeado"
+        ],
+        [
+          "HÁBITOS",
+          "Pasa casi todo el año sumergido, sujetando sus huevos a plantas acuáticas"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Huevos translúcidos doblados dentro de hojas anuncian una poza reproductiva. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Cola lateralmente comprimida, piel lisa de oliva profundo y abdomen jaspeado. Su distribución está ligada a lagunas boscosas y pozas de agua limpia cerca de baelwyn y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de larvas de mosquito y pequeños crustáceos. Pasa casi todo el año sumergido, sujetando sus huevos a plantas acuáticas. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huevos translúcidos doblados dentro de hojas anuncian una poza reproductiva. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«Si las orillas se vuelven turbias y desaparecen las plantas, el tritón es de los primeros en retirarse.» — Cuaderno de un naturalista de Isilme."
     }
   ]
 }

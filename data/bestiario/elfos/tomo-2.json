@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "elfos-15",
-      "number": 15,
+      "number": 22,
       "name": "Águila de Galanor",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-16",
-      "number": 16,
+      "number": 23,
       "name": "Halcón de los Balcones de Rhori’len",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-17",
-      "number": 17,
+      "number": 24,
       "name": "Lechuza de las Vidrieras",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-18",
-      "number": 18,
+      "number": 25,
       "name": "Abeja Dorada de Aurelith",
       "subtitle": "himenóptero · aéreos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-19",
-      "number": 19,
+      "number": 26,
       "name": "Luciérnaga de la Voz",
       "subtitle": "coleóptero · aéreos de Isilme",
       "imgurId": "",
@@ -449,6 +449,210 @@
         }
       ],
       "explorerNote": "«Destellos intermitentes sobre las hierbas mojadas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-33",
+      "number": 27,
+      "name": "Azor de los Arcos de Ithar’iamil",
+      "subtitle": "Registro naturalista de Isilme · vuelo",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/elfos/criaturas/elfos-33.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Galerías forestales y pasos sobre los ríos de Ithar’iamil"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Palomas silvestres y pequeños mamíferos arbóreos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Alas cortas y redondeadas para maniobrar bajo copas densas"
+        ],
+        [
+          "HÁBITOS",
+          "Caza desde perchas bajas y despluma a las presas en plataformas de ramas"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Montones de plumas bajo árboles altos indican una percha habitual. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Alas cortas y redondeadas para maniobrar bajo copas densas. Su distribución está ligada a galerías forestales y pasos sobre los ríos de ithar’iamil y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de palomas silvestres y pequeños mamíferos arbóreos. Caza desde perchas bajas y despluma a las presas en plataformas de ramas. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Montones de plumas bajo árboles altos indican una percha habitual. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«La sombra rápida que cruza un puente puede ser un azor, no la flecha de un centinela.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-34",
+      "number": 28,
+      "name": "Martín Pescador de Er’yelia",
+      "subtitle": "Registro naturalista de Isilme · vuelo",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "kingfisher",
+      "image": "assets/bestiario/elfos/criaturas/elfos-34.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Canales limpios y orillas escarpadas de Er’yelia"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Pececillos y larvas de insectos acuáticos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Pico afilado, plumaje azul verdoso y visión adaptada a la refracción"
+        ],
+        [
+          "HÁBITOS",
+          "Excava un túnel de cría en la margen de tierra firme y pesca en caídas verticales"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Un destello azul sobre el agua precede al chapuzón y al regreso a la rama. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Pico afilado, plumaje azul verdoso y visión adaptada a la refracción. Su distribución está ligada a canales limpios y orillas escarpadas de er’yelia y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de pececillos y larvas de insectos acuáticos. Excava un túnel de cría en la margen de tierra firme y pesca en caídas verticales. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Un destello azul sobre el agua precede al chapuzón y al regreso a la rama. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«Su presencia revela tramos donde los alevines sobreviven al tránsito de barcazas.» — Cuaderno de un naturalista de Isilme."
+    },
+    {
+      "id": "elfos-35",
+      "number": 29,
+      "name": "Mariposa Cometa de Sylvanis",
+      "subtitle": "Registro naturalista de Isilme · vuelo",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "butterfly",
+      "image": "assets/bestiario/elfos/criaturas/elfos-35.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Claros floridos y jardines sombreados de Sylvanis"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Néctar de arbustos y sales de charcas superficiales"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Alas marfil con extremos prolongados y manchas de apariencia lunar"
+        ],
+        [
+          "HÁBITOS",
+          "Sus orugas dependen de una sola familia de arbustos, por lo que desaparece donde se despejan los setos"
+        ],
+        [
+          "RIESGO",
+          "Bajo salvo defensa de crías o acorralamiento"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Observación naturalista"
+        },
+        {
+          "type": "p",
+          "text": "Las alas caídas en orillas soleadas y los huevecillos bajo hojas indican su estación. El cuerpo y el comportamiento de la especie responden al paisaje de su región, sin necesidad de presuponer poderes sobrenaturales."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y distribución"
+        },
+        {
+          "type": "p",
+          "text": "Alas marfil con extremos prolongados y manchas de apariencia lunar. Su distribución está ligada a claros floridos y jardines sombreados de sylvanis y no debe extrapolarse a todo Isilme."
+        },
+        {
+          "type": "h",
+          "text": "Dieta, comportamiento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de néctar de arbustos y sales de charcas superficiales. Sus orugas dependen de una sola familia de arbustos, por lo que desaparece donde se despejan los setos. La permanencia de refugios y alimento condiciona sus temporadas de cría."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Las alas caídas en orillas soleadas y los huevecillos bajo hojas indican su estación. Los observadores de la Voz prefieren registrar señales sin perturbar nidos ni madrigueras."
+        }
+      ],
+      "explorerNote": "«La belleza de sus alas no es hechicería: es una señal de cortejo que cambia al recibir la luz.» — Cuaderno de un naturalista de Isilme."
     }
   ]
 }
