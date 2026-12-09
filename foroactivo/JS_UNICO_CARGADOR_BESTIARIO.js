@@ -1,4 +1,4 @@
-/* AETERNALIS · BESTIARIO GitHub 2.0 · instalar en Foroactivo En los temas.
+/* AETERNALIS · BESTIARIO GitHub 3.0 · instalar en Foroactivo En los temas.
    Desactivar los TRES JS anteriores del bestiario. NO modificar el Atlas. */
 (()=>{
 'use strict';
@@ -23,27 +23,34 @@ async function start(){
  root.textContent='Cargando Bestiario de Aeternalis desde GitHub…';
  try{
   const manifest=await get('data/bestiario/manifest.json');
-  if(manifest.schema!=='aeternalis-bestiario-v2'||manifest.totalCreatures!==80||manifest.volumes.length!==8)throw Error('Versión de datos incompatible');
+  if(manifest.schema!=='aeternalis-bestiario-v3'||!manifest.regions||!Array.isArray(manifest.volumes)||manifest.volumes.length<3)throw Error('Versión de datos incompatible');
   const [assets,...books]=await Promise.all([get(manifest.visualAssets),...manifest.volumes.map(item=>get(item.path))]);
-  const tomes={bergheim:{},yugen:{}};
-  const index={bergheim:[],yugen:[]};
-  const ids=new Set();
+  const regions=Object.keys(manifest.regions);
+  const tomes=Object.fromEntries(regions.map(region=>[region,{}]));
+  const index=Object.fromEntries(regions.map(region=>[region,[]]));
+  const ids=new Set(), names=new Map();
   for(let i=0;i<books.length;i++){
-   const conf=manifest.volumes[i],book=books[i];
-   if(book.region!==conf.region||book.volume!==conf.volume||!Array.isArray(book.creatures)||book.creatures.length!==conf.creatures)throw Error('Tomo inconsistente: '+conf.path);
-   if(!tomes[conf.region]||tomes[conf.region][conf.volume])throw Error('Tomo duplicado: '+conf.path);
-   tomes[conf.region][conf.volume]=book;
-   for(const c of book.creatures){
-    if(!c.id||!c.name||ids.has(c.id))throw Error('Identificador de criatura ausente o duplicado: '+conf.path);
-    ids.add(c.id);
-    index[conf.region].push({number:c.number,name:c.name,volume:conf.volume,imgurId:c.imgurId});
-   }
+    const conf=manifest.volumes[i],book=books[i];
+    if(!tomes[conf.region]||tomes[conf.region][conf.volume])throw Error('Tomo duplicado o región desconocida: '+conf.path);
+    if(book.region!==conf.region||book.volume!==conf.volume||!Array.isArray(book.creatures)||!book.creatures.length||book.creatures.length!==conf.creatures)throw Error('Tomo inconsistente: '+conf.path);
+    tomes[conf.region][conf.volume]=book;
+    book.creatures.forEach((c,position)=>{
+      if(!c.id||!c.name||ids.has(c.id))throw Error('Identificador ausente o duplicado: '+conf.path);
+      ids.add(c.id);
+      const canonical=c.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+      if(names.has(canonical))throw Error('Especie repetida: '+c.name+' ('+names.get(canonical)+')');
+      names.set(canonical,conf.region);
+      index[conf.region].push({id:c.id,number:c.number,name:c.name,volume:conf.volume,position,imgurId:c.imgurId,image:c.image||''});
+    });
   }
-  if(ids.size!==manifest.totalCreatures)throw Error('Cantidad de criaturas inconsistente');
-  for(const region of Object.keys(index)){
-   index[region].sort((a,b)=>a.number-b.number);
-   if(index[region].length!==40||index[region].some((c,i)=>c.number!==i+1||c.volume!==Math.floor(i/10)+1))throw Error('Orden de especies incorrecto: '+region);
+  if(ids.size!==manifest.totalCreatures)throw Error('El recuento del bestiario no coincide con el manifiesto');
+  for(const region of regions){
+    const vols=manifest.volumes.filter(v=>v.region===region).sort((a,b)=>a.volume-b.volume);
+    if(vols.length!==3||vols.some((v,i)=>v.volume!==i+1))throw Error('Cada bestiario requiere tres tomos: '+region);
+    index[region].sort((a,b)=>a.number-b.number);
+    if(index[region].length!==manifest.regions[region].creatures||index[region].some((c,i)=>c.number!==i+1))throw Error('Índice incompleto: '+region);
   }
+  window.__AEB_BESTIARY_CONFIG__=manifest;
   window.__AEB_BESTIARY_ASSETS__=assets;
   window.__AEB_BESTIARY_DATA__=tomes;
   window.__AEB_BESTIARY_INDEX__=index;
