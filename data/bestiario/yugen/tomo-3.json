@@ -1,308 +1,19 @@
 {
   "region": "yugen",
   "volume": 3,
-  "title": "Yūgen",
-  "source": "Bestiario_Yugen_Tomo_VII(1).docx",
+  "title": "Amatsura · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno naturalista del territorio",
   "preface": [
-    "«Quien cree que la isla sólo pertenece a sus clanes no ha escuchado todavía la respiración de sus ríos».",
-    "El tercer tomo dedicado a las islas Yugen abandona parcialmente los bosques profundos para seguir la ruta del agua. Desde las laderas frías de Iwagiri, los ríos atraviesan barrancos, alimentan terrazas agrícolas de Hanamori y finalmente se internan entre los islotes y costas escarpadas de Shiranui. Ese viaje sostiene una cadena de vida extraordinariamente diversa: carroñeros de ciénaga, grandes primates forestales, anfibios que comparten acequias con campesinos, mamíferos acuáticos, reptiles de aguas profundas y criaturas marinas que apenas han sido descritas por quienes sobrevivieron a su encuentro.",
-    "La sobrepoblación y las guerras entre clanes alteran esta geografía. Un canal puede convertir una marisma natural en campo de arroz; un puente puede cerrar el paso de un gran pez; un puerto de guerra puede multiplicar los desperdicios de pesca y atraer depredadores costeros. Las criaturas de este volumen no están separadas de la historia política de Yugen. Son amenazas, fuentes de materiales, motivos de superstición y, a menudo, señales de que un asentamiento ha ignorado el funcionamiento de la región donde pretende imponerse.",
-    "No todas las especies son hostiles. Algunas resultan peligrosas únicamente por su tamaño; otras defienden a sus crías o sus territorios. La verdadera labor de un bestiario consiste en distinguir aquello que ataca por hambre de aquello que arrasa al desplazarse, y aquello que mata por instinto de lo que las leyendas convierten en un castigo divino. El Kushidō, los templos y las memorias de guerra aportan interpretaciones culturales, pero no sustituyen el examen del terreno.",
-    "Estas fichas proponen especies originales de Aeternalis inspiradas libremente en nombres y motivos mitológicos japoneses. Sus medidas, hábitos y relaciones ecológicas son creación de mundo, no descripciones de animales reales ni afirmaciones cerradas del canon. Las imágenes son interpretaciones artísticas para uso en el foro: en ciertos casos la iconografía visual es provisional y deberá ajustarse a la anatomía propuesta antes de su incorporación definitiva.",
-    "Peligrosidad es una evaluación del riesgo para una persona sin equipo especializado; no equivale a agresividad ni a rango de poder. Las dimensiones son valores editoriales estimativos. La organización social indica cómo se desplaza y reproduce la especie, no su grado de inteligencia. Las observaciones de campo son fragmentos ficticios escritos para enriquecer el rol."
+    "Entre estuarios y mar abierto",
+    "Los canales de riego desembocan en bahías complejas. Los ríos pequeños sostienen fauna propia, mientras que el océano exterior recibe animales migratorios que no se reproducen necesariamente en las islas.",
+    "En este tomo figuran los seres que pasan la mayor parte del tiempo dentro del agua. Los habitantes de fosas y arrecifes no deben suponerse presentes en toda playa, y los grandes cetáceos se observan únicamente en determinadas estaciones.",
+    "La cercanía de los puertos Yūgen no significa dominio de las aguas. Las notas aconsejan reconocer bajamares, remolinos y fondos antes de perseguir cualquier sombra."
   ],
   "creatures": [
     {
-      "id": "yugen-21",
-      "number": 21,
-      "name": "Nuppeppō",
-      "subtitle": "",
-      "imgurId": "FKkKkU7",
-      "imgurPage": "https://imgur.com/FKkKkU7",
-      "facts": [
-        [
-          "Hábitat",
-          "Turberas cálidas, bosques inundados y depresiones húmedas de Hanamori"
-        ],
-        [
-          "Dimensiones",
-          "1,6–2,3 m a la cruz; 3–4,5 m de longitud; masa estimada 600–1.100 kg"
-        ],
-        [
-          "Dieta",
-          "Carroña, hongos, raíces, invertebrados y restos vegetales"
-        ],
-        [
-          "Organización",
-          "Solitario; encuentros de varios ejemplares en zonas de alimento abundante"
-        ],
-        [
-          "Longevidad",
-          "30–45 años"
-        ],
-        [
-          "Peligrosidad",
-          "Baja frente a adultos sanos; alta por aplastamiento y contaminación de aguas"
-        ]
-      ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El devorador silencioso de las turberas"
-        },
-        {
-          "type": "p",
-          "text": "Los caminantes que cruzan las ciénagas cálidas de Hanamori aprenden a reconocer un olor antes que una silueta. Bajo la niebla y las ramas caídas se desplaza el Nuppeppō, una masa de carne pálida que parece incapaz de sostener su propio peso y, sin embargo, avanza con obstinación durante jornadas enteras. Las antiguas canciones lo llaman “la vergüenza del pantano”, porque su aspecto recuerda un cuerpo abandonado a la podredumbre. Los naturalistas Yugen sostienen otra interpretación: se trata de un organismo carroñero lento, extraordinariamente adaptado a consumir aquello que ningún otro animal desea tocar."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "El cuerpo adopta una forma redondeada y baja, sostenida por cuatro extremidades cortas y musculosas. La piel carece casi por completo de pelo y presenta pliegues gruesos que retienen barro y humedad. Bajo ellos se acumula una capa grasa que funciona como reserva energética y protección contra abrasiones. La cabeza apenas se distingue del cuello; dos ojos pequeños y profundamente hundidos observan desde una máscara de carne arrugada. Sus labios fuertes pueden arrancar tejidos blandos, pero la dentadura no está diseñada para destrozar huesos grandes. Una red de glándulas cutáneas produce secreciones de olor penetrante que mantienen alejados a numerosos insectos y depredadores."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Prefiere humedales estables, zonas de agua somera y bosques donde las lluvias alimentan suelos saturados de materia orgánica. Se mueve por corredores de vegetación aplastada, casi siempre lejos de caminos cultivados, aunque las crecidas lo empujan hacia zanjas agrícolas. Durante los periodos secos busca pozas profundas para evitar la deshidratación de su piel. Sus refugios son depresiones excavadas entre raíces, protegidas por plantas acuáticas y montículos de limo. El observador prudente reconoce su paso por huellas anchas, barro removido y un silencio anormal de pequeños carroñeros."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y función ecológica"
-        },
-        {
-          "type": "p",
-          "text": "El Nuppeppō consume animales muertos, hongos de gran tamaño, raíces fermentadas y abundantes invertebrados que encuentra bajo la hojarasca. Su digestión es lenta y extraordinariamente eficiente; puede permanecer días sobre un único cadáver grande, reduciendo progresivamente los restos blandos. Al hacerlo libera nutrientes que vuelven al suelo y limita la acumulación de materia putrefacta. Se trata, por tanto, de una criatura desagradable para los sentidos humanos, pero importante para el funcionamiento de los pantanos. En años de inundación puede seguir los restos de ganado o fauna arrastrada por el agua."
-        },
-        {
-          "type": "h",
-          "text": "Conducta, territorialidad y ferocidad"
-        },
-        {
-          "type": "p",
-          "text": "No persigue a los viajeros ni embosca presas sanas. Su conducta más peligrosa es la defensa pasiva: cuando se siente amenazado, baja el centro de gravedad y carga torpemente contra aquello que lo acosa. El golpe de una tonelada de carne puede matar sin que exista verdadero instinto predatorio. Suele alimentarse de noche o bajo lluvias intensas, cuando los olores se dispersan menos. Tolera a otros adultos cerca de una fuente abundante de alimento, pero no forma manadas ni cooperativas de caza. Sus vocalizaciones son gemidos graves y húmedos que se transmiten bien a través del agua."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción, crianza y longevidad"
-        },
-        {
-          "type": "p",
-          "text": "La reproducción es poco observada. Se cree que los adultos se encuentran durante las temporadas lluviosas, permanecen juntos algunos días y después vuelven a la vida solitaria. La hembra pare una cría de tamaño considerable, protegida bajo una bóveda vegetal. Los juveniles carecen del fuerte olor de los adultos, por lo que son vulnerables a grandes depredadores y enfermedades. Su crecimiento requiere muchos años y el tiempo de vida prolongado compensa una reproducción lenta. La muerte de un adulto deja vacante una extensión amplia de humedal."
-        },
-        {
-          "type": "h",
-          "text": "Relación con los pueblos Yugen"
-        },
-        {
-          "type": "p",
-          "text": "Entre los Yugen, el Nuppeppō suscita repulsión, pero los campesinos veteranos saben que su presencia cerca de una laguna también anuncia un ecosistema capaz de reciclar desechos. Los templos prohíben en ocasiones su sacrificio durante epidemias, pues recuerdan que destruir carroñeros agrava la acumulación de cuerpos. Los niños son advertidos para no seguir su olor ni acercarse a las pozas que ocupa. En el Kushidō, algunos maestros lo utilizan como alegoría incómoda: aun una existencia despreciada por las apariencias puede cumplir una función que preserva a la comunidad."
-        },
-        {
-          "type": "p",
-          "text": "«No lo matéis por su fealdad. El pantano se alimenta de lo que nosotros abandonamos». — Observación de un recolector de Hanamori."
-        }
-      ]
-    },
-    {
-      "id": "yugen-22",
-      "number": 22,
-      "name": "Oni de Montaña",
-      "subtitle": "",
-      "imgurId": "pdGlCMm",
-      "imgurPage": "https://imgur.com/pdGlCMm",
-      "facts": [
-        [
-          "Hábitat",
-          "Laderas remotas, gargantas, hayedos y cedrales de Iwagiri"
-        ],
-        [
-          "Dimensiones",
-          "2,3–3,1 m erguido; 320–650 kg"
-        ],
-        [
-          "Dieta",
-          "Omnívoro: raíces, frutos, hongos, mamíferos y carroña"
-        ],
-        [
-          "Organización",
-          "Grupos familiares de 2–5; machos adultos periféricos"
-        ],
-        [
-          "Longevidad",
-          "35–50 años"
-        ],
-        [
-          "Peligrosidad",
-          "Muy alta cuando defiende crías, refugio o territorio"
-        ]
-      ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El señor de los desfiladeros boscosos"
-        },
-        {
-          "type": "p",
-          "text": "El Oni no se oculta de la misma manera que las criaturas pequeñas. Su presencia convierte el bosque en un lugar donde hasta el sonido de una rama que se rompe resulta amenazante. Desde lejos puede confundirse con un guerrero cubierto de pieles, pero no lleva armas ni conoce juramento alguno: es un primate gigantesco, de músculos extraordinarios, protuberancias córneas sobre la frente y un temperamento reservado que puede transformarse en violencia instantánea. Los habitantes de Iwagiri llevan generaciones interpretando sus rugidos como desafíos de los espíritus de la montaña."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "Posee un tórax ancho, brazos más largos que las piernas y manos con dedos gruesos, útiles para trepar y manipular troncos. La espalda se cubre de un pelaje oscuro con matices rojizos, mientras rostro, pecho y palmas muestran piel curtida. Las protuberancias que parecen cuernos surgen del hueso frontal y varían con la edad; no son armas principales, pero protegen la cabeza durante choques entre machos. Sus caninos sobresalen al abrir la boca, aunque la mordida sirve tanto para amenaza como para defensa. La musculatura de hombros y caderas permite desplazar piedras y derribar árboles delgados."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Ocupa bosques de montaña poco transitados, próximos a cursos de agua y paredes rocosas con cavernas secas. Los grupos mantienen rutas que unen frutos de temporada, refugios contra tormentas y zonas de descanso. En verano ascienden a cotas más frías; durante inviernos intensos descienden hacia los bosques templados, donde aumenta el conflicto con pastores. No construyen fortificaciones: acomodan ramas y hojas en repisas resguardadas, y en ocasiones ocupan cavidades abiertas por antiguos desprendimientos. Las huellas profundas, las cortezas levantadas y los troncos volteados revelan su proximidad."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y función ecológica"
-        },
-        {
-          "type": "p",
-          "text": "La mayor parte de su dieta es vegetal: tubérculos, hongos, frutos de alta montaña y brotes de árboles. Sin embargo, consume huevos, pequeños mamíferos y carne cuando encuentra presas vulnerables. Los ejemplares grandes pueden matar ciervos heridos y aprovechar cadáveres de ganado. Esa versatilidad explica su supervivencia en años de malas cosechas naturales. Como dispersores de semillas contribuyen a la regeneración del bosque, pero sus incursiones ocasionales en terrazas y graneros generan pérdidas graves para aldeas aisladas."
-        },
-        {
-          "type": "h",
-          "text": "Conducta, territorialidad y ferocidad"
-        },
-        {
-          "type": "p",
-          "text": "Los Oni no forman ejércitos ni responden a una dirección humana. Mantienen relaciones familiares reconocibles, reconocen voces de otros miembros y advierten al intruso mediante golpes de manos contra el suelo o árboles. Antes de una carga levantan la melena, enseñan dientes y producen una vibración grave de pecho. Si el viajero se retira lentamente, muchas confrontaciones terminan sin sangre. Si se separa a una cría de su madre o se persigue a un macho herido, la reacción es devastadora. Su fuerza permite lanzar piedras y golpear enemigos con troncos arrancados, hechos que alimentaron las leyendas de gigantes armados."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción, crianza y longevidad"
-        },
-        {
-          "type": "p",
-          "text": "La hembra pare normalmente una cría tras una gestación prolongada. La infancia dura varios años: los juveniles aprenden plantas comestibles, rutas seguras y señales de peligro acompañando a los adultos. Los machos jóvenes son expulsados cuando alcanzan madurez y vagan solos antes de formar nuevos grupos. Esa dispersión suele coincidir con ataques sobre corrales, pues los individuos errantes desconocen límites humanos. Su longevidad es alta y la muerte de una hembra adulta afecta durante mucho tiempo la estabilidad familiar."
-        },
-        {
-          "type": "h",
-          "text": "Relación con los pueblos Yugen"
-        },
-        {
-          "type": "p",
-          "text": "Para el Kushidō, perseguir a un Oni por orgullo constituye una muestra de falta de disciplina. Sus encuentros exigen leer gestos, conocer terreno y elegir cuándo retroceder. Algunos señores de clan han buscado matar ejemplares para exhibir sus cráneos; otros han protegido bosques donde viven familias antiguas como símbolos de soberanía sobre la montaña. Un cazador que regresa sin combatir, habiendo evitado una tragedia, suele ser mejor recibido por los expertos que quien vuelve con sangre sin haber entendido qué provocó la pelea."
-        },
-        {
-          "type": "p",
-          "text": "«No había dos cuernos en su cabeza, sino años de piedra. Y nada en su mirada pedía nuestra admiración». — Diario de una vigía de Iwagiri."
-        }
-      ]
-    },
-    {
-      "id": "yugen-23",
-      "number": 23,
-      "name": "Kappa",
-      "subtitle": "",
-      "imgurId": "uU5QKF4",
-      "imgurPage": "https://imgur.com/uU5QKF4",
-      "facts": [
-        [
-          "Hábitat",
-          "Ríos, arrozales inundados, canales y lagunas interiores"
-        ],
-        [
-          "Dimensiones",
-          "0,9–1,3 m de largo; 35–75 kg"
-        ],
-        [
-          "Dieta",
-          "Omnívoro acuático: peces, cangrejos, anfibios, algas y vegetales"
-        ],
-        [
-          "Organización",
-          "Colonias de 4–15; parejas estacionales"
-        ],
-        [
-          "Longevidad",
-          "18–28 años"
-        ],
-        [
-          "Peligrosidad",
-          "Media; alta cerca de nidos en canales estrechos"
-        ]
-      ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El habitante de los canales y los estanques"
-        },
-        {
-          "type": "p",
-          "text": "Los canales de Hanamori están llenos de manos invisibles. Algunas pertenecen a raíces sumergidas, otras a corrientes traicioneras; unas pocas son las extremidades palmeadas de un Kappa. Este anfibio de caparazón dorsal habita las aguas lentas y los recodos donde los agricultores construyen compuertas. Los antiguos cuentos le adjudican modales de ladrón y una extraña ceremonia con agua en la cabeza. La observación propone una explicación más terrenal: es una criatura territorial, inteligente en la búsqueda de alimento y dependiente de la humedad para regular su temperatura."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "Tiene tronco compacto, piel verde oliva, ojos altos y manos de dedos palmeados muy flexibles. El caparazón, formado por placas endurecidas, protege el dorso contra golpes y mordeduras. En la parte superior de la cabeza se encuentra una depresión húmeda rodeada por tejido sensible; los campesinos creen que contiene su fuerza, pero parece desempeñar una función de termorregulación e hidratación. Sus extremidades posteriores son especialmente potentes, lo que le permite impulsarse bajo el agua y sujetarse a piedras frente a corrientes moderadas."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Vive en estanques rodeados de vegetación, zanjas de riego, pozas de río y canales donde abundan peces y refugios. Prefiere aguas relativamente templadas; cuando el caudal se enfría desciende hacia remansos o se oculta bajo lodo espeso. Excava cavidades entre raíces y usa antiguos muros de piedra como guarida. La expansión de cultivos crea refugios artificiales, pero el dragado de los canales destruye puestas y obliga a las colonias a desplazarse. Donde aparece uno suele haber más: no conviene asumir que un estanque es seguro tras ahuyentar al primero."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y función ecológica"
-        },
-        {
-          "type": "p",
-          "text": "Consume peces pequeños, renacuajos, cangrejos, moluscos, insectos acuáticos y brotes tiernos. Su dieta cambia según la estación y la disponibilidad de agua. En años secos roba peces atrapados en acequias y aprovecha los arrozales inundados, por lo que se convierte en competidor directo de granjas de cultivo acuático. Sin embargo, también reduce poblaciones de ciertos insectos y pequeños animales que perjudican los campos. Es cazador de emboscada y carroñero ocasional, no un depredador especializado en humanos."
-        },
-        {
-          "type": "h",
-          "text": "Conducta, territorialidad y ferocidad"
-        },
-        {
-          "type": "p",
-          "text": "Las colonias mantienen territorios acuáticos conectados por canales. Se comunican mediante golpes cortos sobre el agua, silbidos y movimientos de la cabeza. Los ejemplares jóvenes se acercan a personas por curiosidad y esperan alimentos junto a puentes, conducta que los adultos pueden interpretar como una invitación peligrosa a aproximarse. Si un viajero cae al agua y se agita, el Kappa puede sujetarlo por instinto de defensa territorial, causando ahogamiento sin intención de alimentarse. Los ataques se intensifican durante la crianza y en remansos con visibilidad pobre."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción, crianza y longevidad"
-        },
-        {
-          "type": "p",
-          "text": "Las hembras depositan huevos en cámaras protegidas por limo y raíces; ambos progenitores colaboran en vigilar el acceso. Los juveniles son acuáticos casi por completo y dependen durante meses de pequeños invertebrados. La mortalidad aumenta cuando se secan las zanjas o los agricultores vacían estanques. Alcanzan madurez relativamente pronto comparados con los grandes monstruos de las islas. Una colonia estable puede persistir durante generaciones dentro del mismo sistema de riego."
-        },
-        {
-          "type": "h",
-          "text": "Relación con los pueblos Yugen"
-        },
-        {
-          "type": "p",
-          "text": "Los Yugen sostienen una relación ambigua con ellos. Los campesinos construyen rejillas para impedir su entrada a los depósitos de pesca y los niños aprenden a no jugar cerca de pozas profundas. En algunos templos se dejan pepinos y pescado junto a un arroyo como ofrenda simbólica, no porque los sacerdotes acepten una divinidad acuática, sino como gesto de reconciliación con las fuerzas del territorio. Los cazadores que entienden su conducta prefieren trasladar compuertas y cercar nidos a emprender exterminios que dañen el equilibrio de los humedales."
-        },
-        {
-          "type": "p",
-          "text": "«El agua parecía inmóvil, pero una mano apareció donde ninguna persona podía mantenerse en pie». — Registro de un cuidador de canales."
-        }
-      ]
-    },
-    {
       "id": "yugen-24",
-      "number": 24,
+      "number": 16,
       "name": "Suiko",
       "subtitle": "",
       "imgurId": "ouHOzHX",
@@ -389,16 +100,14 @@
         {
           "type": "p",
           "text": "La tradición Yugen afirma que un Suiko puede reconocer por el ruido a un pescador habitual. Algunos lo consideran inteligencia refinada; los especialistas observan hábitos y memoria espacial. Los tres clanes han debido levantar muelles elevados y establos alejados de canales profundos. La piel impermeable y la dentadura se aprovechan como materiales, pero la caza es arriesgada y se recomienda sólo cuando existe peligro persistente para una comunidad. El animal demuestra que un territorio fértil puede esconder un depredador formidable a pocos pasos de los cultivos."
-        },
-        {
-          "type": "p",
-          "text": "«El puente era estrecho. En el agua no había olas. Sólo dos ojos que esperaban que diésemos un paso más». — Bitácora de un barquero de Hanamori."
         }
-      ]
+      ],
+      "explorerNote": "«El puente era estrecho. En el agua no había olas. Sólo dos ojos que esperaban que diésemos un paso más». — Bitácora de un barquero de Hanamori.",
+      "habitatClass": "acuaticas"
     },
     {
       "id": "yugen-25",
-      "number": 25,
+      "number": 17,
       "name": "Ōnamazu",
       "subtitle": "",
       "imgurId": "3ybSr8k",
@@ -485,16 +194,14 @@
         {
           "type": "p",
           "text": "La ingeniería Yugen se adapta a esta especie mediante canales de descarga, pilares protegidos y muelles alejados de pozas antiguas. Los sacerdotes celebran ceremonias de apaciguamiento cuando se levanta una presa nueva; los administradores más prácticos consultan a pescadores veteranos antes de modificar un río. El Ōnamazu no merece la condición de enemigo de guerra, pero ha provocado pérdidas suficientes para figurar entre las grandes amenazas hidráulicas. Conocer su ruta es una cuestión de supervivencia económica para las aldeas agrícolas."
-        },
-        {
-          "type": "p",
-          "text": "«No vimos al monstruo. Primero se movió el río, después el puente y sólo al final apareció un bigote tan largo como nuestro bote». — Informe de un guardacauce."
         }
-      ]
+      ],
+      "explorerNote": "«No vimos al monstruo. Primero se movió el río, después el puente y sólo al final apareció un bigote tan largo como nuestro bote». — Informe de un guardacauce.",
+      "habitatClass": "acuaticas"
     },
     {
       "id": "yugen-26",
-      "number": 26,
+      "number": 18,
       "name": "Kawauso",
       "subtitle": "",
       "imgurId": "hmgOumO",
@@ -581,16 +288,14 @@
         {
           "type": "p",
           "text": "Los Yugen cuentan historias de Kawauso que repiten el llanto de un niño para atraer curiosos a un remanso. El peligro real es otro: los viajeros se aproximan demasiado a una orilla resbaladiza creyendo escuchar una persona. Los templos ribereños consideran a la especie una advertencia sobre la interpretación precipitada de los sentidos. En zonas agrícolas se la tolera cuando no daña pesquerías; los estudiosos valoran su presencia como señal de agua relativamente sana y alimento suficiente."
-        },
-        {
-          "type": "p",
-          "text": "«La voz llamó dos veces desde el molino. Cuando miramos, sólo había una nutria con un pez entre los dientes». — Registro de un molinero de Iwagiri."
         }
-      ]
+      ],
+      "explorerNote": "«La voz llamó dos veces desde el molino. Cuando miramos, sólo había una nutria con un pez entre los dientes». — Registro de un molinero de Iwagiri.",
+      "habitatClass": "acuaticas"
     },
     {
       "id": "yugen-27",
-      "number": 27,
+      "number": 19,
       "name": "Mizuchi",
       "subtitle": "",
       "imgurId": "Mu88QXK",
@@ -677,208 +382,14 @@
         {
           "type": "p",
           "text": "Los tres clanes utilizan señales y boyas para marcar zonas donde se ha confirmado un Mizuchi. Algunos santuarios lo consideran guardián de aguas esenciales y prohíben perturbar sus refugios; otros pueblos organizan cacerías cuando sus rutas de pesca quedan bloqueadas. La prudencia aconseja desviar embarcaciones menores y mantener distancia de nidos. En el folclore, el Mizuchi castiga a los imprudentes; en la práctica, la mayor parte de sus víctimas se acercó demasiado a un territorio de caza desconocido."
-        },
-        {
-          "type": "p",
-          "text": "«No era una ola la que cruzó el lago. Era un cuerpo que había aprendido a parecerse al agua». — Testimonio de un pescador de Shiranui."
         }
-      ]
-    },
-    {
-      "id": "yugen-28",
-      "number": 28,
-      "name": "Ushi-oni",
-      "subtitle": "",
-      "imgurId": "8VvkqQu",
-      "imgurPage": "https://imgur.com/8VvkqQu",
-      "facts": [
-        [
-          "Hábitat",
-          "Acantilados, cuevas intermareales y arrecifes rocosos de Shiranui"
-        ],
-        [
-          "Dimensiones",
-          "2,5–4,5 m de ancho de caparazón; hasta 6 m con apéndices"
-        ],
-        [
-          "Dieta",
-          "Carnívoro carroñero: moluscos, peces, crustáceos y mamíferos muertos"
-        ],
-        [
-          "Organización",
-          "Solitario; reuniones fugaces en época reproductiva"
-        ],
-        [
-          "Longevidad",
-          "35–55 años"
-        ],
-        [
-          "Peligrosidad",
-          "Extrema en espacios cerrados y mareas bajas"
-        ]
       ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "El crustáceo cornudo de la costa escarpada"
-        },
-        {
-          "type": "p",
-          "text": "A la hora de la bajamar, las rocas de Shiranui descubren grietas que parecen vacías hasta que algo se desplaza en su interior. El Ushi-oni es un monstruo intermareal de caparazón pesado, patas articuladas y una cabeza marcada por proyecciones córneas que recuerdan la frente de un toro. Sus extremidades delanteras poseen pinzas capaces de quebrar madera y huesos. Para los pescadores constituye la pesadilla de las cuevas estrechas: una criatura que no necesita perseguir mucho, porque el terreno suele hacer el trabajo por ella."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "Posee un cefalotórax bajo y ancho, cubierto por placas irregulares de aspecto pétreo. Los dos apéndices frontales recuerdan cuernos y sirven en parte como protección y elemento de exhibición durante disputas. Las patas largas terminan en ganchos capaces de aferrarse a roca mojada, y las pinzas mayores presentan bordes trituradores. Los ojos se sitúan lateralmente, en pedúnculos cortos; su percepción química le permite detectar restos orgánicos incluso en aguas turbias. El color varía del gris algoso al marrón oscuro, proporcionando camuflaje entre rocas y algas adheridas."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Ocupa plataformas rocosas de marea, arrecifes parcialmente cubiertos y cavernas conectadas directamente con el mar. Busca cavidades con agua retenida durante las mareas bajas y acceso a corredores profundos para retirarse cuando llegan tormentas. No tolera bien fondos arenosos abiertos, donde pierde estabilidad y puede ser atacado por grandes depredadores marinos. Los rastros incluyen caparazones de presas fracturados, algas arrancadas y marcas paralelas de patas sobre piedra húmeda. La llegada de temporales puede desplazar ejemplares hacia puertos poco acostumbrados a su presencia."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y función ecológica"
-        },
-        {
-          "type": "p",
-          "text": "Se alimenta de moluscos de concha gruesa, peces varados, otros crustáceos y carroña de grandes animales arrastrada por corrientes. También puede capturar focas juveniles o animales que quedan atrapados en una poza intermareal. Su estrategia combina quietud, olor y un ataque rápido con pinzas. No necesita comer diariamente; almacena energía y aprovecha picos de abundancia asociados a marejadas. Compite con pescadores por mariscos valiosos y puede destruir trampas si encuentra alimento dentro."
-        },
-        {
-          "type": "h",
-          "text": "Conducta, territorialidad y ferocidad"
-        },
-        {
-          "type": "p",
-          "text": "Es territorial y poco tolerante frente a individuos de su talla. Durante la bajamar permanece a la sombra de rocas y se defiende mediante una secuencia de golpes de pinza. Si una persona queda entre él y el mar, puede producirse una confrontación mortal. Sus ataques no derivan de crueldad, sino de defensa del refugio y aprovechamiento oportunista de presas vulnerables. En agua profunda se mueve con más seguridad; sobre tierra seca resiste poco tiempo. Las crías y adultos pequeños buscan refugios distintos para evitar el canibalismo."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción, crianza y longevidad"
-        },
-        {
-          "type": "p",
-          "text": "La reproducción está vinculada a determinadas mareas estacionales. Las hembras portan grandes masas de huevos bajo el abdomen y liberan larvas en corrientes protegidas, que pasan sus primeros meses entre plancton y arrecifes. Muy pocas sobreviven hasta alcanzar tamaño adulto. Los jóvenes mudan el caparazón repetidas veces y se vuelven vulnerables durante esos periodos. La longevidad estimada es elevada, con crecimiento cada vez más lento tras la madurez."
-        },
-        {
-          "type": "h",
-          "text": "Relación con los pueblos Yugen"
-        },
-        {
-          "type": "p",
-          "text": "El tercer clan debe mantener patrullas de bajamar para revisar cuevas donde trabajan recolectores de algas y mariscos. Los arpones son poco eficaces contra el caparazón; las técnicas tradicionales emplean largas pértigas, redes y retirada coordinada. Las pinzas y placas se aprovechan en herramientas y ornamentos, pero obtenerlas exige arriesgar numerosas vidas. En cantos de Shiranui se afirma que el Ushi-oni castiga a quienes toman del mar más de lo necesario; es una moralización de un hecho práctico: la codicia puede llevar a explorar la grieta equivocada."
-        },
-        {
-          "type": "p",
-          "text": "«La cueva no se cerró sobre nosotros. Fueron dos pinzas las que ocuparon la salida». — Relato de un mariscador superviviente."
-        }
-      ]
-    },
-    {
-      "id": "yugen-29",
-      "number": 29,
-      "name": "Umibōzu",
-      "subtitle": "",
-      "imgurId": "Yk8ehMX",
-      "imgurPage": "https://imgur.com/Yk8ehMX",
-      "facts": [
-        [
-          "Hábitat",
-          "Mar profundo, corrientes pelágicas y proximidades de fosas oceánicas"
-        ],
-        [
-          "Dimensiones",
-          "Diámetro superficial aparente de 8–20 m; extensión subacuática desconocida"
-        ],
-        [
-          "Dieta",
-          "Filtrador de cardúmenes, organismos gelatinosos y materia orgánica"
-        ],
-        [
-          "Organización",
-          "Solitario; avistamientos extremadamente infrecuentes"
-        ],
-        [
-          "Longevidad",
-          "Desconocida; quizás varias décadas"
-        ],
-        [
-          "Peligrosidad",
-          "Extrema para embarcaciones pequeñas por desplazamiento de agua"
-        ]
-      ],
-      "blocks": [
-        {
-          "type": "h",
-          "text": "La sombra inmensa de las aguas exteriores"
-        },
-        {
-          "type": "p",
-          "text": "Los navegantes de Shiranui utilizan el nombre Umibōzu para una aparición que no parece cuerpo animal hasta que el agua comienza a moverse contra el viento. Una masa negra y redondeada emerge en medio del oleaje y permanece unos instantes como la cabeza de un monje sin rostro. El mito le atribuye la voluntad de hundir navíos; la interpretación naturalista considera la posibilidad de un organismo marino colosal, de tejido gelatinoso oscuro, que asciende para alimentarse o regular su posición en corrientes profundas."
-        },
-        {
-          "type": "h",
-          "text": "Morfología y adaptaciones"
-        },
-        {
-          "type": "p",
-          "text": "Su superficie visible es lisa, húmeda y muy oscura, con pliegues que parecen cicatrices cuando la luz incide lateralmente. Bajo el agua podría poseer largos lóbulos blandos y cavidades filtradoras, pero ningún ejemplar ha sido examinado completo. La escasez de órganos visibles favorece interpretaciones fantásticas: algunos testigos dicen haber visto ojos, otros describen orificios que se abren y cierran como respiraderos. La posibilidad de que varias especies distintas estén agrupadas bajo un solo nombre tampoco puede descartarse. Los registros más fiables coinciden en su enorme masa y en su movimiento casi vertical al emerger."
-        },
-        {
-          "type": "h",
-          "text": "Hábitat y distribución"
-        },
-        {
-          "type": "p",
-          "text": "Sólo se ha observado en aguas profundas y corrientes exteriores que conectan el mar de Ithar’iamil con regiones oceánicas más abiertas. Parece evitar las bahías someras, aunque las tormentas pueden empujarlo hacia rutas comerciales. Su ascenso suele producirse de noche o con visibilidad reducida, circunstancia que puede ser biológica o simplemente fruto de que las observaciones más dramáticas quedan asociadas a temporales. Los pescadores experimentados buscan cambios inexplicables en la densidad de peces y grandes remolinos que no coinciden con mareas conocidas."
-        },
-        {
-          "type": "h",
-          "text": "Dieta y función ecológica"
-        },
-        {
-          "type": "p",
-          "text": "Si se trata de un organismo filtrador de gran tamaño, necesitaría consumir enormes cantidades de peces pequeños, plancton y cuerpos gelatinosos. Algunos creen que abre cavidades para concentrar presas y aprovechar corrientes superficiales. Su dieta exacta sigue sin comprobarse. No hay pruebas de ataques depredadores dirigidos contra seres humanos, pero el oleaje generado por su ascenso puede partir remos, desestabilizar cascos y hacer imposible una maniobra de evasión. Es peligroso porque existe a una escala que supera las posibilidades de una embarcación ordinaria."
-        },
-        {
-          "type": "h",
-          "text": "Conducta, territorialidad y ferocidad"
-        },
-        {
-          "type": "p",
-          "text": "Parece poco agresivo en el sentido convencional. Emerge, permanece brevemente y se sumerge, dejando un mar agitado que puede durar varios minutos. Los relatos sobre persecuciones prolongadas son inconsistentes y podrían deberse a corrientes o varios ascensos del mismo organismo. La ausencia de comportamiento social documentado y la dificultad de seguirlo bajo el agua hacen que su ecología sea uno de los grandes misterios de los navegantes Yugen. Es una de las pocas criaturas que han inspirado alianzas temporales entre clanes rivales para organizar expediciones."
-        },
-        {
-          "type": "h",
-          "text": "Reproducción, crianza y longevidad"
-        },
-        {
-          "type": "p",
-          "text": "No se conocen huevos, crías ni parejas. Algunos eruditos sostienen que las formas juveniles son organismos mucho más pequeños confundidos con fauna gelatinosa común, que sólo al crecer adquieren la silueta aterradora del adulto. Otros sugieren reproducción en profundidades inaccesibles. La incertidumbre debe conservarse como parte de la ficha: un bestiario convincente no exige fingir que sus autores han visto lo imposible. La longevidad permanece abierta a revisión hasta obtener observaciones directas."
-        },
-        {
-          "type": "h",
-          "text": "Relación con los pueblos Yugen"
-        },
-        {
-          "type": "p",
-          "text": "Los Yugen no lo cazan para gloria ni para comercio. Se vigilan rutas y se transmiten señales por faros cuando aparece una sombra sospechosa en mar exterior. Los templos relacionan su forma oscura con la humillación de quienes creen dominar todo lo que navegan. Los patrones de barcos, en cambio, recuerdan instrucciones sencillas: no acercarse, no golpear el agua, mantener rumbo libre y esperar que la criatura termine su ascenso. Un solo encuentro bastó para hundir numerosas leyendas de invulnerabilidad entre capitanes ambiciosos."
-        },
-        {
-          "type": "p",
-          "text": "«No había rostro que mirar. Y, sin embargo, todos sentimos que el mar nos estaba observando». — Crónica de una travesía entre islotes."
-        }
-      ]
+      "explorerNote": "«No era una ola la que cruzó el lago. Era un cuerpo que había aprendido a parecerse al agua». — Testimonio de un pescador de Shiranui.",
+      "habitatClass": "acuaticas"
     },
     {
       "id": "yugen-30",
-      "number": 30,
+      "number": 20,
       "name": "Shachihoko",
       "subtitle": "",
       "imgurId": "KU03M4E",
@@ -997,11 +508,374 @@
         {
           "type": "h",
           "text": "Nota de edición sobre las imágenes"
-        },        {
+        },
+        {
           "type": "p",
           "text": "Este tomo contiene diez archivos PNG individualizados. Las láminas 21 y 22 tienen composición naturalista autónoma; las láminas 23–30 proceden de selecciones pictóricas generadas para el proyecto y se presentan como referencias visuales provisionales. En particular, los rasgos exactos de Suiko, Ushi-oni y Shachihoko deberán armonizarse con sus descripciones si se aprueba una iconografía definitiva. Se han conservado porque son imágenes ilustradas y no los bocetos poligonales rechazados en la entrega anterior."
         }
-      ]
+      ],
+      "explorerNote": "«En la puerta del castillo había un Shachihoko de bronce. Bajo el puente nadaba uno de carne, y ése sí exigía respeto». — Relato de un recaudador de Shiranui.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "yugen-31",
+      "number": 21,
+      "name": "Bake-kujira",
+      "subtitle": "La ballena de las costillas visibles",
+      "imgurId": "suSdtkL",
+      "imgurPage": "https://imgur.com/suSdtkL",
+      "facts": [
+        [
+          "Inspiración",
+          "Bake-kujira (folclore japonés)"
+        ],
+        [
+          "Clasificación",
+          "Cetáceo marino de aguas profundas"
+        ],
+        [
+          "Hábitat",
+          "Frentes oceánicos y canales entre islas; apariciones estacionales"
+        ],
+        [
+          "Tamaño",
+          "18–28 m de longitud; estimación de individuos excepcionales hasta 32 m"
+        ],
+        [
+          "Organización",
+          "Solitario o pareja transitoria"
+        ],
+        [
+          "Alimentación",
+          "Peces pelágicos, calamares y pequeños organismos que filtra"
+        ],
+        [
+          "Peligrosidad",
+          "Alta por tamaño, moderada por agresividad"
+        ],
+        [
+          "Longevidad",
+          "80–130 años (estimación)"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y anatomía"
+        },
+        {
+          "type": "p",
+          "text": "Pocos animales inspiran tanta inquietud como el Bake-kujira. Desde un bote, el primer signo de su presencia suele ser un lomo oscuro, casi inmóvil, recorrido por vetas blancas que semejan las costillas de una criatura descarnada. No es un muerto viviente: los anatomistas de los templos sostienen que las placas calcificadas crecen bajo una piel fina, parcialmente translúcida, y que los huesos aparentes son una adaptación a la presión y a las cicatrices acumuladas en décadas de viajes por mar abierto. Un adulto muestra una cabeza ancha, una mandíbula pesada y largas aletas pectorales que agitan bancos de peces al remontar hacia la superficie. La piel atrae pequeños organismos que viven sobre el cetáceo; sus manchas y escamas de adherencias hacen que dos ejemplares nunca sean idénticos."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Prefiere el mar profundo situado más allá de los promontorios de Shiranui, donde las corrientes frías procedentes de las fosas se mezclan con aguas más cálidas y cargadas de alimento. Durante las migraciones se aproxima a los estrechos; allí su silueta puede reconocerse desde las torres de vigía en jornadas de excepcional transparencia. Consume cardúmenes, calamares y peces relativamente grandes, usando ráfagas de aspiración y filtración entre la mandíbula y unas estructuras córneas interiores. No busca habitualmente a los humanos. El peligro reside en la violencia de sus movimientos y en las turbulencias que deja a su paso, capaces de girar una embarcación cargada."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza en soledad durante la mayor parte del año, aunque se han observado parejas que recorren el mismo canal durante semanas. Los juveniles parecen permanecer cerca de sus madres mucho más tiempo que otras especies costeras: requieren aprender las rutas seguras entre arrecifes, las corrientes de las plataformas y los sonidos con que se reconocen en aguas turbias. Su reproducción es lenta; una hembra podría parir una cría cada varios años. La mortalidad temprana es elevada frente a depredadores del océano exterior, razón por la que los ejemplares verdaderamente enormes son escasos. Las placas pálidas se hacen más visibles con la edad y han alimentado la creencia de que el animal se convierte poco a poco en hueso."
+        },
+        {
+          "type": "h",
+          "text": "Peligrosidad, rastros y encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Sus rutas pueden identificarse por grupos de peces que huyen en la misma dirección, por un soplo profundo que parece salir de una caverna y por marcas de roce en los pasos submarinos más estrechos. Un pescador sensato no intenta acercarse para comprobar si la ballena está viva: una aleta basta para quebrar remos, y una inmersión brusca provoca remolinos peligrosos. El Bake-kujira sólo muestra agresividad directa cuando protege a una cría o cuando una nave lo arponea. Su gran resistencia física no lo vuelve invulnerable; redes pesadas, heridas persistentes y la reducción de cardúmenes pueden condenarlo lentamente."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Las familias de pescadores lo consideran una señal de que los recursos del océano aún no se han agotado. En algunos santuarios costeros aparecen costillas talladas en madera, no para celebrar la muerte del animal, sino para pedir que los mares devuelvan a quienes parten. Existen relatos de marineros que siguieron durante horas la luz pálida reflejada por sus placas y lograron regresar a puerto tras una tormenta. Esas historias no prueban que la criatura proteja embarcaciones; demuestran, más bien, hasta qué punto su figura se ha convertido en un punto de orientación cultural. La caza deliberada de adultos recibe una fuerte censura en ciertos puertos, aunque la carne y el aceite de ejemplares varados puedan alimentar durante meses a una comunidad."
+        },
+        {
+          "type": "h",
+          "text": "Nota de campo"
+        }
+      ],
+      "explorerNote": "«La vimos salir por debajo de la niebla, sin furia y sin prisa. Bajo la piel se marcaban arcos blancos, como las vigas de una nave antigua. Nadie levantó el arpón. No porque temiéramos matarla, sino porque comprendimos que estábamos mirando un animal que había sobrevivido a más inviernos que nuestros abuelos». — Registro de un piloto de Shiranui.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "yugen-32",
+      "number": 22,
+      "name": "Koromodako",
+      "subtitle": "El pulpo que despliega su manto",
+      "imgurId": "bjbxEx1",
+      "imgurPage": "https://imgur.com/bjbxEx1",
+      "facts": [
+        [
+          "Inspiración",
+          "Koromodako / pulpo manta del folclore japonés"
+        ],
+        [
+          "Clasificación",
+          "Cefalópodo costero de gran tamaño"
+        ],
+        [
+          "Hábitat",
+          "Arrecifes, paredes sumergidas y entradas de cuevas costeras"
+        ],
+        [
+          "Tamaño",
+          "3–6 m de cuerpo y brazos; membranas extendidas hasta 10–12 m"
+        ],
+        [
+          "Organización",
+          "Solitario"
+        ],
+        [
+          "Alimentación",
+          "Cangrejos, peces, moluscos y carroña ocasional"
+        ],
+        [
+          "Peligrosidad",
+          "Muy alta cerca de la guarida"
+        ],
+        [
+          "Longevidad",
+          "12–20 años (estimación)"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y anatomía"
+        },
+        {
+          "type": "p",
+          "text": "El Koromodako se reconoce por unas membranas oscuras que unen parcialmente sus brazos y que, desplegadas, recuerdan un manto tendido entre rocas. Su cabeza es bulbosa, los ojos grandes y móviles, la piel de coloraciones cambiantes entre rojo cobre, violeta profundo y gris marino. Pequeños tubérculos cutáneos rompen la silueta cuando descansa inmóvil. Bajo la membrana conserva hileras de ventosas fuertes, útiles para afirmarse a corales, bordes de acantilados sumergidos y cascos de botes. Aunque las leyendas hablan de un pulpo capaz de cubrir una aldea, el verdadero animal no necesita tales dimensiones: basta un adulto para bloquear una entrada de gruta y hacer imposible el paso a un buzo."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Frecuenta la vertiente marina de los islotes de Shiranui, allí donde los arrecifes reciben alimento de corrientes profundas y las oquedades ofrecen refugio. Caza en crepúsculo y por la noche. Sus presas más comunes son grandes crustáceos, peces de roca y moluscos; las conchas rotas acumuladas junto a las guaridas son un indicio casi infalible de presencia. El pulpo sujeta la presa con varios brazos, usa el pico córneo para abrir caparazones y arrastra los restos a una cámara lateral. Algunas historias describen ataques a grandes tiburones; probablemente nacieron de encuentros en que el Koromodako sólo pretendía expulsar a un depredador de su refugio."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Es extraordinariamente inteligente y cauteloso. Reconoce cambios persistentes en el entorno, investiga objetos caídos y puede abandonar una guarida cuando los pescadores descubren sus accesos. No forma colonias; los encuentros entre adultos suelen terminar en retirada o lucha breve. En la temporada reproductiva las hembras depositan racimos de huevos en galerías protegidas y los ventilan durante semanas con corrientes de agua. La hembra reduce drásticamente su alimentación durante la vigilancia, y muchos individuos mueren después de la eclosión. Esta inversión reproductiva explica por qué destruir un nido puede eliminar toda una generación local."
+        },
+        {
+          "type": "h",
+          "text": "Peligrosidad, rastros y encuentro"
+        },
+        {
+          "type": "p",
+          "text": "La membrana funciona como intimidación y como instrumento para dificultar la salida de un adversario. Cuando percibe vibraciones anómalas, el animal se aplana y extiende sus brazos sobre el fondo; si el peligro persiste, se despliega en un solo gesto, como una vela negra hinchada bajo el agua. Puede envolver el torso de un buceador, entorpecer su respiración y arrastrarlo hacia una grieta, pero no persigue embarcaciones a grandes distancias. Las marcas de ventosas, los montículos de conchas y la ausencia repentina de cangrejos ayudan a localizarlo. Su mayor debilidad es el agotamiento fuera de su refugio y la exposición a depredadores de mar abierto."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Los buzos que recogen perlas y crustáceos aprenden desde niños a distinguir una cueva abandonada de otra habitada por Koromodako. Ciertos pescadores consideran un acto de imprudencia sacrificar un animal que ha mantenido alejados a otros depredadores del arrecife; otros lo cazan por sus poderosos brazos y su tinta, apreciados en recetas y tinturas. Entre los guerreros de Shiranui circula una imagen recurrente: el pulpo que sólo revela todo su tamaño cuando se ve acorralado. Por esa razón ha llegado a compararse con el último recurso del pueblo Yugen, aunque no existe relación alguna entre su biología y la magia Kuro."
+        },
+        {
+          "type": "h",
+          "text": "Nota de campo"
+        }
+      ],
+      "explorerNote": "«Cuando desplegó la membrana no apareció un monstruo nuevo: apareció el mismo animal, de pronto demasiado grande para nuestra valentía. Entonces comprendí que sus colores no eran una amenaza gratuita, sino una advertencia que habíamos decidido ignorar». — Diario de una recolectora de arrecifes.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "yugen-33",
+      "number": 23,
+      "name": "Isonade",
+      "subtitle": "El tiburón de la cola espinosa",
+      "imgurId": "7ygzdz9",
+      "imgurPage": "https://imgur.com/7ygzdz9",
+      "facts": [
+        [
+          "Inspiración",
+          "Isonade (tradición japonesa)"
+        ],
+        [
+          "Clasificación",
+          "Gran pez cartilaginoso depredador"
+        ],
+        [
+          "Hábitat",
+          "Canales exteriores y fondos oceánicos abruptos"
+        ],
+        [
+          "Tamaño",
+          "7–11 m de longitud; cola espinosa excepcionalmente larga"
+        ],
+        [
+          "Organización",
+          "Solitario, encuentros breves de apareamiento"
+        ],
+        [
+          "Alimentación",
+          "Peces grandes, rayas, focas y carroña"
+        ],
+        [
+          "Peligrosidad",
+          "Extrema"
+        ],
+        [
+          "Longevidad",
+          "45–70 años"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y anatomía"
+        },
+        {
+          "type": "p",
+          "text": "El Isonade tiene la forma general de un tiburón de aguas abiertas, pero su rasgo más temible se encuentra en la cola: un pedúnculo musculoso rodeado por espinas rígidas y recurvadas que pueden desgarrar un casco ligero, una red o el cuerpo de una presa. Posee morro ancho, dientes serrados reemplazables y ojos adaptados a la penumbra submarina. La piel gris oscura presenta dentículos ásperos, y la aleta dorsal, baja y robusta, rara vez sobresale de manera espectacular de la superficie. Su silueta es casi invisible desde un barco salvo cuando gira sobre un costado y muestra el vientre más claro."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se mueve por canales profundos alrededor de los islotes exteriores de Shiranui, donde las corrientes concentran peces migratorios. Sube al borde de la plataforma por las noches y vuelve a zonas más profundas al aumentar la actividad de las embarcaciones. Su dieta incluye peces rápidos, grandes rayas, cefalópodos y restos de animales muertos; no necesita alimentarse todos los días, porque una captura grande puede sostenerlo durante periodos largos. Frente a la escasez de alimento, algunos ejemplares se acercan a los residuos de los muelles, un comportamiento que termina asociándolos con los puertos más pobres."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Es generalmente solitario y evita confrontaciones inútiles. Recorre un circuito amplio de caza y conserva memoria de los lugares donde abundan presas o donde alguna vez encontró una trampa. El cortejo consiste en persecuciones breves, mordidas superficiales y un largo periodo de gestación interna. Las hembras paren pocas crías de gran tamaño, capaces de valerse por sí mismas desde el comienzo, pero expuestas a otros depredadores. El crecimiento es lento: pueden pasar décadas antes de que un Isonade alcance la envergadura de las historias marineras."
+        },
+        {
+          "type": "h",
+          "text": "Peligrosidad, rastros y encuentro"
+        },
+        {
+          "type": "p",
+          "text": "La imagen del Isonade que destruye naves a coletazos se basa en una conducta real, aunque menos teatral. Cuando una presa se le escapa por detrás, el tiburón describe un giro violento y utiliza su cola como arma lateral. Su contacto puede arrancar carne, romper remos y herir buzos sin necesidad de una mordida. Las mejores señales son peces con laceraciones paralelas, redes cortadas de manera irregular y movimientos extraños de los bancos de rayas. Ante un encuentro, los marineros recomiendan no intentar arponearlo desde un bote pequeño: un animal herido agita la cola con tal fuerza que el riesgo aumenta de inmediato."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los Yugen"
+        },
+        {
+          "type": "p",
+          "text": "En los puertos más expuestos se construyen redes de protección alrededor de los criaderos y de los desembarcaderos. La tradición guerrera admira su paciencia de cazador, pero considera imprudente desafiarlo sin una necesidad concreta. Los dientes se emplean como cuchillas ceremoniales y las espinas halladas en cadáveres varados como advertencias en las puertas de los almacenes de pescado. Para los habitantes de la isla, el Isonade personifica una lección desagradable: el enemigo más peligroso no siempre es el que aparece de frente. Muchos viejos pilotos enseñan a los aprendices a mirar el agua por detrás de la embarcación antes de echar las redes."
+        },
+        {
+          "type": "h",
+          "text": "Nota de campo"
+        }
+      ],
+      "explorerNote": "«No vi sus dientes. Vi una sombra girar bajo la quilla y luego el remo salió del agua convertido en astillas. Su cola había dado el golpe donde ninguno de nosotros esperaba una boca». — Testimonio de un patrón de redes.",
+      "habitatClass": "acuaticas"
+    },
+    {
+      "id": "yugen-35",
+      "number": 24,
+      "name": "Sazae-oni",
+      "subtitle": "El caracol acorazado de las rompientes",
+      "imgurId": "Uw6cRas",
+      "imgurPage": "https://imgur.com/Uw6cRas",
+      "facts": [
+        [
+          "Inspiración",
+          "Sazae-oni (folclore japonés)"
+        ],
+        [
+          "Clasificación",
+          "Gasterópodo marino gigantesco"
+        ],
+        [
+          "Hábitat",
+          "Arrecifes rocosos, pozas intermareales y cuevas batidas por olas"
+        ],
+        [
+          "Tamaño",
+          "Concha de 1–1,8 m; masa superior a 250 kg en adultos"
+        ],
+        [
+          "Organización",
+          "Solitario; agrupaciones estacionales"
+        ],
+        [
+          "Alimentación",
+          "Algas, esponjas, pequeños invertebrados y carroña"
+        ],
+        [
+          "Peligrosidad",
+          "Media; muy alta si un buzo queda atrapado"
+        ],
+        [
+          "Longevidad",
+          "40–60 años"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y anatomía"
+        },
+        {
+          "type": "p",
+          "text": "El Sazae-oni parece, a primera vista, una gigantesca concha espiral adherida a la roca. Su cubierta calcárea desarrolla protuberancias, espinas romas y estrías endurecidas que dispersan la energía de los golpes. Cuando se desplaza extiende un pie muscular ancho y varios tentáculos sensoriales capaces de explorar la oscuridad bajo las piedras. El cuerpo blando es sorprendentemente fuerte y puede retraerse en pocos instantes, cerrando la abertura mediante un opérculo grueso. En los individuos viejos la concha se cubre de percebes y corales, de modo que es casi imposible distinguirlos del arrecife sin observar el movimiento lento de sus antenas."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Vive donde el oleaje rompe contra las plataformas de roca de Shiranui y en las cavidades sumergidas de la costa principal. Aprovecha el flujo constante de agua rica en alimento para raspar algas, consumir esponjas y recoger pequeños animales muertos. Su rádula, una estructura de dientes microscópicos, puede trabajar durante horas sobre superficies duras. No persigue presas veloces; su éxito ecológico depende de persistencia y protección. En las mareas especialmente bajas permanece oculto bajo agua acumulada o se retrae por completo para impedir la desecación."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Es lento y territorial a escala reducida. Dos adultos compiten por los mismos refugios, pero raramente llegan a matarse. En temporada reproductiva varios ejemplares se congregan en una misma poza profunda; depositan masas gelatinosas de huevos adheridas a techos sumergidos, de las que emergen larvas diminutas dispersadas por las corrientes. Sólo unas pocas encuentran arrecifes adecuados y alcanzan la edad adulta. Esta reproducción abundante, unida a una mortalidad juvenil muy elevada, explica por qué hay grandes diferencias de tamaño en las poblaciones locales."
+        },
+        {
+          "type": "h",
+          "text": "Peligrosidad, rastros y encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Su fama de devorador humano exagera un riesgo real: un Sazae-oni puede sujetar con el pie una mano, una red o un tobillo contra la piedra mientras las olas arrastran a la persona. El opérculo puede aplastar dedos y el contacto con espinas contaminadas provocar infecciones. La criatura no busca víctimas; se defiende cuando algo invade su abertura o intenta arrancarla del sustrato. Las señales de presencia incluyen raspados circulares sobre roca, conchas quebradas en torno a pozas profundas y un sonido áspero cuando retrae el pie contra el borde de la concha."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los Yugen"
+        },
+        {
+          "type": "p",
+          "text": "Los recolectores costeros conocen el valor de sus conchas, utilizadas para recipientes ceremoniales, cuernos de señal y trabajos de incrustación. Algunos templos las colocan cerca de las escaleras que conducen al mar como símbolo de resistencia y repliegue. La carne es comestible sólo mediante preparación cuidadosa, pues ciertos órganos concentran toxinas provenientes de su dieta. El prestigio que aporta una concha enorme puede fomentar capturas irresponsables: los viejos pescadores recuerdan que eliminar a los adultos altera poblaciones de algas y pequeños invertebrados que mantienen sanos los arrecifes."
+        },
+        {
+          "type": "h",
+          "text": "Nota de campo"
+        }
+      ],
+      "explorerNote": "«Creíamos estar trepando una roca cubierta de espinas. Entonces la roca cerró una puerta de nácar sobre nuestra cuerda y nos enseñó que el mar también tiene manos lentas». — Notas de un mariscador de Shiranui.",
+      "habitatClass": "acuaticas"
     }
   ]
 }
