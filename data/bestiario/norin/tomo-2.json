@@ -1,0 +1,366 @@
+{
+  "region": "norin",
+  "volume": 2,
+  "title": "Ennor · Bestiario Nórin · Aéreos",
+  "habitatClass": "aereas",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El aéreos de Ennor · Bestiario Nórin recorre un paisaje que no es uniforme. Las tierras nórin abarcan huertos, praderas templadas y lluviosas, cursos de agua, canales de molienda y la bahía en media luna de Eirae. Las especies aquí reunidas son propias de estos ambientes y sus usos agrícolas.",
+    "Las aves y los invertebrados voladores dependen de territorios de cría, alturas y estaciones más que de fronteras políticas.",
+    "Las notas de exploradores nórin de la Gran Llanura documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "norin-13",
+      "number": 13,
+      "name": "Lechuza del Molino",
+      "subtitle": "ave rapaz · aéreos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "owl",
+      "image": "assets/bestiario/norin/criaturas/13.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "HÁBITAT",
+          "Campanarios de Molino Blanco y graneros tranquilos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "ratones, musarañas y grandes insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Disco facial en forma de corazón y vuelo prácticamente silencioso"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Egagrópilas grises y plumas claras bajo ventanas altas. Al asomar entre campanarios de molino blanco y graneros tranquilos, el observador distingue al lechuza del molino antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Disco facial en forma de corazón y vuelo prácticamente silencioso. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en campanarios de molino blanco y graneros tranquilos. Su dieta depende de ratones, musarañas y grandes insectos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Anida en vigas altas y reduce roedores sin requerir crianza humana. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Egagrópilas grises y plumas claras bajo ventanas altas. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Egagrópilas grises y plumas claras bajo ventanas altas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-14",
+      "number": 14,
+      "name": "Cernícalo de la Gran Llanura",
+      "subtitle": "ave rapaz · aéreos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/norin/criaturas/14.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "HÁBITAT",
+          "Setos abiertos y campos altos próximos a Eirae"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "roedores, lagartos y saltamontes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Alas estrechas que le permiten mantenerse suspendido ante el viento"
+        ],
+        [
+          "PRESENCIA",
+          "habitual"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Restos de presas bajo postes y llamadas breves sobre los campos. Al asomar entre setos abiertos y campos altos próximos a eirae, el observador distingue al cernícalo de la gran llanura antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Alas estrechas que le permiten mantenerse suspendido ante el viento. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en setos abiertos y campos altos próximos a eirae. Su dieta depende de roedores, lagartos y saltamontes; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza en cortos picados desde postes; la pareja defiende un único nido. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Restos de presas bajo postes y llamadas breves sobre los campos. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Restos de presas bajo postes y llamadas breves sobre los campos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-15",
+      "number": 15,
+      "name": "Golondrina de los Lagares",
+      "subtitle": "ave insectívora · aéreos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "swallow",
+      "image": "assets/bestiario/norin/criaturas/15.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave insectívora"
+        ],
+        [
+          "HÁBITAT",
+          "Aleros de Dulcesidra, terrazas y canales de los molinos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "mosquitos y moscas de las huertas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cola profundamente bifurcada y alas muy largas para el vuelo continuo"
+        ],
+        [
+          "PRESENCIA",
+          "estacional y numerosa"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Nidos de media copa bajo vigas y vuelos rasantes antes de llover. Al asomar entre aleros de dulcesidra, terrazas y canales de los molinos, el observador distingue al golondrina de los lagares antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cola profundamente bifurcada y alas muy largas para el vuelo continuo. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en aleros de dulcesidra, terrazas y canales de los molinos. Su dieta depende de mosquitos y moscas de las huertas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Construye nidos de barro; se reúne en bandadas al final del verano. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Nidos de media copa bajo vigas y vuelos rasantes antes de llover. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Nidos de media copa bajo vigas y vuelos rasantes antes de llover. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-16",
+      "number": 16,
+      "name": "Abejaruco del Manzanal",
+      "subtitle": "ave · aéreos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bird",
+      "image": "assets/bestiario/norin/criaturas/16.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave"
+        ],
+        [
+          "HÁBITAT",
+          "Bordes cálidos de canteras y huertos floridos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "avispas, abejas y otros insectos voladores"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Plumaje verde cobrizo y pico fino de capturas aéreas"
+        ],
+        [
+          "PRESENCIA",
+          "local; visible en verano"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Perchas con restos de alas de insectos y bocas redondas en arena. Al asomar entre bordes cálidos de canteras y huertos floridos, el observador distingue al abejaruco del manzanal antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Plumaje verde cobrizo y pico fino de capturas aéreas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bordes cálidos de canteras y huertos floridos. Su dieta depende de avispas, abejas y otros insectos voladores; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Anida en túneles excavados en taludes; no conviene acercarse durante la puesta. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Perchas con restos de alas de insectos y bocas redondas en arena. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Perchas con restos de alas de insectos y bocas redondas en arena. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    }
+  ]
+}

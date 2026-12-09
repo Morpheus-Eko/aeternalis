@@ -1,0 +1,542 @@
+{
+  "region": "norin",
+  "volume": 3,
+  "title": "Ennor · Bestiario Nórin · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El acuáticos de Ennor · Bestiario Nórin recorre un paisaje que no es uniforme. Las tierras nórin abarcan huertos, praderas templadas y lluviosas, cursos de agua, canales de molienda y la bahía en media luna de Eirae. Las especies aquí reunidas son propias de estos ambientes y sus usos agrícolas.",
+    "Las criaturas acuáticas ocupan ríos, humedales y litorales; las especies anfibias se incluyen aquí cuando cazan, reposan y se desplazan mayormente sumergidas.",
+    "Las notas de exploradores nórin de la Gran Llanura documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "norin-17",
+      "number": 17,
+      "name": "Nutria de Eirae",
+      "subtitle": "mamífero semiacuático · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "otter",
+      "image": "assets/bestiario/norin/criaturas/17.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mamífero semiacuático"
+        ],
+        [
+          "HÁBITAT",
+          "Bajos de la bahía de Media Luna y riberas de salida al mar"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "peces de orilla, moluscos y cangrejos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje oleoso y membranas interdigitales amplias"
+        ],
+        [
+          "PRESENCIA",
+          "ocasional cerca del puerto"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Marcas de deslizamiento en orillas y conchas partidas. Al asomar entre bajos de la bahía de media luna y riberas de salida al mar, el observador distingue al nutria de eirae antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje oleoso y membranas interdigitales amplias. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bajos de la bahía de media luna y riberas de salida al mar. Su dieta depende de peces de orilla, moluscos y cangrejos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza bajo el agua y descansa en madrigueras protegidas en tierra, pero obtiene casi todo su alimento sumergida. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Marcas de deslizamiento en orillas y conchas partidas. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Marcas de deslizamiento en orillas y conchas partidas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-18",
+      "number": 18,
+      "name": "Barbo de Molino Blanco",
+      "subtitle": "pez · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/norin/criaturas/18.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "HÁBITAT",
+          "Tramos de corriente lenta y canales profundos de los molinos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "larvas, algas y detrito del fondo"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Barbillones táctiles para remover arena turbia"
+        ],
+        [
+          "PRESENCIA",
+          "abundante en ríos limpios"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Remolinos finos en grava después de su alimentación. Al asomar entre tramos de corriente lenta y canales profundos de los molinos, el observador distingue al barbo de molino blanco antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Barbillones táctiles para remover arena turbia. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en tramos de corriente lenta y canales profundos de los molinos. Su dieta depende de larvas, algas y detrito del fondo; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Nada cerca del lecho en pequeños bancos, remontando crecidas sin entrar en aguas salobres. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Remolinos finos en grava después de su alimentación. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Remolinos finos en grava después de su alimentación. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-19",
+      "number": 19,
+      "name": "Anguila de la Media Luna",
+      "subtitle": "pez alargado · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/norin/criaturas/19.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez alargado"
+        ],
+        [
+          "HÁBITAT",
+          "Estuarios salobres y canales conectados a la bahía de Eirae"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "crustáceos, peces pequeños y carroña"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Piel mucosa oscura y cuerpo flexible para penetrar grietas"
+        ],
+        [
+          "PRESENCIA",
+          "estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos ondulantes en fango y movimiento nocturno en compuertas. Al asomar entre estuarios salobres y canales conectados a la bahía de eirae, el observador distingue al anguila de la media luna antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Piel mucosa oscura y cuerpo flexible para penetrar grietas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en estuarios salobres y canales conectados a la bahía de eirae. Su dieta depende de crustáceos, peces pequeños y carroña; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Pasa gran parte del ciclo en agua dulce y migra por el estuario al madurar. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos ondulantes en fango y movimiento nocturno en compuertas. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Surcos ondulantes en fango y movimiento nocturno en compuertas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-20",
+      "number": 20,
+      "name": "Carpa de la Pradera Lluviosa",
+      "subtitle": "pez · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/norin/criaturas/20.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "HÁBITAT",
+          "Lagos someros de la Gran Llanura y canales de remanso"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "vegetación acuática y larvas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas verdes opacas y boca inferior sensible"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pozas turbias circulares entre juncales al amanecer. Al asomar entre lagos someros de la gran llanura y canales de remanso, el observador distingue al carpa de la pradera lluviosa antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Escamas verdes opacas y boca inferior sensible. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en lagos someros de la gran llanura y canales de remanso. Su dieta depende de vegetación acuática y larvas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Remueve el sedimento y ayuda a dispersar plantas acuáticas en pequeñas inundaciones. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pozas turbias circulares entre juncales al amanecer. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Pozas turbias circulares entre juncales al amanecer. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-21",
+      "number": 21,
+      "name": "Cangrejo de las Acequias",
+      "subtitle": "crustáceo · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crab",
+      "image": "assets/bestiario/norin/criaturas/21.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "crustáceo"
+        ],
+        [
+          "HÁBITAT",
+          "Canales de riego, márgenes inundados y piedras de cauces templados"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "algas, larvas y pequeños restos orgánicos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Caparazón oliva y pinzas cortas para ocultarse en huecos"
+        ],
+        [
+          "PRESENCIA",
+          "frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pinzas mudadas bajo piedras y agujeros poco profundos. Al asomar entre canales de riego, márgenes inundados y piedras de cauces templados, el observador distingue al cangrejo de las acequias antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón oliva y pinzas cortas para ocultarse en huecos. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en canales de riego, márgenes inundados y piedras de cauces templados. Su dieta depende de algas, larvas y pequeños restos orgánicos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se sumerge durante la mayor parte de la jornada y abandona el agua brevemente de noche. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pinzas mudadas bajo piedras y agujeros poco profundos. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Pinzas mudadas bajo piedras y agujeros poco profundos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-22",
+      "number": 22,
+      "name": "Lamprea de las Compuertas",
+      "subtitle": "pez alargado · acuáticos de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/norin/criaturas/22.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez alargado"
+        ],
+        [
+          "HÁBITAT",
+          "Bajos fluviales y pasos de agua fría de la cuenca nórin"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "microorganismos y fluidos de peces en fase adulta"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Boca circular de adhesión y cuerpo sin escamas"
+        ],
+        [
+          "PRESENCIA",
+          "poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas marcas circulares en peces y nidos de grava removida. Al asomar entre bajos fluviales y pasos de agua fría de la cuenca nórin, el observador distingue al lamprea de las compuertas antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Boca circular de adhesión y cuerpo sin escamas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bajos fluviales y pasos de agua fría de la cuenca nórin. Su dieta depende de microorganismos y fluidos de peces en fase adulta; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Remonta canales en primavera y utiliza gravas bien oxigenadas para desovar. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas marcas circulares en peces y nidos de grava removida. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Pequeñas marcas circulares en peces y nidos de grava removida. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    }
+  ]
+}

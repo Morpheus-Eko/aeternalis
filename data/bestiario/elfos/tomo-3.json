@@ -1,0 +1,542 @@
+{
+  "region": "elfos",
+  "volume": 3,
+  "title": "Isilme · Bestiario de los Altos Elfos · Acuáticos",
+  "habitatClass": "acuaticas",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El acuáticos de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "Las criaturas acuáticas ocupan ríos, humedales y litorales; las especies anfibias se incluyen aquí cuando cazan, reposan y se desplazan mayormente sumergidas.",
+    "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "elfos-20",
+      "number": 20,
+      "name": "Trucha de Cristal de Thalindor",
+      "subtitle": "pez · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/elfos/criaturas/20.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "HÁBITAT",
+          "Arroyos helados de montaña y surgencias de grava"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "larvas acuáticas y pequeños crustáceos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas translúcidas que revelan un destello azulado"
+        ],
+        [
+          "PRESENCIA",
+          "frecuente en agua fría"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Aletas agitadas en pozas de corriente clara. Al asomar entre arroyos helados de montaña y surgencias de grava, el observador distingue al trucha de cristal de thalindor antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Escamas translúcidas que revelan un destello azulado. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en arroyos helados de montaña y surgencias de grava. Su dieta depende de larvas acuáticas y pequeños crustáceos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Remonta rápidas corrientes para desovar bajo piedras oxigenadas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Aletas agitadas en pozas de corriente clara. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Aletas agitadas en pozas de corriente clara. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-21",
+      "number": 21,
+      "name": "Nutria de la Plata de Ithar’iamil",
+      "subtitle": "mamífero semiacuático · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "otter",
+      "image": "assets/bestiario/elfos/criaturas/21.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mamífero semiacuático"
+        ],
+        [
+          "HÁBITAT",
+          "Ríos boscosos y lagunas interiores del valle"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "peces, cangrejos y moluscos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje oscuro con garganta clara y dedos palmeados"
+        ],
+        [
+          "PRESENCIA",
+          "poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Deslizamientos sobre fango y conchas apiladas. Al asomar entre ríos boscosos y lagunas interiores del valle, el observador distingue al nutria de la plata de ithar’iamil antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje oscuro con garganta clara y dedos palmeados. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en ríos boscosos y lagunas interiores del valle. Su dieta depende de peces, cangrejos y moluscos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Nada largas distancias bajo raíces y descansa en madrigueras secas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Deslizamientos sobre fango y conchas apiladas. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Deslizamientos sobre fango y conchas apiladas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-22",
+      "number": 22,
+      "name": "Esturión del Valle Velado",
+      "subtitle": "pez · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/elfos/criaturas/22.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "HÁBITAT",
+          "Cauces profundos y estuarios de Ithar’iamil"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "invertebrados bentónicos y peces pequeños"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Placas óseas dorsales y barbillas bajo el hocico"
+        ],
+        [
+          "PRESENCIA",
+          "raro"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Fondo removido en grava muy profunda. Al asomar entre cauces profundos y estuarios de ithar’iamil, el observador distingue al esturión del valle velado antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Placas óseas dorsales y barbillas bajo el hocico. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en cauces profundos y estuarios de ithar’iamil. Su dieta depende de invertebrados bentónicos y peces pequeños; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Crece lentamente y remonta ríos amplios al alcanzar la madurez. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Fondo removido en grava muy profunda. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Fondo removido en grava muy profunda. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-23",
+      "number": 23,
+      "name": "Anguila de las Raíces",
+      "subtitle": "pez alargado · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "eel",
+      "image": "assets/bestiario/elfos/criaturas/23.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez alargado"
+        ],
+        [
+          "HÁBITAT",
+          "Afluentes bajo grandes árboles y cuevas inundadas"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "crustáceos, anfibios jóvenes y larvas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo oscuro flexible para filtrarse entre raíces sumergidas"
+        ],
+        [
+          "PRESENCIA",
+          "regular"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Ondulaciones entre limo y burbujas bajo las raíces. Al asomar entre afluentes bajo grandes árboles y cuevas inundadas, el observador distingue al anguila de las raíces antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo oscuro flexible para filtrarse entre raíces sumergidas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en afluentes bajo grandes árboles y cuevas inundadas. Su dieta depende de crustáceos, anfibios jóvenes y larvas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se refugia de día y sale a cazar de noche; migra según crecidas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Ondulaciones entre limo y burbujas bajo las raíces. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Ondulaciones entre limo y burbujas bajo las raíces. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-24",
+      "number": 24,
+      "name": "Salamandra de Agua de Elorian",
+      "subtitle": "anfibio acuático · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/elfos/criaturas/24.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "anfibio acuático"
+        ],
+        [
+          "HÁBITAT",
+          "Pozas frías bajo cascadas sombreadas de Elorian"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "larvas, renacuajos e invertebrados acuáticos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Piel lisa de tonos azul oscuro y branquias visibles en juveniles"
+        ],
+        [
+          "PRESENCIA",
+          "escasa"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huevos adheridos bajo piedras mojadas. Al asomar entre pozas frías bajo cascadas sombreadas de elorian, el observador distingue al salamandra de agua de elorian antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Piel lisa de tonos azul oscuro y branquias visibles en juveniles. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en pozas frías bajo cascadas sombreadas de elorian. Su dieta depende de larvas, renacuajos e invertebrados acuáticos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Permanece casi toda su vida sumergida en pozas de baja corriente. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huevos adheridos bajo piedras mojadas. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huevos adheridos bajo piedras mojadas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-25",
+      "number": 25,
+      "name": "Gobio de los Puentes de Er’yelia",
+      "subtitle": "pez · acuáticos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/elfos/criaturas/25.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "pez"
+        ],
+        [
+          "HÁBITAT",
+          "Bajos de grava y pilares sumergidos de los caminos fluviales"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "algas y pequeños insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Vientre aplanado y aletas pectorales amplias que se adhieren a roca"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Bandadas pegadas a piedras oscuras. Al asomar entre bajos de grava y pilares sumergidos de los caminos fluviales, el observador distingue al gobio de los puentes de er’yelia antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Vientre aplanado y aletas pectorales amplias que se adhieren a roca. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bajos de grava y pilares sumergidos de los caminos fluviales. Su dieta depende de algas y pequeños insectos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Forma grupos pequeños al pie de puentes sin remontar torrentes rápidos. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Bandadas pegadas a piedras oscuras. Los ejemplares observados en orillas no implican que pasen más tiempo fuera del agua. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Bandadas pegadas a piedras oscuras. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    }
+  ]
+}

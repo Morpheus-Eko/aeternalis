@@ -1,0 +1,1070 @@
+{
+  "region": "norin",
+  "volume": 1,
+  "title": "Ennor · Bestiario Nórin · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El terrestres de Ennor · Bestiario Nórin recorre un paisaje que no es uniforme. Las tierras nórin abarcan huertos, praderas templadas y lluviosas, cursos de agua, canales de molienda y la bahía en media luna de Eirae. Las especies aquí reunidas son propias de estos ambientes y sus usos agrícolas.",
+    "Los animales terrestres pasan la mayor parte del tiempo sobre suelo firme, incluso si atraviesan canales o charcas.",
+    "Las notas de exploradores nórin de la Gran Llanura documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "norin-01",
+      "number": 1,
+      "name": "Ciervo de los Setos Dorados",
+      "subtitle": "cérvido · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/norin/criaturas/01.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "HÁBITAT",
+          "Setos de Comarca Esmeralda y lindes de bosques húmedos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hierbas y brotes tiernos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Astas pequeñas con pátina dorada de líquenes; patas esbeltas adaptadas a los corredores de setos"
+        ],
+        [
+          "PRESENCIA",
+          "habitual en lindes"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas estrechas y ramas ramoneadas al nivel del hombro. Al asomar entre setos de comarca esmeralda y lindes de bosques húmedos, el observador distingue al ciervo de los setos dorados antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Astas pequeñas con pátina dorada de líquenes; patas esbeltas adaptadas a los corredores de setos. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en setos de comarca esmeralda y lindes de bosques húmedos. Su dieta depende de hierbas y brotes tiernos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras guían grupos familiares y los machos se separan fuera del celo. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas estrechas y ramas ramoneadas al nivel del hombro. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huellas estrechas y ramas ramoneadas al nivel del hombro. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-02",
+      "number": 2,
+      "name": "Zorro de la Espiga",
+      "subtitle": "cánido · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fox",
+      "image": "assets/bestiario/norin/criaturas/02.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cánido"
+        ],
+        [
+          "HÁBITAT",
+          "Campos de cereal y taludes secos de la Gran Llanura"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "roedores de granero, insectos y fruta madura"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje pajizo y cola larga de punta oscura que lo ocultan entre espigas"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos con semillas en piedras y surcos pequeños alrededor de ratoneras. Al asomar entre campos de cereal y taludes secos de la gran llanura, el observador distingue al zorro de la espiga antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje pajizo y cola larga de punta oscura que lo ocultan entre espigas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en campos de cereal y taludes secos de la gran llanura. Su dieta depende de roedores de granero, insectos y fruta madura; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza solo, regresa a madrigueras profundas y reduce las plagas sin dejar de atacar gallineros descuidados. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Excrementos con semillas en piedras y surcos pequeños alrededor de ratoneras. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Excrementos con semillas en piedras y surcos pequeños alrededor de ratoneras. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-03",
+      "number": 3,
+      "name": "Tejón del Terraplén",
+      "subtitle": "mustélido · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "badger",
+      "image": "assets/bestiario/norin/criaturas/03.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "HÁBITAT",
+          "Márgenes de caminos elevados y suelos arcillosos cerca de Molino Blanco"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "larvas, lombrices y raíces"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Patas delanteras excavadoras y máscara facial partida por franjas claras"
+        ],
+        [
+          "PRESENCIA",
+          "disperso y residente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Montículos de tierra fina y cinco arañazos largos ante cada madriguera. Al asomar entre márgenes de caminos elevados y suelos arcillosos cerca de molino blanco, el observador distingue al tejón del terraplén antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Patas delanteras excavadoras y máscara facial partida por franjas claras. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en márgenes de caminos elevados y suelos arcillosos cerca de molino blanco. Su dieta depende de larvas, lombrices y raíces; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Vive en pequeños clanes y airea suelos compactos; evita los diques de tierra recién construidos. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Montículos de tierra fina y cinco arañazos largos ante cada madriguera. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Montículos de tierra fina y cinco arañazos largos ante cada madriguera. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-04",
+      "number": 4,
+      "name": "Liebre de Rocío",
+      "subtitle": "lagomorfo · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "hare",
+      "image": "assets/bestiario/norin/criaturas/04.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "lagomorfo"
+        ],
+        [
+          "HÁBITAT",
+          "Praderas húmedas y clareos entre huertos de Dulcesidra"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "gramíneas tiernas y corteza joven"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Extremidades posteriores altas y pelaje gris pardo moteado"
+        ],
+        [
+          "PRESENCIA",
+          "frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Saltos pareados en hierba mojada y pequeños encames entre maleza. Al asomar entre praderas húmedas y clareos entre huertos de dulcesidra, el observador distingue al liebre de rocío antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Extremidades posteriores altas y pelaje gris pardo moteado. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en praderas húmedas y clareos entre huertos de dulcesidra. Su dieta depende de gramíneas tiernas y corteza joven; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Cría en encames someros, no en galerías, y permanece inmóvil antes de emprender una carrera repentina. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Saltos pareados en hierba mojada y pequeños encames entre maleza. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Saltos pareados en hierba mojada y pequeños encames entre maleza. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-05",
+      "number": 5,
+      "name": "Carnero de la Vega",
+      "subtitle": "caprino · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ram",
+      "image": "assets/bestiario/norin/criaturas/05.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "caprino"
+        ],
+        [
+          "HÁBITAT",
+          "Pastos de las colinas interiores y pedregales abiertos de Ennor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hierbas duras y brotes de arbustos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pezuñas hendidas y cuernos de crecimiento lento con anillos visibles"
+        ],
+        [
+          "PRESENCIA",
+          "localmente numeroso"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Vellones enganchados en espinas y piedras pulidas de paso. Al asomar entre pastos de las colinas interiores y pedregales abiertos de ennor, el observador distingue al carnero de la vega antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pezuñas hendidas y cuernos de crecimiento lento con anillos visibles. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en pastos de las colinas interiores y pedregales abiertos de ennor. Su dieta depende de hierbas duras y brotes de arbustos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Los rebaños cambian de ladera tras las lluvias; los machos chocan sus cabezas durante el celo. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Vellones enganchados en espinas y piedras pulidas de paso. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Vellones enganchados en espinas y piedras pulidas de paso. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-06",
+      "number": 6,
+      "name": "Gato de las Acequias",
+      "subtitle": "felino · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "cat",
+      "image": "assets/bestiario/norin/criaturas/06.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "felino"
+        ],
+        [
+          "HÁBITAT",
+          "Canales sombreados, sauces y estanques de los alrededores de Eirae"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "ratones, ranas y peces atrapados en orillas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Bigotes sensibles y patas delanteras fuertes para sujetar presas mojadas"
+        ],
+        [
+          "PRESENCIA",
+          "poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas redondas en barro y escamas abandonadas bajo raíces. Al asomar entre canales sombreados, sauces y estanques de los alrededores de eirae, el observador distingue al gato de las acequias antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Bigotes sensibles y patas delanteras fuertes para sujetar presas mojadas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en canales sombreados, sauces y estanques de los alrededores de eirae. Su dieta depende de ratones, ranas y peces atrapados en orillas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Es solitario; las hembras esconden camadas bajo cobertizos junto al canal. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas redondas en barro y escamas abandonadas bajo raíces. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huellas redondas en barro y escamas abandonadas bajo raíces. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-07",
+      "number": 7,
+      "name": "Topo de Molino Blanco",
+      "subtitle": "insectívoro · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "mole",
+      "image": "assets/bestiario/norin/criaturas/07.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "insectívoro"
+        ],
+        [
+          "HÁBITAT",
+          "Suelos sueltos de huertas y depósitos vegetales del valle"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "gusanos y larvas de escarabajo"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Manos en forma de pala y pelaje adaptable al avance en túneles estrechos"
+        ],
+        [
+          "PRESENCIA",
+          "abundante bajo tierra"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Cordones de montículos recientes alineados sobre terreno fértil. Al asomar entre suelos sueltos de huertas y depósitos vegetales del valle, el observador distingue al topo de molino blanco antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Manos en forma de pala y pelaje adaptable al avance en túneles estrechos. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en suelos sueltos de huertas y depósitos vegetales del valle. Su dieta depende de gusanos y larvas de escarabajo; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Cava galerías de alimentación que airean el suelo pero pueden debilitar compuertas viejas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Cordones de montículos recientes alineados sobre terreno fértil. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Cordones de montículos recientes alineados sobre terreno fértil. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-08",
+      "number": 8,
+      "name": "Erizo de los Manzanares",
+      "subtitle": "insectívoro · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "hedgehog",
+      "image": "assets/bestiario/norin/criaturas/08.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "insectívoro"
+        ],
+        [
+          "HÁBITAT",
+          "Huertos frutales y muros de piedra seca en Dulcesidra"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "escarabajos, babosas y fruta caída"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Púas pardas cortas y hocico móvil, de excelente olfato"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Hojarasca amontonada bajo setos y huellas pequeñas con cinco dedos. Al asomar entre huertos frutales y muros de piedra seca en dulcesidra, el observador distingue al erizo de los manzanares antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Púas pardas cortas y hocico móvil, de excelente olfato. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en huertos frutales y muros de piedra seca en dulcesidra. Su dieta depende de escarabajos, babosas y fruta caída; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se oculta durante el día y recorre los bancales de noche, sin atacar cultivos sanos. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Hojarasca amontonada bajo setos y huellas pequeñas con cinco dedos. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Hojarasca amontonada bajo setos y huellas pequeñas con cinco dedos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-09",
+      "number": 9,
+      "name": "Jabalí de la Cañada Verde",
+      "subtitle": "súido · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "boar",
+      "image": "assets/bestiario/norin/criaturas/09.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "súido"
+        ],
+        [
+          "HÁBITAT",
+          "Bosquetes mixtos, claros húmedos y linderos de viñedos"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "raíces, tubérculos, bellotas y pequeños invertebrados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico robusto y pelaje de cerdas que repele lluvia y barro"
+        ],
+        [
+          "PRESENCIA",
+          "moderado; peligroso con crías"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras en suelo húmedo y barro en troncos bajos. Al asomar entre bosquetes mixtos, claros húmedos y linderos de viñedos, el observador distingue al jabalí de la cañada verde antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Hocico robusto y pelaje de cerdas que repele lluvia y barro. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosquetes mixtos, claros húmedos y linderos de viñedos. Su dieta depende de raíces, tubérculos, bellotas y pequeños invertebrados; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras viajan en grupos y pueden abrir surcos extensos en huertos descuidados. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Hozaduras en suelo húmedo y barro en troncos bajos. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Hozaduras en suelo húmedo y barro en troncos bajos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-10",
+      "number": 10,
+      "name": "Comadreja de los Graneros",
+      "subtitle": "mustélido · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "weasel",
+      "image": "assets/bestiario/norin/criaturas/10.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "HÁBITAT",
+          "Cobertizos, tapias y montones de piedra de Comarca Esmeralda"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "ratones, topillos y huevos abandonados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo muy alargado capaz de perseguir roedores por galerías"
+        ],
+        [
+          "PRESENCIA",
+          "común pero difícil de ver"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Mordiscos en ratoneras y huellas menudas de avance en pares. Al asomar entre cobertizos, tapias y montones de piedra de comarca esmeralda, el observador distingue al comadreja de los graneros antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo muy alargado capaz de perseguir roedores por galerías. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en cobertizos, tapias y montones de piedra de comarca esmeralda. Su dieta depende de ratones, topillos y huevos abandonados; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Vive sola y guarda varias rutas de caza pequeñas; rara vez acepta refugios hechos por personas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Mordiscos en ratoneras y huellas menudas de avance en pares. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Mordiscos en ratoneras y huellas menudas de avance en pares. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-11",
+      "number": 11,
+      "name": "Lirón de las Parras",
+      "subtitle": "roedor · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "squirrel",
+      "image": "assets/bestiario/norin/criaturas/11.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "roedor"
+        ],
+        [
+          "HÁBITAT",
+          "Arboledas, viñedos y almendros de clima templado"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "nueces, semillas y frutos de temporada"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Ojos grandes y cola plumosa que le da equilibrio en ramas delgadas"
+        ],
+        [
+          "PRESENCIA",
+          "escaso en huertos intensivos"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Cáscaras ordenadas en horquillas y nidos de hojas. Al asomar entre arboledas, viñedos y almendros de clima templado, el observador distingue al lirón de las parras antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Ojos grandes y cola plumosa que le da equilibrio en ramas delgadas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en arboledas, viñedos y almendros de clima templado. Su dieta depende de nueces, semillas y frutos de temporada; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Almacena alimento en grietas; duerme periodos largos en la estación fría. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Cáscaras ordenadas en horquillas y nidos de hojas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Cáscaras ordenadas en horquillas y nidos de hojas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    },
+    {
+      "id": "norin-12",
+      "number": 12,
+      "name": "Tortuga de la Piedra Tibia",
+      "subtitle": "quelonio · terrestres de Ennor",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "turtle",
+      "image": "assets/bestiario/norin/criaturas/12.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "quelonio"
+        ],
+        [
+          "HÁBITAT",
+          "Bancales de piedra soleados lejos de estuarios inundables"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "plantas bajas, flores y brotes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Caparazón bajo de placas oliváceas que absorben calor"
+        ],
+        [
+          "PRESENCIA",
+          "rara"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos paralelos y marcas cortas de uñas sobre suelo suelto. Al asomar entre bancales de piedra soleados lejos de estuarios inundables, el observador distingue al tortuga de la piedra tibia antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón bajo de placas oliváceas que absorben calor. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bancales de piedra soleados lejos de estuarios inundables. Su dieta depende de plantas bajas, flores y brotes; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Camina poco y busca grietas secas para hibernar; pone nidadas pequeñas en arena protegida. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Ennor observan estas especies entre la Gran Llanura, Eirae, Molino Blanco y Dulcesidra; la Alianza de la Llanura procura compatibilizar la vida silvestre con huertos, molinos y rutas comerciales."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos paralelos y marcas cortas de uñas sobre suelo suelto. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Surcos paralelos y marcas cortas de uñas sobre suelo suelto. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de exploradores nórin de la Gran Llanura."
+    }
+  ]
+}

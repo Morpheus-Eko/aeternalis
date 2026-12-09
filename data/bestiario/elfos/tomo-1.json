@@ -1,0 +1,1246 @@
+{
+  "region": "elfos",
+  "volume": 1,
+  "title": "Isilme · Bestiario de los Altos Elfos · Terrestres",
+  "habitatClass": "terrestres",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El terrestres de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "Los animales terrestres pasan la mayor parte del tiempo sobre suelo firme, incluso si atraviesan canales o charcas.",
+    "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "elfos-01",
+      "number": 1,
+      "name": "Ciervo de la Corteza Plateada",
+      "subtitle": "cérvido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/elfos/criaturas/01.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques de Aurelith y árboles antiguos de Fallenor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hojas altas y brotes de árbol"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cornamenta de tonos pálidos por su mineralización y pelaje ocre sombreado"
+        ],
+        [
+          "PRESENCIA",
+          "escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Astas frotadas contra corteza y huellas hondas en hojas. Al asomar entre bosques de aurelith y árboles antiguos de fallenor, el observador distingue al ciervo de la corteza plateada antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cornamenta de tonos pálidos por su mineralización y pelaje ocre sombreado. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques de aurelith y árboles antiguos de fallenor. Su dieta depende de hojas altas y brotes de árbol; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras protegen pequeños claros, mientras los machos abandonan el sotobosque en el celo. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Astas frotadas contra corteza y huellas hondas en hojas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Astas frotadas contra corteza y huellas hondas en hojas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-02",
+      "number": 2,
+      "name": "Gamo de las Praderas de Galanor",
+      "subtitle": "cérvido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/elfos/criaturas/02.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "HÁBITAT",
+          "Praderas despejadas y setos de Galanor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hierbas tiernas y hojas bajas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Manchas blancas sobre dorso rojizo y pezuñas ligeras"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de pastoreo y marcas pequeñas agrupadas. Al asomar entre praderas despejadas y setos de galanor, el observador distingue al gamo de las praderas de galanor antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Manchas blancas sobre dorso rojizo y pezuñas ligeras. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en praderas despejadas y setos de galanor. Su dieta depende de hierbas tiernas y hojas bajas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Forma rebaños estacionales que se repliegan al bosque bajo las nevadas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de pastoreo y marcas pequeñas agrupadas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Surcos de pastoreo y marcas pequeñas agrupadas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-03",
+      "number": 3,
+      "name": "Corza del Alba de Rhori’len",
+      "subtitle": "cérvido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "deer",
+      "image": "assets/bestiario/elfos/criaturas/03.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cérvido"
+        ],
+        [
+          "HÁBITAT",
+          "Jardines antiguos, colinas y valles resguardados de la capital"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "brotes de sauce, flores y hojas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo de talla pequeña, orejas muy erguidas y nariz oscura"
+        ],
+        [
+          "PRESENCIA",
+          "discreta"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Encames bajo arbustos perfumados y ramas tiernas mordidas. Al asomar entre jardines antiguos, colinas y valles resguardados de la capital, el observador distingue al corza del alba de rhori’len antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo de talla pequeña, orejas muy erguidas y nariz oscura. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en jardines antiguos, colinas y valles resguardados de la capital. Su dieta depende de brotes de sauce, flores y hojas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza en parejas y evita los senderos ornamentales cuando hay visitantes. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Encames bajo arbustos perfumados y ramas tiernas mordidas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Encames bajo arbustos perfumados y ramas tiernas mordidas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-04",
+      "number": 4,
+      "name": "Marta de Eledhyn",
+      "subtitle": "mustélido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "weasel",
+      "image": "assets/bestiario/elfos/criaturas/04.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "HÁBITAT",
+          "Robledales maduros y copas conectadas por lianas"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "ardillas, huevos e insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Garras semicurvas, cola larga y mancha clara en garganta"
+        ],
+        [
+          "PRESENCIA",
+          "habitual en bosque conservado"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Cáscaras y plumas en horquillas de rama. Al asomar entre robledales maduros y copas conectadas por lianas, el observador distingue al marta de eledhyn antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Garras semicurvas, cola larga y mancha clara en garganta. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en robledales maduros y copas conectadas por lianas. Su dieta depende de ardillas, huevos e insectos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Explora cavidades de árboles; es nocturna y guarda alimento en grietas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Cáscaras y plumas en horquillas de rama. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Cáscaras y plumas en horquillas de rama. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-05",
+      "number": 5,
+      "name": "Zorro de Fallenor",
+      "subtitle": "cánido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fox",
+      "image": "assets/bestiario/elfos/criaturas/05.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cánido"
+        ],
+        [
+          "HÁBITAT",
+          "Mesetas arboladas y borde de los caminos de Elorian"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "ratones, frutos y escarabajos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje gris cobrizo con franjas que rompen su perfil en la roca"
+        ],
+        [
+          "PRESENCIA",
+          "común"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Madrigueras bajo rocas y huellas cruzadas de madrugada. Al asomar entre mesetas arboladas y borde de los caminos de elorian, el observador distingue al zorro de fallenor antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje gris cobrizo con franjas que rompen su perfil en la roca. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en mesetas arboladas y borde de los caminos de elorian. Su dieta depende de ratones, frutos y escarabajos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Vive en parejas dispersas y evita las caravanas salvo en épocas de escasez. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Madrigueras bajo rocas y huellas cruzadas de madrugada. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Madrigueras bajo rocas y huellas cruzadas de madrugada. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-06",
+      "number": 6,
+      "name": "Carnero de Thalindor",
+      "subtitle": "caprino · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "ram",
+      "image": "assets/bestiario/elfos/criaturas/06.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "caprino"
+        ],
+        [
+          "HÁBITAT",
+          "Piedemontes rocosos y praderas alpinas de Isilme"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "gramíneas duras y líquenes"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuernos muy inclinados, pezuñas de borde duro y vellón corto"
+        ],
+        [
+          "PRESENCIA",
+          "localmente numeroso"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Marcas de casco en canales de nieve antigua. Al asomar entre piedemontes rocosos y praderas alpinas de isilme, el observador distingue al carnero de thalindor antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuernos muy inclinados, pezuñas de borde duro y vellón corto. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en piedemontes rocosos y praderas alpinas de isilme. Su dieta depende de gramíneas duras y líquenes; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Los jóvenes se mueven en grupos; los machos adultos pelean al inicio del deshielo. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Marcas de casco en canales de nieve antigua. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Marcas de casco en canales de nieve antigua. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-07",
+      "number": 7,
+      "name": "Lince del Arco Blanco",
+      "subtitle": "felino · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "cat",
+      "image": "assets/bestiario/elfos/criaturas/07.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "felino"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques altos y collados de la Meseta de Fallenor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "liebres, aves de suelo y crías de ungulados"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Orejas con pinceles oscuros y patas anchas para nieve"
+        ],
+        [
+          "PRESENCIA",
+          "poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Arañazos sobre troncos de paso y huellas sin uñas. Al asomar entre bosques altos y collados de la meseta de fallenor, el observador distingue al lince del arco blanco antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Orejas con pinceles oscuros y patas anchas para nieve. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques altos y collados de la meseta de fallenor. Su dieta depende de liebres, aves de suelo y crías de ungulados; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza en silencio desde salientes y rehúye el contacto con poblados. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Arañazos sobre troncos de paso y huellas sin uñas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Arañazos sobre troncos de paso y huellas sin uñas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-08",
+      "number": 8,
+      "name": "Jabalí de los Hayales",
+      "subtitle": "súido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "boar",
+      "image": "assets/bestiario/elfos/criaturas/08.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "súido"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques de haya al pie de Galanor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "bellotas, tubérculos e insectos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Trompa fuerte para hozar suelos compactos"
+        ],
+        [
+          "PRESENCIA",
+          "habitual"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de barro y troncos frotados. Al asomar entre bosques de haya al pie de galanor, el observador distingue al jabalí de los hayales antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Trompa fuerte para hozar suelos compactos. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques de haya al pie de galanor. Su dieta depende de bellotas, tubérculos e insectos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Las piaras se internan en los cultivos durante las sequías y regresan al bosque al llover. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos de barro y troncos frotados. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Surcos de barro y troncos frotados. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-09",
+      "number": 9,
+      "name": "Armiño del Paso Nevado",
+      "subtitle": "mustélido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "weasel",
+      "image": "assets/bestiario/elfos/criaturas/09.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "mustélido"
+        ],
+        [
+          "HÁBITAT",
+          "Valles frescos próximos a Inlyria"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "topillos, insectos y huevos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje que palidece en invierno y cuerpo esbelto"
+        ],
+        [
+          "PRESENCIA",
+          "local y escaso"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Rastros de saltos pequeños bajo arbustos. Al asomar entre valles frescos próximos a inlyria, el observador distingue al armiño del paso nevado antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje que palidece en invierno y cuerpo esbelto. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en valles frescos próximos a inlyria. Su dieta depende de topillos, insectos y huevos; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Construye refugios bajo piedras y puede cazar entre acumulaciones de nieve. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Rastros de saltos pequeños bajo arbustos. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Rastros de saltos pequeños bajo arbustos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-10",
+      "number": 10,
+      "name": "Tortuga de las Terrazas",
+      "subtitle": "quelonio · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "turtle",
+      "image": "assets/bestiario/elfos/criaturas/10.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "quelonio"
+        ],
+        [
+          "HÁBITAT",
+          "Taludes secos y terrazas soleadas de Fallenor"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hierbas y flores de altura"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Caparazón abombado con rayas doradas y patas excavadoras"
+        ],
+        [
+          "PRESENCIA",
+          "rara"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas de arrastre cortas en grava. Al asomar entre taludes secos y terrazas soleadas de fallenor, el observador distingue al tortuga de las terrazas antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón abombado con rayas doradas y patas excavadoras. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en taludes secos y terrazas soleadas de fallenor. Su dieta depende de hierbas y flores de altura; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Pasa los inviernos oculta; la puesta requiere laderas de suelo suelto. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas de arrastre cortas en grava. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huellas de arrastre cortas en grava. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-11",
+      "number": 11,
+      "name": "Lobo de los Sauces",
+      "subtitle": "cánido · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "wolf",
+      "image": "assets/bestiario/elfos/criaturas/11.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "cánido"
+        ],
+        [
+          "HÁBITAT",
+          "Ribazos boscosos y llanos remotos del valle de Ithar’iamil"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "cérvidos menores y carroña"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje oscuro adaptado a bosque lluvioso y orejas estrechas"
+        ],
+        [
+          "PRESENCIA",
+          "poco frecuente"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Señales de marcaje en raíces junto al agua. Al asomar entre ribazos boscosos y llanos remotos del valle de ithar’iamil, el observador distingue al lobo de los sauces antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje oscuro adaptado a bosque lluvioso y orejas estrechas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en ribazos boscosos y llanos remotos del valle de ithar’iamil. Su dieta depende de cérvidos menores y carroña; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "La manada familiar rodea presas en corredores de río y no compite con grandes especies boreales. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Señales de marcaje en raíces junto al agua. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Señales de marcaje en raíces junto al agua. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-12",
+      "number": 12,
+      "name": "Escarabajo de Nácar de Isilme",
+      "subtitle": "coleóptero · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "beetle",
+      "image": "assets/bestiario/elfos/criaturas/12.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "coleóptero"
+        ],
+        [
+          "HÁBITAT",
+          "Suelos húmedos de jardines protegidos y robledales"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hongos y madera en descomposición"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Élitros iridiscentes que reflejan azul suave"
+        ],
+        [
+          "PRESENCIA",
+          "local y discreto"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeños agujeros ovales en madera caída. Al asomar entre suelos húmedos de jardines protegidos y robledales, el observador distingue al escarabajo de nácar de isilme antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Élitros iridiscentes que reflejan azul suave. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en suelos húmedos de jardines protegidos y robledales. Su dieta depende de hongos y madera en descomposición; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Las larvas degradan troncos muertos y los adultos aparecen solo tras tormentas cálidas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeños agujeros ovales en madera caída. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Pequeños agujeros ovales en madera caída. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-13",
+      "number": 13,
+      "name": "Liebre del Espejo",
+      "subtitle": "lagomorfo · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "hare",
+      "image": "assets/bestiario/elfos/criaturas/13.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "lagomorfo"
+        ],
+        [
+          "HÁBITAT",
+          "Laderas bajas de Galathir y prados con rocío matinal"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "hierbas jóvenes y trébol"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje gris plateado que camufla su figura a contraluz"
+        ],
+        [
+          "PRESENCIA",
+          "frecuente"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas pareadas de saltos largos. Al asomar entre laderas bajas de galathir y prados con rocío matinal, el observador distingue al liebre del espejo antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje gris plateado que camufla su figura a contraluz. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en laderas bajas de galathir y prados con rocío matinal. Su dieta depende de hierbas jóvenes y trébol; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Se inmoviliza en encames antes de huir en zigzag. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas pareadas de saltos largos. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huellas pareadas de saltos largos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-14",
+      "number": 14,
+      "name": "Gato de los Sauces de Sylvanis",
+      "subtitle": "felino · terrestres de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "cat",
+      "image": "assets/bestiario/elfos/criaturas/14.svg",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "felino"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques ribereños y jardines no habitados de Sylvanis"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "aves pequeñas, ratones y ranas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Bigotes largos y almohadillas silenciosas para ramas húmedas"
+        ],
+        [
+          "PRESENCIA",
+          "raro"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas redondas entre raíces y plumas ocultas. Al asomar entre bosques ribereños y jardines no habitados de sylvanis, el observador distingue al gato de los sauces de sylvanis antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Bigotes largos y almohadillas silenciosas para ramas húmedas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques ribereños y jardines no habitados de sylvanis. Su dieta depende de aves pequeñas, ratones y ranas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza solitario, deja territorios amplios en árboles densos y evita los patios concurridos. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas redondas entre raíces y plumas ocultas. Las rutas de cría y alimentación no deben bloquearse con trampas improvisadas. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Huellas redondas entre raíces y plumas ocultas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    }
+  ]
+}

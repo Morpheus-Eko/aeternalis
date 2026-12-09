@@ -1,0 +1,454 @@
+{
+  "region": "elfos",
+  "volume": 2,
+  "title": "Isilme · Bestiario de los Altos Elfos · Aéreos",
+  "habitatClass": "aereas",
+  "source": "Cuaderno de campo de Aeternalis",
+  "preface": [
+    "El aéreos de Isilme · Bestiario de los Altos Elfos recorre un paisaje que no es uniforme. El territorio de los Altos Elfos reúne mesetas elevadas, praderas, bosques antiguos, pasos fríos de montaña y ríos que descienden hacia bahías templadas. Sus criaturas ocupan nichos distintos según suelo, relieve y agua.",
+    "Las aves y los invertebrados voladores dependen de territorios de cría, alturas y estaciones más que de fronteras políticas.",
+    "Las notas de naturalistas de Isilme y archivos de la Voz documentan huellas, conductas e interacciones sin confundir fauna ordinaria con espíritus, monturas de leyenda o poderes mágicos ilimitados."
+  ],
+  "creatures": [
+    {
+      "id": "elfos-15",
+      "number": 15,
+      "name": "Águila de Galanor",
+      "subtitle": "ave rapaz · aéreos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/elfos/criaturas/15.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "HÁBITAT",
+          "Riscos abiertos que dominan las praderas"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "conejos, marmotas y aves medianas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Alas muy anchas para sostenerse en térmicas de piedemonte"
+        ],
+        [
+          "PRESENCIA",
+          "escasa"
+        ],
+        [
+          "RIESGO",
+          "Moderado al invadir su espacio de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Plumas de vuelo bajo salientes y restos de huesos. Al asomar entre riscos abiertos que dominan las praderas, el observador distingue al águila de galanor antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Alas muy anchas para sostenerse en térmicas de piedemonte. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en riscos abiertos que dominan las praderas. Su dieta depende de conejos, marmotas y aves medianas; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Una pareja defiende un cortado amplio y cría un solo pollo en años pobres. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Plumas de vuelo bajo salientes y restos de huesos. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es moderado al invadir su espacio de cría."
+        }
+      ],
+      "explorerNote": "«Plumas de vuelo bajo salientes y restos de huesos. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-16",
+      "number": 16,
+      "name": "Halcón de los Balcones de Rhori’len",
+      "subtitle": "ave rapaz · aéreos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/elfos/criaturas/16.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "HÁBITAT",
+          "Torres altas y acantilados cercanos a Rhori’len"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "palomas silvestres y aves migratorias"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Plumaje gris azulado y alas estrechas de picado"
+        ],
+        [
+          "PRESENCIA",
+          "local"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Plumas cortadas y llamadas repetidas al amanecer. Al asomar entre torres altas y acantilados cercanos a rhori’len, el observador distingue al halcón de los balcones de rhori’len antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Plumaje gris azulado y alas estrechas de picado. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en torres altas y acantilados cercanos a rhori’len. Su dieta depende de palomas silvestres y aves migratorias; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Caza sobre claros y descansa en repisas de piedra, sin ser mascota del castillo. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Plumas cortadas y llamadas repetidas al amanecer. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Plumas cortadas y llamadas repetidas al amanecer. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-17",
+      "number": 17,
+      "name": "Lechuza de las Vidrieras",
+      "subtitle": "ave rapaz · aéreos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "owl",
+      "image": "assets/bestiario/elfos/criaturas/17.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "ave rapaz"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques viejos y edificios abandonados de Isilme"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "roedores y pequeños pájaros"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Disco facial de borde pálido y plumas de borde aserrado"
+        ],
+        [
+          "PRESENCIA",
+          "dispersa"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Egagrópilas bajo arcos y ventanas. Al asomar entre bosques viejos y edificios abandonados de isilme, el observador distingue al lechuza de las vidrieras antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Disco facial de borde pálido y plumas de borde aserrado. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques viejos y edificios abandonados de isilme. Su dieta depende de roedores y pequeños pájaros; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Evita los salones habitados y anida en techumbres deterioradas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Egagrópilas bajo arcos y ventanas. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Egagrópilas bajo arcos y ventanas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-18",
+      "number": 18,
+      "name": "Abeja Dorada de Aurelith",
+      "subtitle": "himenóptero · aéreos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bee",
+      "image": "assets/bestiario/elfos/criaturas/18.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "himenóptero"
+        ],
+        [
+          "HÁBITAT",
+          "Jardines y praderas floridas de Aurelith"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "néctar y polen"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje ocre dorado y alas transparentes de tono miel"
+        ],
+        [
+          "PRESENCIA",
+          "abundante en primavera"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Zumbido grave junto a flores tempranas. Al asomar entre jardines y praderas floridas de aurelith, el observador distingue al abeja dorada de aurelith antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Pelaje ocre dorado y alas transparentes de tono miel. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en jardines y praderas floridas de aurelith. Su dieta depende de néctar y polen; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Vive en colonias dentro de huecos secos y poliniza frutales de terraza. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Zumbido grave junto a flores tempranas. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Zumbido grave junto a flores tempranas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    },
+    {
+      "id": "elfos-19",
+      "number": 19,
+      "name": "Luciérnaga de la Voz",
+      "subtitle": "coleóptero · aéreos de Isilme",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "firefly",
+      "image": "assets/bestiario/elfos/criaturas/19.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "coleóptero"
+        ],
+        [
+          "HÁBITAT",
+          "Bosques húmedos de baja altura próximos a archivos de Isilme"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "larvas de insectos pequeños y néctar adulto"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Abdomen luminiscente de brillo suave y alas cortas"
+        ],
+        [
+          "PRESENCIA",
+          "estacional"
+        ],
+        [
+          "RIESGO",
+          "Bajo; evitar capturas y perturbaciones"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Primer encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Destellos intermitentes sobre las hierbas mojadas. Al asomar entre bosques húmedos de baja altura próximos a archivos de isilme, el observador distingue al luciérnaga de la voz antes por su conducta que por su tamaño."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Abdomen luminiscente de brillo suave y alas cortas. Las proporciones corporales corresponden a una especie adaptada a su medio, sin necesidad de atribuirle poderes o inteligencia humana."
+        },
+        {
+          "type": "h",
+          "text": "Hábitat y alimentación"
+        },
+        {
+          "type": "p",
+          "text": "Se encuentra en bosques húmedos de baja altura próximos a archivos de isilme. Su dieta depende de larvas de insectos pequeños y néctar adulto; su supervivencia está ligada a que estos recursos persistan durante las estaciones difíciles."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos sincronizan señales al anochecer solo durante breves semanas. Los juveniles dependen de refugios seguros y alimento estable; un encuentro en época de reproducción exige mantener distancia."
+        },
+        {
+          "type": "h",
+          "text": "Relación con los pueblos"
+        },
+        {
+          "type": "p",
+          "text": "Los naturalistas de Isilme documentan su presencia en la meseta de Fallenor, las praderas de Galanor y el valle arbolado de Ithar’iamil. Los custodios de los jardines y las rutas distinguen a los animales silvestres de los símbolos de linaje."
+        },
+        {
+          "type": "h",
+          "text": "Huellas y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Destellos intermitentes sobre las hierbas mojadas. Su presencia debe confirmarse por nidos o vuelos repetidos, no por una sola pluma aislada. El riesgo habitual es bajo; evitar capturas y perturbaciones."
+        }
+      ],
+      "explorerNote": "«Destellos intermitentes sobre las hierbas mojadas. Antes de ponerle nombre aprendí a reconocer su lugar». — Notas de naturalistas de Isilme y archivos de la Voz."
+    }
+  ]
+}
