@@ -232,3 +232,43 @@
 
 /* Las dobles páginas SVG conservan su mitad correcta al apilarse en móvil. */
 @media(max-width:690px){#aeb-bestiary .aeb-page-bg .aeb-page-image[src$=".svg"]{width:200%!important;max-width:none!important;left:0!important}#aeb-bestiary .aeb-page-right .aeb-page-bg .aeb-page-image[src$=".svg"]{left:-100%!important}}
+
+/* V3.1 — Arte regional de códice. Orlas, materiales y notas distintos sin reemplazar el lector. */
+#aeb-bestiary .aeb-overlay[data-region]{--aeb-ornament:#a8845e;--aeb-folio-wash:#f4e8cb;--aeb-line-detail:#ad885e;--aeb-frame-material:linear-gradient(135deg,#3d322b,#251e1a)}
+#aeb-bestiary .aeb-overlay[data-region="bergheim"]{--aeb-ornament:#7a929e;--aeb-folio-wash:#efe6d4;--aeb-line-detail:#8e9fa3;--aeb-frame-material:repeating-linear-gradient(45deg,#39434a 0 8px,#28333b 8px 16px)}
+#aeb-bestiary .aeb-overlay[data-region="yugen"]{--aeb-ornament:#c995a6;--aeb-folio-wash:#f4e9dd;--aeb-line-detail:#ba8b94;--aeb-frame-material:linear-gradient(140deg,#49333c,#281c2c 45%,#49333c)}
+#aeb-bestiary .aeb-overlay[data-region="norin"]{--aeb-ornament:#7c9956;--aeb-folio-wash:#f3ecd4;--aeb-line-detail:#91a676;--aeb-frame-material:linear-gradient(160deg,#3b5134,#232e22 50%,#324f3a)}
+#aeb-bestiary .aeb-overlay[data-region="elfos"]{--aeb-ornament:#729eaf;--aeb-folio-wash:#eef3f1;--aeb-line-detail:#a2c7d9;--aeb-frame-material:linear-gradient(160deg,#3c5871,#142b48 51%,#2d4961)}
+#aeb-bestiary .aeb-overlay[data-region="amarant"]{--aeb-ornament:#bd755b;--aeb-folio-wash:#eee3d3;--aeb-line-detail:#b88975;--aeb-frame-material:linear-gradient(135deg,#5d383d,#2b2a29 48%,#4c252a)}
+#aeb-bestiary .aeb-overlay[data-region="humanos"]{--aeb-ornament:#9c644e;--aeb-folio-wash:#f5ead7;--aeb-line-detail:#b6955e;--aeb-frame-material:linear-gradient(135deg,#55413c,#2b2728 48%,#684f43)}
+#aeb-bestiary .aeb-overlay[data-region="enanos"]{--aeb-ornament:#bc8d4e;--aeb-folio-wash:#eae0cb;--aeb-line-detail:#aa8456;--aeb-frame-material:repeating-linear-gradient(60deg,#433a35 0 11px,#332d2c 11px 22px)}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-book{background:var(--aeb-frame-material);border-color:var(--aeb-ornament);outline-color:var(--aeb-line-detail)}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-page-content:before{border-color:var(--aeb-line-detail);box-shadow:inset 0 0 28px var(--aeb-ornament),inset 0 0 0 3px #fffbec44;background:linear-gradient(120deg,#fff8e56d,var(--aeb-folio-wash) 95%);opacity:.85}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-page-content .aeb-kicker{color:var(--aeb-ornament)!important;letter-spacing:.13em}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-page-content h2{color:var(--aeb-ink)!important}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-hero-frame{border-color:var(--aeb-line-detail);box-shadow:inset 0 0 23px #241f2040,0 0 0 3px var(--aeb-ornament);background:var(--aeb-folio-wash)}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-explorer-note{border-color:var(--aeb-line-detail);border-left:4px solid var(--aeb-ornament);background:linear-gradient(115deg,var(--aeb-folio-wash),#f3e8cb90)}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-explorer-note strong{color:var(--aeb-ink)}
+#aeb-bestiary .aeb-overlay[data-region] .aeb-prologue-next,
+#aeb-bestiary .aeb-overlay[data-region] .aeb-volume-grid button{border-color:var(--aeb-line-detail)}
+/* Bergheim: grabado de piedra y hielo, líneas verticales de ventisca. */
+#aeb-bestiary .aeb-overlay[data-region="bergheim"] .aeb-page{box-shadow:inset 0 0 34px #62777a35}
+#aeb-bestiary .aeb-overlay[data-region="bergheim"] .aeb-hero-frame{border-radius:0}
+/* Amatsura: washi, pincel y arcos de sakura. */
+#aeb-bestiary .aeb-overlay[data-region="yugen"] .aeb-page-content:before{border-radius:1px 18px 1px 12px}
+#aeb-bestiary .aeb-overlay[data-region="yugen"] .aeb-hero-frame{border-radius:3px 22px 3px 22px}
+/* Nórin: álbum botánico, curvas suaves y folio de fibras. */
+#aeb-bestiary .aeb-overlay[data-region="norin"] .aeb-page-content:before{border-radius:20px 5px 21px 5px}
+#aeb-bestiary .aeb-overlay[data-region="norin"] .aeb-hero-frame{border-radius:14px 3px 14px 3px}
+/* Isilme: plata, estrella, arco y claridad. */
+#aeb-bestiary .aeb-overlay[data-region="elfos"] .aeb-page-content:before{border-radius:52px 52px 3px 3px}
+#aeb-bestiary .aeb-overlay[data-region="elfos"] .aeb-hero-frame{border-radius:80px 80px 7px 7px}
+/* Amarant: marco de escudo, cobre, rojos de guardia y sombra vegetal. */
+#aeb-bestiary .aeb-overlay[data-region="amarant"] .aeb-hero-frame{clip-path:polygon(0 0,calc(100% - 19px) 0,100% 19px,100% 100%,19px 100%,0 calc(100% - 19px));border-radius:0}
+#aeb-bestiary .aeb-overlay[data-region="amarant"] .aeb-page-content:before{border-radius:0}
+/* Ávalon: álbum heráldico con lujo variable según ducado, sin uniformar ecosistemas. */
+#aeb-bestiary .aeb-overlay[data-region="humanos"] .aeb-hero-frame{border-radius:3px;outline:1px solid #bc9b7f;outline-offset:3px}
+/* Kargast: orla mineral de bronce y placas cinceladas. */
+#aeb-bestiary .aeb-overlay[data-region="enanos"] .aeb-hero-frame{border:4px double #a17847;border-radius:0}
+#aeb-bestiary .aeb-overlay[data-region="enanos"] .aeb-page-content:before{border-radius:0}
+@media(max-width:690px){#aeb-bestiary .aeb-overlay[data-region] .aeb-page-content:before{inset:12px 9px 11px}#aeb-bestiary .aeb-overlay[data-region="elfos"] .aeb-page-content:before{border-radius:26px 26px 2px 2px}}
