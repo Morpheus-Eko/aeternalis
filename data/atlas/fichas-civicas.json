@@ -3,10 +3,10 @@
     "basic": {
       "capital": "Capital de la República Democrática de Ennor",
       "government": "Altos Consejeros (gobierno republicano) · Consejo de los Diez · Cabildo de los Cinco Distritos (municipal)",
-      "religion": "Estado laico y libertad de culto; Senda Antigua, Rhoroe, Nyeru e Istak",
+      "religion": "Estado laico. Fe del pueblo en la Senda Antigua.",
       "language": "Lengua común; Nóren, Elenyi y Vah’lin",
       "nation": "República Democrática de Ennor · Confederación de las Tres Hojas",
-      "localGovernment": "Consejero de Eirae y Cabildo de los Cinco Distritos",
+      "localGovernment": "Ewan Eirvael · Cabildo de los Cinco Distritos",
       "authority": "Bramel y Elke Brinsol, Altos Consejeros; Consejo de los Diez"
     },
     "strategic": {
@@ -45,31 +45,36 @@
         "id": "eirae-1",
         "name": "Distrito del Mar",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/recortes_nuevos/puertos/a_detailed_fantasy_fantasy_medieval_harbor_town_il_01.png",
-        "description": "Abrazando la costa norte de Eirae en una amplia bahía en forma de media luna, late como la verdadera puerta de entrada al Verdanteyl y el rostro más vibrante de la capital. En sus muelles incesantes, grúas de madera y metal alzan fardos y barriles sobre un entramado denso de almacenes de piedra y ladrillo, donde depósitos centenarios marcados con viejos blasones comerciales conviven con construcciones recientes que aún huelen a mortero fresco. Tras sus muros ignífugos se resguardan las riquezas que van y vienen de Northia (maderas nobles, corteza negra, especias, metales y grano), impregnando el aire con una mezcla espesa de sal, alquitrán y mercancía almacenada. Entre los callejones portuarios y los pequeños altares costeros dedicados a Nyeru y Rhodas se apiñan posadas modestas y tabernas ruidosas de techos bajos, donde marineros de todas las razas beben y negocian sin que las disputas lleguen a mayores, frenados por las rondas constantes de la Guardia Esmeralda y por el temor a ser expulsados del único puerto viable del continente.\n\nMás allá del bullicio de los embarcaderos, el horizonte marino impone una calma vigilante dictada por la Compañía Obsidiana. Sus embarcaciones ligeras surcan sin descanso las aguas cercanas, pero es la silueta oscura e inmóvil del Muro Negro, fondeada a cierta distancia de la bahía, la que define el carácter del distrito. Lento y pesado, desprovisto de la elegancia de los navíos de patrulla, este coloso naval compensa su falta de agilidad con un casco formidable hecho por completo de corteza negra y un arsenal abrumador que se alza sobre el oleaje como una fortaleza flotante. Mientras su sombra silenciosa permanezca anclada frente a la costa, los muelles de Eirae trabajan con la certeza de que su umbral hacia el mundo permanece inviolable."
+        "description": "Abrazando la costa norte de Eirae en una amplia bahía en forma de media luna, late como la verdadera puerta de entrada al Verdanteyl y el rostro más vibrante de la capital. En sus muelles incesantes, grúas de madera y metal alzan fardos y barriles sobre un entramado denso de almacenes de piedra y ladrillo, donde depósitos centenarios marcados con viejos blasones comerciales conviven con construcciones recientes que aún huelen a mortero fresco. Tras sus muros ignífugos se resguardan las riquezas que van y vienen de Northia (maderas nobles, corteza negra, especias, metales y grano), impregnando el aire con una mezcla espesa de sal, alquitrán y mercancía almacenada. Entre los callejones portuarios y los pequeños altares costeros dedicados a Nyeru y Rhodas se apiñan posadas modestas y tabernas ruidosas de techos bajos, donde marineros de todas las razas beben y negocian sin que las disputas lleguen a mayores, frenados por las rondas constantes de la Guardia Esmeralda y por el temor a ser expulsados del único puerto viable del continente.\n\nMás allá del bullicio de los embarcaderos, el horizonte marino impone una calma vigilante dictada por la Compañía Obsidiana. Sus embarcaciones ligeras surcan sin descanso las aguas cercanas, pero es la silueta oscura e inmóvil del Muro Negro, fondeada a cierta distancia de la bahía, la que define el carácter del distrito. Lento y pesado, desprovisto de la elegancia de los navíos de patrulla, este coloso naval compensa su falta de agilidad con un casco formidable hecho por completo de corteza negra y un arsenal abrumador que se alza sobre el oleaje como una fortaleza flotante. Mientras su sombra silenciosa permanezca anclada frente a la costa, los muelles de Eirae trabajan con la certeza de que su umbral hacia el mundo permanece inviolable.",
+        "conceptualImage": true
       },
       {
         "id": "eirae-2",
         "name": "Distrito de Plata",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/reloj_arena_01.webp",
-        "description": "Al este de la capital, donde el tintineo de las monedas y el rumor de las negociaciones apenas conceden tregua al caer la noche, el Distrito de Plata concentra el motor financiero de la República. Bancos, casas de cambio, prestamistas y comercios de toda índole se apiñan a lo largo de calles estrechas y pulcramente pavimentadas (pensadas para el paso descalzo habitual de los Nórin), impregnando el aire de tinta fresca, metal recién contado y especias. En el centro del barrio se alza su mayor orgullo, el Gran Bazar: una colosal edificación circular y completamente techada, abierta a los cuatro puntos cardinales mediante amplios pórticos que resguardan de la lluvia un laberinto rebosante de puestos y pasillos. En su interior, mercaderes y compradores de todas las razas se abren paso entre el bullicio casi sofocante de las horas punta para intercambiar desde enseres cotidianos hasta mercancías de altísimo valor.\n\nConsagrado casi por entero a los negocios, este sector mantiene el ajetreo apartado de la vida doméstica, pues apenas unos pocos banqueros y comerciantes prósperos habitan sobre sus propios locales o en las callejuelas inmediatas. Bajo los pequeños nichos votivos dedicados a Neoh y Rhoroe que flanquean los accesos del bazar, la elocuencia negociadora de los Nórin y el respaldo del Consorcio de la Balanza convierten cada trato en un acuerdo minucioso que sostiene la prosperidad de Ennor. Para proteger semejante acumulación de riqueza sin entorpecer el flujo mercantil, el orden descansa sobre una vigilancia compartida: los destacamentos de la Guardia Esmeralda que supervisan las arterias principales y las puertas del mercado se complementan con escoltas y mercenarios discretos a sueldo de los grandes financistas, demostrando que en estas calles la paz se resguarda tanto por el deber público como por el interés de quienes más tienen que perder."
+        "description": "Al este de la capital, donde el tintineo de las monedas y el rumor de las negociaciones apenas conceden tregua al caer la noche, el Distrito de Plata concentra el motor financiero de la República. Bancos, casas de cambio, prestamistas y comercios de toda índole se apiñan a lo largo de calles estrechas y pulcramente pavimentadas (pensadas para el paso descalzo habitual de los Nórin), impregnando el aire de tinta fresca, metal recién contado y especias. En el centro del barrio se alza su mayor orgullo, el Gran Bazar: una colosal edificación circular y completamente techada, abierta a los cuatro puntos cardinales mediante amplios pórticos que resguardan de la lluvia un laberinto rebosante de puestos y pasillos. En su interior, mercaderes y compradores de todas las razas se abren paso entre el bullicio casi sofocante de las horas punta para intercambiar desde enseres cotidianos hasta mercancías de altísimo valor.\n\nConsagrado casi por entero a los negocios, este sector mantiene el ajetreo apartado de la vida doméstica, pues apenas unos pocos banqueros y comerciantes prósperos habitan sobre sus propios locales o en las callejuelas inmediatas. Bajo los pequeños nichos votivos dedicados a Neoh y Rhoroe que flanquean los accesos del bazar, la elocuencia negociadora de los Nórin y el respaldo del Consorcio de la Balanza convierten cada trato en un acuerdo minucioso que sostiene la prosperidad de Ennor. Para proteger semejante acumulación de riqueza sin entorpecer el flujo mercantil, el orden descansa sobre una vigilancia compartida: los destacamentos de la Guardia Esmeralda que supervisan las arterias principales y las puertas del mercado se complementan con escoltas y mercenarios discretos a sueldo de los grandes financistas, demostrando que en estas calles la paz se resguarda tanto por el deber público como por el interés de quienes más tienen que perder.",
+        "conceptualImage": true
       },
       {
         "id": "eirae-3",
         "name": "Distrito de Piedra",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
-        "description": "En el núcleo fundacional de Eirae, lejos del estrépito de los muelles y del murmullo febril de los mercados, el Distrito de Piedra se despliega a través de avenidas anchas y trazadas con rigor. Sus edificios de piedra clara y tejados rojizos encarnan la sobriedad natural de los Nórin, marcando un compás pausado que apenas alteran el paso de funcionarios, mensajeros y alguna escolta discreta. En el centro se alza la sede del gobierno republicano; la Sala del Consejo, una construcción austera de líneas rectas y amplios ventanales abiertos a la luz difusa del norte, donde los propios mandatarios residen sin lujos durante su mandato. A su alrededor se agrupan los archivos y escribanías del Cónclave del Sello (acompañados de capillas sobrias consagradas a Rhoroe y Adros), las viviendas de los demás miembros del gobierno y modestas oficinas de enlace desde las cuales la Guardia Esmeralda y la Compañía Obsidiana coordinan los asuntos internos sin trasladar aquí el ajetreo de sus cuarteles.\n\nHacia los bordes más apacibles del barrio, la actividad institucional cede espacio al cuidado del cuerpo y al cultivo del intelecto secular. Tras muros altos y jardines meticulosamente atendidos se resguarda el sanatorio «Gracia de los Prósperos», una institución privada que concentra la excelencia médica de la capital mientras destina generosamente parte de sus beneficios a sostener clínicas y templos gratuitos para los más humildes. A poca distancia, la Academia de Aurelia eleva sus pabellones de elegancia contenida entre patios arbolados donde maestros y estudiantes debaten a la sombra, consolidándose como la cumbre del saber no mágico en todo Aeternalis. Esta zona perimetral del distrito es también donde se encuentran las residencias de los miembros más acaudalados de la sociedad, manteniendo la línea discreta de sus edificios y la tranquilidad del ambiente. Es en este rincón sereno donde se redactan las leyes, se custodia la memoria documental y se conduce, con la calma metódica de los Nórin, el destino de Ennor."
+        "description": "En el núcleo fundacional de Eirae, lejos del estrépito de los muelles y del murmullo febril de los mercados, el Distrito de Piedra se despliega a través de avenidas anchas y trazadas con rigor. Sus edificios de piedra clara y tejados rojizos encarnan la sobriedad natural de los Nórin, marcando un compás pausado que apenas alteran el paso de funcionarios, mensajeros y alguna escolta discreta. En el centro se alza la sede del gobierno republicano; la Sala del Consejo, una construcción austera de líneas rectas y amplios ventanales abiertos a la luz difusa del norte, donde los propios mandatarios residen sin lujos durante su mandato. A su alrededor se agrupan los archivos y escribanías del Cónclave del Sello (acompañados de capillas sobrias consagradas a Rhoroe y Adros), las viviendas de los demás miembros del gobierno y modestas oficinas de enlace desde las cuales la Guardia Esmeralda y la Compañía Obsidiana coordinan los asuntos internos sin trasladar aquí el ajetreo de sus cuarteles.\n\nHacia los bordes más apacibles del barrio, la actividad institucional cede espacio al cuidado del cuerpo y al cultivo del intelecto secular. Tras muros altos y jardines meticulosamente atendidos se resguarda el sanatorio «Gracia de los Prósperos», una institución privada que concentra la excelencia médica de la capital mientras destina generosamente parte de sus beneficios a sostener clínicas y templos gratuitos para los más humildes. A poca distancia, la Academia de Aurelia eleva sus pabellones de elegancia contenida entre patios arbolados donde maestros y estudiantes debaten a la sombra, consolidándose como la cumbre del saber no mágico en todo Aeternalis. Esta zona perimetral del distrito es también donde se encuentran las residencias de los miembros más acaudalados de la sociedad, manteniendo la línea discreta de sus edificios y la tranquilidad del ambiente. Es en este rincón sereno donde se redactan las leyes, se custodia la memoria documental y se conduce, con la calma metódica de los Nórin, el destino de Ennor.",
+        "conceptualImage": true
       },
       {
         "id": "eirae-4",
         "name": "Distrito del Acero",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
-        "description": "Tras las murallas que se alzan en el flanco occidental de Eirae, el Distrito del Acero opera casi como una ciudad independiente incrustada dentro de la capital. Sus avenidas anchas y trazadas a escuadra (concebidas para el paso fluido de carros de suministro y columnas en formación) se mantienen impecables bajo el rigor de campanas y horarios estrictos donde los civiles ajenos al servicio apenas tienen cabida. Desde varias calles a la redonda se distingue la cadencia metálica del barrio: el golpe constante de los martillos en las herrerías asociadas a la guarnición, el marchar de los reclutas destinados a las patrullas y el entrechocar seco de lanzas y escudos en los campos de entrenamiento. Aquí residen y sirven mayoritariamente las Amarant y los Sin’Hair, uniendo la disciplina táctica de las primeras con la serenidad ancestral de sus antiguos tutores élficos en una rutina austera marcada por el deber.\n\nEn el interior de este recinto fortificado se agrupan los cuarteles en la capital de la Guardia Esmeralda y el mando Noroeste de la Compañía Obsidiana, flanqueados por barracones sobrios, depósitos de armamento y altares discretos consagrados a Anue, Tyrian, Annian y Gea. Hacia el extremo que toca las aguas del mar, una serie de diques secos aprovecha el abrigo natural del litoral para construir y reparar embarcaciones medianas y ligeras destinadas a la vigilancia costera. De este modo, el Distrito del Acero vuelve tangible el pacto que resguarda a la República: un bastión práctico y eficaz donde se forja y mantiene el escudo vivo que permite al resto de la urbe prosperar en calma."
+        "description": "Tras las murallas que se alzan en el flanco occidental de Eirae, el Distrito del Acero opera casi como una ciudad independiente incrustada dentro de la capital. Sus avenidas anchas y trazadas a escuadra (concebidas para el paso fluido de carros de suministro y columnas en formación) se mantienen impecables bajo el rigor de campanas y horarios estrictos donde los civiles ajenos al servicio apenas tienen cabida. Desde varias calles a la redonda se distingue la cadencia metálica del barrio: el golpe constante de los martillos en las herrerías asociadas a la guarnición, el marchar de los reclutas destinados a las patrullas y el entrechocar seco de lanzas y escudos en los campos de entrenamiento. Aquí residen y sirven mayoritariamente las Amarant y los Sin’Hair, uniendo la disciplina táctica de las primeras con la serenidad ancestral de sus antiguos tutores élficos en una rutina austera marcada por el deber.\n\nEn el interior de este recinto fortificado se agrupan los cuarteles en la capital de la Guardia Esmeralda y el mando Noroeste de la Compañía Obsidiana, flanqueados por barracones sobrios, depósitos de armamento y altares discretos consagrados a Anue, Tyrian, Annian y Gea. Hacia el extremo que toca las aguas del mar, una serie de diques secos aprovecha el abrigo natural del litoral para construir y reparar embarcaciones medianas y ligeras destinadas a la vigilancia costera. De este modo, el Distrito del Acero vuelve tangible el pacto que resguarda a la República: un bastión práctico y eficaz donde se forja y mantiene el escudo vivo que permite al resto de la urbe prosperar en calma.",
+        "conceptualImage": true
       },
       {
         "id": "eirae-5",
         "name": "Distrito de Madera",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
-        "description": "Conforme Eirae se extiende hacia el interior del continente y deja atrás el rumor del puerto y los mercados, sus calles se abren paso entre la vegetación del Distrito de Madera, el barrio más joven y apacible de la capital. Concebido como el gran núcleo residencial donde el pueblo descansa, este entorno en constante expansión se rige por ordenanzas estrictas que impiden levantar construcciones altas u ostentosas para preservar la armonía con la tierra. Aquí la prosperidad no se mide en fachadas lujosas ni en torres de piedra, sino en la amplitud de los jardines que abrazan cada vivienda; casas grandes y modestas conviven rodeadas de setos cuidados y pequeñas parcelas familiares donde los vecinos cultivan hortalizas y hierbas aromáticas, prolongando en plena urbe las costumbres agrícolas de la Comarca Esmeralda.\n\nEntre las hileras de tejados bajos se intercalan parques sombreados y plazas comunitarias donde la tarde transcurre sin prisas, impregnada del aroma a tierra húmeda, leña y flores de huerto. En estas calles arboladas se alzan sanatorios de bajo costo y templos ecuménicos abiertos a cualquier deidad (donde los altares dedicados a Rhoroe, Aysu, Rowan y Gea conviven con nichos para credos foráneos), ofreciendo alimento, cobijo y cuidados médicos gratuitos a los más desamparados. Sostenidos tanto por las arcas de la República como por donaciones voluntarias de los ciudadanos, estos refugios encarnan el espíritu hospitalario y comunitario de los Nórin, haciendo de este distrito el remanso donde la capital recobra el aliento."
+        "description": "Conforme Eirae se extiende hacia el interior del continente y deja atrás el rumor del puerto y los mercados, sus calles se abren paso entre la vegetación del Distrito de Madera, el barrio más joven y apacible de la capital. Concebido como el gran núcleo residencial donde el pueblo descansa, este entorno en constante expansión se rige por ordenanzas estrictas que impiden levantar construcciones altas u ostentosas para preservar la armonía con la tierra. Aquí la prosperidad no se mide en fachadas lujosas ni en torres de piedra, sino en la amplitud de los jardines que abrazan cada vivienda; casas grandes y modestas conviven rodeadas de setos cuidados y pequeñas parcelas familiares donde los vecinos cultivan hortalizas y hierbas aromáticas, prolongando en plena urbe las costumbres agrícolas de la Comarca Esmeralda.\n\nEntre las hileras de tejados bajos se intercalan parques sombreados y plazas comunitarias donde la tarde transcurre sin prisas, impregnada del aroma a tierra húmeda, leña y flores de huerto. En estas calles arboladas se alzan sanatorios de bajo costo y templos ecuménicos abiertos a cualquier deidad (donde los altares dedicados a Rhoroe, Aysu, Rowan y Gea conviven con nichos para credos foráneos), ofreciendo alimento, cobijo y cuidados médicos gratuitos a los más desamparados. Sostenidos tanto por las arcas de la República como por donaciones voluntarias de los ciudadanos, estos refugios encarnan el espíritu hospitalario y comunitario de los Nórin, haciendo de este distrito el remanso donde la capital recobra el aliento.",
+        "conceptualImage": true
       }
     ],
     "demographic": {
@@ -84,11 +89,11 @@
         "Elfos": 0.009,
         "Otros": 0.007
       },
-      "urban": 1200000,
-      "rural": 0,
+      "urban": null,
+      "rural": null,
       "enslaved": 0,
       "shareSlavery": 0,
-      "note": "Porcentajes tomados del documento; el 0,007 % de Otros compensa el redondeo. La esclavitud está prohibida; la servidumbre por deuda se regula por ley como figura distinta."
+      "note": "Distribución porcentual tomada del texto fuente. Población permanente y temporal: cifras pendientes de verificación."
     },
     "institutions": [
       {
@@ -199,118 +204,118 @@
       {
         "name": "Bramel Brinsol",
         "role": "Alto Consejero de Ennor",
-        "description": "Alto Consejero de la República de Ennor. Es lo que te viene a la mente cuando piensas en un Nórin: amable, relajado y simpático, con una personalidad fácil de congeniar y una cercanía casi vecinal hacia su pueblo. A sus 89 años ha ostentado el puesto durante casi una década y espera tranquilamente la reelección.",
+        "description": "Es lo que te viene a la mente cuando piensas en un Nórin: amable, relajado y simpático, con una personalidad fácil de congeniar y una cercanía casi vecinal hacia su pueblo. A sus 89 años ha ostentado el puesto durante casi una década y espera tranquilamente la reelección.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Elke Brinsol",
         "role": "Alta Consejera de Ennor",
-        "description": "Alta Consejera de la República de Ennor. Ella es la contraparte natural a su marido; una Nórin seria, tranquila y discreta, de posturas firmes y un hablar más seco y directo. Al igual que su marido, a sus 88 años lleva en el poder casi una década y está a la espera de ser reelegida.",
+        "description": "Ella es la contraparte natural a su marido; una Nórin seria, tranquila y discreta, de posturas firmes y un hablar más seco y directo. Al igual que su marido, a sus 88 años lleva en el poder casi una década y está a la espera de ser reelegida.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/sellos/lacre_dorado_arbol_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Maera Veldor",
         "role": "Consejera del Consorcio de la Balanza",
-        "description": "Consejera del Consorcio de la Balanza. Al tratar con comerciantes locales y extranjeros, ella ha aprendido que su mejor arma es la calma y una sonrisa. Es meticulosa con los detalles y justa en las negociaciones, todo aquello envuelto en una amabilidad poco relacionada con los mercaderes más ambiciosos, pero coherente con la raza Nórin, lo cual, sumado a su relativa juventud debido a sus 41 años, lleva a sus contrapartes a bajar la guardia.",
+        "description": "Al tratar con comerciantes locales y extranjeros, ella ha aprendido que su mejor arma es la calma y una sonrisa. Es meticulosa con los detalles y justa en las negociaciones, todo aquello envuelto en una amabilidad poco relacionada con los mercaderes más ambiciosos, pero coherente con la raza Nórin, lo cual, sumado a su relativa juventud debido a sus 41 años, lleva a sus contrapartes a bajar la guardia.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/reloj_arena_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Torin Braevel",
         "role": "Consejero de la Alianza de la Llanura",
-        "description": "Consejero de la Alianza de la Llanura. Es un Nórin tranquilo y tradicional; a sus 132 años muestra una entereza envidiable y una tranquilidad otorgada por la experiencia. Es un granjero de pura cepa, conoce mejor que nadie su profesión y por ello goza de una aprobación envidiable por parte de sus representados.",
+        "description": "Es un Nórin tranquilo y tradicional; a sus 132 años muestra una entereza envidiable y una tranquilidad otorgada por la experiencia. Es un granjero de pura cepa, conoce mejor que nadie su profesión y por ello goza de una aprobación envidiable por parte de sus representados.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/arbol_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Alden Sellaer",
         "role": "Consejero del Cónclave del Sello",
-        "description": "Consejero del Cónclave del Sello. Es un Nórin algo nervioso, quisquilloso con los detalles e hiperactivo; suele sumirse en largas jornadas laborales que nadie le pide y que claramente no son sanas, lo cual lo ha llevado a verse más envejecido de lo que debería. Solo aquellos que lo conocen saben a primera vista que realmente tiene 52 años.",
+        "description": "Es un Nórin algo nervioso, quisquilloso con los detalles e hiperactivo; suele sumirse en largas jornadas laborales que nadie le pide y que claramente no son sanas, lo cual lo ha llevado a verse más envejecido de lo que debería. Solo aquellos que lo conocen saben a primera vista que realmente tiene 52 años.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/sellos/lacre_rojo_brujula_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Iria Moerdael",
         "role": "Consejera de la Cofradía del Mortero",
-        "description": "Consejera de la Cofradía del Mortero. Es una Nórin más pequeña de lo habitual, de voz suave y trato compasivo. Su genética la hace verse más joven de lo que sus 76 años realmente le exigen. Es una sanadora dedicada, popular entre pacientes y sanadores, y una invitada regular en la Academia de Aurelia para dar clases y conferencias especiales.",
+        "description": "Es una Nórin más pequeña de lo habitual, de voz suave y trato compasivo. Su genética la hace verse más joven de lo que sus 76 años realmente le exigen. Es una sanadora dedicada, popular entre pacientes y sanadores, y una invitada regular en la Academia de Aurelia para dar clases y conferencias especiales.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/objetos/libro_grimorio_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Gaelen Steen",
         "role": "Consejero de la Unión de los Oficios",
-        "description": "Consejero de la Unión de los Oficios. Este es un Nórin dedicado a su oficio; durante casi toda su vida se ha dedicado a la forja del acero y, a sus 115 años y con casi un siglo de experiencia, es considerado el mejor herrero de Eirae, aun por encima de artesanos enanos. Actualmente se dedica de lleno a sus labores como consejero, pero suele aceptar de forma esporádica encargos personalizados para la Guardia Esmeralda.",
+        "description": "Este es un Nórin dedicado a su oficio; durante casi toda su vida se ha dedicado a la forja del acero y, a sus 115 años y con casi un siglo de experiencia, es considerado el mejor herrero de Eirae, aun por encima de artesanos enanos. Actualmente se dedica de lleno a sus labores como consejero, pero suele aceptar de forma esporádica encargos personalizados para la Guardia Esmeralda.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/mazas/maza_estrella_metal_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Jorin Daelor",
         "role": "Voz de Aurelia",
-        "description": "Voz de Aurelia. Este Nórin de edad joven ha alcanzado un puesto demasiado importante para alguien de apenas 34 años. Al ser este su primer cargo, es posible ver su inexperiencia; sin embargo, es fuertemente respaldado por la decana de la Academia. Sumado a ello, a pesar de su nerviosismo, suele tomarse muy en serio los temas relacionados con la Academia y la educación del pueblo. Lamentablemente, hay malas lenguas que lo tachan de ser un simple títere, teorizando que es la decana quien realmente marca lo que la Voz debe decir.",
+        "description": "Este Nórin de edad joven ha alcanzado un puesto demasiado importante para alguien de apenas 34 años. Al ser este su primer cargo, es posible ver su inexperiencia; sin embargo, es fuertemente respaldado por la decana de la Academia. Sumado a ello, a pesar de su nerviosismo, suele tomarse muy en serio los temas relacionados con la Academia y la educación del pueblo. Lamentablemente, hay malas lenguas que lo tachan de ser un simple títere, teorizando que es la decana quien realmente marca lo que la Voz debe decir.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/libro_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Lysandra Akraia",
         "role": "Navarca del Mando Noroeste",
-        "description": "Navarca del Mando Noroeste. Uno de los dos asientos no Nórin en el Consejo de los Diez. Ella es una Amarant veterana que ha dedicado casi en su totalidad los 356 años de su vida a la defensa naval del Verdanteyl. Es una mujer dura, pero justa, poseedora de una voz que se hace notar sin necesidad de ser alzada, herencia de su tiempo como capitana. A pesar de su aparente dureza de carácter, es bastante cercana a quienes desean consultarla. Todo aquello esconde una forma de pensar poco rígida y bastante creativa para solucionar los problemas que tiene enfrente, y una creencia llena de supersticiones navales.",
+        "description": "Ocupa uno de los dos asientos no Nórin del Consejo de los Diez. Ella es una Amarant veterana que ha dedicado casi en su totalidad los 356 años de su vida a la defensa naval del Verdanteyl. Es una mujer dura, pero justa, poseedora de una voz que se hace notar sin necesidad de ser alzada, herencia de su tiempo como capitana. A pesar de su aparente dureza de carácter, es bastante cercana a quienes desean consultarla. Todo aquello esconde una forma de pensar poco rígida y bastante creativa para solucionar los problemas que tiene enfrente, y una creencia llena de supersticiones navales.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/naval/progresion/insignia_flota_legendaria.webp",
         "imageType": "emblem"
       },
       {
         "name": "Kassandra Kyniska",
         "role": "Polemarca Esmeralda",
-        "description": "Polemarca Esmeralda. El segundo asiento no Nórin del Consejo de los Diez. Es una Amarant de 234 años, fiel a las leyes y al rigor militar. A diferencia de su contraparte marina, esta mujer es bastante rígida en su forma de pensar y actuar, ciñéndose con terquedad a las doctrinas militares y a las enseñanzas cívicas de su raza y de la ley Nórin. Suele inspirar respeto y temor a partes iguales, y ser bastante dura con los castigos de aquellos que fallan o rompen la ley.",
+        "description": "El segundo asiento no Nórin del Consejo de los Diez. Es una Amarant de 234 años, fiel a las leyes y al rigor militar. A diferencia de su contraparte marina, esta mujer es bastante rígida en su forma de pensar y actuar, ciñéndose con terquedad a las doctrinas militares y a las enseñanzas cívicas de su raza y de la ley Nórin. Suele inspirar respeto y temor a partes iguales, y ser bastante dura con los castigos de aquellos que fallan o rompen la ley.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/armamento/escudos/escudo_heraldico_arbol_dorado_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Ewan Eirvael",
-        "role": "Representante de Eirae ante el Consejo de los Diez",
-        "description": "Representante de Eirae en el Consejo. Este Nórin de 73 años viene de una familia con larga historia en la política de la República, teniendo una larga tradición a través de las generaciones. Es una persona culta, astuta y claramente criada para navegar las aguas políticas con soltura. Posee un carisma claramente construido para agradar a políticos y civiles por igual, aunque suele encontrarse incómodo ante figuras más pragmáticas como la Navarca o la Polemarca, quienes lo ven como un zorro astuto y peligroso.",
+        "role": "Representante de Eirae y coordinador del Cabildo de los Cinco Distritos",
+        "description": "Este Nórin de 73 años viene de una familia con larga historia en la política de la República, teniendo una larga tradición a través de las generaciones. Es una persona culta, astuta y claramente criada para navegar las aguas políticas con soltura. Posee un carisma claramente construido para agradar a políticos y civiles por igual, aunque suele encontrarse incómodo ante figuras más pragmáticas como la Navarca o la Polemarca, quienes lo ven como un zorro astuto y peligroso. Coordina el gobierno municipal y las deliberaciones del Cabildo con los delegados de los cinco distritos.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Breina Groenvel",
         "role": "Representante de Comarca Esmeralda ante el Consejo de los Diez",
-        "description": "Representante de la Comarca Esmeralda en el Consejo. Esta Nórin es una anciana sabia y maternal; a pesar de su avanzada edad, se ha mantenido defendiendo los intereses de sus representados, quienes ven más allá de sus 141 años y la siguen eligiendo debido a su sabiduría y a las décadas de servicio impecable. No solo es la más anciana del Consejo, sino también la que lleva más tiempo fungiendo como consejera.",
+        "description": "Esta Nórin es una anciana sabia y maternal; a pesar de su avanzada edad, se ha mantenido defendiendo los intereses de sus representados, quienes ven más allá de sus 141 años y la siguen eligiendo debido a su sabiduría y a las décadas de servicio impecable. No solo es la más anciana del Consejo, sino también la que lleva más tiempo fungiendo como consejera.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/arbol_ancestral_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Lirien Mor’lin",
         "role": "Decana de la Academia de Aurelia",
-        "description": "Esta Sin’Hair es la decana de la Academia de Aurelia. Una matriarca con milenios de sabiduría y experiencia a su espalda, aunque siempre suele esquivar con una broma el tema de su edad; sus más allegados teorizan que supera los 4.000 años. Es una mujer siempre curiosa, hambrienta de conocimiento y apasionada en la enseñanza de todo aquel que desee aprender. Si bien su motor es el conocimiento, sabe moverse entre altos mandos del gobierno y de las instituciones civiles de forma esquiva, ya que suele desesperarse con la politiquería. A pesar de la creencia común, ella no controla a la Voz de Aurelia; caso contrario, le deja con total confianza (y una clara falta de interés) todo lo relacionado con la política a su pequeño aliado.",
+        "description": "Una matriarca con milenios de sabiduría y experiencia a su espalda, aunque siempre suele esquivar con una broma el tema de su edad; sus más allegados teorizan que supera los 4.000 años. Es una mujer siempre curiosa, hambrienta de conocimiento y apasionada en la enseñanza de todo aquel que desee aprender. Si bien su motor es el conocimiento, sabe moverse entre altos mandos del gobierno y de las instituciones civiles de forma esquiva, ya que suele desesperarse con la politiquería. A pesar de la creencia común, ella no controla a la Voz de Aurelia; caso contrario, le deja con total confianza (y una clara falta de interés) todo lo relacionado con la política a su pequeño aliado.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/estandartes/libro_01.webp",
         "imageType": "emblem"
       },
       {
         "name": "Orven Caelbrin",
-        "role": "Consejero municipal de Eirae · presidente del Cabildo",
-        "description": "Nórin de 66 años, elegido para coordinar la administración de los Cinco Distritos. Convoca a delegados civiles, supervisa presupuestos de jardines y saneamiento y dirige sesiones sobre licencias portuarias.",
+        "role": "Director del sanatorio «Gracia de los Prósperos»",
+        "description": "Nórin de 66 años, atento a la organización de los servicios sanitarios y a la coordinación de los especialistas de la institución. Supervisa la atención de pacientes, los recursos médicos y las relaciones del establecimiento con la Cofradía del Mortero.",
         "image": "https://morpheus-eko.github.io/aeternalis/assets/codex/emblemas/castillo_01.webp",
         "imageType": "emblem"
       }
     ],
     "indicators": {
-      "gold": "Tesoro municipal no cuantificado",
-      "army": 88,
-      "ships": 96,
-      "walls": 75,
-      "buildings": 89,
-      "security": 87,
-      "trade": 99,
-      "food": 82,
-      "education": 91,
-      "health": 77,
-      "mining": 18,
-      "housing": 80,
-      "popularity": 78
+      "gold": null,
+      "army": null,
+      "ships": null,
+      "walls": null,
+      "buildings": null,
+      "security": null,
+      "trade": null,
+      "food": null,
+      "education": null,
+      "health": null,
+      "mining": null,
+      "housing": null,
+      "popularity": null
     },
-    "metricsNote": "Comercio y mar destacan por la única salida portuaria del Verdanteyl; minería es marginal.",
+    "metricsNote": null,
     "heraldry": {
       "name": "Emblema del árbol dorado",
       "blazon": "Ilustración ornamental de Ennor.",
