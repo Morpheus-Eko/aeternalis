@@ -1,7 +1,12 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bestiario de Aeternalis · Tomos regionales</title><link rel="stylesheet" href="css/bestiario-preview.css"></head><body>
-<main class="aet-bestiario-preview"><header><span>ATLAS NATURALISTA</span><h1>Bestiario de Aeternalis</h1><p>Siete libros regionales y veintiún tomos ilustrados: 244 criaturas terrestres, aéreas y acuáticas, con notas del explorador. Un suplemento general se conserva por separado.</p>
+<main class="aet-bestiario-preview"><header><span>ATLAS NATURALISTA</span><h1>Bestiario de Aeternalis</h1><p>Siete libros regionales y veintiún tomos ilustrados: <strong id="aet-bestiario-total">277</strong> criaturas terrestres, aéreas y acuáticas, con notas del explorador. Un suplemento general se conserva por separado.</p>
 <a href="bestiario-suplemento-preview.html">Abrir suplemento general · 4 especies</a>
 <a href="biblioteca/index.html">Gran Biblioteca</a></header>
 <div id="aeb-bestiary">Cargando Bestiario…</div></main>
-<script src="foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js"></script></body></html>
+<script src="foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js"></script><script>
+fetch('data/bestiario/manifest.json',{cache:'no-cache'})
+  .then(response=>{if(!response.ok)throw Error('manifiesto no disponible');return response.json();})
+  .then(manifest=>{const count=document.getElementById('aet-bestiario-total');if(count&&Number.isInteger(manifest.totalCreatures)&&manifest.totalCreatures>0)count.textContent=String(manifest.totalCreatures);})
+  .catch(()=>{});
+</script></body></html>
