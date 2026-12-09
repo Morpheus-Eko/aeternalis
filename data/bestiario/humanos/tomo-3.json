@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "humanos-28",
-      "number": 28,
+      "number": 50,
       "name": "Trucha de Reeve",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "humanos-29",
-      "number": 29,
+      "number": 51,
       "name": "Salmón del Lago Verde",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "humanos-30",
-      "number": 30,
+      "number": 52,
       "name": "Lamprea del Río Hylain",
       "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "humanos-31",
-      "number": 31,
+      "number": 53,
       "name": "Carpa del Lago Verde",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "humanos-32",
-      "number": 32,
+      "number": 54,
       "name": "Esturión de los Muelles Viejos",
       "subtitle": "pez · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "humanos-33",
-      "number": 33,
+      "number": 55,
       "name": "Anguila del Zafiro Sur",
       "subtitle": "pez de cuerpo alargado · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "humanos-34",
-      "number": 34,
+      "number": 56,
       "name": "Pulpo de Puerto del Sol",
       "subtitle": "cefalópodo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -628,7 +628,7 @@
     },
     {
       "id": "humanos-35",
-      "number": 35,
+      "number": 57,
       "name": "Delfín de Puerto de la Luna",
       "subtitle": "cetáceo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -716,7 +716,7 @@
     },
     {
       "id": "humanos-36",
-      "number": 36,
+      "number": 58,
       "name": "Cangrejo del Estrecho Almíbar",
       "subtitle": "crustáceo · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -801,6 +801,538 @@
         }
       ],
       "explorerNote": "«Exuvias y montículos de arena junto a charcas. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-59",
+      "number": 59,
+      "name": "Orca del Estrecho Brumoso",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "dolphin",
+      "image": "assets/bestiario/humanos/criaturas/humanos-59.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Canales oceánicos profundos entre Isla Negra y la Isla de la Reina"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Peces grandes, cefalópodos y ocasionalmente pinnípedos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cuerpo fusiforme negro y blanco y gran aleta dorsal"
+        ],
+        [
+          "CONDUCTA",
+          "Grupos familiares mantienen rutas de caza que cambian con los cardúmenes"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Soplos graves y aletas alineadas en los pasos oceánicos. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo fusiforme negro y blanco y gran aleta dorsal. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita canales oceánicos profundos entre isla negra y la isla de la reina. Se alimenta de peces grandes, cefalópodos y ocasionalmente pinnípedos. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Grupos familiares mantienen rutas de caza que cambian con los cardúmenes. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Soplos graves y aletas alineadas en los pasos oceánicos. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Un barco no debe perseguir a la manada en un canal estrecho: los remolinos engañan al timón.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-60",
+      "number": 60,
+      "name": "Tiburón Azul del Mar del Invierno",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "shark",
+      "image": "assets/bestiario/humanos/criaturas/humanos-60.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Aguas frías y profundas al este de Bosqueniebla"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Calamares, peces pelágicos y carroña marina"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cuerpo delgado de lomo azul oscuro y largas aletas pectorales"
+        ],
+        [
+          "CONDUCTA",
+          "Recorre grandes distancias solitario, siguiendo corrientes exteriores"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Aleta fina en aguas abiertas y marcas de mordida en restos de pescado. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo delgado de lomo azul oscuro y largas aletas pectorales. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita aguas frías y profundas al este de bosqueniebla. Se alimenta de calamares, peces pelágicos y carroña marina. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Recorre grandes distancias solitario, siguiendo corrientes exteriores. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Aleta fina en aguas abiertas y marcas de mordida en restos de pescado. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«No todo tiburón que aparece junto a un cadáver ha sido responsable de su muerte.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-61",
+      "number": 61,
+      "name": "Foca de los Islotes de la Reina",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "seal",
+      "image": "assets/bestiario/humanos/criaturas/humanos-61.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Rocas y bancos costeros de la Isla de la Reina"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Peces, cefalópodos y crustáceos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cuerpo hidrodinámico con gruesa capa aislante y grandes ojos"
+        ],
+        [
+          "CONDUCTA",
+          "Caza bajo el agua y descansa sobre rocas inaccesibles a predadores terrestres"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Rastros de arrastre en playas y grupos dormidos al bajar la marea. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuerpo hidrodinámico con gruesa capa aislante y grandes ojos. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita rocas y bancos costeros de la isla de la reina. Se alimenta de peces, cefalópodos y crustáceos. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Caza bajo el agua y descansa sobre rocas inaccesibles a predadores terrestres. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Rastros de arrastre en playas y grupos dormidos al bajar la marea. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Las focas usan las mismas piedras año tras año; no son bancos vacíos para desembarcar.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-62",
+      "number": 62,
+      "name": "Perca del Lago Verde",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/humanos-62.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Bajíos de vegetación y aguas medias del Lago Verde"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Insectos, alevines y crustáceos pequeños"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Líneas verticales verdosas y radios dorsales rígidos"
+        ],
+        [
+          "CONDUCTA",
+          "Forma pequeños bancos juveniles que se dispersan al crecer"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Movimientos circulares bajo los juncos durante la puesta. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Líneas verticales verdosas y radios dorsales rígidos. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita bajíos de vegetación y aguas medias del lago verde. Se alimenta de insectos, alevines y crustáceos pequeños. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Forma pequeños bancos juveniles que se dispersan al crecer. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Movimientos circulares bajo los juncos durante la puesta. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«La perca espera en sombra antes de atacar a peces menores.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-63",
+      "number": 63,
+      "name": "Lucio de los Remansos del Hylain",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "fish",
+      "image": "assets/bestiario/humanos/criaturas/humanos-63.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Pozas profundas y canales laterales del Río Hylain"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Peces medianos, ranas y crustáceos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Hocico largo con dientes curvos y cuerpo verde moteado"
+        ],
+        [
+          "CONDUCTA",
+          "Caza por emboscada entre vegetación sumergida y permanece inmóvil horas"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Huellas de lucha en cardúmenes y peces desplazados hacia orilla. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Hocico largo con dientes curvos y cuerpo verde moteado. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita pozas profundas y canales laterales del río hylain. Se alimenta de peces medianos, ranas y crustáceos. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Caza por emboscada entre vegetación sumergida y permanece inmóvil horas. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Huellas de lucha en cardúmenes y peces desplazados hacia orilla. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«En aguas quietas el depredador más veloz puede no moverse hasta el último instante.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-64",
+      "number": 64,
+      "name": "Cangrejo de las Rocas de Puerto Volker",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "crab",
+      "image": "assets/bestiario/humanos/criaturas/humanos-64.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Grietas del intermareal y dársenas exteriores de Puerto Volker"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Algas, moluscos pequeños y residuos marinos"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Caparazón ancho pardo y pinzas asimétricas para despegar lapas"
+        ],
+        [
+          "CONDUCTA",
+          "Se oculta en hendiduras durante la pleamar y sale a explorar al bajar la marea"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Caparazones mudados y mejillones abiertos frente a las grietas. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Caparazón ancho pardo y pinzas asimétricas para despegar lapas. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita grietas del intermareal y dársenas exteriores de puerto volker. Se alimenta de algas, moluscos pequeños y residuos marinos. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Se oculta en hendiduras durante la pleamar y sale a explorar al bajar la marea. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Caparazones mudados y mejillones abiertos frente a las grietas. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Las piedras del puerto parecen inmóviles, pero cada marea reorganiza sus habitantes.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-65",
+      "number": 65,
+      "name": "Salamandra Lacustre de Villalago",
+      "subtitle": "Ávalon · fauna acuática",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "salamander",
+      "image": "assets/bestiario/humanos/criaturas/humanos-65.svg",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Pozas profundas y márgenes vegetadas del Lago Verde"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Larvas acuáticas, pequeños crustáceos y alevines"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cola comprimida y branquias juveniles que desaparecen parcialmente"
+        ],
+        [
+          "CONDUCTA",
+          "Vive casi todo su ciclo en aguas someras y deposita huevos sobre tallos sumergidos"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas puestas transparentes bajo hojas de junco. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cola comprimida y branquias juveniles que desaparecen parcialmente. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita pozas profundas y márgenes vegetadas del lago verde. Se alimenta de larvas acuáticas, pequeños crustáceos y alevines. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Vive casi todo su ciclo en aguas someras y deposita huevos sobre tallos sumergidos. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Pequeñas puestas transparentes bajo hojas de junco. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Si la laguna pierde oxígeno y se pudren las plantas, la salamandra abandona sus lugares de cría.» — Cuaderno de los naturalistas de Ávalon."
     }
   ]
 }

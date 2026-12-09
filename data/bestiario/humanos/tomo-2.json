@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "humanos-21",
-      "number": 21,
+      "number": 39,
       "name": "Grulla del Hylain",
       "subtitle": "ave zancuda · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "humanos-22",
-      "number": 22,
+      "number": 40,
       "name": "Águila de la Compañía Solaria",
       "subtitle": "ave rapaz · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "humanos-23",
-      "number": 23,
+      "number": 41,
       "name": "Cuervo de Bosqueniebla",
       "subtitle": "córvido · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "humanos-24",
-      "number": 24,
+      "number": 42,
       "name": "Alondra del Trigal",
       "subtitle": "ave de pradera · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "humanos-25",
-      "number": 25,
+      "number": 43,
       "name": "Lechuza de los Bardos",
       "subtitle": "ave rapaz nocturna · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "humanos-26",
-      "number": 26,
+      "number": 44,
       "name": "Halcón del Estrecho Brumoso",
       "subtitle": "ave rapaz · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "humanos-27",
-      "number": 27,
+      "number": 45,
       "name": "Golondrina de Marina",
       "subtitle": "ave insectívora · Fauna de Ávalon · Bestiario de los Humanos",
       "imgurId": "",
@@ -625,6 +625,310 @@
         }
       ],
       "explorerNote": "«Nidos de barro bajo aleros y vuelos rasantes. Más valía comprender este rastro que seguirlo sin preguntar». — Cuaderno de guardabosques, caballerizos y pilotos de Ávalon."
+    },
+    {
+      "id": "humanos-55",
+      "number": 46,
+      "name": "Águila Pescadora de Villalago",
+      "subtitle": "Ávalon · fauna aérea",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/humanos/criaturas/humanos-55.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Árboles altos y orillas del Lago Verde junto a Villalago"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Peces de superficie y alevines grandes"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Garras con escamas ásperas que fijan peces resbaladizos; alas largas"
+        ],
+        [
+          "CONDUCTA",
+          "Construye grandes nidos visibles desde la orilla y realiza descensos en picado"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Escamas en ramas altas y vuelos estacionarios sobre agua clara. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Garras con escamas ásperas que fijan peces resbaladizos; alas largas. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita árboles altos y orillas del lago verde junto a villalago. Se alimenta de peces de superficie y alevines grandes. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Construye grandes nidos visibles desde la orilla y realiza descensos en picado. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Escamas en ramas altas y vuelos estacionarios sobre agua clara. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Un ave que lleva un pez en las garras ha cazado con la precisión de un arpón.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-56",
+      "number": 47,
+      "name": "Milano de las Torres del Alba",
+      "subtitle": "Ávalon · fauna aérea",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "raptor",
+      "image": "assets/bestiario/humanos/criaturas/humanos-56.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Campos y murallas periféricas de Fortaleza del Alba"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Roedores, lagartijas y carroña pequeña"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cola ahorquillada y alas flexibles para planear con poco viento"
+        ],
+        [
+          "CONDUCTA",
+          "Patrulla caminos abiertos y evita los patios interiores más concurridos"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Sombras circulares sobre sembrados y restos de presas en torres. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cola ahorquillada y alas flexibles para planear con poco viento. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita campos y murallas periféricas de fortaleza del alba. Se alimenta de roedores, lagartijas y carroña pequeña. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Patrulla caminos abiertos y evita los patios interiores más concurridos. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Sombras circulares sobre sembrados y restos de presas en torres. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Las fortificaciones también se sostienen sobre pequeños cazadores que nadie registra en los libros de guerra.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-57",
+      "number": 48,
+      "name": "Abubilla de los Viñedos de Decamino",
+      "subtitle": "Ávalon · fauna aérea",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "bird",
+      "image": "assets/bestiario/humanos/criaturas/humanos-57.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Viñedos cálidos, pastizales y huertas de Decamino"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Larvas, grillos y escarabajos del suelo"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cresta desplegable de plumas canela y pico fino ligeramente curvo"
+        ],
+        [
+          "CONDUCTA",
+          "Escarba con el pico entre raíces y se refugia en muros viejos para anidar"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Surcos menudos entre cepas y cantos cortos de tres notas. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cresta desplegable de plumas canela y pico fino ligeramente curvo. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita viñedos cálidos, pastizales y huertas de decamino. Se alimenta de larvas, grillos y escarabajos del suelo. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Escarba con el pico entre raíces y se refugia en muros viejos para anidar. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Surcos menudos entre cepas y cantos cortos de tres notas. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«Cuando la abubilla abandona una viña, conviene revisar qué se hizo con sus insectos.» — Cuaderno de los naturalistas de Ávalon."
+    },
+    {
+      "id": "humanos-58",
+      "number": 49,
+      "name": "Cormorán del Estrecho Brumoso",
+      "subtitle": "Ávalon · fauna aérea",
+      "imgurId": "",
+      "imgurPage": "",
+      "illustrationKind": "seabird",
+      "image": "assets/bestiario/humanos/criaturas/humanos-58.svg",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "HÁBITAT",
+          "Farallones marítimos de Isla Negra y el Estrecho Brumoso"
+        ],
+        [
+          "ALIMENTACIÓN",
+          "Peces de media agua"
+        ],
+        [
+          "ADAPTACIÓN",
+          "Cuello flexible y plumaje denso que tarda en secarse tras una inmersión"
+        ],
+        [
+          "CONDUCTA",
+          "Nidifica en colonias pequeñas y seca sus alas sobre escolleras"
+        ],
+        [
+          "RIESGO",
+          "Variable; respetar los periodos de cría y los grupos territoriales"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Registro del encuentro"
+        },
+        {
+          "type": "p",
+          "text": "Aves inmóviles con alas abiertas y manchas blancas bajo salientes. La observación corresponde a los paisajes de Ávalon y no debe extenderse sin evidencia al resto de ducados."
+        },
+        {
+          "type": "h",
+          "text": "Anatomía y adaptaciones"
+        },
+        {
+          "type": "p",
+          "text": "Cuello flexible y plumaje denso que tarda en secarse tras una inmersión. La forma de su cuerpo responde al clima, a la alimentación y al modo de desplazarse."
+        },
+        {
+          "type": "h",
+          "text": "Distribución y dieta"
+        },
+        {
+          "type": "p",
+          "text": "Habita farallones marítimos de isla negra y el estrecho brumoso. Se alimenta de peces de media agua. El tamaño de su población depende de la continuidad de estos recursos."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y ciclo vital"
+        },
+        {
+          "type": "p",
+          "text": "Nidifica en colonias pequeñas y seca sus alas sobre escolleras. Las crías requieren zonas apartadas de caminos y actividad portuaria."
+        },
+        {
+          "type": "h",
+          "text": "Rastros y precauciones"
+        },
+        {
+          "type": "p",
+          "text": "Aves inmóviles con alas abiertas y manchas blancas bajo salientes. El explorador debe registrar señales sin perseguir a los animales ni alterar sus refugios."
+        }
+      ],
+      "explorerNote": "«El ave parece una estatua negra hasta que se precipita contra el mar.» — Cuaderno de los naturalistas de Ávalon."
     }
   ]
 }
