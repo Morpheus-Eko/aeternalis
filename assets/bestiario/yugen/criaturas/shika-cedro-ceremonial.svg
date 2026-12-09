@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1024" viewBox="0 0 768 1024" role="img" aria-label="Lámina de estudio naturalista: Shika del Cedro Ceremonial">
+<defs>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="19"/><feColorMatrix type="saturate" values=".15"/><feComponentTransfer><feFuncA type="linear" slope=".095"/></feComponentTransfer></filter>
+ <linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f5e7c9"/><stop offset=".55" stop-color="#e6d2ac"/><stop offset="1" stop-color="#bead8b"/></linearGradient>
+ <radialGradient id="mist"><stop stop-color="#bacbc4" stop-opacity=".85"/><stop offset="1" stop-color="#7f9c9a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202b36"/><stop offset=".52" stop-color="#4b5656"/><stop offset="1" stop-color="#8d6b55"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#516d76"/><stop offset="1" stop-color="#243b4d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d8f3dc"/><stop offset=".5" stop-color="#75c1ad"/><stop offset="1" stop-color="#2b6975" stop-opacity=".05"/></radialGradient>
+</defs>
+<rect width="768" height="1024" fill="url(#paper)"/>
+<rect width="768" height="1024" filter="url(#grain)" opacity=".95"/>
+<g fill="none" stroke="#725e4e" stroke-width="2" opacity=".55"><path d="M42 65h684 M42 952h684 M56 48v927 M712 48v927"/><path d="M64 78q30-32 60 0 M644 78q30-32 60 0 M64 940q30 32 60 0 M644 940q30 32 60 0"/></g>
+<ellipse cx="407" cy="478" rx="328" ry="393" fill="url(#mist)" opacity=".52"/>
+<path d="M92 278q190-190 355-65t267-34" stroke="#748e86" stroke-width="21" opacity=".09" fill="none"/>
+<g opacity=".25" stroke="#5b6a63" stroke-width="2" fill="none"><path d="M95 777q250-57 560 0 M120 806q230-54 500 0 M117 830q250-35 523 0"/></g>
+<g stroke="#596b61" opacity=".42" fill="none"><path d="M137 775q-40-207 34-395m-37 280q-55-88-76-101m89 52q71-108 102-135m-98 54q-48-89-53-125"/><path d="M645 792q15-214-70-437m68 266q65-105 79-134m-101 67q-73-90-110-106"/></g>
+<g fill="#34515a" opacity=".16"><path d="M72 816q190-57 347-35t272-16v101H72Z"/></g>
+<g stroke="#2a3437" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M255 518q50-62 188-44 82 9 114 48 12 33-23 69-50 34-166 18-93 0-123-40Z" fill="#a68d71"/>
+<path d="M263 548q-34 84-40 168l-9 65h26l16-73 36-88m150-8 40 98 0 71h25l7-81-28-113" fill="#7d6857"/>
+<path d="M522 529q24-62 5-145l-30-41q-27-21-48-3-21 33-2 91l20 97" fill="#a58d76"/>
+<path d="M461 353q-5-49-19-73 35-27 86-10 36 20 33 60-7 25-50 33Z" fill="#a18c72"/>
+<path d="M458 282q-65-53-61-106m12 67q-48-8-67-54m65 36q23-59 12-91m105 142q49-69 34-119m-23 73q64-18 73-67m-79 83q-4-54 24-88" fill="none" stroke="#6a5849" stroke-width="12"/>
+<path d="M253 541q-28 35-49 42" fill="none" stroke="#796755" stroke-width="18"/>
+<path d="M451 332l-24-24 14 40m80-73 32-20-13 36" fill="#927767"/>
+</g><circle cx="514" cy="314" r="7" fill="#1d292b"/><path d="M546 327l-20 7" stroke="#293639" stroke-width="4"/>
+<g fill="none" stroke="#8b3035" stroke-width="2.5"><circle cx="633" cy="877" r="38"/><rect x="609" y="853" width="48" height="48" rx="3"/></g><g stroke="#8b3035" stroke-width="3" fill="none"><path d="M632 852v50M608 878h49 M619 861l25 32 M647 862l-28 30"/></g>
+<g fill="#a3555a" opacity=".5"><circle cx="114" cy="126" r="7"/><circle cx="132" cy="144" r="5"/><circle cx="120" cy="169" r="6"/><circle cx="159" cy="130" r="5"/><circle cx="655" cy="177" r="6"/><circle cx="673" cy="155" r="5"/></g>
+<text x="384" y="87" text-anchor="middle" font-family="serif" letter-spacing="8" font-size="17" fill="#5f5a50">YŪGEN · CUADERNO NATURALISTA</text>
+<text x="384" y="908" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-style="italic" fill="#3d4545">Shika del Cedro Ceremonial</text>
+</svg>
