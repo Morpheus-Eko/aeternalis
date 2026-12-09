@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-12-09-eirae-editorial-v1",
+  "revision": "2026-12-09-eirae-demografia-indicadores-v2",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -504,7 +504,10 @@
     "documentedInstitutions": 11,
     "districts": 5,
     "governance": "República Democrática de Ennor · Confederación de las Tres Hojas",
-    "note": "La República Democrática de Ennor y sus cuatro localidades forman parte del Atlas. Las fichas integran gobierno, población, instituciones, leyes y costumbres, con cartografía conservada."
+    "note": "La República Democrática de Ennor y sus cuatro localidades forman parte del Atlas. Las fichas integran gobierno, población, instituciones, leyes y costumbres, con cartografía conservada.",
+    "populationEiraeEstimate": 1200000,
+    "seasonalPopulationEiraeEstimate": 18000,
+    "indicatorsEirae": "Valores orientativos en escala 0–100; pendientes de validación canónica."
   },
   "citiesGlobalUpdate": {
     "source": "02_ Esquema Personalizacion Ciudades y Conflicto (1).docx",
