@@ -1,0 +1,1073 @@
+{
+  "revision": "2026-12-09-pictorico-v50-avalon",
+  "sourceCommit": "a695fe011747313149f9c3f359e1f839a919df15",
+  "regionsUpdated": [
+    "humanos"
+  ],
+  "expectedReplacements": 73,
+  "creatures": 277,
+  "volumes": 21,
+  "changes": [
+    {
+      "id": "humanos-01",
+      "name": "Uro Dorado del Hylain",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/01.svg",
+      "image": "assets/bestiario/humanos/criaturas/uro-dorado-del-hylain-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 271432,
+      "sha256": "b8ed5bcccbd7a2f1f57f11321e6d97f3024890434de2e47d91602b4eb8720e3b",
+      "visualReview": "Revisado visualmente el PNG: uro ocre de lomo sin joroba de bisonte, dos cuernos altos íntegros, cuatro patas y pezuñas, cola completa; pradera y río con juncos; orla cobre discreta, sin texto ni accesorios."
+    },
+    {
+      "id": "humanos-02",
+      "name": "Caballo de Archlond",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/02.svg",
+      "image": "assets/bestiario/humanos/criaturas/caballo-de-archlond-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 245452,
+      "sha256": "b1c559f8b20eefb6cc89c5fa40d08610b5d3bbede07c9d26979f91a926ad6d1f",
+      "visualReview": "Revisado visualmente el PNG: caballo castaño con tórax profundo, crin oscura, cuatro patas y cascos completos, cola íntegra; pasto, cuadras y huellas de herradura; sin jinete ni arreos ni texto."
+    },
+    {
+      "id": "humanos-03",
+      "name": "Corzo de la Lluvia de Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/03.svg",
+      "image": "assets/bestiario/humanos/criaturas/corzo-de-la-lluvia-de-reeve-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 326878,
+      "sha256": "a15becab4b92c31a7f083544d79911550030e29860b64016e9388dbea60138bb",
+      "visualReview": "PNG revisado: corzo pardo de pelo corto y orejas estrechas con astas pequeñas, cuatro patas y pezuñas sin duplicados; ramonea en claro húmedo con helechos, musgo y barro, todo el cuerpo dentro del marco, sin texto."
+    },
+    {
+      "id": "humanos-04",
+      "name": "Bisonte del Trigo Viejo",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/04.svg",
+      "image": "assets/bestiario/humanos/criaturas/bisonte-del-trigo-viejo-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 250594,
+      "sha256": "1ed0392b1af204d0f7bb36de0d7906291a995273621e4e4cf3b7188ae31482b2",
+      "visualReview": "PNG revisado: bisonte auténtico con joroba muscular, lana densa en cuello y delanteros, dos cuernos cortos, cuatro patas y cola completas; estepa y revolcadero con huellas anchas; sin accesorios ni rotulación."
+    },
+    {
+      "id": "humanos-05",
+      "name": "Gamo Blanco de Alto Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/05.svg",
+      "image": "assets/bestiario/humanos/criaturas/gamo-blanco-de-alto-reeve-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 269214,
+      "sha256": "284ac3b1bdb8010561705e2add02634369d5b497336c60d712c7ea2c19eab301",
+      "visualReview": "PNG revisado: gamo de pelaje marfil natural, ojos y nariz oscuros, dos astas claramente palmeadas completas, cuatro patas, pezuñas y cola; parque arbolado con muro antiguo y jardín; sin brillo mágico ni texto."
+    },
+    {
+      "id": "humanos-06",
+      "name": "Oveja de los Prados de Liff",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/06.svg",
+      "image": "assets/bestiario/humanos/criaturas/oveja-de-los-prados-de-liff-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 242466,
+      "sha256": "6656b25bd342f421bdc1a9cf8a18718df66ffb8b406c3e207de114c0b4c8981f",
+      "visualReview": "PNG revisado: ovino doméstico con lana larga en mechones y dos cuernos cortos, cuatro patas y pezuñas íntegras; trébol y rastrojo en pasto frío con vellón enganchado en cerca; sin otros animales ni rotulación."
+    },
+    {
+      "id": "humanos-07",
+      "name": "Cabra de Engerlass",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/07.svg",
+      "image": "assets/bestiario/humanos/criaturas/cabra-de-engerlass-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 267110,
+      "sha256": "39e14f9dae98b97da16b6aef7e34fcbe717dd3933d6954e200ba720dc6c7c242",
+      "visualReview": "PNG revisado: cabra de pelaje áspero, dos cuernos sin ramificación, cuatro patas con pezuñas apoyadas y cola completa; ramonea brezo en canteras y riscos brumosos de Bosqueniebla, líquenes y raspaduras; sin texto ni accesorios."
+    },
+    {
+      "id": "humanos-08",
+      "name": "Asno de las Caravanas",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/08.svg",
+      "image": "assets/bestiario/humanos/criaturas/asno-de-las-caravanas-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 264584,
+      "sha256": "41d5b34041af2e69f4233c12ffcfab9b920118685758fe7c7b21f04bf62ce6f2",
+      "visualReview": "PNG revisado: asno doméstico gris de lomo fuerte, orejas largas completas, crin corta, cuatro patas con cascos pequeños y cola íntegra; camino entre aldea y fortaleza con paja y huellas, sin carga ni arreos."
+    },
+    {
+      "id": "humanos-09",
+      "name": "Liebre de la Braña",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/09.svg",
+      "image": "assets/bestiario/humanos/criaturas/liebre-de-la-brana-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 292896,
+      "sha256": "c9031c35ead6b2683de62288fbdc88f7a292154bec13a012f6bd7adc59709fc8",
+      "visualReview": "PNG revisado: liebre de pelaje gris ceniciento moteado, orejas largas, dos patas delanteras y dos traseras largas bien formadas, cola visible; brezal abierto con encame somero y saltos pareados, cuerpo completo y sin texto."
+    },
+    {
+      "id": "humanos-10",
+      "name": "Jabalí de Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/10.svg",
+      "image": "assets/bestiario/humanos/criaturas/jabali-de-reeve-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 273308,
+      "sha256": "032ee2c29f38052d3cb7e37f387a98e3f381c27bf2ba17d00c8152cde82e3ccb",
+      "visualReview": "PNG revisado: jabalí negro con hocico ancho, cerdas que retienen barro, colmillos naturales moderados, cuatro patas y cola completas; hozaduras, bellotas, raíces y roble frotado en bosque húmedo de Reeve; sin efectos mágicos."
+    },
+    {
+      "id": "humanos-11",
+      "name": "Ciervo de la Bruma de Lothom",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/11.svg",
+      "image": "assets/bestiario/humanos/criaturas/ciervo-de-la-bruma-de-lothom-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 196124,
+      "sha256": "89f1529e45f6703755605b29918f50bf93567006b09a1cf08c78fb41525d01b9",
+      "visualReview": "PNG revisado: ciervo de capa gris de invierno, dos astas largas ramificadas completas, cuatro patas/pezuñas y cola; claro de coníferas con bruma, riscos nevados lejanos, brezo y setas; sin plata lunar ni magia ni texto."
+    },
+    {
+      "id": "humanos-12",
+      "name": "Caballo Salvaje de la Llanura Roja",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/12.svg",
+      "image": "assets/bestiario/humanos/criaturas/caballo-salvaje-de-la-llanura-roja-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 247404,
+      "sha256": "be864384494c82143d50a82f9f2cd4d63c2748981b328f5c1d5836aac708157d",
+      "visualReview": "PNG revisado: caballo salvaje rojizo con crin corta erguida, cuatro patas y cascos duros sin herraduras, cola entera; pradera marginal y charca estacional con sendas, sin establos ni arreos ni texto."
+    },
+    {
+      "id": "humanos-13",
+      "name": "Toro de los Viñedos de Zafiro",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/13.svg",
+      "image": "assets/bestiario/humanos/criaturas/toro-de-los-vinedos-de-zafiro-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 271632,
+      "sha256": "170d89ba05a5f719df375e44554e455a736429555e3e2eacc334bcda6c3e9c31",
+      "visualReview": "PNG revisado: toro compacto castaño con dos cuernos hacia afuera, cola íntegra y postura de reposo bovina coherente; tres patas recogidas visibles y la cuarta oculta por el cuerpo; viñedos, surcos y suelo volcánico de Zafiro, sin yugo ni texto."
+    },
+    {
+      "id": "humanos-14",
+      "name": "Muflón de la Isla de la Reina",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/14.svg",
+      "image": "assets/bestiario/humanos/criaturas/muflon-de-la-isla-de-la-reina-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 270682,
+      "sha256": "011e2fb02b4eed186d202a0d300b1088d3f6fdc80a9a9eab28571dfea964ba23",
+      "visualReview": "PNG revisado: muflón de vellón denso pardo y crema, dos cuernos curvos de carnero sin astas, cuatro patas con pezuñas y cola completa; pastos costeros, farallones, líquenes y lana blanca en aulaga; sin accesorios ni texto."
+    },
+    {
+      "id": "humanos-15",
+      "name": "Zorro Negro de Colinabruma",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/15.svg",
+      "image": "assets/bestiario/humanos/criaturas/zorro-negro-de-colinabruma-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 265466,
+      "sha256": "b24ed2adaaf8cc01685ca7bd745b1806072a28452d032dea15f80925c0d516fa",
+      "visualReview": "PNG revisado: zorro negro de puntas de pelo plateadas naturales, hocico fino, orejas triangulares, cuatro patas y una cola larga claramente baja y completa; bosque con niebla, musgo, frutos y huellas finas; sin brillo mágico."
+    },
+    {
+      "id": "humanos-16",
+      "name": "Tejón de las Raíces de Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/16.svg",
+      "image": "assets/bestiario/humanos/criaturas/tejon-de-las-raices-de-reeve-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 272302,
+      "sha256": "ef87047dada7920993f2e871f52ea06e0c16f9d30108c5e088231be6a00087b8",
+      "visualReview": "PNG revisado: tejón rechoncho con máscara blanca y bandas oculares oscuras, cuatro patas cortas y garras excavadoras visibles, cola íntegra; madriguera bajo raíces y tierra húmeda removida con lombrices; sin paneles ni texto."
+    },
+    {
+      "id": "humanos-17",
+      "name": "Erizo de la Calzada",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/17.svg",
+      "image": "assets/bestiario/humanos/criaturas/erizo-de-la-calzada-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 293034,
+      "sha256": "c862e65a2f7e6d8a0af5fca00e091bdbe600c37f97b97946549bdfd2dccd4089",
+      "visualReview": "PNG revisado: erizo de púas ásperas y hocico corto con cuatro patas pequeñas, oreja redondeada y silueta íntegra; calzada húmeda al crepúsculo, seto, muro viejo, hojas removidas y huellas diminutas; sin adornos ni texto."
+    },
+    {
+      "id": "humanos-18",
+      "name": "Lagarto del Viñedo Azul",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/18.svg",
+      "image": "assets/bestiario/humanos/criaturas/lagarto-del-vinedo-azul-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 304802,
+      "sha256": "5dae119fe5da6eb6c794eb26dc5b71f98a1d9fe3baf1a7ee0b5961f459f46494",
+      "visualReview": "PNG revisado: lagarto de escamas azul verdosas al sol, cuatro miembros en posiciones correctas (delantero lejano parcialmente oculto) y una sola cola completa; roca volcánica tibia, fisura y viñedo de Zafiro; sin rasgos de dragón ni texto."
+    },
+    {
+      "id": "humanos-19",
+      "name": "Tortuga del Terraplén de Hylain",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/19.svg",
+      "image": "assets/bestiario/humanos/criaturas/tortuga-del-terraplen-de-hylain-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 280782,
+      "sha256": "f96ed7d671744b063eb22fd1139a39de95b236d569c18f25aa5cbc475a856704",
+      "visualReview": "PNG revisado: tortuga terrestre de caparazón alto abombado color miel, cuatro patas robustas escamosas con uñas y cola corta, sin aletas; ladera seca con flores y rastros de arrastre, río Hylain por debajo; sin texto."
+    },
+    {
+      "id": "humanos-20",
+      "name": "Ciervo Enano de las Islas Zafiro",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/20.svg",
+      "image": "assets/bestiario/humanos/criaturas/ciervo-enano-de-las-islas-zafiro-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 289844,
+      "sha256": "256b1e7728007538cad30bcd525812329bb3a75fb179b1f9b58cf8a3a9740647",
+      "visualReview": "PNG revisado: hembra de ciervo enano pequeña y ágil sin astas ni cuernos, cuatro patas con pezuñas y cola corta; ramonea hojas bajas de higuera entre matorrales y piedra volcánica, higos y huellas diminutas; sin adornos."
+    },
+    {
+      "id": "humanos-37",
+      "name": "Alce de los Bajíos de Belluart",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-37.svg",
+      "image": "assets/bestiario/humanos/criaturas/alce-de-los-bajios-de-belluart-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 286562,
+      "sha256": "dcd761d59d38d1c4bcbe6fb90c2a4766c8b48a149dbba0bfecb8b1663c9409b1",
+      "visualReview": "PNG revisado: alce de hocico ancho largo, cuatro extremidades altas con pezuñas íntegras, astas palmeadas completas y cola corta; ramoneo de sauce junto a laguna somera, juncos, plantas flotantes y barro del bajo Reeve; sin texto."
+    },
+    {
+      "id": "humanos-38",
+      "name": "Gacela de los Prados de Atanner",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-38.svg",
+      "image": "assets/bestiario/humanos/criaturas/gacela-de-los-prados-de-atanner-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 191910,
+      "sha256": "dcbeeb3c47b98bf3ed45878d7944ef49f31386d7dbd639c55e9f4a35d1afeccb",
+      "visualReview": "PNG revisado: gacela esbelta con cuatro patas largas y pequeñas pezuñas puntiagudas, dos cuernos delgados sin ramas y cola completa; pastizal seco y claros cerealistas de Atanner con sendas leves, sin sabana desértica ni accesorios."
+    },
+    {
+      "id": "humanos-39",
+      "name": "Cierva Roja de la Isla de la Reina",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-39.svg",
+      "image": "assets/bestiario/humanos/criaturas/cierva-roja-de-la-isla-de-la-reina-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 323848,
+      "sha256": "82adcf1a902817dc44d844c63b18eedc536d5f225c554913eeb9712b0a2fd7a2",
+      "visualReview": "PNG revisado: cierva adulta de talla contenida y pelaje rojizo invernal grueso, sin astas ni cuernos, cuatro patas y pezuñas completas; quebrada boscosa de costa con viento, muro, brezo y frutos; cuerpo entero, sin accesorios ni texto."
+    },
+    {
+      "id": "humanos-40",
+      "name": "Búfalo de los Juncales del Hylain",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-40.svg",
+      "image": "assets/bestiario/humanos/criaturas/bufalo-de-los-juncales-del-hylain-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 274782,
+      "sha256": "70fed3cd70e4fd4606b0d621ecbbb51df8b0aafc6bacba099fc312931c4e333e",
+      "visualReview": "PNG revisado: búfalo de piel espesa oscura embarrada y pelo escaso, dos cuernos laterales, cuatro patas con pezuñas anchas y cola completa; juncales y pasto inundable del Hylain, vado y barro removido; sin joroba ni lana de bisonte."
+    },
+    {
+      "id": "humanos-41",
+      "name": "Marmota de las Canteras de Engerlass",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-41.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-41-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 245480,
+      "sha256": "86c7834c6d5b32c0d565b5a21f7de92c4d5885ea35bd44ecea6f558a39013e4f",
+      "visualReview": "Inspección visual aprobada: marmota gris de pelaje denso y orejas redondas, cuerpo entero, cola corta, dos patas posteriores y dos anteriores con garras naturales. Madriguera redonda y pedregal alpino soleado con gramíneas. Orla tenue y ausencia de texto, otras criaturas o accesorios."
+    },
+    {
+      "id": "humanos-42",
+      "name": "Carpincho de los Remansos de Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-42.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-42-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 265762,
+      "sha256": "d91622193fbbb13f4617b946b7afccc4e703f54daa6e236cd016ea967b6b5527",
+      "visualReview": "Inspección visual aprobada: carpincho de hocico rectangular y cuerpo robusto, cuatro patas cortas completas, ojos y narinas altos, sin cola externa de castor. Ribera pastada de un remanso dulce con bosque húmedo. Encuadre completo y sin texto, magia ni accesorios."
+    },
+    {
+      "id": "humanos-43",
+      "name": "Conejo de las Terrazas de Kyder",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-43.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-43-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 298916,
+      "sha256": "8114bcefc765d795a093610fef65a2bc359f03ebd371f9600350486d0e09c849",
+      "visualReview": "Inspección visual aprobada: conejo compacto, orejas de conejo sin longitud de liebre, patas delanteras fuertes y cola blanca corta. Cuerpo completo junto a madriguera seca, trébol y terrazas cerealistas con muros de piedra. Sin texto, accesorios ni fauna adicional."
+    },
+    {
+      "id": "humanos-44",
+      "name": "Gamo de los Prados de Lothom",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-44.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-44-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 271258,
+      "sha256": "28d1449874bfcc37fce4004832abe724157ef663f438ef392e7ba82197bd7b70",
+      "visualReview": "Inspección visual aprobada: gamo macho con cornamenta claramente palmeada, capa castaña moteada, cuatro extremidades y pezuñas completas. Claro de pasto otoñal junto a bosque de niebla de Lothom. Astas enteras dentro del encuadre; sin texto ni adornos sobre el animal."
+    },
+    {
+      "id": "humanos-45",
+      "name": "Cabra de los Riscos de Nurtac",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-45.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-45-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 324482,
+      "sha256": "76a1b8253ed26d76c62fa2e62755ce5a3f1d18110fde133b8c4e06383f0853c3",
+      "visualReview": "Inspección visual aprobada: cabra de pelo corto natural, barba, cuernos planos dirigidos atrás, cuatro patas y cascos estrechos completos sobre roca volcánica. Ladera seca, grieta de sombra, arbustos escasos y fuerte distante. Orla discreta, sin escritura ni ornamentos sobre el animal."
+    },
+    {
+      "id": "humanos-46",
+      "name": "Muflón de las Calizas de Zafiro",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-46.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-46-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 274900,
+      "sha256": "2e2350dcba3d478cc0c5625840b4e64b2b958125a1ad2737fb2e068a15420150",
+      "visualReview": "Inspección visual aprobada: muflón macho de vellón corto castaño y silla clara, cuernos macizos en espiral, cuatro patas y pezuñas enteras. Colinas calizas interiores con pastos y brezos, mar apenas remoto. Sin texto, objetos humanos ni duplicación animal."
+    },
+    {
+      "id": "humanos-47",
+      "name": "Corcel de las Brumas de la Reina",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-47.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-47-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 256134,
+      "sha256": "a22026703ec19c48891ff6c2a300f7ea029e451a20ac612e8a34e3086f982acc",
+      "visualReview": "Inspección visual aprobada: corcel gris de crin abundante, cola larga y cuatro patas con cascos sin herraduras, cuerpo completo. Brezal costero y piedras húmedas ante escarpe y mar tormentoso coherentes con Isla de la Reina. Sin montura, magia, texto ni otra criatura."
+    },
+    {
+      "id": "humanos-48",
+      "name": "Lirón de los Robledales de Nyde",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-48.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-48-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 278546,
+      "sha256": "8e25c85703655be991c73a75c18c2a70efe795a83bf6f7459b31debd2c6003fc",
+      "visualReview": "Inspección visual aprobada: lirón reconocible por cuerpo pequeño compacto, ojos muy grandes, orejas redondas y cola plumosa baja; no anatomía de ardilla. Cuatro patitas y cola completas junto a avellana, hueco de roble, bellotas y hongos de corteza al anochecer. Sin texto ni accesorios."
+    },
+    {
+      "id": "humanos-49",
+      "name": "Liebre de los Pastos de Decamino",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-49.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-49-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 303642,
+      "sha256": "86d44ca0633d9ceee6a2b3867c3ccbda6a1ee2f458a68b67b5359d9dc8851d37",
+      "visualReview": "Inspección visual aprobada: liebre esbelta de orejas largas y patas posteriores potentes, pelaje arena moteado, cuatro patas y cola corta completos. Encame de hierba, terrazas altas floridas y roca cálida con luz de tarde de Decamino. Sin madriguera, texto ni elementos mágicos."
+    },
+    {
+      "id": "humanos-50",
+      "name": "Lince del Bosque Lluvioso de Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-50.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-50-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 361440,
+      "sha256": "75f54c9a8f1ae24539bdd19a407f34c4d39f30a2938cad64ecdefcea1a567ed2",
+      "visualReview": "Inspección visual aprobada: lince de cuerpo completo con pinceles oscuros en orejas, patillas, patas anchas y cola muy corta negra. Cuatro patas coherentes en acecho. Bosque de robles húmedo, helechos y garganta rocosa de Reeve. Sin presa añadida, texto, adornos ni magia."
+    },
+    {
+      "id": "humanos-51",
+      "name": "Lobo Gris de los Montes del Norte",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-51.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-51-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 306346,
+      "sha256": "09a9651124626fd553b0442b07a9aaee3ac27d7c8ecdefc847941a7209ec17ab",
+      "visualReview": "Inspección visual aprobada: lobo de manto gris invernal, pecho profundo, extremidades largas, cuatro patas y cola baja completas. Sendero de bosque de altura y pasos nevados del norte. Expresión natural, sin manada añadida, ojos mágicos, texto ni equipamiento."
+    },
+    {
+      "id": "humanos-52",
+      "name": "Marta de las Hayedas de Engerfrost",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-52.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-52-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 222560,
+      "sha256": "b9610741feae21ddab634552e3adca00eafd029a8884321ce67a177702620cca",
+      "visualReview": "Inspección visual aprobada: marta castaña alargada con mancha clara en garganta, cuatro patas de garras curvas y cola peluda completas sobre rama. Haya hueca, abedules y hojas otoñales en bosque frío. Sin texto, collage, accesorios ni otras criaturas."
+    },
+    {
+      "id": "humanos-53",
+      "name": "Sapo de la Niebla de Colinabruma",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-53.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-53-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 274710,
+      "sha256": "83773879ce5d4ad368b973ae42e04aa6ef8e41478bdc2ec8ee79c70938740a79",
+      "visualReview": "Inspección visual aprobada: sapo terrestre de cuerpo robusto, piel húmeda verrugosa, glándulas detrás de ojos, pupila horizontal y dedos blandos sin garras. Cuatro extremidades en postura anfibia, sin cola ni rasgos reptilianos. Hojarasca mojada y charca temporal brumosa; sin texto ni magia."
+    },
+    {
+      "id": "humanos-54",
+      "name": "Topo de los Canales de Alto Reeve",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-54.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-54-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 211650,
+      "sha256": "580e8bedab1232574eb42ab9fff73bc54288ec31a19f05e169765da85e6ca87f",
+      "visualReview": "Inspección visual aprobada tras edición puntual: retirada marca semejante a firma del margen inferior izquierdo. Topo de cuerpo entero con pelaje aterciopelado, ojos diminutos, hocico rosado, cola corta y manos excavadoras anchas con garras naturales; una pata posterior lejana queda ocluida por el cuerpo. Montículo elevado junto a canal en pradera aluvial. Sin texto ni herramientas."
+    },
+    {
+      "id": "humanos-66",
+      "name": "Oso Pardo de las Laderas de Engerfrost",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/oso-pardo-engerfrost.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-66-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 334840,
+      "sha256": "931493bab9081f317a53d5f4371c5c4da5bba27f5146077da5112a4c123a1c58",
+      "visualReview": "Inspección visual aprobada: oso pardo completo y cuadrúpedo, cuatro patas anchas con garras animales, hombros elevados y pelaje castaño espeso; sin manos humanas. Hayedo frío, barranco con arroyo, bayas y tronco removido expresan dieta omnívora. Sin crías añadidas, texto, emblemas ni magia."
+    },
+    {
+      "id": "humanos-67",
+      "name": "Castor de los Meandros del Hylain",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/castor-meandros-hylain.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-67-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 345852,
+      "sha256": "922985a739fb7728432f3d4bfc576fc364a50b3d7951e183f763dd8c6e491c0c",
+      "visualReview": "Inspección visual aprobada: castor oscuro con cola ancha aplanada y escamosa completa, incisivos anaranjados, patas traseras palmeadas y anteriores sujetando sauce. Meandro lento con saucedal, dique pequeño y tocón roído. Cuerpo entero, sin confusión con nutria/carpincho, texto ni herramientas."
+    },
+    {
+      "id": "humanos-68",
+      "name": "Ratón Campesino de los Graneros de Kyder",
+      "tome": "data/bestiario/humanos/tomo-1.json",
+      "old": "assets/bestiario/humanos/criaturas/raton-campesino-kyder.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-68-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 266552,
+      "sha256": "fbaf01054dd91ff01ac53c3a3bc093242f32e67a5e768c56584877647e710c58",
+      "visualReview": "Inspección visual aprobada: ratón pardo grisáceo pequeño con vientre claro, cuatro patitas y cola larga fina completa. Espiga proporciona escala; granero seco con grano, paja y grieta de piedra, campos de Kyder al exterior nocturno. Sin texto en saco, otras criaturas, tamaño extraordinario o magia."
+    },
+    {
+      "id": "humanos-21",
+      "name": "Grulla del Hylain",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/21.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-21-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 267800,
+      "sha256": "1bb35eb2e51a8acb10014e94e27836e148594a8495a2b0d079a148047ee52da3",
+      "visualReview": "Inspección visual aprobada: ave zancuda completa con cuello gris, penachos blancos, pico recto, dos patas muy largas y dedos visibles. Llanura inundable con barro y herbazales del Hylain al alba. Sin bandada, texto, accesorios o magia."
+    },
+    {
+      "id": "humanos-22",
+      "name": "Águila de la Compañía Solaria",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/22.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-22-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 200418,
+      "sha256": "ab36e345888179646322eca61bb9e4662e46ac2958725c95cb26fca1c21479f6",
+      "visualReview": "Inspección visual aprobada: águila parda en vuelo con alas largas anchas y primarias separadas, pico curvo marfil, dos patas recogidas y cola completas. Ninguna punta de ala recortada. Montes volcánicos y costa remota de Zafiro; ausencia de halo, magia solar, armadura, emblemas o texto."
+    },
+    {
+      "id": "humanos-23",
+      "name": "Cuervo de Bosqueniebla",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/23.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-23-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 199440,
+      "sha256": "adc6b6352b52006efc4f41847a3d82cdcf0387c795dbd80197e4cd5f44b548e3",
+      "visualReview": "Inspección visual aprobada: cuervo entero de pico grueso, garganta desflecada, plumaje negro con reflejos violetas naturales, dos patas y cola completa. Árboles altos y riscos envueltos en niebla de Bosqueniebla, torre remota secundaria. Sin brillo mágico, texto ni accesorios."
+    },
+    {
+      "id": "humanos-24",
+      "name": "Alondra del Trigal",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/24.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-24-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 269548,
+      "sha256": "eb5db646d6e3265bc29413eedd28d43550f93562d3d188b6ad474be8a4424c00",
+      "visualReview": "Inspección visual aprobada: alondra de plumaje arena estriado, pico abierto en canto, patas finas y dos pies completos sobre terrón. Espigas y laderas cerealistas abiertas de las Llanuras; silueta entera y escala de ave pequeña. Sin símbolos musicales, texto, otras aves ni magia."
+    },
+    {
+      "id": "humanos-25",
+      "name": "Lechuza de los Bardos",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/25.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-25-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 230302,
+      "sha256": "8ea38e9b86d7f149cc1227f83e68540eb4e25694236da5dd1fb3db295818ef3e",
+      "visualReview": "Inspección visual aprobada: lechuza con disco facial pálido acorazonado, ojos oscuros, plumas suaves, dos patas y cola completa sobre viga. Granero tranquilo con arcos de ruina y árboles de Reeve al anochecer. Sin penachos de búho, músicos, texto ni magia."
+    },
+    {
+      "id": "humanos-26",
+      "name": "Halcón del Estrecho Brumoso",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/26.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-26-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 165282,
+      "sha256": "29d7204c1cacfdc5b1915b6bc30a772c417f87eea2d4266ce21adf5f267bf308",
+      "visualReview": "Inspección visual aprobada: halcón compacto de alas estrechas afiladas y completas, cola barrada y dos patas recogidas, anatomía aviar coherente. Acantilados fríos y mar brumoso de Isla Negra/Bosqueniebla; ninguna punta recortada. Sin equipo de cetrería, texto, fauna adicional ni magia."
+    },
+    {
+      "id": "humanos-27",
+      "name": "Golondrina de Marina",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/27.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-27-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 218936,
+      "sha256": "87671b4878bcf6b39013aa61e0fe6c6373f8af40b8f3c1bf113dc81601fde687",
+      "visualReview": "Inspección visual aprobada: golondrina en vuelo con alas largas, garganta castaña, dorso azul oscuro natural y cola profundamente bifurcada con ambos extremos completos. Muelles y pueblo costero de Zafiro con nido de barro vacío bajo alero. Sin recortes, texto, otras aves ni magia."
+    },
+    {
+      "id": "humanos-55",
+      "name": "Águila Pescadora de Villalago",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-55.svg",
+      "image": "assets/bestiario/humanos/criaturas/humanos-55-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 280616,
+      "sha256": "782b381ab0a3f29fd1a83a5a9e7da084e85d73516882cdc2d90ff51faa57d000",
+      "visualReview": "Inspección visual aprobada: águila pescadora de cabeza clara y banda ocular, dos alas largas completamente plumadas, cola entera y dos patas con escamas ásperas y garras curvas. Descenso sobre agua dulce clara del Lago Verde y gran nido vacío en árbol alto. Sin aletas, membranas, presa añadida, texto ni magia."
+    },
+    {
+      "id": "humanos-56",
+      "name": "Milano de las Torres del Alba",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-56.svg",
+      "image": "assets/bestiario/humanos/criaturas/milano-de-las-torres-del-alba-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 230256,
+      "sha256": "f5386802f52e06bf48fc6525013e739d768fa3e9099cca4e07f9a8d589d1a7a8",
+      "visualReview": "Revisión visual: milano completo en planeo diagonal, cola profundamente ahorquillada, alas flexibles con plumas y puntas dentro de margen; campos cerealistas y muralla periférica al alba. Tinta/acuarela sobre pergamino, orla ligera, sin texto ni emblemas."
+    },
+    {
+      "id": "humanos-57",
+      "name": "Abubilla de los Viñedos de Decamino",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-57.svg",
+      "image": "assets/bestiario/humanos/criaturas/abubilla-de-los-vinedos-de-decamino-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 307086,
+      "sha256": "80c66be2ec8c21bf21ea88c57411259f805f9d70c93c93a145e491d9752582ce",
+      "visualReview": "Revisión visual: abubilla completa con cresta canela desplegada y puntas negras, pico fino curvo, alas listadas, dos pies anatómicos. Viñedo cálido con raíces y muro viejo; sin recortes, texto, emblemas ni magia."
+    },
+    {
+      "id": "humanos-58",
+      "name": "Cormorán del Estrecho Brumoso",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-58.svg",
+      "image": "assets/bestiario/humanos/criaturas/cormoran-del-estrecho-brumoso-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 217356,
+      "sha256": "3bd24e82bb80651f7c4672a18015ab9b763b95273961dfd0589bebaa0737bb67",
+      "visualReview": "Revisión visual: cormorán negro completo secándose sobre roca, cuello flexible, pico con gancho, pies palmeados y alas abiertas; farallones brumosos y mar frío. Plumas y cola enteras dentro de orla, sin rotulación ni elementos inventados."
+    },
+    {
+      "id": "humanos-70",
+      "name": "Alcatraz del Estrecho Brumoso",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/alcatraz-estrecho-brumoso.svg",
+      "image": "assets/bestiario/humanos/criaturas/alcatraz-del-estrecho-brumoso-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 162706,
+      "sha256": "32e5d9a377d717d1995c66ff4b2536700607eedc9a73052eb0268770852cc30e",
+      "visualReview": "Revisión visual: alcatraz blanco de alas largas con primarias negras, pico recto puntiagudo y corona crema, vuelo diagonal sobre acantilados de mar frío. Distinto del cormorán; todas las puntas enteras, sin texto ni efectos mágicos."
+    },
+    {
+      "id": "humanos-71",
+      "name": "Murciélago de las Torres de Archlond",
+      "tome": "data/bestiario/humanos/tomo-2.json",
+      "old": "assets/bestiario/humanos/criaturas/murcielago-torres-archlond.svg",
+      "image": "assets/bestiario/humanos/criaturas/murcielago-de-las-torres-de-archlond-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 237466,
+      "sha256": "525e5741878dc7dbd4ab8f6cdab95a51af4d4b62a22c50c759bb6dc8870f017f",
+      "visualReview": "Revisión visual: murciélago insectívoro completo en vuelo con cuerpo piloso, orejas triangulares, hocico corto y alas de membrana con dedos, sin plumas; torre, arco, campana y río al crepúsculo. Extremidades y membrana caudal contenidas en marco."
+    },
+    {
+      "id": "humanos-28",
+      "name": "Trucha de Reeve",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/28.svg",
+      "image": "assets/bestiario/humanos/criaturas/trucha-de-reeve-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 269386,
+      "sha256": "b024bc0b7a6ad2476383ca2843142ce2319701075397ab4c2f8fb32d88961ceb",
+      "visualReview": "Revisión visual: trucha moteada totalmente sumergida en afluente claro de Reeve; aleta adiposa, aletas pares y cola firme enteras, fondo de grava, raíces y bosque húmedo. Sin coral, texto, magia ni recorte."
+    },
+    {
+      "id": "humanos-29",
+      "name": "Salmón del Lago Verde",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/29.svg",
+      "image": "assets/bestiario/humanos/criaturas/salmon-del-lago-verde-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 274176,
+      "sha256": "da86ef461fe751dd69da521a8116c4bfa7d13364d1f3218f0330d73bac0a5661",
+      "visualReview": "Revisión visual: salmón plateado completo y sumergido, dorso oscuro, aleta adiposa y cola fuerte; río de grava comunicado con Lago Verde y pequeño salto de agua al fondo. Animal íntegro, sin coral, texto ni fantasía no canónica."
+    },
+    {
+      "id": "humanos-30",
+      "name": "Lamprea del Río Hylain",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/30.svg",
+      "image": "assets/bestiario/humanos/criaturas/lamprea-del-rio-hylain-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 208636,
+      "sha256": "0ce90625530ad33e189474db1096d809d1ca6f967320e08f6dc830836e0950e8",
+      "visualReview": "Revisión visual: lamprea completa en S bajo agua dulce, disco oral circular sin mandíbulas, siete poros branquiales visibles detrás del ojo, piel lisa sin escamas, sin aletas pares y pliegues dorsocaudales. Grava y juncos del Hylain; sin recortes ni rotulación."
+    },
+    {
+      "id": "humanos-31",
+      "name": "Carpa del Lago Verde",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/31.svg",
+      "image": "assets/bestiario/humanos/criaturas/carpa-del-lago-verde-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 208644,
+      "sha256": "2045f2f7b5f58b60e58ff59b0bc881e32f209e64a739108afd6c8ca584710a42",
+      "visualReview": "Revisión visual: carpa bronce completa y sumergida, escamas regulares grandes, barbillas cortas y boca orientada al sedimento; ensenada dulce con juncos, raíces y fango de Lago Verde. Aletas y cola íntegras, sin patrón koi, texto ni ornamentos ajenos."
+    },
+    {
+      "id": "humanos-32",
+      "name": "Esturión de los Muelles Viejos",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/32.svg",
+      "image": "assets/bestiario/humanos/criaturas/esturion-de-los-muelles-viejos-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 139176,
+      "sha256": "1bf60c2252fe29527ad3445f652494f8ad99f186c850b6ba38f6d8045d4b81fe",
+      "visualReview": "Revisión visual tras edición: esturión completo sumergido con hileras de escudos óseos, rostro largo, boca inferior y barbillas; cola heterocerca corregida con lóbulo dorsal superior largo y lóbulo inferior corto. Estuario con pilotes antiguos y surcos de alimentación, sin recortes ni rotulación."
+    },
+    {
+      "id": "humanos-33",
+      "name": "Anguila del Zafiro Sur",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/33.svg",
+      "image": "assets/bestiario/humanos/criaturas/anguila-del-zafiro-sur-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 189834,
+      "sha256": "9cf8245270daba69bbec2a5c3b3d4f6495ade0a4e7cbd802f19d0f58e20f9145",
+      "visualReview": "Revisión visual: anguila completa en S bajo el agua salobre, piel lisa mucosa, ojos grandes, pequeñas aletas pectorales visibles y aleta continua hasta cola. Escollera y pilotes de Puerto de la Luna al ocaso, sin gemas, coral ni texto."
+    },
+    {
+      "id": "humanos-34",
+      "name": "Pulpo de Puerto del Sol",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/34.svg",
+      "image": "assets/bestiario/humanos/criaturas/pulpo-de-puerto-del-sol-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 283882,
+      "sha256": "e9e2fc261ff66f768efaca5f76d79ebc4642d357f2b5b22d7268dfe8def11444",
+      "visualReview": "Revisión visual: pulpo completo con ocho brazos contados por sus ocho puntas separadas, ventosas en dos hileras, manto redondeado y ojos laterales; no aletas de calamar. Sumergido sobre roca volcánica con guarida y conchas de bivalvos, sin texto ni recortes."
+    },
+    {
+      "id": "humanos-35",
+      "name": "Delfín de Puerto de la Luna",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/35.svg",
+      "image": "assets/bestiario/humanos/criaturas/delfin-de-puerto-de-la-luna-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 111724,
+      "sha256": "c6f25879fc8b238e10aedc9bea749ae1f1ee8856709617406b4a0e56549ce384",
+      "visualReview": "Revisión visual: delfín completo sumergido, lomo gris azulado, dorsal curvada, par de aletas pectorales y cola de dos lóbulos horizontales con muesca central, sin branquias. Aguas abiertas junto a relieve volcánico de Zafiro; ninguna punta cortada."
+    },
+    {
+      "id": "humanos-36",
+      "name": "Cangrejo del Estrecho Almíbar",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/36.svg",
+      "image": "assets/bestiario/humanos/criaturas/cangrejo-del-estrecho-almibar-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 310428,
+      "sha256": "69bf0fa0864f0f63b27be0812521c90438328fc4b95b5358083a4d3880a6076d",
+      "visualReview": "Revisión visual: cangrejo ocre completo con diez extremidades contadas: dos quelípedos con pinzas verdaderas asimétricas y cuatro patas caminadoras por lado, todas puntiagudas. Poza intermareal con basalto, algas y conchas, sin paletas natatorias, texto ni recortes."
+    },
+    {
+      "id": "humanos-59",
+      "name": "Orca del Estrecho Brumoso",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-59.svg",
+      "image": "assets/bestiario/humanos/criaturas/orca-del-estrecho-brumoso-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 128564,
+      "sha256": "4024f089b0a225590708f74d04986a9a288a98c6a95e8b23432b951cdcdef5b1",
+      "visualReview": "Revisión visual: orca completa y sumergida en canal profundo frío; dorsal prominente, pectorales anchas, manchas oculares blancas separadas del ojo real, vientre/flanco blanco y silla gris. Cola horizontal de dos lóbulos completa, sin branquias ni ambiente tropical."
+    },
+    {
+      "id": "humanos-60",
+      "name": "Tiburón Azul del Mar del Invierno",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-60.svg",
+      "image": "assets/bestiario/humanos/criaturas/tiburon-azul-del-mar-del-invierno-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 81910,
+      "sha256": "b6a27495782e0e51c11408dbc3bdbd0c15bc75bac6a518780f9c25081f66bda5",
+      "visualReview": "Revisión visual tras edición: tiburón azul completo y sumergido en mar frío abierto, cuerpo delgado, largas pectorales y cinco hendiduras branquiales laterales. Cola vertical corregida con lóbulo superior más largo, distinta de cetáceo; todas las puntas enteras, sin arrecife tropical ni texto."
+    },
+    {
+      "id": "humanos-61",
+      "name": "Foca de los Islotes de la Reina",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-61.svg",
+      "image": "assets/bestiario/humanos/criaturas/foca-de-los-islotes-de-la-reina-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 246936,
+      "sha256": "1f1be15d2d38832bbcc00084f9ef03c693670f8a0e044a3f2ddb4d820b22e630",
+      "visualReview": "Revisión visual: foca verdadera completa descansando baja sobre roca de islote, cuerpo aislante moteado, ojos grandes, vibrisas, sin pabellones auriculares; dos aletas anteriores cortas y posteriores hacia atrás, sin patas de nutria ni pose de lobo marino. Mar frío y rastro de arrastre, sin recortes."
+    },
+    {
+      "id": "humanos-62",
+      "name": "Perca del Lago Verde",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-62.svg",
+      "image": "assets/bestiario/humanos/criaturas/perca-del-lago-verde-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 232700,
+      "sha256": "cc6a7f1a010292b13ace73a1958d184b8ca78907123956fc5fc1e26dc9aafc13",
+      "visualReview": "Revisión visual: perca completa sumergida entre juncos lacustres, bandas verticales verdosas, dorsal anterior de radios rígidos y segunda dorsal blanda, aletas ventrales anaranjadas naturales. Cuerpo y cola sin cortar; Lago Verde dulce, sin coral ni rotulación."
+    },
+    {
+      "id": "humanos-63",
+      "name": "Lucio de los Remansos del Hylain",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-63.svg",
+      "image": "assets/bestiario/humanos/criaturas/lucio-de-los-remansos-del-hylain-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 221636,
+      "sha256": "41790d5ac62e226caa1bf5ff930bcb20b4ab62126c88d239f84d1ec91ab73f6e",
+      "visualReview": "Revisión visual: lucio completo y sumergido en remanso vegetal, hocico largo aplanado con dientes pequeños visibles, cuerpo verde moteado, dorsal y anal posteriores y cola entera. Pose de acecho entre raíces y plantas del Hylain, sin recortes ni rotulación."
+    },
+    {
+      "id": "humanos-64",
+      "name": "Cangrejo de las Rocas de Puerto Volker",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-64.svg",
+      "image": "assets/bestiario/humanos/criaturas/cangrejo-de-las-rocas-de-puerto-volker-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 232198,
+      "sha256": "bb37198baa7af148be8fe32434b166af925b8687a3a4c684c147fc66b83385da",
+      "visualReview": "Revisión visual tras dos ediciones: cangrejo pardo de roca completo con diez extremidades claramente contadas, cuatro patas puntiagudas por lado más dos pinzas verdaderas asimétricas. Intermareal rocoso de Puerto Volker, lapas, mejillones y grietas; sin paletas natatorias, texto ni puntas recortadas."
+    },
+    {
+      "id": "humanos-65",
+      "name": "Salamandra Lacustre de Villalago",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/humanos-65.svg",
+      "image": "assets/bestiario/humanos/criaturas/salamandra-lacustre-de-villalago-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 228130,
+      "sha256": "a1e302e4c32176f970473235321770344b0913484771ad243fa692bbff0f55f1",
+      "visualReview": "Revisión visual: salamandra adulta completa y sumergida, cuatro extremidades, piel lisa oliva, cola comprimida lateralmente y amplios márgenes. Sin penachos branquiales juveniles de ajolote; pequeños pliegues residuales tras cabeza, huevos transparentes bajo hoja y vegetación dulce de Lago Verde."
+    },
+    {
+      "id": "humanos-72",
+      "name": "Sardina Plateada del Estrecho Brumoso",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/sardina-plateada-estrecho-brumoso.svg",
+      "image": "assets/bestiario/humanos/criaturas/sardina-plateada-del-estrecho-brumoso-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 140464,
+      "sha256": "10824ca1e78724f2f9cd6524e0eefbe30f60fa3d27d5f27947fa65a5cc5fa67e",
+      "visualReview": "Revisión visual: una sardina plateada completa y sumergida en mar pelágico fresco, dorso azul verdoso, boca pequeña, escamas y aletas translúcidas, cola vertical ahorquillada; sin aleta adiposa, arrecife, grupo ni rotulación."
+    },
+    {
+      "id": "humanos-73",
+      "name": "Morena de los Arrecifes de Zafiro",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/morena-arrecifes-zafiro.svg",
+      "image": "assets/bestiario/humanos/criaturas/morena-de-los-arrecifes-de-zafiro-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 295066,
+      "sha256": "671da622683a9c579062898769bf6ca88e09a3fc970ffd33215ac5fb8ef12503",
+      "visualReview": "PNG revisado: morena de cuerpo largo musculoso y piel lisa moteada, ojo pequeño, boca entreabierta con dientes recurvados, una aleta dorsal continua y cola completa; sin patas ni aletas pectorales o pélvicas; arrecife de lava y cueva somera de Zafiro, sin texto."
+    },
+    {
+      "id": "humanos-74",
+      "name": "Cangrejo Nadador de Puerto del Sol",
+      "tome": "data/bestiario/humanos/tomo-3.json",
+      "old": "assets/bestiario/humanos/criaturas/cangrejo-nadador-puerto-sol.svg",
+      "image": "assets/bestiario/humanos/criaturas/cangrejo-nadador-de-puerto-del-sol-pictorico-v50.webp",
+      "dimensions": [
+        768,
+        1152
+      ],
+      "bytes": 219136,
+      "sha256": "8161a184533fea91a998d51df1c0e3b1f222aab0d810500a3e8e4a7bb2ee02fa",
+      "visualReview": "PNG revisado y contado: exactamente 2 brazos con pinza + 3 patas caminadoras por lado + 1 pata posterior en paleta por lado = 10 apéndices; ambos ojos pedunculados, caparazón aplanado moteado verde grisáceo y arena; bahía somera arenosa con pradera marina, cuerpo íntegro y sin texto."
+    }
+  ],
+  "regions": {
+    "bergheim": {
+      "webp": 13,
+      "svg": 0,
+      "imgur": 34
+    },
+    "yugen": {
+      "webp": 11,
+      "svg": 0,
+      "imgur": 17
+    },
+    "norin": {
+      "webp": 27,
+      "svg": 0,
+      "imgur": 0
+    },
+    "elfos": {
+      "webp": 41,
+      "svg": 0,
+      "imgur": 0
+    },
+    "amarant": {
+      "webp": 31,
+      "svg": 0,
+      "imgur": 0
+    },
+    "humanos": {
+      "webp": 74,
+      "svg": 0,
+      "imgur": 0
+    },
+    "enanos": {
+      "webp": 29,
+      "svg": 0,
+      "imgur": 0
+    }
+  },
+  "pendingSvg": [],
+  "canonicalContentPreserved": true
+}
