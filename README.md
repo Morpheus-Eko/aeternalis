@@ -6,6 +6,14 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Archivo heráldico · emblemas, escudos y estandartes
+
+Colección de **128 originales** procedentes de 131 imágenes aportadas, con **93 vistas individuales** de nueve láminas. Catálogo visual con búsqueda por motivo y color, enlaces permanentes y botones para copiar URL, HTML y BBCode. Los originales conservan sus bytes y resolución; las coincidencias exactas comparten una ficha y las cuatro variantes visuales permanecen relacionadas.
+
+- [Explorar el archivo heráldico](https://morpheus-eko.github.io/aeternalis/assets/heraldica/)
+- [Contenido y reutilización](assets/heraldica/README.md)
+- [Catálogo estructurado](assets/heraldica/catalogo.json)
+
 ## Tablillas especiales de rol · Pergamino sellado y Folio de las sombras
 
 Dos composiciones adicionales para correspondencia e intrigas, con el namespace exclusivo `.aet-special` y CSS cargado bajo demanda. No sustituyen las colecciones anteriores.
