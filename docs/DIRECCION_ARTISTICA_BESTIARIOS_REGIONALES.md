@@ -7,12 +7,14 @@ Bergheim se considera la unidad territorial de comparación. Verdanteyl es algo 
 
 | Área del Atlas | Libros actuales | Especies |
 |---|---|---:|
-| Bergheim | Bergheim | 44 |
-| Verdanteyl | Ennor (Nórin) 22 + Elenya (Amarant) 28 | 50 |
-| Isilme | Altos Elfos | 38 |
-| Ávalon | Humanos | 65 |
-| Kargast | Enanos | 23 |
-| Amatsura | Yūgen | 24 |
+| Bergheim | Bergheim | 47 |
+| Verdanteyl | Ennor (Nórin) 27 + Elenya (Amarant) 31 | 58 |
+| Isilme | Altos Elfos | 41 |
+| Ávalon | Humanos | 74 |
+| Kargast | Enanos | 29 |
+| Amatsura | Yūgen | 28 |
+
+Recuento de los 21 tomos canónicos: 277 criaturas. El suplemento general se mantiene aparte.
 
 ## Lenguajes visuales regionales
 

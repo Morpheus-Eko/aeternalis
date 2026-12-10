@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explora las criaturas de Aeternalis por región y hábitat. Láminas, historias naturales y notas de los exploradores.">
+  <title>Galería naturalista · Bestiario de Aeternalis</title>
+  <link rel="stylesheet" href="css/bestiario-galeria.css">
+  <script src="js/bestiario/galeria.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#explorar">Saltar a las criaturas</a>
+  <header class="masthead">
+    <a class="wordmark" href="bestiario-preview.html">AETERNALIS <span>Registros naturalistas</span></a>
+    <nav aria-label="Biblioteca"><a href="bestiario-preview.html">Leer el códice</a><a href="biblioteca/index.html">Gran Biblioteca</a></nav>
+  </header>
+  <main class="gallery-shell">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy"><p class="eyebrow">CUADERNOS DEL EXPLORADOR</p><h1 id="titulo">La vida entre<br>los reinos.</h1><p class="intro">De las cumbres de Bergheim a las raíces de Elenya. Recorre las láminas y conoce los rastros, costumbres y refugios de cada criatura.</p>
+        <div class="hero-stats" aria-label="Colección"><span><strong id="total-creatures">—</strong> criaturas</span><span><strong id="total-regions">—</strong> regiones</span><span><strong id="total-volumes">—</strong> tomos</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="assets/bestiario/enanos/portada-ilustrada.webp" alt="" width="512" height="768" fetchpriority="high"><span>El mundo deja señales.<br>Aprende a leerlas.</span></div>
+    </section>
+    <section id="explorar" aria-labelledby="explore-title">
+      <div class="section-heading"><div><p class="eyebrow">ARCHIVO DE CAMPO</p><h2 id="explore-title">Encuentra una criatura</h2></div><p id="result-count" role="status" aria-live="polite">Abriendo los cuadernos…</p></div>
+      <form id="filters" class="filters" role="search" aria-label="Filtrar criaturas">
+        <label class="search-label">Nombre o lugar<input type="search" id="search" name="q" placeholder="Tucán, Neithem, ríos…" autocomplete="off" disabled></label>
+        <label>Región<select id="region" name="region" disabled><option value="">Todas las regiones</option></select></label>
+        <label>Hábitat<select id="habitat" name="habitat" disabled><option value="">Todos los hábitats</option><option value="terrestres">Terrestres</option><option value="aereas">Aéreos</option><option value="acuaticas">Acuáticos</option></select></label>
+        <button type="reset" class="reset-button" disabled>Limpiar filtros</button>
+      </form>
+      <div id="gallery" class="creature-grid" aria-busy="true"></div>
+      <div id="empty" class="empty-state" hidden><h3>No hay criaturas con esos filtros</h3><p>Prueba otro nombre, lugar o región.</p><button id="clear-empty" type="button">Ver todas las criaturas</button></div>
+      <div id="load-error" class="empty-state" hidden role="alert"><h3>No se pudieron abrir los cuadernos</h3><p>La colección no está disponible en este momento.</p><button id="retry" type="button">Reintentar</button></div>
+      <div class="more-row"><button id="load-more" type="button" hidden>Mostrar más criaturas</button><p id="page-count"></p></div>
+      <noscript><p>Activa JavaScript para explorar esta galería. También puedes consultar los tomos desde <a href="bestiario-preview.html">el códice</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="gallery-footer">AETERNALIS <span>Un archivo de criaturas, paisajes y memoria.</span><a href="bestiario-suplemento-preview.html">Suplemento del explorador</a></footer>
+  <dialog id="creature-dialog" aria-labelledby="detail-title">
+    <div class="dialog-bar"><p id="detail-region" class="eyebrow"></p><button id="close-dialog" type="button" autofocus aria-label="Cerrar ficha">Cerrar <span aria-hidden="true">×</span></button></div>
+    <div class="detail-layout"><figure class="detail-art"><img id="detail-image" alt="" width="768" height="1152"><figcaption><a id="full-image" href="#" target="_blank" rel="noopener noreferrer">Abrir lámina completa ↗</a></figcaption></figure>
+      <article class="detail-copy"><p id="detail-kicker" class="eyebrow"></p><h2 id="detail-title" tabindex="-1"></h2><p id="detail-subtitle"></p><dl id="detail-facts"></dl><div id="detail-story"></div><blockquote id="detail-note"></blockquote></article>
+    </div>
+    <nav class="detail-nav" aria-label="Recorrer resultados"><button id="detail-prev" type="button">← Anterior</button><p id="detail-position"></p><button id="detail-next" type="button">Siguiente →</button></nav>
+  </dialog>
+</body>
+</html>

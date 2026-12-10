@@ -8,9 +8,21 @@ if(window.__AEB_BESTIARY_GITHUB_LOADING__)return;
 window.__AEB_BESTIARY_GITHUB_LOADING__=true;
 const get=async(path)=>{
  // Permite validación HTTP (ETag/304) sin forzar una descarga íntegra cada visita.
- const r=await fetch(BASE+path,{cache:'no-cache'});
- if(!r.ok)throw Error(path+' · HTTP '+r.status);
- return await r.json();
+ for(let attempt=0;attempt<3;attempt++){
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),15000);
+  try{
+   const r=await fetch(BASE+path,{cache:'no-cache',signal:controller.signal});
+   if(r.ok)return await r.json();
+   const err=Error(path+' · HTTP '+r.status);
+   err.retryable=r.status>=500||r.status===408;
+   throw err;
+  }catch(err){
+   if(err.retryable===false||err.name==='SyntaxError'||attempt===2)throw err;
+  }finally{clearTimeout(timeout);}
+  // Un fallo temporal de un tomo no obliga a descargar toda la colección otra vez.
+  await new Promise(resolve=>setTimeout(resolve,450*(attempt+1)));
+ }
 };
 function fail(root,err){
  console.error('[Aeternalis/Bestiario/GitHub]',err);

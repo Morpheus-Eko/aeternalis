@@ -37,7 +37,8 @@ La colección conserva el libro abierto, los botones de navegación, el buscador
 - `data/bestiario/<region>/tomo-{1,2,3}.json`: un tomo por terrestre/aéreo/acuático, con texto, rasgos y nota del explorador.
 - `assets/bestiario/<region>/`: cubierta, doble página, sello, tres ornamentos de tomo y botones regionales para los cinco libros añadidos.
 - `assets/bestiario/<region>/criaturas/*.svg`: láminas vectoriales estilizadas propias de especies nuevas; las láminas previas conservan sus ilustraciones originales de Imgur.
-- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 244 especies.
+- `biblioteca/data/catalogos/bestiario-regional.json`: índice completo de 277 especies; se sincroniza con `node scripts/sincronizar_catalogo_bestiario.mjs`.
+- `bestiario-galeria.html`: galería con búsqueda, filtros por región y hábitat y lectura de fichas completas.
 - `foroactivo/JS_UNICO_CARGADOR_BESTIARIO.js`: cargador v3, sin cantidades fijas por volumen o región.
 - `js/bestiario/motor.js`: visor v3 con índice dinámico, navegación y notas.
 - `css/bestiario.css`: siete motivos visuales y biblioteca escalable.

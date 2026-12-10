@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-biblioteca-bestiario-v04",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "status": "vigente",
   "sourceManifest": "https://morpheus-eko.github.io/aeternalis/data/bestiario/manifest.json",
   "notes": [
@@ -16,7 +16,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques fríos de Valgard, pasos entre valles y lindes de los corrales de cría.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 1
     },
     {
       "id": "bergheim-02",
@@ -25,7 +26,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Altas mesetas, tundras de altura y collados próximos a glaciares.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 2
     },
     {
       "id": "bergheim-03",
@@ -34,7 +36,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Desfiladeros sombríos, minas abandonadas y cañones con poca luz.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 3
     },
     {
       "id": "bergheim-04",
@@ -43,7 +46,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Mesetas de altura, tundras secas y praderas azotadas por el viento.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 4
     },
     {
       "id": "bergheim-05",
@@ -52,7 +56,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques subalpinos, cabeceras de ríos, morrenas y glaciares estacionales.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 5
     },
     {
       "id": "bergheim-06",
@@ -61,7 +66,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales fríos, bosques pedregosos y laderas bajas de las montañas.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 6
     },
     {
       "id": "bergheim-07",
@@ -70,7 +76,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques de coníferas, pedregales y bordes de nieve estable.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 7
     },
     {
       "id": "bergheim-08",
@@ -79,7 +86,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques musgosos, umbrías lluviosas y gargantas occidentales.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 8
     },
     {
       "id": "bergheim-09",
@@ -88,7 +96,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales, valles de cultivo, bosques mixtos y linderos de pradera.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 9
     },
     {
       "id": "bergheim-10",
@@ -97,7 +106,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales remotos, valles de niebla y laderas con grandes madrigueras.",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 10
     },
     {
       "id": "bergheim-11",
@@ -106,7 +116,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Lagos, saucedales y claros de coníferas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 11
     },
     {
       "id": "bergheim-12",
@@ -115,7 +126,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Farallones, praderas alpinas y laderas soleadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 12
     },
     {
       "id": "bergheim-13",
@@ -124,7 +136,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Valles amplios, praderas subalpinas y humedales de altura",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 13
     },
     {
       "id": "bergheim-15",
@@ -133,7 +146,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Desprendimientos, cuevas soleadas y laderas geotérmicas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 14
     },
     {
       "id": "bergheim-16",
@@ -142,7 +156,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Grandes fallas, túneles cálidos y mesetas de roca",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 15
     },
     {
       "id": "bergheim-17",
@@ -151,7 +166,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Fumarolas, laderas térmicas y valles volcánicos aislados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 16
     },
     {
       "id": "bergheim-18",
@@ -160,7 +176,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Cavernas húmedas, vetas minerales y túneles profundos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 17
     },
     {
       "id": "bergheim-19",
@@ -169,7 +186,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Turberas frías, bosques anegados y refugios abandonados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 18
     },
     {
       "id": "bergheim-20",
@@ -178,7 +196,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Gargantas pedregosas, cuevas amplias y bosques altos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 19
     },
     {
       "id": "bergheim-21",
@@ -187,7 +206,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastizales subalpinos, laderas soleadas y matorrales de límite forestal",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 20
     },
     {
       "id": "bergheim-22",
@@ -196,7 +216,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques maduros de coníferas, gargantas húmedas y franjas de abedul",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 21
     },
     {
       "id": "bergheim-23",
@@ -205,7 +226,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Gargantas rocosas, pinares altos y cavernas de invierno",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 22
     },
     {
       "id": "bergheim-24",
@@ -214,7 +236,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Cuevas húmedas, minas abandonadas y galerías geotérmicas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 23
     },
     {
       "id": "bergheim-25",
@@ -223,7 +246,18 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Cavernas mineralizadas, barrancos profundos y redes de fumarolas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 24
+    },
+    {
+      "id": "bergheim-46",
+      "name": "Reno de las Laderas de Jorundathr",
+      "region": "bergheim",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas abiertas, tundra y pasos de piedra alrededor de Jorundathr",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-1.json",
+      "number": 25
     },
     {
       "id": "bergheim-14",
@@ -232,7 +266,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Paredones, riscos costeros y gargantas de alta montaña",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 26
     },
     {
       "id": "bergheim-38",
@@ -241,7 +276,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Cornisas boscosas y desfiladeros próximos a rutas de guerra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 27
     },
     {
       "id": "bergheim-39",
@@ -250,7 +286,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Picos altos, farallones y desfiladeros ventosos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 28
     },
     {
       "id": "bergheim-40",
@@ -259,7 +296,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Cuevas protegidas, grietas tibias y valles crepusculares",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 29
     },
     {
       "id": "bergheim-41",
@@ -268,7 +306,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Pinares sombríos de Jorundathr y bosques fríos bajo el límite de nieve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 30
     },
     {
       "id": "bergheim-42",
@@ -277,7 +316,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Farallones de Grimskar y pasos de montaña con térmicas ascendentes",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 31
     },
     {
       "id": "bergheim-43",
@@ -286,7 +326,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Mares occidentales y entradas abiertas de fiordos; nidifica en islotes inaccesibles",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 32
     },
     {
       "id": "bergheim-44",
@@ -295,7 +336,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Cornisas soleadas, canchales y valles despejados de Valgard",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 33
     },
     {
       "id": "bergheim-45",
@@ -304,7 +346,18 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Bosques de alerce y zonas geotérmicas protegidas de las Cuatro Montañas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 34
+    },
+    {
+      "id": "bergheim-47",
+      "name": "Perdiz de la Ventisca de Valgard",
+      "region": "bergheim",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Matorral de cota alta, canchales y tundra nevada de Valgard",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-2.json",
+      "number": 35
     },
     {
       "id": "bergheim-26",
@@ -314,7 +367,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Lagos fríos y profundos, canales de desagüe y orillas boscosas",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 34
+      "number": 36
     },
     {
       "id": "bergheim-28",
@@ -324,7 +377,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Ríos de montaña, rápidos boscosos y desembocaduras frías",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 35
+      "number": 37
     },
     {
       "id": "bergheim-29",
@@ -334,7 +387,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Ríos glaciares profundos, cavernas inundadas y gargantas sumergidas",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 36
+      "number": 38
     },
     {
       "id": "bergheim-30",
@@ -344,7 +397,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Turberas, pantanos fríos, arroyos lentos y bosques inundados",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 37
+      "number": 39
     },
     {
       "id": "bergheim-31",
@@ -354,7 +407,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Fiordos profundos y gargantas marinas",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 38
+      "number": 40
     },
     {
       "id": "bergheim-32",
@@ -364,7 +417,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Aguas abiertas y frías, fuera de los fiordos",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 39
+      "number": 41
     },
     {
       "id": "bergheim-33",
@@ -374,7 +427,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Bahías profundas, fiordos abiertos y rutas de migración",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 40
+      "number": 42
     },
     {
       "id": "bergheim-34",
@@ -384,7 +437,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Bordes del mar polar, fosas y canales submarinos",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 41
+      "number": 43
     },
     {
       "id": "bergheim-35",
@@ -394,7 +447,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Islotes, rompientes y playas de grava",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 42
+      "number": 44
     },
     {
       "id": "bergheim-36",
@@ -404,7 +457,7 @@
       "habitatClass": "acuaticas",
       "habitat": "Caletas tranquilas, fiordos brumosos y roquedos costeros",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 43
+      "number": 45
     },
     {
       "id": "bergheim-37",
@@ -414,7 +467,17 @@
       "habitatClass": "acuaticas",
       "habitat": "Fosas oceánicas y grietas submarinas profundas",
       "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
-      "number": 44
+      "number": 46
+    },
+    {
+      "id": "bergheim-48",
+      "name": "Salmón del Deshielo de Ulfvik",
+      "region": "bergheim",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Fiordos fríos y ríos de deshielo que desembocan cerca de Ulfvik",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/bergheim/tomo-3.json",
+      "number": 47
     },
     {
       "id": "yugen-01",
@@ -423,7 +486,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Valles cultivados, bosques de ribera y corredores de piedemonte; especialmente Hanamori",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 1
     },
     {
       "id": "yugen-03",
@@ -432,7 +496,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Valles irrigados, límites de aldeas, bosques secundarios y campos de cultivo de Hanamori",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 2
     },
     {
       "id": "yugen-04",
@@ -441,7 +506,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas de montaña, linderos de bosque, pasos ventosos y cultivos abandonados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 3
     },
     {
       "id": "yugen-06",
@@ -450,7 +516,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques densos, márgenes de aldeas abandonadas y arboledas junto a barrancos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 4
     },
     {
       "id": "yugen-07",
@@ -459,7 +526,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques húmedos, praderas de piedemonte y corredores fluviales ricos en vegetación",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 5
     },
     {
       "id": "yugen-08",
@@ -468,7 +536,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques montañosos antiguos, quebradas profundas y franjas de selva templada muy húmeda",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 6
     },
     {
       "id": "yugen-09",
@@ -477,7 +546,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Linderos agrícolas, ribazos, matorrales y suelos pedregosos de valles templados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 7
     },
     {
       "id": "yugen-11",
@@ -485,8 +555,9 @@
       "region": "yugen",
       "volume": 1,
       "habitatClass": "terrestres",
-      "habitat": "",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "habitat": "Barrancos húmedos, taludes boscosos y cavernas superficiales de Iwagiri",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 8
     },
     {
       "id": "yugen-12",
@@ -494,8 +565,9 @@
       "region": "yugen",
       "volume": 1,
       "habitatClass": "terrestres",
-      "habitat": "",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "habitat": "Bosques de raíz profunda, terrazas de piedra y cuevas secas de Iwagiri",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 9
     },
     {
       "id": "yugen-14",
@@ -503,8 +575,9 @@
       "region": "yugen",
       "volume": 1,
       "habitatClass": "terrestres",
-      "habitat": "",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "habitat": "Praderas altas y bosques claros de montaña, lejos de asentamientos densos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 10
     },
     {
       "id": "yugen-40",
@@ -513,7 +586,18 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques altos, barrancos húmedos y árboles expuestos a tormentas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 11
+    },
+    {
+      "id": "yugen-42",
+      "name": "Shika del Cedro Ceremonial",
+      "region": "yugen",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cedrales maduros, collados templados, laderas de Hanamori e Iwagiri",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-1.json",
+      "number": 12
     },
     {
       "id": "yugen-38",
@@ -522,7 +606,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Acantilados costeros y barrancos forestales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json",
+      "number": 13
     },
     {
       "id": "yugen-39",
@@ -531,7 +616,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Bosques de bambú, matorrales cálidos y laderas volcánicas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json",
+      "number": 14
     },
     {
       "id": "yugen-41",
@@ -540,7 +626,18 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Estuarios de Shiranui, arrozales abandonados y bordes de manglar templado",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json",
+      "number": 15
+    },
+    {
+      "id": "yugen-43",
+      "name": "Grulla de los Espejos de Hanamori",
+      "region": "yugen",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Llanuras inundables, marismas templadas y bordes de arrozal",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-2.json",
+      "number": 16
     },
     {
       "id": "yugen-23",
@@ -549,7 +646,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos, arrozales inundados, canales y lagunas interiores",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 17
     },
     {
       "id": "yugen-24",
@@ -558,7 +656,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Desembocaduras, estuarios rocosos y ríos profundos del litoral",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 18
     },
     {
       "id": "yugen-25",
@@ -567,7 +666,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Grandes ríos, pozas interiores y fondos blandos de lagunas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 19
     },
     {
       "id": "yugen-26",
@@ -576,7 +676,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos rápidos, arroyos de montaña y desembocaduras con vegetación",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 20
     },
     {
       "id": "yugen-27",
@@ -585,7 +686,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Lagos profundos, brazos fluviales, estuarios y cavernas sumergidas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 21
     },
     {
       "id": "yugen-30",
@@ -594,7 +696,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bahías, canales entre islotes y arrecifes con corrientes moderadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 22
     },
     {
       "id": "yugen-31",
@@ -603,7 +706,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Frentes oceánicos y canales entre islas; apariciones estacionales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 23
     },
     {
       "id": "yugen-32",
@@ -612,7 +716,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Arrecifes, paredes sumergidas y entradas de cuevas costeras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 24
     },
     {
       "id": "yugen-33",
@@ -621,7 +726,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Canales exteriores y fondos oceánicos abruptos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 25
     },
     {
       "id": "yugen-35",
@@ -630,7 +736,28 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Arrecifes rocosos, pozas intermareales y cuevas batidas por olas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 26
+    },
+    {
+      "id": "yugen-44",
+      "name": "Cangrejo de Jade de Shiranui",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas intermareales, arrecifes de basalto, cuevas y estuarios rocosos de Shiranui",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 27
+    },
+    {
+      "id": "yugen-45",
+      "name": "Medusa de las Campanas de Shiranui",
+      "region": "yugen",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Canales insulares, bahías profundas y entradas de estuarios marinos",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/yugen/tomo-3.json",
+      "number": 28
     },
     {
       "id": "norin-01",
@@ -639,7 +766,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Setos de Comarca Esmeralda y lindes de bosques húmedos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 1
     },
     {
       "id": "norin-02",
@@ -648,7 +776,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Campos de cereal y taludes secos de la Gran Llanura",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 2
     },
     {
       "id": "norin-03",
@@ -657,7 +786,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Márgenes de caminos elevados y suelos arcillosos cerca de Molino Blanco",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 3
     },
     {
       "id": "norin-04",
@@ -666,7 +796,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas húmedas y clareos entre huertos de Dulcesidra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 4
     },
     {
       "id": "norin-05",
@@ -675,7 +806,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastos de las colinas interiores y pedregales abiertos de Ennor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 5
     },
     {
       "id": "norin-06",
@@ -684,7 +816,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Canales sombreados, sauces y estanques de los alrededores de Eirae",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 6
     },
     {
       "id": "norin-07",
@@ -693,7 +826,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Suelos sueltos de huertas y depósitos vegetales del valle",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 7
     },
     {
       "id": "norin-08",
@@ -702,7 +836,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Huertos frutales y muros de piedra seca en Dulcesidra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 8
     },
     {
       "id": "norin-09",
@@ -711,7 +846,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosquetes mixtos, claros húmedos y linderos de viñedos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 9
     },
     {
       "id": "norin-10",
@@ -720,7 +856,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Cobertizos, tapias y montones de piedra de Comarca Esmeralda",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 10
     },
     {
       "id": "norin-11",
@@ -729,7 +866,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Arboledas, viñedos y almendros de clima templado",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 11
     },
     {
       "id": "norin-12",
@@ -738,7 +876,28 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bancales de piedra soleados lejos de estuarios inundables",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 12
+    },
+    {
+      "id": "norin-23",
+      "name": "Ratón Espiguero de la Comarca Esmeralda",
+      "region": "norin",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Prados altos, cebadales y setos de Comarca Esmeralda",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 13
+    },
+    {
+      "id": "norin-24",
+      "name": "Castor de los Sauces de Ennor",
+      "region": "norin",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cursos lentos de Gran Llanura y arroyos con sauces de Ennor",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-1.json",
+      "number": 14
     },
     {
       "id": "norin-13",
@@ -747,7 +906,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Campanarios de Molino Blanco y graneros tranquilos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 15
     },
     {
       "id": "norin-14",
@@ -756,7 +916,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Setos abiertos y campos altos próximos a Eirae",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 16
     },
     {
       "id": "norin-15",
@@ -765,7 +926,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Aleros de Dulcesidra, terrazas y canales de los molinos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 17
     },
     {
       "id": "norin-16",
@@ -774,7 +936,28 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Bordes cálidos de canteras y huertos floridos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 18
+    },
+    {
+      "id": "norin-25",
+      "name": "Garza Ceniza de la Bahía de Eirae",
+      "region": "norin",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Estuario de Eirae, praderas inundables y canales mareales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 19
+    },
+    {
+      "id": "norin-26",
+      "name": "Mariposa de Sidra de Dulcesidra",
+      "region": "norin",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Manzanares, setos floridos y praderas de Dulcesidra",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-2.json",
+      "number": 20
     },
     {
       "id": "norin-17",
@@ -783,7 +966,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bajos de la bahía de Media Luna y riberas de salida al mar",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 21
     },
     {
       "id": "norin-18",
@@ -792,7 +976,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Tramos de corriente lenta y canales profundos de los molinos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 22
     },
     {
       "id": "norin-19",
@@ -801,7 +986,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Estuarios salobres y canales conectados a la bahía de Eirae",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 23
     },
     {
       "id": "norin-20",
@@ -810,7 +996,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Lagos someros de la Gran Llanura y canales de remanso",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 24
     },
     {
       "id": "norin-21",
@@ -819,7 +1006,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Canales de riego, márgenes inundados y piedras de cauces templados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 25
     },
     {
       "id": "norin-22",
@@ -828,466 +1016,18 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bajos fluviales y pasos de agua fría de la cuenca nórin",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 26
     },
     {
-      "id": "amarant-01",
-      "name": "Jaguar de la Corteza Negra",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Selva alta de Veridia y umbrías del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-02",
-      "name": "Tapir de las Raíces Rojas",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques inundables próximos a Ris’Veridan",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-03",
-      "name": "Pecarí de la Punta Veneno",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Linderos de manglar y bosques de Punta Veneno",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-04",
-      "name": "Carpincho de los Bajíos",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Orillas de los ríos lentos y claros inundados de Avari",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-05",
-      "name": "Mono Aullador del Dosel",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Copas de los grandes árboles del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-06",
-      "name": "Armadillo de Raíz de Hierro",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Taludes de terra firme y bosques menos inundables",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-07",
-      "name": "Corzo de las Brumas Cálidas",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Claros de bosque y herbazales junto a Loth’Veridan",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-08",
-      "name": "Rana de Corteza Esmeralda",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Troncos húmedos de selva y jardines abandonados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-09",
-      "name": "Víbora de la Hoja Dormida",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Hojarasca y raíces de selva cálida del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-10",
-      "name": "Hormiga de los Puentes de Liana",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Suelos altos y raíces colgantes de Avari",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-11",
-      "name": "Mariposa de Cobre de Alandra",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Claros de floración y riberas soleadas de Alandra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-12",
-      "name": "Culebra Liana de Zytheria",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Dosel bajo y senderos húmedos de Guardia Zytheria",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-13",
-      "name": "Oso Hormiguero de los Estoraques",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Suelos firmes junto a termiteros del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-14",
-      "name": "Tarántula de la Raíz Tinta",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Suelos húmedos bajo raíces huecas de Veridia",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-15",
-      "name": "Escarabajo Coraza de Surkei",
-      "region": "amarant",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Troncos caídos y claros de selva de Punta Veneno",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json"
-    },
-    {
-      "id": "amarant-16",
-      "name": "Águila Harpía de Veridia",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Dosel de grandes árboles y riscos de selva Surkei",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-17",
-      "name": "Guacamayo del Estandarte Rojo",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Copas de árboles frutales y corredores secos del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-18",
-      "name": "Tucán de la Hoja Lunar",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Sotobosque alto y bordes de santuarios Avari",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-19",
-      "name": "Colibrí Lanza de Alandra",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Flores de enredadera y claros junto a Alandra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-20",
-      "name": "Murciélago Frutero de Punta Veneno",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Copas de higueras y cavernas de selva",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-21",
-      "name": "Vencejo del Gran Dosel",
-      "region": "amarant",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Paredes de acantilados y corredores abiertos por la tormenta",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json"
-    },
-    {
-      "id": "amarant-22",
-      "name": "Caimán del Río Negro",
-      "region": "amarant",
+      "id": "norin-27",
+      "name": "Caracol de los Juncales de Molino Blanco",
+      "region": "norin",
       "volume": 3,
       "habitatClass": "acuaticas",
-      "habitat": "Meandros cálidos y playas fangosas del Infierno Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-23",
-      "name": "Pez Diente de Piranha",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Pozas calientes y brazos lentos de ríos Avari",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-24",
-      "name": "Anguila del Trueno Bajo",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Aguas turbias de canales y pantanos interiores",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-25",
-      "name": "Raya de Arcilla del Estuario",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Fondos arenosos de desembocaduras de Punta Veneno",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-26",
-      "name": "Nutria de la Cascada Esmeralda",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Rápidos del Infierno Verde y orillas boscosas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-27",
-      "name": "Ajolote del Pozo Sombrío",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Lagunas subterráneas y pozas sombrías de selva",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "amarant-28",
-      "name": "Bagre de Raíz de Hierro",
-      "region": "amarant",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Fondos profundos y entradas de cuevas fluviales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json"
-    },
-    {
-      "id": "enanos-01",
-      "name": "Cabra Escarpada de Neithem",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Riscos de las Sierras de Neithem",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-02",
-      "name": "Craneopiedra de Rinnos",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Terrazas secas y canteras del Valle de Reddas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-03",
-      "name": "Mula de Pedregal",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Senderos de carga entre Reddas y Vruhm",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-04",
-      "name": "Marmota de Vorhel",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas rocosas sobre los pasos de Vorhel",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-05",
-      "name": "Armiño de Dhalgrim",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Neveros y matorrales protegidos de Dhalgrim",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-06",
-      "name": "Zorro del Carbón",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Linderos de túneles y valles fríos de Las Rocas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-07",
-      "name": "Salamandra de Piedra Seca",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Galerías húmedas de las montañas y grietas fuera del agua",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-08",
-      "name": "Escarabajo de la Veta de Cobre",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Cavidades minerales y madera de entibación vieja",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-09",
-      "name": "Araña del Filón",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Grietas secas y galerías poco transitadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-10",
-      "name": "Serpiente de Basalto",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Laderas calentadas por el sol y galerías templadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-11",
-      "name": "Glotón de la Sierra Gris",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Bosques subalpinos y pasos montañosos entre Neithem y Reddas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-12",
-      "name": "Rata de la Mina Vieja",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Túneles abandonados y almacenes de grano de Kargast",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-13",
-      "name": "Carnero de Dürnag",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Praderas frías próximas a minas de Dürnag",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-14",
-      "name": "Escarabajo Martillo de Rhoslekk",
-      "region": "enanos",
-      "volume": 1,
-      "habitatClass": "terrestres",
-      "habitat": "Madera vieja y depósitos húmedos de las minas de Rhoslekk",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json"
-    },
-    {
-      "id": "enanos-15",
-      "name": "Buitre del Valle de Reddas",
-      "region": "enanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Riscos elevados sobre el valle fértil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json"
-    },
-    {
-      "id": "enanos-16",
-      "name": "Vencejo de Las Rocas",
-      "region": "enanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Paredes abruptas de Vruhm y Vallepiedra",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json"
-    },
-    {
-      "id": "enanos-17",
-      "name": "Murciélago de las Galerías de Dürnag",
-      "region": "enanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Cavernas húmedas con entradas ventiladas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json"
-    },
-    {
-      "id": "enanos-18",
-      "name": "Cuervo de Rhoslekk",
-      "region": "enanos",
-      "volume": 2,
-      "habitatClass": "aereas",
-      "habitat": "Roquedos y torres mineras de Rhoslekk",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json"
-    },
-    {
-      "id": "enanos-19",
-      "name": "Trucha del Valle de Reddas",
-      "region": "enanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Ríos fríos de Reddas y pozas de deshielo",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
-    },
-    {
-      "id": "enanos-20",
-      "name": "Pez Ciego de Dürnag",
-      "region": "enanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Manantiales y lagos subterráneos de Dürnag",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
-    },
-    {
-      "id": "enanos-21",
-      "name": "Cangrejo del Manantial Vorhel",
-      "region": "enanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Agua mineral de pozas y canales de Las Rocas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
-    },
-    {
-      "id": "enanos-22",
-      "name": "Anguila de la Veta Azul",
-      "region": "enanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Corrientes subterráneas conectadas al Valle de Reddas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
-    },
-    {
-      "id": "enanos-23",
-      "name": "Tritón del Lago de Piedra",
-      "region": "enanos",
-      "volume": 3,
-      "habitatClass": "acuaticas",
-      "habitat": "Lagos sombríos bajo cavernas ventiladas de Kargast",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json"
+      "habitat": "Remansos, pozas y acequias de Molino Blanco",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/norin/tomo-3.json",
+      "number": 27
     },
     {
       "id": "elfos-01",
@@ -1296,7 +1036,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques de Aurelith y árboles antiguos de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 1
     },
     {
       "id": "elfos-02",
@@ -1305,7 +1046,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas despejadas y setos de Galanor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 2
     },
     {
       "id": "elfos-03",
@@ -1314,7 +1056,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Jardines antiguos, colinas y valles resguardados de la capital",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 3
     },
     {
       "id": "elfos-04",
@@ -1323,7 +1066,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales maduros y copas conectadas por lianas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 4
     },
     {
       "id": "elfos-05",
@@ -1332,7 +1076,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Mesetas arboladas y borde de los caminos de Elorian",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 5
     },
     {
       "id": "elfos-06",
@@ -1341,7 +1086,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Piedemontes rocosos y praderas alpinas de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 6
     },
     {
       "id": "elfos-07",
@@ -1350,7 +1096,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques altos y collados de la Meseta de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 7
     },
     {
       "id": "elfos-08",
@@ -1359,7 +1106,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques de haya al pie de Galanor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 8
     },
     {
       "id": "elfos-09",
@@ -1368,7 +1116,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Valles frescos próximos a Inlyria",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 9
     },
     {
       "id": "elfos-10",
@@ -1377,7 +1126,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Taludes secos y terrazas soleadas de Fallenor",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 10
     },
     {
       "id": "elfos-11",
@@ -1386,7 +1136,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Ribazos boscosos y llanos remotos del valle de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 11
     },
     {
       "id": "elfos-12",
@@ -1395,7 +1146,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Suelos húmedos de jardines protegidos y robledales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 12
     },
     {
       "id": "elfos-13",
@@ -1404,7 +1156,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Laderas bajas de Galathir y prados con rocío matinal",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 13
     },
     {
       "id": "elfos-14",
@@ -1413,7 +1166,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques ribereños y jardines no habitados de Sylvanis",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 14
     },
     {
       "id": "elfos-26",
@@ -1422,7 +1176,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Repisas de la Meseta de Fallenor y laderas próximas a Salones Dorados",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 15
     },
     {
       "id": "elfos-27",
@@ -1431,7 +1186,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pinares fríos y neveros periféricos de Inlyria",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 16
     },
     {
       "id": "elfos-28",
@@ -1440,7 +1196,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastos pedregosos entre Galanor y las cumbres septentrionales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 17
     },
     {
       "id": "elfos-29",
@@ -1449,7 +1206,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Taludes de arroyos de Sylvanis y márgenes del valle de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 18
     },
     {
       "id": "elfos-30",
@@ -1458,7 +1216,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales de Aurelith y árboles antiguos de Elorian",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 19
     },
     {
       "id": "elfos-31",
@@ -1467,7 +1226,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques bajos y roquedos de Galathir",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 20
     },
     {
       "id": "elfos-32",
@@ -1476,7 +1236,18 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Árboles muertos de los bosques custodios de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 21
+    },
+    {
+      "id": "elfos-39",
+      "name": "Topillo de los Helechos de Aurelith",
+      "region": "elfos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Helechales húmedos, claros de robledal y márgenes de Aurelith",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-1.json",
+      "number": 22
     },
     {
       "id": "elfos-15",
@@ -1485,7 +1256,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Riscos abiertos que dominan las praderas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 23
     },
     {
       "id": "elfos-16",
@@ -1494,7 +1266,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Torres altas y acantilados cercanos a Rhori’len",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 24
     },
     {
       "id": "elfos-17",
@@ -1503,7 +1276,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Bosques viejos y edificios abandonados de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 25
     },
     {
       "id": "elfos-18",
@@ -1512,7 +1286,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Jardines y praderas floridas de Aurelith",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 26
     },
     {
       "id": "elfos-19",
@@ -1521,7 +1296,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Bosques húmedos de baja altura próximos a archivos de Isilme",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 27
     },
     {
       "id": "elfos-33",
@@ -1530,7 +1306,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Galerías forestales y pasos sobre los ríos de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 28
     },
     {
       "id": "elfos-34",
@@ -1539,7 +1316,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Canales limpios y orillas escarpadas de Er’yelia",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 29
     },
     {
       "id": "elfos-35",
@@ -1548,7 +1326,18 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Claros floridos y jardines sombreados de Sylvanis",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 30
+    },
+    {
+      "id": "elfos-40",
+      "name": "Murciélago de la Vidriera de Ithar’iamil",
+      "region": "elfos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Arbolado viejo, arcos de piedra y ruinas ventiladas de Ithar’iamil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-2.json",
+      "number": 31
     },
     {
       "id": "elfos-20",
@@ -1557,7 +1346,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Arroyos helados de montaña y surgencias de grava",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 32
     },
     {
       "id": "elfos-21",
@@ -1566,7 +1356,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos boscosos y lagunas interiores del valle",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 33
     },
     {
       "id": "elfos-22",
@@ -1575,7 +1366,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Cauces profundos y estuarios de Ithar’iamil",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 34
     },
     {
       "id": "elfos-23",
@@ -1584,7 +1376,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Afluentes bajo grandes árboles y cuevas inundadas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 35
     },
     {
       "id": "elfos-24",
@@ -1593,7 +1386,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Pozas frías bajo cascadas sombreadas de Elorian",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 36
     },
     {
       "id": "elfos-25",
@@ -1602,7 +1396,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bajos de grava y pilares sumergidos de los caminos fluviales",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 37
     },
     {
       "id": "elfos-36",
@@ -1611,7 +1406,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Estanques conectados a arroyos de los jardines de Aurelith",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 38
     },
     {
       "id": "elfos-37",
@@ -1620,7 +1416,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bajos salobres y piedras de Bahía Calad",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 39
     },
     {
       "id": "elfos-38",
@@ -1629,7 +1426,328 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Lagunas boscosas y pozas de agua limpia cerca de Baelwyn",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 40
+    },
+    {
+      "id": "elfos-41",
+      "name": "Lamprea de los Saltos de Eledhyn",
+      "region": "elfos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos de grava y saltos moderados de Eledhyn",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/elfos/tomo-3.json",
+      "number": 41
+    },
+    {
+      "id": "amarant-01",
+      "name": "Jaguar de la Corteza Negra",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Selva alta de Veridia y umbrías del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 1
+    },
+    {
+      "id": "amarant-02",
+      "name": "Tapir de las Raíces Rojas",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques inundables próximos a Ris’Veridan",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 2
+    },
+    {
+      "id": "amarant-03",
+      "name": "Pecarí de la Punta Veneno",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Linderos de manglar y bosques de Punta Veneno",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 3
+    },
+    {
+      "id": "amarant-04",
+      "name": "Carpincho de los Bajíos",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Orillas de los ríos lentos y claros inundados de Avari",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 4
+    },
+    {
+      "id": "amarant-05",
+      "name": "Mono Aullador del Dosel",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Copas de los grandes árboles del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 5
+    },
+    {
+      "id": "amarant-06",
+      "name": "Armadillo de Raíz de Hierro",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Taludes de terra firme y bosques menos inundables",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 6
+    },
+    {
+      "id": "amarant-07",
+      "name": "Corzo de las Brumas Cálidas",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Claros de bosque y herbazales junto a Loth’Veridan",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 7
+    },
+    {
+      "id": "amarant-08",
+      "name": "Rana de Corteza Esmeralda",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Troncos húmedos de selva y jardines abandonados",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 8
+    },
+    {
+      "id": "amarant-09",
+      "name": "Víbora de la Hoja Dormida",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Hojarasca y raíces de selva cálida del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 9
+    },
+    {
+      "id": "amarant-10",
+      "name": "Hormiga de los Puentes de Liana",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelos altos y raíces colgantes de Avari",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 10
+    },
+    {
+      "id": "amarant-11",
+      "name": "Mariposa de Cobre de Alandra",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Claros de floración y riberas soleadas de Alandra",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 11
+    },
+    {
+      "id": "amarant-12",
+      "name": "Culebra Liana de Zytheria",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Dosel bajo y senderos húmedos de Guardia Zytheria",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 12
+    },
+    {
+      "id": "amarant-13",
+      "name": "Oso Hormiguero de los Estoraques",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelos firmes junto a termiteros del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 13
+    },
+    {
+      "id": "amarant-14",
+      "name": "Tarántula de la Raíz Tinta",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Suelos húmedos bajo raíces huecas de Veridia",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 14
+    },
+    {
+      "id": "amarant-15",
+      "name": "Escarabajo Coraza de Surkei",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Troncos caídos y claros de selva de Punta Veneno",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 15
+    },
+    {
+      "id": "amarant-29",
+      "name": "Pangolín del Infierno Verde",
+      "region": "amarant",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Sotobosques maduros, laderas lluviosas y franjas secas del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-1.json",
+      "number": 16
+    },
+    {
+      "id": "amarant-16",
+      "name": "Águila Harpía de Veridia",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Dosel de grandes árboles y riscos de selva Surkei",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 17
+    },
+    {
+      "id": "amarant-17",
+      "name": "Guacamayo del Estandarte Rojo",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Copas de árboles frutales y corredores secos del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 18
+    },
+    {
+      "id": "amarant-18",
+      "name": "Tucán de la Hoja Lunar",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Sotobosque alto y bordes de santuarios Avari",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 19
+    },
+    {
+      "id": "amarant-19",
+      "name": "Colibrí Lanza de Alandra",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Flores de enredadera y claros junto a Alandra",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 20
+    },
+    {
+      "id": "amarant-20",
+      "name": "Murciélago Frutero de Punta Veneno",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Copas de higueras y cavernas de selva",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 21
+    },
+    {
+      "id": "amarant-21",
+      "name": "Vencejo del Gran Dosel",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Paredes de acantilados y corredores abiertos por la tormenta",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 22
+    },
+    {
+      "id": "amarant-30",
+      "name": "Cigarra Tambor del Gran Dosel",
+      "region": "amarant",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Dosel de selva húmeda, bosques ribereños y laderas del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-2.json",
+      "number": 23
+    },
+    {
+      "id": "amarant-22",
+      "name": "Caimán del Río Negro",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Meandros cálidos y playas fangosas del Infierno Verde",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 24
+    },
+    {
+      "id": "amarant-23",
+      "name": "Pez Diente de Piranha",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas calientes y brazos lentos de ríos Avari",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 25
+    },
+    {
+      "id": "amarant-24",
+      "name": "Anguila del Trueno Bajo",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Aguas turbias de canales y pantanos interiores",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 26
+    },
+    {
+      "id": "amarant-25",
+      "name": "Raya de Arcilla del Estuario",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Fondos arenosos de desembocaduras de Punta Veneno",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 27
+    },
+    {
+      "id": "amarant-26",
+      "name": "Nutria de la Cascada Esmeralda",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Rápidos del Infierno Verde y orillas boscosas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 28
+    },
+    {
+      "id": "amarant-27",
+      "name": "Ajolote del Pozo Sombrío",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagunas subterráneas y pozas sombrías de selva",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 29
+    },
+    {
+      "id": "amarant-28",
+      "name": "Bagre de Raíz de Hierro",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Fondos profundos y entradas de cuevas fluviales",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 30
+    },
+    {
+      "id": "amarant-31",
+      "name": "Cangrejo Violinista de Surkei",
+      "region": "amarant",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Estuarios de Punta Veneno, manglares y bancos limosos de Surkei",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/amarant/tomo-3.json",
+      "number": 31
     },
     {
       "id": "humanos-01",
@@ -1638,7 +1756,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas abiertas del río Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 1
     },
     {
       "id": "humanos-02",
@@ -1647,7 +1766,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastizales y cuadras de Archlond",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 2
     },
     {
       "id": "humanos-03",
@@ -1656,7 +1776,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosque Lluvioso y claros de Nyde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 3
     },
     {
       "id": "humanos-04",
@@ -1665,7 +1786,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas marginales y estepas del Ducado de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 4
     },
     {
       "id": "humanos-05",
@@ -1674,7 +1796,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Parques boscosos y jardines de los alrededores de Alto Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 5
     },
     {
       "id": "humanos-06",
@@ -1683,7 +1806,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastos fríos de Liff y Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 6
     },
     {
       "id": "humanos-07",
@@ -1692,7 +1816,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Laderas de alta montaña y canteras de Bosqueniebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 7
     },
     {
       "id": "humanos-08",
@@ -1701,7 +1826,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Caminos interiores entre fortalezas y aldeas de Ávalon",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 8
     },
     {
       "id": "humanos-09",
@@ -1710,7 +1836,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Brezales abiertos del interior humano",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 9
     },
     {
       "id": "humanos-10",
@@ -1719,7 +1846,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales lluviosos y suelos blandos del Ducado de Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 10
     },
     {
       "id": "humanos-11",
@@ -1728,7 +1856,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosqueniebla y claros de coníferas",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 11
     },
     {
       "id": "humanos-12",
@@ -1737,7 +1866,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas marginales fuera de los campos del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 12
     },
     {
       "id": "humanos-13",
@@ -1746,7 +1876,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Colinas cultivadas de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 13
     },
     {
       "id": "humanos-14",
@@ -1755,7 +1886,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Farallones ventosos y pastos de Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 14
     },
     {
       "id": "humanos-15",
@@ -1764,7 +1896,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques cubiertos de niebla cerca de Colinabruma",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 15
     },
     {
       "id": "humanos-16",
@@ -1773,7 +1906,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Suelo húmedo del bosque junto a Alto Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 16
     },
     {
       "id": "humanos-17",
@@ -1782,7 +1916,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Campos, setos y viejos muros del Ducado de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 17
     },
     {
       "id": "humanos-18",
@@ -1791,7 +1926,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Rocas tibias y muros de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 18
     },
     {
       "id": "humanos-19",
@@ -1800,7 +1936,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Laderas secas por encima de las riberas del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 19
     },
     {
       "id": "humanos-20",
@@ -1809,7 +1946,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Matorrales forestales de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 20
     },
     {
       "id": "humanos-37",
@@ -1818,7 +1956,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Saucedales del tramo bajo del Reeve, cerca de Belluart",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 21
     },
     {
       "id": "humanos-38",
@@ -1827,7 +1966,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastizales secos y claros cerealistas de Atanner",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 22
     },
     {
       "id": "humanos-39",
@@ -1836,7 +1976,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques ventosos de la Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 23
     },
     {
       "id": "humanos-40",
@@ -1845,7 +1986,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Humedales interiores y pastos inundables del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 24
     },
     {
       "id": "humanos-41",
@@ -1854,7 +1996,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pedregales soleados por encima de Engerlass",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 25
     },
     {
       "id": "humanos-42",
@@ -1863,7 +2006,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastizales de orilla y pequeñas islas fluviales del bosque lluvioso de Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 26
     },
     {
       "id": "humanos-43",
@@ -1872,7 +2016,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Cultivos escalonados y cercas de piedra de Kyder",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 27
     },
     {
       "id": "humanos-44",
@@ -1881,7 +2026,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Pastos abiertos y bosque de niebla periférico de Lothom",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 28
     },
     {
       "id": "humanos-45",
@@ -1890,7 +2036,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Laderas pedregosas alrededor del Fuerte Nurtac",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 29
     },
     {
       "id": "humanos-46",
@@ -1899,7 +2046,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Colinas interiores y pastos altos de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 30
     },
     {
       "id": "humanos-47",
@@ -1908,7 +2056,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Valles abiertos y brezales costeros de la Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 31
     },
     {
       "id": "humanos-48",
@@ -1917,7 +2066,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robles viejos y setos frutales del Ducado de Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 32
     },
     {
       "id": "humanos-49",
@@ -1926,7 +2076,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Terrazas herbosas y campos altos de Decamino",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 33
     },
     {
       "id": "humanos-50",
@@ -1935,7 +2086,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Robledales cerrados y pequeñas gargantas próximas a Alto Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 34
     },
     {
       "id": "humanos-51",
@@ -1944,7 +2096,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Bosques de altura en los confines septentrionales de Ávalon",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 35
     },
     {
       "id": "humanos-52",
@@ -1953,7 +2106,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Hayedos fríos y abedules de Engerfrost",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 36
     },
     {
       "id": "humanos-53",
@@ -1962,7 +2116,8 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Suelos húmedos, hojarasca y charcas temporales de Colinabruma",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 37
     },
     {
       "id": "humanos-54",
@@ -1971,7 +2126,38 @@
       "volume": 1,
       "habitatClass": "terrestres",
       "habitat": "Praderas aluviales y suelo blando del alto valle del Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 38
+    },
+    {
+      "id": "humanos-66",
+      "name": "Oso Pardo de las Laderas de Engerfrost",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Hayedos fríos, barrancos y laderas de Engerfrost",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 39
+    },
+    {
+      "id": "humanos-67",
+      "name": "Castor de los Meandros del Hylain",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Saucedales y afluentes lentos del Hylain",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 40
+    },
+    {
+      "id": "humanos-68",
+      "name": "Ratón Campesino de los Graneros de Kyder",
+      "region": "humanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Graneros, setos y terrazas cerealistas de Kyder",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-1.json",
+      "number": 41
     },
     {
       "id": "humanos-21",
@@ -1980,7 +2166,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Llanuras inundables del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 42
     },
     {
       "id": "humanos-22",
@@ -1989,7 +2176,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Montes volcánicos de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 43
     },
     {
       "id": "humanos-23",
@@ -1998,7 +2186,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Árboles altos y acantilados envueltos en niebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 44
     },
     {
       "id": "humanos-24",
@@ -2007,7 +2196,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Campos de trigo y laderas abiertas de las Llanuras",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 45
     },
     {
       "id": "humanos-25",
@@ -2016,7 +2206,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Graneros de Reeve y ruinas cerca del Colegio de Bardos",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 46
     },
     {
       "id": "humanos-26",
@@ -2025,7 +2216,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Acantilados de Isla Negra y costa de Bosqueniebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 47
     },
     {
       "id": "humanos-27",
@@ -2034,7 +2226,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Muelles y pueblos de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 48
     },
     {
       "id": "humanos-55",
@@ -2043,7 +2236,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Árboles altos y orillas del Lago Verde junto a Villalago",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 49
     },
     {
       "id": "humanos-56",
@@ -2052,7 +2246,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Campos y murallas periféricas de Fortaleza del Alba",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 50
     },
     {
       "id": "humanos-57",
@@ -2061,7 +2256,8 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Viñedos cálidos, pastizales y huertas de Decamino",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 51
     },
     {
       "id": "humanos-58",
@@ -2070,7 +2266,38 @@
       "volume": 2,
       "habitatClass": "aereas",
       "habitat": "Farallones marítimos de Isla Negra y el Estrecho Brumoso",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 52
+    },
+    {
+      "id": "humanos-69",
+      "name": "Flamenco de las Salinas de Zafiro",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Lagunas costeras y salinas someras de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 53
+    },
+    {
+      "id": "humanos-70",
+      "name": "Alcatraz del Estrecho Brumoso",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Acantilados y aguas productivas del Estrecho Brumoso",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 54
+    },
+    {
+      "id": "humanos-71",
+      "name": "Murciélago de las Torres de Archlond",
+      "region": "humanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Torres antiguas, puentes y arboledas de Archlond",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-2.json",
+      "number": 55
     },
     {
       "id": "humanos-28",
@@ -2079,7 +2306,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Afluentes fríos del río Reeve",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 56
     },
     {
       "id": "humanos-29",
@@ -2088,7 +2316,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ríos que comunican con Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 57
     },
     {
       "id": "humanos-30",
@@ -2097,7 +2326,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Cauces lentos y tramo bajo del Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 58
     },
     {
       "id": "humanos-31",
@@ -2106,7 +2336,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Ensenadas quietas y canales del Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 59
     },
     {
       "id": "humanos-32",
@@ -2115,7 +2346,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Estuario profundo y grandes ríos de Ávalon",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 60
     },
     {
       "id": "humanos-33",
@@ -2124,7 +2356,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Canales salobres y costas de Puerto de la Luna",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 61
     },
     {
       "id": "humanos-34",
@@ -2133,7 +2366,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Arrecifes rocosos y paredes sumergidas de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 62
     },
     {
       "id": "humanos-35",
@@ -2142,7 +2376,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Aguas abiertas y rutas costeras de Isla Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 63
     },
     {
       "id": "humanos-36",
@@ -2151,7 +2386,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Pozas intermareales y piedras de la costa sur de Zafiro",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 64
     },
     {
       "id": "humanos-59",
@@ -2160,7 +2396,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Canales oceánicos profundos entre Isla Negra y la Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 65
     },
     {
       "id": "humanos-60",
@@ -2169,7 +2406,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Aguas frías y profundas al este de Bosqueniebla",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 66
     },
     {
       "id": "humanos-61",
@@ -2178,7 +2416,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Rocas y bancos costeros de la Isla de la Reina",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 67
     },
     {
       "id": "humanos-62",
@@ -2187,7 +2426,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Bajíos de vegetación y aguas medias del Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 68
     },
     {
       "id": "humanos-63",
@@ -2196,7 +2436,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Pozas profundas y canales laterales del Río Hylain",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 69
     },
     {
       "id": "humanos-64",
@@ -2205,7 +2446,8 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Grietas del intermareal y dársenas exteriores de Puerto Volker",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 70
     },
     {
       "id": "humanos-65",
@@ -2214,7 +2456,328 @@
       "volume": 3,
       "habitatClass": "acuaticas",
       "habitat": "Pozas profundas y márgenes vegetadas del Lago Verde",
-      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json"
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 71
+    },
+    {
+      "id": "humanos-72",
+      "name": "Sardina Plateada del Estrecho Brumoso",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Cardúmenes del Estrecho Brumoso y mar abierto próximo",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 72
+    },
+    {
+      "id": "humanos-73",
+      "name": "Morena de los Arrecifes de Zafiro",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Cuevas litorales y arrecifes rocosos de Isla Zafiro",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 73
+    },
+    {
+      "id": "humanos-74",
+      "name": "Cangrejo Nadador de Puerto del Sol",
+      "region": "humanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Bahías arenosas, praderas marinas y estuarios de Puerto del Sol",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/humanos/tomo-3.json",
+      "number": 74
+    },
+    {
+      "id": "enanos-01",
+      "name": "Cabra Escarpada de Neithem",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Riscos de las Sierras de Neithem",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 1
+    },
+    {
+      "id": "enanos-02",
+      "name": "Craneopiedra de Rinnos",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Terrazas secas y canteras del Valle de Reddas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 2
+    },
+    {
+      "id": "enanos-03",
+      "name": "Mula de Pedregal",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Senderos de carga entre Reddas y Vruhm",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 3
+    },
+    {
+      "id": "enanos-04",
+      "name": "Marmota de Vorhel",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas rocosas sobre los pasos de Vorhel",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 4
+    },
+    {
+      "id": "enanos-05",
+      "name": "Armiño de Dhalgrim",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Neveros y matorrales protegidos de Dhalgrim",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 5
+    },
+    {
+      "id": "enanos-06",
+      "name": "Zorro del Carbón",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Linderos de túneles y valles fríos de Las Rocas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 6
+    },
+    {
+      "id": "enanos-07",
+      "name": "Salamandra de Piedra Seca",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Galerías húmedas de las montañas y grietas fuera del agua",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 7
+    },
+    {
+      "id": "enanos-08",
+      "name": "Escarabajo de la Veta de Cobre",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Cavidades minerales y madera de entibación vieja",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 8
+    },
+    {
+      "id": "enanos-09",
+      "name": "Araña del Filón",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Grietas secas y galerías poco transitadas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 9
+    },
+    {
+      "id": "enanos-10",
+      "name": "Serpiente de Basalto",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Laderas calentadas por el sol y galerías templadas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 10
+    },
+    {
+      "id": "enanos-11",
+      "name": "Glotón de la Sierra Gris",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Bosques subalpinos y pasos montañosos entre Neithem y Reddas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 11
+    },
+    {
+      "id": "enanos-12",
+      "name": "Rata de la Mina Vieja",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Túneles abandonados y almacenes de grano de Kargast",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 12
+    },
+    {
+      "id": "enanos-13",
+      "name": "Carnero de Dürnag",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Praderas frías próximas a minas de Dürnag",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 13
+    },
+    {
+      "id": "enanos-14",
+      "name": "Escarabajo Martillo de Rhoslekk",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Madera vieja y depósitos húmedos de las minas de Rhoslekk",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 14
+    },
+    {
+      "id": "enanos-24",
+      "name": "Liebre del Pedregal de Neithem",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Pedregales, prados subalpinos y collados de Neithem",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 15
+    },
+    {
+      "id": "enanos-25",
+      "name": "Topillo de la Grieta de Vorhel",
+      "region": "enanos",
+      "volume": 1,
+      "habitatClass": "terrestres",
+      "habitat": "Grietas abiertas, escombreras antiguas y matas de Vorhel",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-1.json",
+      "number": 16
+    },
+    {
+      "id": "enanos-15",
+      "name": "Buitre del Valle de Reddas",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Riscos elevados sobre el valle fértil",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 17
+    },
+    {
+      "id": "enanos-16",
+      "name": "Vencejo de Las Rocas",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Paredes abruptas de Vruhm y Vallepiedra",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 18
+    },
+    {
+      "id": "enanos-17",
+      "name": "Murciélago de las Galerías de Dürnag",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Cavernas húmedas con entradas ventiladas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 19
+    },
+    {
+      "id": "enanos-18",
+      "name": "Cuervo de Rhoslekk",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Roquedos y torres mineras de Rhoslekk",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 20
+    },
+    {
+      "id": "enanos-26",
+      "name": "Lechuza de los Umbrales de Neithem",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Torres, cornisas y umbrales de Neithem",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 21
+    },
+    {
+      "id": "enanos-27",
+      "name": "Polilla de la Escoria de Rhoslekk",
+      "region": "enanos",
+      "volume": 2,
+      "habitatClass": "aereas",
+      "habitat": "Laderas de escoria, matorrales y galerías ventiladas de Rhoslekk",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-2.json",
+      "number": 22
+    },
+    {
+      "id": "enanos-19",
+      "name": "Trucha del Valle de Reddas",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Ríos fríos de Reddas y pozas de deshielo",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 23
+    },
+    {
+      "id": "enanos-20",
+      "name": "Pez Ciego de Dürnag",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Manantiales y lagos subterráneos de Dürnag",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 24
+    },
+    {
+      "id": "enanos-21",
+      "name": "Cangrejo del Manantial Vorhel",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Agua mineral de pozas y canales de Las Rocas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 25
+    },
+    {
+      "id": "enanos-22",
+      "name": "Anguila de la Veta Azul",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Corrientes subterráneas conectadas al Valle de Reddas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 26
+    },
+    {
+      "id": "enanos-23",
+      "name": "Tritón del Lago de Piedra",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Lagos sombríos bajo cavernas ventiladas de Kargast",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 27
+    },
+    {
+      "id": "enanos-28",
+      "name": "Caracol de los Minerales de Dürnag",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Pozas calcáreas y canales subterráneos ventilados de Dürnag",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 28
+    },
+    {
+      "id": "enanos-29",
+      "name": "Barbo de los Remansos de Reddas",
+      "region": "enanos",
+      "volume": 3,
+      "habitatClass": "acuaticas",
+      "habitat": "Remansos y tramos medios de los ríos del Valle de Reddas",
+      "source": "https://github.com/Morpheus-Eko/aeternalis/blob/main/data/bestiario/enanos/tomo-3.json",
+      "number": 29
     }
   ]
 }
