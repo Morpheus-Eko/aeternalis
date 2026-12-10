@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.12';
+  var RELEASE='1.10.14';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -96,6 +96,20 @@
     root:'#aeternalis-atlas',
     guard:function(){return !!window.__AETERNALIS_EXTERNAL_LOADING__||!!window.__AE_ATLAS_LEAFLET_DEBUG__||!!doc.querySelector('#aeternalis-atlas[data-ae-leaf-ready="1"]');},
     start:function(){return js('foroactivo/SUPERMAPA_CARGADOR_PARA_FOROACTIVO.js','ae-master-atlas-loader','1.1.1');}
+  };
+  modules.cuadernos={
+    root:'#ae-cuadernos',
+    guard:function(){return !!window.AeternalisCuadernos;},
+    start:function(){return withStyles('css/cuadernos-explorador.css','ae-cuadernos-css','js/explorador/cuadernos.js','ae-cuadernos-js','54');}
+  };
+  modules.cuadernosFichas={
+    root:'.aex-ficha',
+    start:function(){return css('css/cuadernos-explorador.css','ae-cuadernos-css','54');}
+  };
+  modules.cuadernosEnlaces={
+    root:'#aeb-bestiary, #ae-codice-salud, #ae-folio-registro, #ae-biblioteca-app, #aet-biblioteca',
+    guard:function(){return !!window.AeternalisCuadernosEnlaces;},
+    start:function(){return js('js/explorador/enlaces.js','ae-cuadernos-enlaces-js','54');}
   };
   modules.bestiario={
     root:'#aeb-bestiary',

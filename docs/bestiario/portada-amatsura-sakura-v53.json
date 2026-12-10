@@ -1,0 +1,14 @@
+{
+  "version": "v53",
+  "date": "2026-12-10",
+  "tool": "image_gen.imagegen",
+  "source": "assets/bestiario/yugen/portada-simbolo-v52.webp",
+  "output": "assets/bestiario/yugen/portada-simbolo-v53-sakura.webp",
+  "prompt": "Use case: precise-object-edit.\nAsset type: existing medieval fantasy bestiary binding cover for Amatsura / Yūgen, portrait 2:3.\nInput image 1 is the EDIT TARGET, not merely style reference.\nChange ONLY the leather color palette from the existing dark indigo-blue to a clear, elegant CHERRY BLOSSOM SAKURA ROSE. The overall large leather surface must read immediately as dusty blush pink / old rose / pale sakura petals, gently weathered rather than neon; keep material grain, embossed floral branches, engraving, age and volume. Use deeper muted rose for recesses and warm pale petal highlights, no remaining dominant navy blue. Preserve the original burgundy lacquer and antique bronze/gold of the metalwork so the fox emblem contrasts beautifully.\nStrict invariants: preserve the EXACT composition, fox head and intertwined flowing tails emblem, central green-grey stone, circular metalwork, original blossom branches, waves, corners, book edges, proportions, lighting direction and detailing. Do not redesign the emblem; do not add elements, animals or flowers. Book fills the image as in target. Original intricate high quality fantasy craftsmanship, no flat fill.\nText: NONE. No title, no letters, no numbers, no words, no typography.\nOutput: same 1024x1536 portrait composition, opaque background.",
+  "palette": "rosa sakura, pétalo, rosa antiguo, bronce y laca burdeos",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "changes": "Cambio de color del cuero conservando la composición y los relieves originales."
+}

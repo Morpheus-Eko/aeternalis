@@ -1,0 +1,4885 @@
+{
+  "schema": "aeternalis-decoracion-v1",
+  "revision": "2026-12-10-decoracion-integrada-v53",
+  "titulo": "Archivo decorativo de Aeternalis",
+  "baseUrl": "https://morpheus-eko.github.io/aeternalis/",
+  "descripcion": "Imágenes aportadas para ambientación del foro, libros, objetos y referencias de simbología.",
+  "totales": {
+    "archivosRecibidos": 56,
+    "originales": 55,
+    "disenos": 54,
+    "duplicadosExactos": 1,
+    "variantes": 1,
+    "laminas": 5,
+    "vistasIndividuales": 72,
+    "glifosConCorrespondencia": 53,
+    "pesoBytesOriginales": 22397587
+  },
+  "totalesPorCategoria": {
+    "escenas": 9,
+    "glifos": 4,
+    "joyas": 12,
+    "libros": 12,
+    "mapas": 2,
+    "objetos": 16
+  },
+  "criterios": [
+    "Originales conservados sin conversión, recorte ni eliminación de marcas.",
+    "Los duplicados exactos comparten recurso; se conservan todos los nombres de entrega.",
+    "Las vistas individuales son encuadres HTML/CSS del original, sin archivos raster derivados.",
+    "Títulos y usos son descriptivos. Las imágenes no fijan filiaciones, poderes ni lenguas canónicas.",
+    "Las equivalencias de glifos proceden de sus etiquetas impresas; las glosas españolas traducen esas etiquetas.",
+    "La flora y las criaturas del lote posterior se consultan en los Cuadernos del explorador."
+  ],
+  "recursos": [
+    {
+      "id": "dec-001",
+      "nombre": "Cubierta oscura con ojo, raíces y calaveras",
+      "categoria": "libros",
+      "descripcion": "Cubierta de aspecto antiguo con un gran ojo central, relieves de raíces, pequeñas calaveras, estrellas geométricas y signos ornamentales.",
+      "motivos": [
+        "libro",
+        "cubierta",
+        "ojo",
+        "calaveras",
+        "raíces",
+        "estrellas",
+        "inscripciones"
+      ],
+      "paleta": [
+        "negro",
+        "marrón",
+        "dorado envejecido"
+      ],
+      "ruta": "assets/decoracion/libros/dec-001-cubierta-ojo-raices-calaveras.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-001-cubierta-ojo-raices-calaveras.webp",
+      "dimensiones": [
+        1080,
+        1080
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 113066,
+      "sha256": "bb121197eb6f7e870ee8c5971bbd564b666ec060cb946d23137e82068766430a",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052341).webp",
+          "sha256": "bb121197eb6f7e870ee8c5971bbd564b666ec060cb946d23137e82068766430a",
+          "peso_bytes": 113066
+        }
+      ],
+      "procedencia": "La imagen contiene inscripciones ornamentales que no se transcriben como un texto legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-001"
+    },
+    {
+      "id": "dec-002",
+      "nombre": "Lámina de cuatro portadas con mariposas y polillas",
+      "categoria": "libros",
+      "descripcion": "Cuatro diseños de cubiertas de libro, presentados en una cuadrícula de dos por dos, con insectos alados y ornamentación vegetal en relieve.",
+      "motivos": [
+        "libros",
+        "portadas",
+        "mariposas",
+        "polillas",
+        "hojas",
+        "filigrana"
+      ],
+      "paleta": [
+        "negro",
+        "azul oscuro",
+        "dorado"
+      ],
+      "ruta": "assets/decoracion/libros/dec-002-cuatro-portadas-mariposas-polillas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-002-cuatro-portadas-mariposas-polillas.webp",
+      "dimensiones": [
+        853,
+        1280
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 113104,
+      "sha256": "9e1858540d2b44e20f91ca29c01ac2b078b955397966a7979a554f26aa2ae52a",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052346).webp",
+          "sha256": "9e1858540d2b44e20f91ca29c01ac2b078b955397966a7979a554f26aa2ae52a",
+          "peso_bytes": 113104
+        }
+      ],
+      "procedencia": "",
+      "varianteDe": null,
+      "compuesto": true,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-002"
+    },
+    {
+      "id": "dec-003",
+      "nombre": "Libro del árbol en medallón turquesa",
+      "categoria": "libros",
+      "descripcion": "Libro oscuro con un árbol en un medallón ovalado luminoso de color turquesa, gemas superiores y pequeños adornos florales.",
+      "motivos": [
+        "libro",
+        "árbol",
+        "medallón ovalado",
+        "gemas",
+        "flores",
+        "filigrana"
+      ],
+      "paleta": [
+        "negro",
+        "turquesa",
+        "plateado",
+        "dorado"
+      ],
+      "ruta": "assets/decoracion/libros/dec-003-libro-arbol-medallon-turquesa.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-003-libro-arbol-medallon-turquesa.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 89480,
+      "sha256": "c244435d8f898666ffcebead1cb3cd326700c70005207b3bc0856d17398a4afd",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052347).webp",
+          "sha256": "c244435d8f898666ffcebead1cb3cd326700c70005207b3bc0856d17398a4afd",
+          "peso_bytes": 89480
+        }
+      ],
+      "procedencia": "Crédito visible «@ Vishma Maharaj» en la zona inferior izquierda.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-003"
+    },
+    {
+      "id": "dec-004",
+      "nombre": "Libro negro de ramas y raíces plateadas",
+      "categoria": "libros",
+      "descripcion": "Cubierta de libro con árboles en relieve cuyas ramas y raíces recorren toda la superficie, pequeñas hojas claras y una mariposa.",
+      "motivos": [
+        "libro",
+        "árboles",
+        "ramas",
+        "raíces",
+        "hojas",
+        "mariposa"
+      ],
+      "paleta": [
+        "negro",
+        "plateado",
+        "dorado"
+      ],
+      "ruta": "assets/decoracion/libros/dec-004-libro-ramas-raices-plateadas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-004-libro-ramas-raices-plateadas.webp",
+      "dimensiones": [
+        736,
+        736
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 85916,
+      "sha256": "703c5202fcd4950af33be9da0d771e0ff712bcd14a095a0eed54dfc89bca7a87",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052351).webp",
+          "sha256": "703c5202fcd4950af33be9da0d771e0ff712bcd14a095a0eed54dfc89bca7a87",
+          "peso_bytes": 85916
+        }
+      ],
+      "procedencia": "Crédito visible «© Vishma Maharaj» en la zona inferior.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-004"
+    },
+    {
+      "id": "dec-005",
+      "nombre": "Lámina de siete anillos de fantasía",
+      "categoria": "joyas",
+      "descripcion": "Cuadrícula de siete anillos: cuatro paneles grandes en las dos primeras filas y tres paneles en la fila inferior.",
+      "motivos": [
+        "anillos",
+        "gemas",
+        "dragones",
+        "flores",
+        "ramas",
+        "filigrana"
+      ],
+      "paleta": [
+        "dorado",
+        "plateado",
+        "azul",
+        "verde",
+        "naranja",
+        "violeta"
+      ],
+      "ruta": "assets/decoracion/joyas/dec-005-siete-anillos-fantasia.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/joyas/dec-005-siete-anillos-fantasia.png",
+      "dimensiones": [
+        697,
+        687
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 816070,
+      "sha256": "7a78015920a8386048cba40e31923cebb87d7a2afc51a00c8b47d117da404ac7",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052430).png",
+          "sha256": "7a78015920a8386048cba40e31923cebb87d7a2afc51a00c8b47d117da404ac7",
+          "peso_bytes": 816070
+        }
+      ],
+      "procedencia": "La captura conserva botones de navegación superpuestos al panel superior derecho.",
+      "varianteDe": null,
+      "compuesto": true,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-005"
+    },
+    {
+      "id": "dec-006",
+      "nombre": "Lámina de ocho anillos vegetales y astrales",
+      "categoria": "joyas",
+      "descripcion": "Ocho diseños de anillos distribuidos en dos filas de tres paneles y una fila inferior de dos paneles grandes.",
+      "motivos": [
+        "anillos",
+        "flores",
+        "hojas",
+        "sol",
+        "estrellas",
+        "gemas"
+      ],
+      "paleta": [
+        "dorado",
+        "cobre",
+        "plateado",
+        "azul",
+        "verde",
+        "violeta"
+      ],
+      "ruta": "assets/decoracion/joyas/dec-006-ocho-anillos-vegetales-astrales.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/joyas/dec-006-ocho-anillos-vegetales-astrales.png",
+      "dimensiones": [
+        756,
+        822
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 867559,
+      "sha256": "633c2e5e7db50a3269faeda44b7efbd3d01ec60132365245828541ef52c6a422",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052442).png",
+          "sha256": "633c2e5e7db50a3269faeda44b7efbd3d01ec60132365245828541ef52c6a422",
+          "peso_bytes": 867559
+        }
+      ],
+      "procedencia": "Hay una pequeña firma cursiva en el panel superior derecho; su texto no es legible con certeza a esta resolución.",
+      "varianteDe": null,
+      "compuesto": true,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-006"
+    },
+    {
+      "id": "dec-007",
+      "nombre": "Encuentro con una criatura tentacular dorada",
+      "categoria": "escenas",
+      "descripcion": "Una figura con capa observa una enorme criatura dorada de cabeza cornuda y tentáculos, frente a las torres y muros de un castillo.",
+      "motivos": [
+        "criatura fantástica",
+        "tentáculos",
+        "dragón",
+        "castillo",
+        "viajero",
+        "flores"
+      ],
+      "paleta": [
+        "dorado",
+        "gris",
+        "rojo",
+        "azul oscuro"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-007-criatura-tentacular-dorada.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-007-criatura-tentacular-dorada.png",
+      "dimensiones": [
+        928,
+        1232
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 2498554,
+      "sha256": "72126f731ebd6796663c86883415daf9b0f3329a92588cf43854be1b2c449c15",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052454).png",
+          "sha256": "72126f731ebd6796663c86883415daf9b0f3329a92588cf43854be1b2c449c15",
+          "peso_bytes": 2498554
+        }
+      ],
+      "procedencia": "",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-007"
+    },
+    {
+      "id": "dec-008",
+      "nombre": "Lomos antiguos de mitos, plantas y hongos",
+      "categoria": "libros",
+      "descripcion": "Cinco libros antiguos alineados, con lomos ilustrados de motivos botánicos, setas y pequeños objetos naturales sobre ellos.",
+      "motivos": [
+        "libros",
+        "lomos",
+        "mitos",
+        "plantas",
+        "hongos",
+        "flores secas"
+      ],
+      "paleta": [
+        "verde oscuro",
+        "marfil",
+        "dorado",
+        "marrón"
+      ],
+      "ruta": "assets/decoracion/libros/dec-008-lomos-mitos-plantas-hongos.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-008-lomos-mitos-plantas-hongos.png",
+      "dimensiones": [
+        513,
+        615
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 489966,
+      "sha256": "6b7b82f5c4e5d2355989ef3e775a82b77b89f8128cedb07df5e2ce591f9ec62c",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052459).png",
+          "sha256": "6b7b82f5c4e5d2355989ef3e775a82b77b89f8128cedb07df5e2ce591f9ec62c",
+          "peso_bytes": 489966
+        }
+      ],
+      "procedencia": "Títulos visibles: «Olive and Robin», «Robin Hood», «A Book of Myths», «The Folk-Lore of Plants» y «Fungi and How to Know Them». También se leen «Jean Lang», «T. F. Thiselton Dyer» y «E. W. Swanton».",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-008"
+    },
+    {
+      "id": "dec-009",
+      "nombre": "Lomos antiguos de bosques y naturaleza",
+      "categoria": "libros",
+      "descripcion": "Fila de libros antiguos ilustrados con un ciervo, helechos y una seta; hojas de hiedra y pequeñas flores rodean los lomos.",
+      "motivos": [
+        "libros",
+        "lomos",
+        "bosque",
+        "ciervo",
+        "helechos",
+        "hongos",
+        "hiedra"
+      ],
+      "paleta": [
+        "verde oscuro",
+        "marrón",
+        "beige",
+        "dorado"
+      ],
+      "ruta": "assets/decoracion/libros/dec-009-lomos-bosques-naturaleza.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-009-lomos-bosques-naturaleza.png",
+      "dimensiones": [
+        735,
+        918
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 1340728,
+      "sha256": "21a7c0874fcea974fc2517b592db845b4c5e4fdc2a9184e0cdfe603e9b2f10f0",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052459-83758507).png",
+          "sha256": "21a7c0874fcea974fc2517b592db845b4c5e4fdc2a9184e0cdfe603e9b2f10f0",
+          "peso_bytes": 1340728
+        }
+      ],
+      "procedencia": "Se leen «British Ferns», «School of the Woods», «Wild Life in the Woods & Streams», «Wood Magic» y «Fungi and How to Know Them», junto a «C. A. Palmer», «R. Jefferies» y «E. W. Swanton».",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-009"
+    },
+    {
+      "id": "dec-010",
+      "nombre": "Libros de cuentos de hadas con flores blancas",
+      "categoria": "libros",
+      "descripcion": "Libros de lomos ornamentados y cuentos de hadas, acompañados por pequeñas flores blancas y otros volúmenes apilados horizontalmente.",
+      "motivos": [
+        "libros",
+        "cuentos",
+        "hadas",
+        "magia",
+        "flores blancas",
+        "setas"
+      ],
+      "paleta": [
+        "verde",
+        "rojo oscuro",
+        "azul oscuro",
+        "dorado"
+      ],
+      "ruta": "assets/decoracion/libros/dec-010-libros-hadas-flores-blancas.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-010-libros-hadas-flores-blancas.png",
+      "dimensiones": [
+        900,
+        1200
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 2207011,
+      "sha256": "777199da015a1848499c586a03d52e1d8e046e61dbd5515f5380a5d621929fcd",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052500).png",
+          "sha256": "777199da015a1848499c586a03d52e1d8e046e61dbd5515f5380a5d621929fcd",
+          "peso_bytes": 2207011
+        }
+      ],
+      "procedencia": "Títulos visibles: «Fifty Years in the Magic Circle», «The Doyle Fairy Book», «Fairy Tales» y «Fairy Legends»; también se leen «Signor Blitz», «D’Aulnoy» y «Croker».",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-010"
+    },
+    {
+      "id": "dec-011",
+      "nombre": "Libro Destiny con árbol y estrellas",
+      "categoria": "libros",
+      "descripcion": "Libro de bordes envejecidos, lomo atado con cordones y cierre de cuero; la cubierta representa un árbol dorado que se ramifica entre estrellas.",
+      "motivos": [
+        "libro",
+        "árbol",
+        "sol",
+        "estrellas",
+        "cordones",
+        "cierre de cuero"
+      ],
+      "paleta": [
+        "dorado",
+        "negro",
+        "beige",
+        "marrón"
+      ],
+      "ruta": "assets/decoracion/libros/dec-011-libro-destiny-arbol-estrellas.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-011-libro-destiny-arbol-estrellas.png",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 2459730,
+      "sha256": "61655e9919b05a9c4e35555adc01a4df9e95768d6181ee346a2b9a593b0d34c9",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052500-57408696).png",
+          "sha256": "61655e9919b05a9c4e35555adc01a4df9e95768d6181ee346a2b9a593b0d34c9",
+          "peso_bytes": 2459730
+        }
+      ],
+      "procedencia": "Rótulo visible «DESTINY» en la cubierta.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-011"
+    },
+    {
+      "id": "dec-012",
+      "nombre": "Mesa de libros antiguos, café y mapas",
+      "categoria": "escenas",
+      "descripcion": "Vista cenital de una mesa con libros viejos abiertos, ilustraciones cartográficas, una taza de café, anís estrellado y recipientes ornamentales.",
+      "motivos": [
+        "libros",
+        "mapas",
+        "café",
+        "taza",
+        "anís estrellado",
+        "recipiente de metal",
+        "papeles"
+      ],
+      "paleta": [
+        "marrón",
+        "beige",
+        "negro",
+        "blanco"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-012-mesa-libros-cafe-mapas.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-012-mesa-libros-cafe-mapas.png",
+      "dimensiones": [
+        768,
+        1536
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 2096417,
+      "sha256": "620842ffa6a213a8ddfe4fd260afa9a5e9bc406f1a67874a0e583c64ffdbe9a1",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052500-97916923).png",
+          "sha256": "620842ffa6a213a8ddfe4fd260afa9a5e9bc406f1a67874a0e583c64ffdbe9a1",
+          "peso_bytes": 2096417
+        }
+      ],
+      "procedencia": "Los libros muestran fragmentos de texto impreso; no se identifica un crédito de la imagen legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-012"
+    },
+    {
+      "id": "dec-013",
+      "nombre": "Espejo ovalado con flores y candelabro",
+      "categoria": "escenas",
+      "descripcion": "Espejo ovalado de marco ornamentado sobre una cómoda oscura, acompañado por flores violetas, recipientes de vidrio y un candelabro encendido.",
+      "motivos": [
+        "espejo",
+        "marco ornamental",
+        "candelabro",
+        "velas",
+        "flores",
+        "cómoda"
+      ],
+      "paleta": [
+        "negro",
+        "gris",
+        "violeta",
+        "plateado"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-013-espejo-ovalado-flores-candelabro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-013-espejo-ovalado-flores-candelabro.webp",
+      "dimensiones": [
+        675,
+        1200
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 84378,
+      "sha256": "79f1622cbdfd5acb8599dc369bcd56be2481d90b60e31ceb60bb7280ef82a349",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052501).webp",
+          "sha256": "79f1622cbdfd5acb8599dc369bcd56be2481d90b60e31ceb60bb7280ef82a349",
+          "peso_bytes": 84378
+        }
+      ],
+      "procedencia": "",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-013"
+    },
+    {
+      "id": "dec-014",
+      "nombre": "Escritorio de mapas y pluma turquesa",
+      "categoria": "escenas",
+      "descripcion": "Pluma turquesa y plumilla ornamentada sobre mapas y papeles, entre libros, velas, un frasco de líquido verde y pequeñas gemas.",
+      "motivos": [
+        "escritorio",
+        "mapas",
+        "pluma",
+        "plumilla",
+        "velas",
+        "candelabro",
+        "libros",
+        "gemas",
+        "frasco"
+      ],
+      "paleta": [
+        "turquesa",
+        "dorado",
+        "beige",
+        "marrón"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp",
+      "dimensiones": [
+        1080,
+        1920
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 279978,
+      "sha256": "e6ecf6276e3feca28a57a2d574c16b960d4b8cc5382fe06b076b7656036fdfb4",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052501-33918780).webp",
+          "sha256": "e6ecf6276e3feca28a57a2d574c16b960d4b8cc5382fe06b076b7656036fdfb4",
+          "peso_bytes": 279978
+        }
+      ],
+      "procedencia": "Se aprecia un fragmento de firma en el borde inferior izquierdo; no es legible con certeza. Las inscripciones de los papeles no se tratan como un texto canónico.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-014"
+    },
+    {
+      "id": "dec-015",
+      "nombre": "Escritorio de escritura con pluma violeta",
+      "categoria": "escenas",
+      "descripcion": "Vista cenital de un escritorio oscuro con una gran pluma violeta sobre una hoja caligráfica, tintero, vela, flores secas y útiles de escritura.",
+      "motivos": [
+        "escritorio",
+        "pluma",
+        "pergamino",
+        "tintero",
+        "vela",
+        "flores secas",
+        "pinceles"
+      ],
+      "paleta": [
+        "violeta",
+        "negro",
+        "gris",
+        "beige"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-015-escritorio-pluma-violeta.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-015-escritorio-pluma-violeta.png",
+      "dimensiones": [
+        736,
+        1062
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 1544308,
+      "sha256": "23a28819a3ac7fe8a4a9e9dd19aab64ebdcf508c5fab173fadc0c266ad891759",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052556).png",
+          "sha256": "23a28819a3ac7fe8a4a9e9dd19aab64ebdcf508c5fab173fadc0c266ad891759",
+          "peso_bytes": 1544308
+        },
+        {
+          "archivo": "image(20261210-052635).png",
+          "sha256": "23a28819a3ac7fe8a4a9e9dd19aab64ebdcf508c5fab173fadc0c266ad891759",
+          "peso_bytes": 1544308
+        }
+      ],
+      "procedencia": "La hoja contiene escritura decorativa cuyo texto no se transcribe por falta de legibilidad.",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-015"
+    },
+    {
+      "id": "dec-016",
+      "nombre": "Figura ante un ventanal gótico",
+      "categoria": "escenas",
+      "descripcion": "Figura de espaldas con vestido largo frente a grandes ventanales góticos; la luz exterior dibuja sombras sobre un suelo de piedra.",
+      "motivos": [
+        "ventanal",
+        "arquitectura gótica",
+        "figura con vestido",
+        "rayos de luz",
+        "arcos",
+        "piedra"
+      ],
+      "paleta": [
+        "dorado tenue",
+        "gris",
+        "verde",
+        "rojo oscuro"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-016-figura-ventanal-gotico.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-016-figura-ventanal-gotico.png",
+      "dimensiones": [
+        686,
+        1200
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 1615065,
+      "sha256": "6dcc6a9a03fd02b67835f3aa5af383dbf933fb54e9043955f995b81bf9d0d9e4",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052602).png",
+          "sha256": "6dcc6a9a03fd02b67835f3aa5af383dbf933fb54e9043955f995b81bf9d0d9e4",
+          "peso_bytes": 1615065
+        }
+      ],
+      "procedencia": "",
+      "varianteDe": null,
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-016"
+    },
+    {
+      "id": "dec-017",
+      "nombre": "Espejo ovalado con flores y candelabro — versión PNG",
+      "categoria": "escenas",
+      "descripcion": "Misma composición del espejo ovalado y el candelabro que la entrega WebP, conservada en una versión PNG con diferencias de píxeles.",
+      "motivos": [
+        "espejo",
+        "marco ornamental",
+        "candelabro",
+        "velas",
+        "flores",
+        "cómoda"
+      ],
+      "paleta": [
+        "negro",
+        "gris",
+        "violeta",
+        "plateado"
+      ],
+      "ruta": "assets/decoracion/escenas/dec-017-espejo-ovalado-flores-candelabro-png.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-017-espejo-ovalado-flores-candelabro-png.png",
+      "dimensiones": [
+        675,
+        1200
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 1026842,
+      "sha256": "6f1c4abae415f3ca8bab01946efa8c95def8da1c220116403db07a1e888a2772",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052634).png",
+          "sha256": "6f1c4abae415f3ca8bab01946efa8c95def8da1c220116403db07a1e888a2772",
+          "peso_bytes": 1026842
+        }
+      ],
+      "procedencia": "",
+      "varianteDe": "dec-013",
+      "compuesto": false,
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-017"
+    },
+    {
+      "id": "dec-019",
+      "nombre": "Tabla de veintiséis glifos con correspondencias A–Z",
+      "categoria": "glifos",
+      "descripcion": "Veintiséis signos turquesas acompañados de letras latinas en tres columnas, sobre fondo oscuro con un borde fino. La Q ocupa la última posición de la tercera columna.",
+      "motivos": [
+        "glifos",
+        "alfabeto",
+        "letras",
+        "correspondencias",
+        "líneas curvas"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "ruta": "assets/decoracion/glifos/dec-019-tabla-glifos-alfabeto-a-z.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/glifos/dec-019-tabla-glifos-alfabeto-a-z.png",
+      "dimensiones": [
+        718,
+        1303
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 562145,
+      "sha256": "454ed161aae04826fcb3ebc80437b8c7f480302f9d30be5bf0d490afaa99dac1",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052635-60506162).png",
+          "sha256": "454ed161aae04826fcb3ebc80437b8c7f480302f9d30be5bf0d490afaa99dac1",
+          "peso_bytes": 562145
+        }
+      ],
+      "procedencia": "Crédito visible «Art © Justyna Bardoga» y dirección «monstee.deviantart.com».",
+      "varianteDe": null,
+      "compuesto": true,
+      "referencia": {
+        "tipo": "alfabeto",
+        "tituloOriginal": "",
+        "descripcion": "La hoja asocia 26 signos a las letras latinas A–Z. No muestra un nombre de idioma o alfabeto. El orden impreso por columnas es A–I; J–P, R–S; T–Z, Q. La Q está al final de la tercera columna.",
+        "correspondencias": [
+          {
+            "etiqueta": "A",
+            "espanol": "A",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p01"
+          },
+          {
+            "etiqueta": "B",
+            "espanol": "B",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p02"
+          },
+          {
+            "etiqueta": "C",
+            "espanol": "C",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p03"
+          },
+          {
+            "etiqueta": "D",
+            "espanol": "D",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p04"
+          },
+          {
+            "etiqueta": "E",
+            "espanol": "E",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p05"
+          },
+          {
+            "etiqueta": "F",
+            "espanol": "F",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p06"
+          },
+          {
+            "etiqueta": "G",
+            "espanol": "G",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p07"
+          },
+          {
+            "etiqueta": "H",
+            "espanol": "H",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p08"
+          },
+          {
+            "etiqueta": "I",
+            "espanol": "I",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p09"
+          },
+          {
+            "etiqueta": "J",
+            "espanol": "J",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p10"
+          },
+          {
+            "etiqueta": "K",
+            "espanol": "K",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p11"
+          },
+          {
+            "etiqueta": "L",
+            "espanol": "L",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p12"
+          },
+          {
+            "etiqueta": "M",
+            "espanol": "M",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p13"
+          },
+          {
+            "etiqueta": "N",
+            "espanol": "N",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p14"
+          },
+          {
+            "etiqueta": "O",
+            "espanol": "O",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p15"
+          },
+          {
+            "etiqueta": "P",
+            "espanol": "P",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p16"
+          },
+          {
+            "etiqueta": "R",
+            "espanol": "R",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p17"
+          },
+          {
+            "etiqueta": "S",
+            "espanol": "S",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p18"
+          },
+          {
+            "etiqueta": "T",
+            "espanol": "T",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p19"
+          },
+          {
+            "etiqueta": "U",
+            "espanol": "U",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p20"
+          },
+          {
+            "etiqueta": "V",
+            "espanol": "V",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p21"
+          },
+          {
+            "etiqueta": "W",
+            "espanol": "W",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p22"
+          },
+          {
+            "etiqueta": "X",
+            "espanol": "X",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p23"
+          },
+          {
+            "etiqueta": "Y",
+            "espanol": "Y",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p24"
+          },
+          {
+            "etiqueta": "Z",
+            "espanol": "Z",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p25"
+          },
+          {
+            "etiqueta": "Q",
+            "espanol": "Q",
+            "grupo": "alfabeto",
+            "vista": "dec-019-p26"
+          }
+        ]
+      },
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-019"
+    },
+    {
+      "id": "dec-020",
+      "nombre": "Moon Glyphs: diecinueve conceptos y ocho fases lunares",
+      "categoria": "glifos",
+      "descripcion": "Hoja de fondo envejecido con diecinueve símbolos conceptuales en tres filas y ocho diagramas de fases lunares en dos filas inferiores, todos rotulados en inglés.",
+      "motivos": [
+        "glifos",
+        "luna",
+        "fases lunares",
+        "conceptos",
+        "símbolos",
+        "pergamino"
+      ],
+      "paleta": [
+        "negro",
+        "beige",
+        "marrón"
+      ],
+      "ruta": "assets/decoracion/glifos/dec-020-moon-glyphs-conceptos-fases.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/glifos/dec-020-moon-glyphs-conceptos-fases.png",
+      "dimensiones": [
+        564,
+        791
+      ],
+      "formato": "image/png",
+      "transparencia": false,
+      "peso_bytes": 877338,
+      "sha256": "403cb60dae351a9d59b52e1212cf3f14309ee27aebf50286a94639a6b8610ca5",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-052639).png",
+          "sha256": "403cb60dae351a9d59b52e1212cf3f14309ee27aebf50286a94639a6b8610ca5",
+          "peso_bytes": 877338
+        }
+      ],
+      "procedencia": "Título visible «Moon Glyphs» y dirección «greenmanconservatorium.com» en el borde inferior.",
+      "varianteDe": null,
+      "compuesto": true,
+      "referencia": {
+        "tipo": "ideogramas",
+        "tituloOriginal": "Moon Glyphs",
+        "descripcion": "Hoja titulada «Moon Glyphs» con 19 símbolos rotulados con conceptos en inglés y ocho dibujos de fases lunares. Las traducciones españolas corresponden a las etiquetas impresas; no se atribuye a la hoja un idioma ni un sistema histórico.",
+        "correspondencias": [
+          {
+            "etiqueta": "Hope",
+            "espanol": "Esperanza",
+            "grupo": "conceptos",
+            "vista": "dec-020-p01"
+          },
+          {
+            "etiqueta": "Earth",
+            "espanol": "Tierra",
+            "grupo": "conceptos",
+            "vista": "dec-020-p02"
+          },
+          {
+            "etiqueta": "Balance",
+            "espanol": "Equilibrio",
+            "grupo": "conceptos",
+            "vista": "dec-020-p03"
+          },
+          {
+            "etiqueta": "Energy",
+            "espanol": "Energía",
+            "grupo": "conceptos",
+            "vista": "dec-020-p04"
+          },
+          {
+            "etiqueta": "Power",
+            "espanol": "Poder",
+            "grupo": "conceptos",
+            "vista": "dec-020-p05"
+          },
+          {
+            "etiqueta": "Fire",
+            "espanol": "Fuego",
+            "grupo": "conceptos",
+            "vista": "dec-020-p06"
+          },
+          {
+            "etiqueta": "Water",
+            "espanol": "Agua",
+            "grupo": "conceptos",
+            "vista": "dec-020-p07"
+          },
+          {
+            "etiqueta": "Air",
+            "espanol": "Aire",
+            "grupo": "conceptos",
+            "vista": "dec-020-p08"
+          },
+          {
+            "etiqueta": "Light",
+            "espanol": "Luz",
+            "grupo": "conceptos",
+            "vista": "dec-020-p09"
+          },
+          {
+            "etiqueta": "Crown",
+            "espanol": "Corona",
+            "grupo": "conceptos",
+            "vista": "dec-020-p10"
+          },
+          {
+            "etiqueta": "Dark",
+            "espanol": "Oscuridad",
+            "grupo": "conceptos",
+            "vista": "dec-020-p11"
+          },
+          {
+            "etiqueta": "Sword",
+            "espanol": "Espada",
+            "grupo": "conceptos",
+            "vista": "dec-020-p12"
+          },
+          {
+            "etiqueta": "Horse",
+            "espanol": "Caballo",
+            "grupo": "conceptos",
+            "vista": "dec-020-p13"
+          },
+          {
+            "etiqueta": "Fear",
+            "espanol": "Miedo",
+            "grupo": "conceptos",
+            "vista": "dec-020-p14"
+          },
+          {
+            "etiqueta": "Life",
+            "espanol": "Vida",
+            "grupo": "conceptos",
+            "vista": "dec-020-p15"
+          },
+          {
+            "etiqueta": "Time",
+            "espanol": "Tiempo",
+            "grupo": "conceptos",
+            "vista": "dec-020-p16"
+          },
+          {
+            "etiqueta": "Blood",
+            "espanol": "Sangre",
+            "grupo": "conceptos",
+            "vista": "dec-020-p17"
+          },
+          {
+            "etiqueta": "Will",
+            "espanol": "Voluntad",
+            "grupo": "conceptos",
+            "vista": "dec-020-p18"
+          },
+          {
+            "etiqueta": "Death",
+            "espanol": "Muerte",
+            "grupo": "conceptos",
+            "vista": "dec-020-p19"
+          },
+          {
+            "etiqueta": "New Moon",
+            "espanol": "Luna nueva",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p20"
+          },
+          {
+            "etiqueta": "Waxing Crescent",
+            "espanol": "Luna creciente",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p21"
+          },
+          {
+            "etiqueta": "First Quarter",
+            "espanol": "Cuarto creciente",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p22"
+          },
+          {
+            "etiqueta": "Waxing Gibbous",
+            "espanol": "Gibosa creciente",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p23"
+          },
+          {
+            "etiqueta": "Full Moon",
+            "espanol": "Luna llena",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p24"
+          },
+          {
+            "etiqueta": "Waning Gibbous",
+            "espanol": "Gibosa menguante",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p25"
+          },
+          {
+            "etiqueta": "Last Quarter",
+            "espanol": "Cuarto menguante",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p26"
+          },
+          {
+            "etiqueta": "Waning Crescent",
+            "espanol": "Luna menguante",
+            "grupo": "fases-lunares",
+            "vista": "dec-020-p27"
+          }
+        ]
+      },
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-020"
+    },
+    {
+      "id": "dec-021",
+      "nombre": "Libro abierto con humo en biblioteca",
+      "categoria": "libros",
+      "descripcion": "Un volumen de páginas envejecidas permanece abierto sobre otros libros y papeles; detrás hay lomos gastados, una luz cálida y una columna de humo azulado.",
+      "motivos": [
+        "libro abierto",
+        "biblioteca",
+        "humo",
+        "pergamino",
+        "pluma"
+      ],
+      "paleta": [
+        "marrón",
+        "beige",
+        "verde oscuro",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-001.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-001.webp",
+      "dimensiones": [
+        720,
+        1279
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 64062,
+      "sha256": "79077c9b8e42d0d561e31b4a95700c8993ae34608f4f376afb8aa312557e588e",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053620).webp",
+          "sha256": "79077c9b8e42d0d561e31b4a95700c8993ae34608f4f376afb8aa312557e588e",
+          "peso_bytes": 64062
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; títulos y líneas de escritura ornamentales, sin atribución legible identificada.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de ambientación para una biblioteca, una mesa de estudio o una pantalla de lectura; la escritura sirve como textura visual.",
+      "recursoCompartido": "exp-001",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-021"
+    },
+    {
+      "id": "dec-022",
+      "nombre": "Mapa náutico enmarcado con rosa de los vientos",
+      "categoria": "mapas",
+      "descripcion": "Mapa vertical de aspecto envejecido con costas, retícula curva, pequeños veleros y gran rosa de los vientos; lo rodea un marco oscuro con cuatro medallones circulares.",
+      "motivos": [
+        "mapa",
+        "rosa de los vientos",
+        "barcos",
+        "pergamino",
+        "madera"
+      ],
+      "paleta": [
+        "ocre",
+        "marrón",
+        "negro",
+        "dorado"
+      ],
+      "ruta": "assets/explorador/objetos/exp-002.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-002.webp",
+      "dimensiones": [
+        1060,
+        1884
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 390838,
+      "sha256": "4f0b10384be6c6fb57186759133e09051ea5e7d8bda61e0d84c5951a654f6275",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053649).webp",
+          "sha256": "4f0b10384be6c6fb57186759133e09051ea5e7d8bda61e0d84c5951a654f6275",
+          "peso_bytes": 390838
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; marcas de agua diagonales repetidas «FREEPIK» visibles. No se identifica autor individual.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de composición cartográfica ornamental, marco de navegación y textura de pergamino; no establece geografía ni topónimos del proyecto.",
+      "recursoCompartido": "exp-002",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-022"
+    },
+    {
+      "id": "dec-023",
+      "nombre": "Mapa de pergamino con dos brújulas",
+      "categoria": "mapas",
+      "descripcion": "Bodegón inclinado con mapa rasgado, gran rosa impresa y dos brújulas metálicas sobre superficies de cuero oscuro y madera.",
+      "motivos": [
+        "mapa",
+        "brújula",
+        "rosa de los vientos",
+        "cuero",
+        "pergamino"
+      ],
+      "paleta": [
+        "sepia",
+        "gris azulado",
+        "bronce",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-003.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-003.webp",
+      "dimensiones": [
+        736,
+        1308
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 143842,
+      "sha256": "9871d9566a8810aacff26256eea8defa5e63db31a5bf9ed537d0d1776d524127",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053652).webp",
+          "sha256": "9871d9566a8810aacff26256eea8defa5e63db31a5bf9ed537d0d1776d524127",
+          "peso_bytes": 143842
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; inscripción cartográfica ornamental visible, sin atribución legible identificada.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia para una mesa de exploración o inventario de navegación, especialmente materiales gastados y disposición diagonal de objetos.",
+      "recursoCompartido": "exp-003",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-023"
+    },
+    {
+      "id": "dec-024",
+      "nombre": "Anillo oscuro con gema turquesa y lacre",
+      "categoria": "joyas",
+      "descripcion": "Anillo de banda ancha y filigrana oscura con gran gema turquesa facetada; descansa sobre papeles junto a un sello rojo de lacre.",
+      "motivos": [
+        "anillo",
+        "gema",
+        "filigrana",
+        "lacre",
+        "pergamino"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro",
+        "bronce",
+        "granate"
+      ],
+      "ruta": "assets/explorador/objetos/exp-004.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-004.webp",
+      "dimensiones": [
+        816,
+        1451
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 140868,
+      "sha256": "5502d94368b575cff11cd7e13c2643c777ec0f6086acd7182dbdcf6c3251886e",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053657).webp",
+          "sha256": "5502d94368b575cff11cd7e13c2643c777ec0f6086acd7182dbdcf6c3251886e",
+          "peso_bytes": 140868
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de joya para inventario, materiales luminosos y presentación de un objeto sobre documentos.",
+      "recursoCompartido": "exp-004",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-024"
+    },
+    {
+      "id": "dec-025",
+      "nombre": "Colgante de filigrana con llama central",
+      "categoria": "joyas",
+      "descripcion": "Colgante suspendido de una cadena, con marco de curvas metálicas y remate inferior en espiral; una llama amarilla y naranja ocupa su centro.",
+      "motivos": [
+        "colgante",
+        "cadena",
+        "llama",
+        "filigrana",
+        "gema"
+      ],
+      "paleta": [
+        "naranja",
+        "dorado",
+        "bronce",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-005.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-005.webp",
+      "dimensiones": [
+        736,
+        1104
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 40778,
+      "sha256": "561abd6ce49c4b70c04176a9decacc18ab82ee2873781f5bdbdb31d1d2ee1c53",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053701).webp",
+          "sha256": "561abd6ce49c4b70c04176a9decacc18ab82ee2873781f5bdbdb31d1d2ee1c53",
+          "peso_bytes": 40778
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia visual de amuleto con motivo de fuego, útil para silueta ornamental e iluminación cálida; no implica poderes concretos.",
+      "recursoCompartido": "exp-005",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-025"
+    },
+    {
+      "id": "dec-026",
+      "nombre": "Medallón ovalado con piedra incandescente",
+      "categoria": "joyas",
+      "descripcion": "Medallón ovalado de borde grabado y cadena gruesa, con una piedra oscura agrietada que deja ver focos de luz naranja en su interior; al pie aparecen rocas.",
+      "motivos": [
+        "medallón",
+        "cadena",
+        "piedra",
+        "grietas",
+        "grabado"
+      ],
+      "paleta": [
+        "ámbar",
+        "naranja",
+        "bronce",
+        "gris oscuro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-006.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-006.webp",
+      "dimensiones": [
+        1168,
+        1752
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 138360,
+      "sha256": "9eb33b34d585f081e97c61f637af25386110b63823f4e46c639289baf841d162",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053706).webp",
+          "sha256": "9eb33b34d585f081e97c61f637af25386110b63823f4e46c639289baf841d162",
+          "peso_bytes": 138360
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de colgante pétreo, contraste entre superficie opaca y brillo interior, y presentación en una escena de taller.",
+      "recursoCompartido": "exp-006",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-026"
+    },
+    {
+      "id": "dec-027",
+      "nombre": "Anillo de plata calada con gema roja",
+      "categoria": "joyas",
+      "descripcion": "Anillo aislado sobre fondo negro, con banda de plata calada de perfiles angulares y una gema roja alargada con múltiples facetas.",
+      "motivos": [
+        "anillo",
+        "gema roja",
+        "filigrana",
+        "metal calado"
+      ],
+      "paleta": [
+        "rojo",
+        "plata",
+        "turquesa oscuro",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-007.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-007.webp",
+      "dimensiones": [
+        1500,
+        1500
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 25266,
+      "sha256": "28e0bdfadbfd9f1440691e5db6cb1b8a871f13c39e05f6701445e392baaa161d",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053709).webp",
+          "sha256": "28e0bdfadbfd9f1440691e5db6cb1b8a871f13c39e05f6701445e392baaa161d",
+          "peso_bytes": 25266
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de ficha de joya, contraste de materiales y silueta legible sobre fondo oscuro.",
+      "recursoCompartido": "exp-007",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-027"
+    },
+    {
+      "id": "dec-028",
+      "nombre": "Máscara de bufón azul y púrpura",
+      "categoria": "objetos",
+      "descripcion": "Máscara facial puntiaguda con adorno negro y dorado, capucha de dos puntas azules y púrpuras, cascabeles y correas laterales sobre fondo gris.",
+      "motivos": [
+        "máscara",
+        "bufón",
+        "cascabeles",
+        "tela",
+        "correas"
+      ],
+      "paleta": [
+        "azul",
+        "púrpura",
+        "negro",
+        "dorado",
+        "gris"
+      ],
+      "ruta": "assets/explorador/objetos/exp-008.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-008.webp",
+      "dimensiones": [
+        750,
+        808
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 20316,
+      "sha256": "477fc68f506bff21709564d0f694e51bb9570e6a8a784ed236ddb7afb753c436",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053713).webp",
+          "sha256": "477fc68f506bff21709564d0f694e51bb9570e6a8a784ed236ddb7afb753c436",
+          "peso_bytes": 20316
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; marca de agua tenue sobre el centro con dominio «DEVIANTART.COM». El nombre de usuario no se transcribe por falta de legibilidad suficiente.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de vestuario, máscara ceremonial de fantasía o ficha de objeto; no atribuye identidad a un personaje.",
+      "recursoCompartido": "exp-008",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-028"
+    },
+    {
+      "id": "dec-029",
+      "nombre": "Bastón con esfera de agua azul",
+      "categoria": "objetos",
+      "descripcion": "Cabeza esférica azul rodeada por una envoltura de agua en espiral, salpicaduras y vapor, sobre un mango de madera que queda cortado en el borde inferior.",
+      "motivos": [
+        "bastón",
+        "esfera",
+        "agua",
+        "salpicaduras",
+        "madera"
+      ],
+      "paleta": [
+        "azul",
+        "cian",
+        "blanco",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-009.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-009.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 80536,
+      "sha256": "bd5fa304ee8c82ce96d80d8e99991ea299c7a5bce3fa9b308fde51a0b4c9f83a",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053717).webp",
+          "sha256": "bd5fa304ee8c82ce96d80d8e99991ea299c7a5bce3fa9b308fde51a0b4c9f83a",
+          "peso_bytes": 80536
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de bastón con motivo acuático, movimiento de líquido e iluminación fría.",
+      "recursoCompartido": "exp-009",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-029"
+    },
+    {
+      "id": "dec-030",
+      "nombre": "Bastón con cristal verde azulado",
+      "categoria": "objetos",
+      "descripcion": "Gran cristal aproximadamente esférico, facetado y de interior verde azulado, sostenido por ramificaciones de un mango oscuro y rodeado de finos velos luminosos.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "raíces",
+        "madera",
+        "vapor"
+      ],
+      "paleta": [
+        "verde azulado",
+        "cian",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-010.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-010.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 70360,
+      "sha256": "950a18b42c49ac14caed9ae469483150c1f6f86d997b1db26640edf2847278d7",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053720).webp",
+          "sha256": "950a18b42c49ac14caed9ae469483150c1f6f86d997b1db26640edf2847278d7",
+          "peso_bytes": 70360
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia para cabezales de cristal, engastes de madera retorcida y paleta fría.",
+      "recursoCompartido": "exp-010",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-030"
+    },
+    {
+      "id": "dec-031",
+      "nombre": "Bastón con cristal redondo entre llamas",
+      "categoria": "objetos",
+      "descripcion": "Cristal de volumen redondeado y facetas amplias, azul en el borde superior y rojo por dentro, rodeado de llamas naranjas sobre un mango de madera y raíces.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "fuego",
+        "madera",
+        "raíces"
+      ],
+      "paleta": [
+        "rojo",
+        "naranja",
+        "azul",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-011.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-011.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 71920,
+      "sha256": "87fe0c6bb183b50720ef6efaf972759279a3b4372d2f5ea7f1db716c43fee978",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053725).webp",
+          "sha256": "87fe0c6bb183b50720ef6efaf972759279a3b4372d2f5ea7f1db716c43fee978",
+          "peso_bytes": 71920
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de contraste cálido y frío en un objeto, con silueta redonda y efectos de fuego.",
+      "recursoCompartido": "exp-011",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-031"
+    },
+    {
+      "id": "dec-032",
+      "nombre": "Bastón con cristal apuntado entre llamas",
+      "categoria": "objetos",
+      "descripcion": "Cristal alargado terminado en punta, de superficie azul clara e interior rojo, rodeado por llamas que continúan sobre un mango oscuro en espiral.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "fuego",
+        "madera",
+        "espiral"
+      ],
+      "paleta": [
+        "rojo",
+        "naranja",
+        "azul",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-012.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-012.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 58864,
+      "sha256": "1c9cbbb6ba05f0b8a49d8a32c1eb44c64e7b40c3c86d921ae561aa123c592952",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053727).webp",
+          "sha256": "1c9cbbb6ba05f0b8a49d8a32c1eb44c64e7b40c3c86d921ae561aa123c592952",
+          "peso_bytes": 58864
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de variante de bastón con cabeza apuntada y lectura vertical; no se considera duplicado del cabezal redondo.",
+      "recursoCompartido": "exp-012",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-032"
+    },
+    {
+      "id": "dec-033",
+      "nombre": "Bastón de cristal dorado con destello azul",
+      "categoria": "objetos",
+      "descripcion": "Esfera facetada transparente con núcleo dorado luminoso, reflejos azules y un destello lateral; un engaste de raíces gruesas se enrolla sobre el mango.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "destello",
+        "raíces",
+        "madera"
+      ],
+      "paleta": [
+        "dorado",
+        "ámbar",
+        "azul claro",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-013.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-013.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 70952,
+      "sha256": "b21afa67ab336e0d6162d177fbfd08bb323a928ed291c0cbf20240078c5897a2",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053732).webp",
+          "sha256": "b21afa67ab336e0d6162d177fbfd08bb323a928ed291c0cbf20240078c5897a2",
+          "peso_bytes": 70952
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de material cristalino brillante y engaste vegetal de base ancha.",
+      "recursoCompartido": "exp-013",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-033"
+    },
+    {
+      "id": "dec-034",
+      "nombre": "Bastón con cristal violeta irregular",
+      "categoria": "objetos",
+      "descripcion": "Masa de cristal violeta y azul de superficie irregular, con pequeño foco cálido en el interior y mango oscuro envuelto por una forma helicoidal.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "luz interior",
+        "madera",
+        "espiral"
+      ],
+      "paleta": [
+        "violeta",
+        "azul",
+        "rosa",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-014.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-014.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 93080,
+      "sha256": "7c983e35346cb229f51980ec6eec4e8efcec39cb678ec0609e8672796b091ee7",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053734).webp",
+          "sha256": "7c983e35346cb229f51980ec6eec4e8efcec39cb678ec0609e8672796b091ee7",
+          "peso_bytes": 93080
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de cabezal mineral sin talla regular, reflejos violetas y presentación sobre fondo oscuro.",
+      "recursoCompartido": "exp-014",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-034"
+    },
+    {
+      "id": "dec-035",
+      "nombre": "Bastón con cristal de núcleo dorado",
+      "categoria": "objetos",
+      "descripcion": "Cristal transparente de contorno redondeado, lleno de facetas y láminas doradas luminosas; varias raíces delgadas ascienden desde el mango y rodean la cabeza.",
+      "motivos": [
+        "bastón",
+        "cristal",
+        "raíces",
+        "luz",
+        "madera"
+      ],
+      "paleta": [
+        "dorado",
+        "naranja",
+        "azul claro",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-015.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-015.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 86954,
+      "sha256": "bcae13c1625fe8ec7579c405918d7e83f189fec952cf73701eb15b2bf4623930",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053739).webp",
+          "sha256": "bcae13c1625fe8ec7579c405918d7e83f189fec952cf73701eb15b2bf4623930",
+          "peso_bytes": 86954
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de engaste abierto de raíces, fracturas cristalinas y volumen iluminado desde el centro.",
+      "recursoCompartido": "exp-015",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-035"
+    },
+    {
+      "id": "dec-036",
+      "nombre": "Libro con broches junto a vela y copa",
+      "categoria": "libros",
+      "descripcion": "Libro grueso de cubierta negra con esquineras grabadas, pequeñas piedras rojas, cierres y correas; está sobre una mesa junto a una vela roja, una copa y un recipiente metálico.",
+      "motivos": [
+        "libro cerrado",
+        "broches",
+        "cruces",
+        "vela",
+        "copa",
+        "metal grabado"
+      ],
+      "paleta": [
+        "negro",
+        "bronce",
+        "dorado",
+        "granate",
+        "marrón"
+      ],
+      "ruta": "assets/explorador/objetos/exp-016.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-016.webp",
+      "dimensiones": [
+        736,
+        736
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 79340,
+      "sha256": "2664c2bc90911042877ec6599d082a01a9022484fb42dfa3cc1e9630692f7dcb",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053742).webp",
+          "sha256": "2664c2bc90911042877ec6599d082a01a9022484fb42dfa3cc1e9630692f7dcb",
+          "peso_bytes": 79340
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de encuadernación ornamentada y bodegón de estudio o ceremonia, sin asignar religión, contenido o función ritual específica.",
+      "recursoCompartido": "exp-016",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-036"
+    },
+    {
+      "id": "dec-037",
+      "nombre": "Libro de figura alada y diagramas geométricos",
+      "categoria": "libros",
+      "descripcion": "Cubierta oscura envejecida con dibujo cobrizo de una figura alada de cabellera semejante a llamas, rodeada de círculos, estrellas y medallones angulares.",
+      "motivos": [
+        "libro cerrado",
+        "figura alada",
+        "llamas",
+        "estrellas",
+        "círculos",
+        "sellos"
+      ],
+      "paleta": [
+        "negro",
+        "cobre",
+        "marrón",
+        "rosa pálido"
+      ],
+      "ruta": "assets/explorador/objetos/exp-017.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-017.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 117580,
+      "sha256": "466a514ae6f7ee58398d63484d40581261f960c80e59b002d136b3bf8ed32695",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053747).webp",
+          "sha256": "466a514ae6f7ee58398d63484d40581261f960c80e59b002d136b3bf8ed32695",
+          "peso_bytes": 117580
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de composición para cubiertas de fantasía, jerarquía central y ornamentación geométrica; los símbolos no reciben significado canónico.",
+      "recursoCompartido": "exp-017",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-037"
+    },
+    {
+      "id": "dec-038",
+      "nombre": "Manuscrito de criatura tentacular y escritura ficticia",
+      "categoria": "glifos",
+      "descripcion": "Página de apariencia antigua con una criatura de boca dentada y largos tentáculos en la parte superior, signos en los márgenes y varios bloques de escritura ornamental debajo.",
+      "motivos": [
+        "manuscrito",
+        "criatura tentacular",
+        "glifos",
+        "círculos",
+        "pergamino"
+      ],
+      "paleta": [
+        "sepia",
+        "beige",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-018.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-018.webp",
+      "dimensiones": [
+        768,
+        1031
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 135070,
+      "sha256": "ef6f3a9ec21dc6ce963ecdbb108d5d4c99cbeaac26b588c8da474285e7fbe989",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053750).webp",
+          "sha256": "ef6f3a9ec21dc6ce963ecdbb108d5d4c99cbeaac26b588c8da474285e7fbe989",
+          "peso_bytes": 135070
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; monograma «AR» y dirección «ALDOREQUENA.COM» visibles en la esquina inferior derecha.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de composición para bestiarios, escritura ficticia y distribución de ilustración y notas. No se propone traducción ni se identifica un idioma.",
+      "referencia": {
+        "tipo": "manuscrito-ilustrado",
+        "tituloOriginal": null,
+        "descripcion": "Referencia de composición e inscripciones. La imagen no aporta una tabla de equivalencias ni una traducción verificable.",
+        "correspondencias": []
+      },
+      "recursoCompartido": "exp-018",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-038"
+    },
+    {
+      "id": "dec-039",
+      "nombre": "Manuscrito de criatura cornuda y círculos de glifos",
+      "categoria": "glifos",
+      "descripcion": "Página de pergamino cubierta de escritura ornamental, con una criatura cornuda de larga cola a la izquierda y dos grandes diagramas circulares de signos y estrellas a la derecha.",
+      "motivos": [
+        "manuscrito",
+        "criatura cornuda",
+        "cola",
+        "glifos",
+        "círculos",
+        "estrellas"
+      ],
+      "paleta": [
+        "ocre",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-019.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-019.webp",
+      "dimensiones": [
+        564,
+        751
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 128252,
+      "sha256": "ab60a3e32e4b6843fc867e41e8b83d2b2e3401a8c2c8dde4967a3280cfddb1cd",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053754).webp",
+          "sha256": "ab60a3e32e4b6843fc867e41e8b83d2b2e3401a8c2c8dde4967a3280cfddb1cd",
+          "peso_bytes": 128252
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia para páginas de simbología ficticia, diagramación circular y márgenes densos. No se propone traducción, idioma ni equivalencias ocultistas.",
+      "referencia": {
+        "tipo": "manuscrito-ilustrado",
+        "tituloOriginal": null,
+        "descripcion": "Referencia de composición e inscripciones. La imagen no aporta una tabla de equivalencias ni una traducción verificable.",
+        "correspondencias": []
+      },
+      "recursoCompartido": "exp-019",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-039"
+    },
+    {
+      "id": "dec-040",
+      "nombre": "Frasco de vidrio con copos y luz azul",
+      "categoria": "objetos",
+      "descripcion": "Frasco de cuerpo redondo, cuello estrecho y tapa metálica, decorado con copos y filigranas plateadas; su interior contiene partículas y una luz azul clara sobre la base.",
+      "motivos": [
+        "frasco",
+        "vidrio",
+        "copos de nieve",
+        "filigrana",
+        "tapón",
+        "partículas"
+      ],
+      "paleta": [
+        "azul claro",
+        "plata",
+        "bronce",
+        "blanco",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-020.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-020.webp",
+      "dimensiones": [
+        924,
+        1200
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 54382,
+      "sha256": "7e32a88085b7de8f419ad6b2f61a78e56f04c0e40e5d31c6e31d7a250abcdcd5",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053804).webp",
+          "sha256": "7e32a88085b7de8f419ad6b2f61a78e56f04c0e40e5d31c6e31d7a250abcdcd5",
+          "peso_bytes": 54382
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de recipiente ornamental, contraste de vidrio y metal, y presentación de un objeto de temática invernal.",
+      "recursoCompartido": "exp-020",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-040"
+    },
+    {
+      "id": "dec-041",
+      "nombre": "Frasco verde con hojas y filigrana",
+      "categoria": "objetos",
+      "descripcion": "Frasco de vidrio verde de cuerpo ovalado, tapa alta y base metálica ornamentada; hojas claras y tallos curvos recorren su superficie, con bosque desenfocado detrás.",
+      "motivos": [
+        "frasco",
+        "vidrio",
+        "hojas",
+        "filigrana",
+        "tapón",
+        "bosque"
+      ],
+      "paleta": [
+        "verde",
+        "bronce",
+        "plata",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-021.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-021.webp",
+      "dimensiones": [
+        900,
+        1200
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 62612,
+      "sha256": "702caf64cc63fc03c72c76c8c6fd89d4378dfe8e4bfcb6db62402fbda8f75f48",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053814).webp",
+          "sha256": "702caf64cc63fc03c72c76c8c6fd89d4378dfe8e4bfcb6db62402fbda8f75f48",
+          "peso_bytes": 62612
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; tres puntos blancos visibles en el borde superior. No se identifica atribución legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de recipiente con decoración vegetal, materiales translúcidos y presentación en un entorno boscoso.",
+      "recursoCompartido": "exp-021",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-041"
+    },
+    {
+      "id": "dec-042",
+      "nombre": "Frasco rojo con remolino de fuego",
+      "categoria": "objetos",
+      "descripcion": "Frasco redondeado con corcho, base y volutas metálicas laterales; un remolino de fuego amarillo y naranja brilla dentro de un volumen rojo transparente, rodeado de brasas.",
+      "motivos": [
+        "frasco",
+        "vidrio",
+        "fuego",
+        "corcho",
+        "filigrana",
+        "brasas"
+      ],
+      "paleta": [
+        "rojo",
+        "naranja",
+        "amarillo",
+        "bronce",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-022.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-022.webp",
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 81840,
+      "sha256": "2adba6d79043970c8cbb6f75bd39f0f76818ee8eabca69d1f03fca40f9967d26",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053824).webp",
+          "sha256": "2adba6d79043970c8cbb6f75bd39f0f76818ee8eabca69d1f03fca40f9967d26",
+          "peso_bytes": 81840
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de recipiente de temática ígnea, contraste luminoso e integración de objeto central con un fondo cálido.",
+      "recursoCompartido": "exp-022",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-042"
+    },
+    {
+      "id": "dec-043",
+      "nombre": "Frasco azul con ramas oscuras",
+      "categoria": "objetos",
+      "descripcion": "Recipiente casi esférico con cuello metálico y remate redondo, recorrido por ramas oscuras; su interior emite luz azul y descansa sobre una sección de tronco.",
+      "motivos": [
+        "frasco",
+        "vidrio",
+        "ramas",
+        "tapón",
+        "luz",
+        "madera"
+      ],
+      "paleta": [
+        "azul claro",
+        "plata",
+        "bronce",
+        "negro",
+        "marrón"
+      ],
+      "ruta": "assets/explorador/objetos/exp-023.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-023.webp",
+      "dimensiones": [
+        736,
+        1104
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 60486,
+      "sha256": "92684d80b6a6dbbc0b4d639e75ba790489063d135cf71e781eb8f9dc1b4e79a3",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053825).webp",
+          "sha256": "92684d80b6a6dbbc0b4d639e75ba790489063d135cf71e781eb8f9dc1b4e79a3",
+          "peso_bytes": 60486
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; pequeña firma o marca parcialmente legible en la esquina inferior derecha, no transcrita por falta de certeza.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de engaste vegetal sobre vidrio, iluminación interior y bodegón de objeto sobre madera.",
+      "recursoCompartido": "exp-023",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-043"
+    },
+    {
+      "id": "dec-044",
+      "nombre": "Botella con árbol luminoso en miniatura",
+      "categoria": "objetos",
+      "descripcion": "Botella alta de vidrio con corcho y cordón en el cuello, envuelta por tallos y hojas; dentro aparece un árbol verde luminoso sobre una base de musgo y raíces.",
+      "motivos": [
+        "botella",
+        "árbol",
+        "raíces",
+        "hiedra",
+        "corcho",
+        "cordón"
+      ],
+      "paleta": [
+        "verde",
+        "amarillo claro",
+        "marrón",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-025.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-025.webp",
+      "dimensiones": [
+        900,
+        1200
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 68850,
+      "sha256": "4465da5dedb8e17ec5a2cd2d036d32a1b7a2dc142f6c0f3d97caf24d3b6325b7",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053835).webp",
+          "sha256": "4465da5dedb8e17ec5a2cd2d036d32a1b7a2dc142f6c0f3d97caf24d3b6325b7",
+          "peso_bytes": 68850
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; tres puntos blancos visibles en el borde superior. No se identifica atribución legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de composición de un paisaje en miniatura dentro de un recipiente y combinación de luz vegetal con fibras naturales.",
+      "recursoCompartido": "exp-025",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-044"
+    },
+    {
+      "id": "dec-045",
+      "nombre": "Anillo calado con ave y flores",
+      "categoria": "joyas",
+      "descripcion": "Aro de ramas doradas caladas con hojas, pequeñas flores rosadas y un ave metálica posada sobre la parte superior; se presenta sobre fondo gris claro.",
+      "motivos": [
+        "anillo",
+        "ave",
+        "ramas",
+        "hojas",
+        "flores"
+      ],
+      "paleta": [
+        "dorado",
+        "plata",
+        "cobre rosado",
+        "gris"
+      ],
+      "ruta": "assets/explorador/objetos/exp-026.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-026.webp",
+      "dimensiones": [
+        736,
+        736
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 32024,
+      "sha256": "95c0c40865b78d1471d638907878d9b470d8591029dda6d10275fcb94816d047",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053839).webp",
+          "sha256": "95c0c40865b78d1471d638907878d9b470d8591029dda6d10275fcb94816d047",
+          "peso_bytes": 32024
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de joyería naturalista, silueta abierta y pequeña figura animal integrada al aro.",
+      "recursoCompartido": "exp-026",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-045"
+    },
+    {
+      "id": "dec-046",
+      "nombre": "Anillo dorado de hojas y gemas azules",
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado de banda pulida con ramas superpuestas, hojas alargadas claras y pequeñas gemas azules; la decoración forma un arco abierto sobre la banda.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "ramas",
+        "gemas",
+        "metal pulido"
+      ],
+      "paleta": [
+        "dorado",
+        "marfil",
+        "azul claro",
+        "gris"
+      ],
+      "ruta": "assets/explorador/objetos/exp-027.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-027.webp",
+      "dimensiones": [
+        512,
+        768
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 27166,
+      "sha256": "bd8893468cbe5824db602f2a06863392a5c97e16d4baf8a332ea550fa241c9cd",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053842).webp",
+          "sha256": "bd8893468cbe5824db602f2a06863392a5c97e16d4baf8a332ea550fa241c9cd",
+          "peso_bytes": 27166
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; pequeño sello circular visible en el interior de la banda, sin atribución legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de joyería vegetal delicada, contraste entre metal pulido y nervaduras de hojas.",
+      "recursoCompartido": "exp-027",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-046"
+    },
+    {
+      "id": "dec-047",
+      "nombre": "Anillo ancho de filigrana con gema verde",
+      "categoria": "joyas",
+      "descripcion": "Aro ancho de hojas y tallos metálicos entrelazados, con gran gema verde facetada y grupos de piedras verdes menores sobre una trama calada.",
+      "motivos": [
+        "anillo",
+        "gema verde",
+        "hojas",
+        "filigrana",
+        "gemas pequeñas"
+      ],
+      "paleta": [
+        "dorado",
+        "verde esmeralda",
+        "verde grisáceo",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-028.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-028.webp",
+      "dimensiones": [
+        736,
+        736
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 42954,
+      "sha256": "42faa87a46408e962774f70e555f2e5134a3b48a4117543f8245ad03fbb527af",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053848).webp",
+          "sha256": "42faa87a46408e962774f70e555f2e5134a3b48a4117543f8245ad03fbb527af",
+          "peso_bytes": 42954
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de joyería vegetal de gran volumen, jerarquía de gemas y filigrana densa.",
+      "recursoCompartido": "exp-028",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-047"
+    },
+    {
+      "id": "dec-048",
+      "nombre": "Anillo verde de hojas y racimos",
+      "categoria": "joyas",
+      "descripcion": "Banda verde ancha recubierta de hojas superpuestas, tallos dorados y pequeños racimos de esferas metálicas; el interior conserva un acabado brillante.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "racimos",
+        "tallos",
+        "metal"
+      ],
+      "paleta": [
+        "verde",
+        "dorado",
+        "bronce",
+        "gris"
+      ],
+      "ruta": "assets/explorador/objetos/exp-029.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-029.webp",
+      "dimensiones": [
+        640,
+        640
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 19486,
+      "sha256": "be35b841acffe823c3fa6d6f718a00c5d58e297db172ffcc33d0d5fb9a5e3ea1",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053854).webp",
+          "sha256": "be35b841acffe823c3fa6d6f718a00c5d58e297db172ffcc33d0d5fb9a5e3ea1",
+          "peso_bytes": 19486
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de relieve botánico sobre una banda continua y combinación de superficies verdes con detalles dorados.",
+      "recursoCompartido": "exp-029",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-048"
+    },
+    {
+      "id": "dec-049",
+      "nombre": "Anillo abierto con hojas doradas",
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado abierto por arriba, cuyos extremos se prolongan en grupos de hojas lobuladas y tallos; está apoyado sobre una superficie rugosa oscura.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "ramas",
+        "banda abierta",
+        "metal pulido"
+      ],
+      "paleta": [
+        "dorado",
+        "marrón",
+        "gris oscuro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-030.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-030.webp",
+      "dimensiones": [
+        736,
+        920
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 45626,
+      "sha256": "9c17b28ecbcd63b46f2cdcf37c480710852a1a564e634385b215b6faa6c326a0",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053857).webp",
+          "sha256": "9c17b28ecbcd63b46f2cdcf37c480710852a1a564e634385b215b6faa6c326a0",
+          "peso_bytes": 45626
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de joya con espacio negativo central, extremos ornamentales y textura de hojas grabadas.",
+      "recursoCompartido": "exp-030",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-049"
+    },
+    {
+      "id": "dec-050",
+      "nombre": "Esfera armilar de aros grabados",
+      "categoria": "objetos",
+      "descripcion": "Conjunto de grandes aros metálicos inclinados y grabados que rodean una pequeña esfera amarilla luminosa; el aro exterior forma una base circular ancha.",
+      "motivos": [
+        "esfera armilar",
+        "aros",
+        "astronomía",
+        "grabado",
+        "núcleo luminoso"
+      ],
+      "paleta": [
+        "bronce",
+        "dorado",
+        "gris"
+      ],
+      "ruta": "assets/explorador/objetos/exp-031.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-031.webp",
+      "dimensiones": [
+        736,
+        460
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 39350,
+      "sha256": "3a36221d94f150359e60bb985107da85d00894d3de98509fd7f126c1c8699ad4",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053902).webp",
+          "sha256": "3a36221d94f150359e60bb985107da85d00894d3de98509fd7f126c1c8699ad4",
+          "peso_bytes": 39350
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; texto «Marmoset» visible en el borde superior, dentro de un marco de presentación. No se identifica autor individual.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de artefacto astronómico de fantasía, anillos concéntricos e inclinaciones mecánicas.",
+      "recursoCompartido": "exp-031",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-050"
+    },
+    {
+      "id": "dec-051",
+      "nombre": "Artefacto geométrico con núcleo verde",
+      "categoria": "objetos",
+      "descripcion": "Estructura metálica abierta de piezas angulares, bloques escalonados y puntas triangulares, dispuesta alrededor de una esfera oscura segmentada con luz verde.",
+      "motivos": [
+        "artefacto",
+        "esfera",
+        "metal",
+        "geometría",
+        "bloques",
+        "luz verde"
+      ],
+      "paleta": [
+        "bronce",
+        "cobre",
+        "verde",
+        "azul oscuro",
+        "negro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-032.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-032.webp",
+      "dimensiones": [
+        1200,
+        974
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 66958,
+      "sha256": "66687d00079b431584296b91cba895cf20bd8beef1f273fd31e9c6532cab17ee",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053906).webp",
+          "sha256": "66687d00079b431584296b91cba895cf20bd8beef1f273fd31e9c6532cab17ee",
+          "peso_bytes": 66958
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de objeto mecánico fantástico, despiece geométrico y contraste entre pátina envejecida y núcleo luminoso.",
+      "recursoCompartido": "exp-032",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-051"
+    },
+    {
+      "id": "dec-052",
+      "nombre": "Jardín de arcadas con esfera armilar",
+      "categoria": "escenas",
+      "descripcion": "Sala circular abierta entre altas arcadas cubiertas de enredaderas; un camino entre estanques floridos conduce a una gran esfera armilar de núcleo azul, rodeada de estatuas.",
+      "motivos": [
+        "arcadas",
+        "columnas",
+        "esfera armilar",
+        "jardín",
+        "estanques",
+        "estatuas"
+      ],
+      "paleta": [
+        "verde",
+        "dorado",
+        "azul",
+        "gris piedra",
+        "rojo"
+      ],
+      "ruta": "assets/explorador/lugares/exp-033.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/lugares/exp-033.webp",
+      "dimensiones": [
+        1200,
+        1500
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 365842,
+      "sha256": "3f829942f6f1a3eb01885310fe25313d69956259fe5c9a8d1de2be8666424046",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053912).webp",
+          "sha256": "3f829942f6f1a3eb01885310fe25313d69956259fe5c9a8d1de2be8666424046",
+          "peso_bytes": 365842
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; firma «@Sweeper3D» visible en la esquina inferior izquierda.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de entorno para un observatorio ajardinado, escala monumental, recorrido central y luz natural.",
+      "recursoCompartido": "exp-033",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-052"
+    },
+    {
+      "id": "dec-053",
+      "nombre": "Cubo flotante luminoso en una caverna",
+      "categoria": "escenas",
+      "descripcion": "Gran estructura cúbica oscura suspendida dentro de una caverna, con aberturas circulares y entramados luminosos blancos; pequeñas figuras humanas y equipos al pie dan escala.",
+      "motivos": [
+        "cubo",
+        "artefacto flotante",
+        "caverna",
+        "luz",
+        "figuras humanas",
+        "ruinas"
+      ],
+      "paleta": [
+        "gris",
+        "negro",
+        "blanco azulado",
+        "verde oscuro"
+      ],
+      "ruta": "assets/explorador/objetos/exp-034.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-034.webp",
+      "dimensiones": [
+        736,
+        736
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 77406,
+      "sha256": "f6c6a3411541eb7f5a37d42c0e4ffa592442e18e11babaf74abf8eabc88d7a55",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053912-10153334).webp",
+          "sha256": "f6c6a3411541eb7f5a37d42c0e4ffa592442e18e11babaf74abf8eabc88d7a55",
+          "peso_bytes": 77406
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de escena de descubrimiento, escala entre arquitectura y personas, y composición de un artefacto suspendido en una gruta.",
+      "recursoCompartido": "exp-034",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-053"
+    },
+    {
+      "id": "dec-054",
+      "nombre": "Dos aros ornamentales sobre nieve",
+      "categoria": "joyas",
+      "descripcion": "Dos aros gruesos apoyados en nieve: uno oscuro con curvas doradas y otro translúcido de aspecto helado con incrustaciones claras y doradas; detrás se extienden montañas y nubes.",
+      "motivos": [
+        "aros",
+        "filigrana",
+        "nieve",
+        "montañas",
+        "cristal",
+        "metal"
+      ],
+      "paleta": [
+        "blanco",
+        "azul grisáceo",
+        "negro",
+        "dorado"
+      ],
+      "ruta": "assets/explorador/objetos/exp-035.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-035.webp",
+      "dimensiones": [
+        928,
+        1232
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 85918,
+      "sha256": "27fc82d2b9aba3c30e666b1aed2a36c61c0d5d204c92b582e2e8a664963370b3",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053917).webp",
+          "sha256": "27fc82d2b9aba3c30e666b1aed2a36c61c0d5d204c92b582e2e8a664963370b3",
+          "peso_bytes": 85918
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; marca «小红书» y texto «小红书号: 5376602761» visibles en la esquina inferior derecha.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de contraste entre materiales claros y oscuros en una pareja de joyas y presentación sobre un paisaje frío; no establece tamaño físico.",
+      "recursoCompartido": "exp-035",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-054"
+    },
+    {
+      "id": "dec-055",
+      "nombre": "Libro Valtyr con cuervo junto al fuego",
+      "categoria": "libros",
+      "descripcion": "Dos manos sostienen un libro oscuro con letras «Valtyr» y figura alada en la cubierta, ante un cuervo y un fuego; la composición incluye textos promocionales en la parte inferior.",
+      "motivos": [
+        "libro",
+        "cuervo",
+        "fuego",
+        "manos",
+        "ornamentación",
+        "publicidad"
+      ],
+      "paleta": [
+        "verde oscuro",
+        "gris",
+        "negro",
+        "naranja"
+      ],
+      "ruta": "assets/explorador/objetos/exp-036.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-036.webp",
+      "dimensiones": [
+        564,
+        705
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 35592,
+      "sha256": "8b28bf85561db1c7c1fbd73572e09c2f22b5e557cdd1930a4251937993ae7440",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053920).webp",
+          "sha256": "8b28bf85561db1c7c1fbd73572e09c2f22b5e557cdd1930a4251937993ae7440",
+          "peso_bytes": 35592
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; marca «Valtyr», «VALTYR.COM», copyright 2024 y fecha «28TH OF MAY 2024» visibles. También aparecen «News & Infos» y el texto promocional «behind the realms of magic».",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de presentación de un libro entre manos, encuadernación ilustrada y ambientación con ave y fuego. Se conserva su identidad promocional original.",
+      "recursoCompartido": "exp-036",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-055"
+    },
+    {
+      "id": "dec-056",
+      "nombre": "Máscara dorada entre velas y abanicos",
+      "categoria": "objetos",
+      "descripcion": "Máscara de medio rostro con relieves dorados sobre una mesa de mármol verde, rodeada de velas, copas, abanicos abiertos y pétalos granates.",
+      "motivos": [
+        "máscara",
+        "velas",
+        "abanicos",
+        "pétalos",
+        "filigrana",
+        "mármol"
+      ],
+      "paleta": [
+        "dorado",
+        "bronce",
+        "verde oscuro",
+        "granate"
+      ],
+      "ruta": "assets/explorador/objetos/exp-037.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-037.webp",
+      "dimensiones": [
+        816,
+        1456
+      ],
+      "formato": "image/webp",
+      "transparencia": false,
+      "peso_bytes": 106202,
+      "sha256": "bb52178e34e4a45745c948e1b1a717664a5866c4bb43013e14a3d52006a178ed",
+      "fuentes": [
+        {
+          "archivo": "image(20261210-053929).webp",
+          "sha256": "bb52178e34e4a45745c948e1b1a717664a5866c4bb43013e14a3d52006a178ed",
+          "peso_bytes": 106202
+        }
+      ],
+      "procedencia": "Imagen aportada por el usuario; no se identifica firma o marca de agua legible.",
+      "varianteDe": null,
+      "compuesto": false,
+      "usoSugerido": "Referencia de máscara ornamental y bodegón de celebración, con iluminación de velas, reflejos metálicos y telas plegadas.",
+      "recursoCompartido": "exp-037",
+      "enlaceFicha": "https://morpheus-eko.github.io/aeternalis/assets/decoracion/#dec-056"
+    }
+  ],
+  "vistas": [
+    {
+      "id": "dec-002-p01",
+      "recurso": "dec-002",
+      "nombre": "Portada negra con polilla dorada y marco vegetal",
+      "rect": [
+        0,
+        0,
+        426,
+        638
+      ],
+      "categoria": "libros",
+      "descripcion": "Portada negra con polilla dorada y marco vegetal.",
+      "motivos": [
+        "libro",
+        "polilla",
+        "hojas",
+        "esquinas doradas"
+      ],
+      "paleta": [
+        "negro",
+        "dorado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-002-p02",
+      "recurso": "dec-002",
+      "nombre": "Portada oscura con polilla grande y pequeños insectos",
+      "rect": [
+        426,
+        0,
+        427,
+        640
+      ],
+      "categoria": "libros",
+      "descripcion": "Portada oscura con polilla grande y pequeños insectos.",
+      "motivos": [
+        "libro",
+        "polilla",
+        "insectos",
+        "flores"
+      ],
+      "paleta": [
+        "negro",
+        "dorado"
+      ]
+    },
+    {
+      "id": "dec-002-p03",
+      "recurso": "dec-002",
+      "nombre": "Portada azul con mariposas y guirnalda dorada",
+      "rect": [
+        0,
+        638,
+        426,
+        642
+      ],
+      "categoria": "libros",
+      "descripcion": "Portada azul con mariposas y guirnalda dorada.",
+      "motivos": [
+        "libro",
+        "mariposas",
+        "ramas",
+        "guirnalda"
+      ],
+      "paleta": [
+        "azul oscuro",
+        "dorado"
+      ]
+    },
+    {
+      "id": "dec-002-p04",
+      "recurso": "dec-002",
+      "nombre": "Portada azul grisácea con mariposa central y hojas",
+      "rect": [
+        426,
+        640,
+        427,
+        640
+      ],
+      "categoria": "libros",
+      "descripcion": "Portada azul grisácea con mariposa central y hojas.",
+      "motivos": [
+        "libro",
+        "mariposa",
+        "hojas",
+        "ramas"
+      ],
+      "paleta": [
+        "azul grisáceo",
+        "dorado"
+      ]
+    },
+    {
+      "id": "dec-005-p01",
+      "recurso": "dec-005",
+      "nombre": "Anillo dorado de reflejos anaranjados",
+      "rect": [
+        0,
+        8,
+        335,
+        217
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado de reflejos anaranjados.",
+      "motivos": [
+        "anillo",
+        "filigrana",
+        "reflejos"
+      ],
+      "paleta": [
+        "dorado",
+        "naranja"
+      ]
+    },
+    {
+      "id": "dec-005-p02",
+      "recurso": "dec-005",
+      "nombre": "Anillo plateado con cresta azul",
+      "rect": [
+        340,
+        8,
+        341,
+        217
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo plateado con cresta azul.",
+      "motivos": [
+        "anillo",
+        "cresta",
+        "relieve"
+      ],
+      "paleta": [
+        "plateado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-005-p03",
+      "recurso": "dec-005",
+      "nombre": "Anillo claro con textura de agua",
+      "rect": [
+        0,
+        230,
+        335,
+        216
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo claro con textura de agua.",
+      "motivos": [
+        "anillo",
+        "agua",
+        "gemas",
+        "volutas"
+      ],
+      "paleta": [
+        "plateado",
+        "blanco",
+        "turquesa"
+      ]
+    },
+    {
+      "id": "dec-005-p04",
+      "recurso": "dec-005",
+      "nombre": "Anillo de ramas y bosque verde",
+      "rect": [
+        340,
+        230,
+        341,
+        216
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo de ramas y bosque verde.",
+      "motivos": [
+        "anillo",
+        "ramas",
+        "bosque",
+        "hojas"
+      ],
+      "paleta": [
+        "verde",
+        "marrón",
+        "dorado"
+      ]
+    },
+    {
+      "id": "dec-005-p05",
+      "recurso": "dec-005",
+      "nombre": "Anillo dorado de dragón y gema azul",
+      "rect": [
+        0,
+        455,
+        219,
+        228
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado de dragón y gema azul.",
+      "motivos": [
+        "anillo",
+        "dragón",
+        "gema"
+      ],
+      "paleta": [
+        "dorado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-005-p06",
+      "recurso": "dec-005",
+      "nombre": "Anillo plateado de dragón y gema azul",
+      "rect": [
+        224,
+        455,
+        226,
+        228
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo plateado de dragón y gema azul.",
+      "motivos": [
+        "anillo",
+        "dragón",
+        "gema"
+      ],
+      "paleta": [
+        "plateado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-005-p07",
+      "recurso": "dec-005",
+      "nombre": "Anillo floral con gema violeta",
+      "rect": [
+        455,
+        455,
+        226,
+        228
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo floral con gema violeta.",
+      "motivos": [
+        "anillo",
+        "flor",
+        "gema",
+        "pétalos"
+      ],
+      "paleta": [
+        "dorado",
+        "rosa",
+        "violeta"
+      ]
+    },
+    {
+      "id": "dec-006-p01",
+      "recurso": "dec-006",
+      "nombre": "Anillo de cobre con ramas y reflejos azules",
+      "rect": [
+        4,
+        1,
+        225,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo de cobre con ramas y reflejos azules.",
+      "motivos": [
+        "anillo",
+        "ramas",
+        "filigrana"
+      ],
+      "paleta": [
+        "cobre",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-006-p02",
+      "recurso": "dec-006",
+      "nombre": "Anillo solar de cobre y oro",
+      "rect": [
+        234,
+        1,
+        226,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo solar de cobre y oro.",
+      "motivos": [
+        "anillo",
+        "sol",
+        "estrellas",
+        "rayos"
+      ],
+      "paleta": [
+        "cobre",
+        "dorado"
+      ]
+    },
+    {
+      "id": "dec-006-p03",
+      "recurso": "dec-006",
+      "nombre": "Anillo oscuro con puntas y gema violeta",
+      "rect": [
+        465,
+        1,
+        226,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo oscuro con puntas y gema violeta.",
+      "motivos": [
+        "anillo",
+        "puntas",
+        "alas",
+        "gema"
+      ],
+      "paleta": [
+        "negro",
+        "violeta"
+      ]
+    },
+    {
+      "id": "dec-006-p04",
+      "recurso": "dec-006",
+      "nombre": "Anillo dorado de flor azul",
+      "rect": [
+        4,
+        232,
+        225,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado de flor azul.",
+      "motivos": [
+        "anillo",
+        "flor",
+        "pétalos",
+        "gema"
+      ],
+      "paleta": [
+        "dorado",
+        "azul claro"
+      ]
+    },
+    {
+      "id": "dec-006-p05",
+      "recurso": "dec-006",
+      "nombre": "Anillo blanco y azul de hojas curvas",
+      "rect": [
+        234,
+        232,
+        226,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo blanco y azul de hojas curvas.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "volutas"
+      ],
+      "paleta": [
+        "blanco",
+        "plateado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-006-p06",
+      "recurso": "dec-006",
+      "nombre": "Anillo de hojas verdes y gema facetada",
+      "rect": [
+        465,
+        232,
+        226,
+        226
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo de hojas verdes y gema facetada.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "gema"
+      ],
+      "paleta": [
+        "dorado",
+        "verde"
+      ]
+    },
+    {
+      "id": "dec-006-p07",
+      "recurso": "dec-006",
+      "nombre": "Anillo dorado de flores azules y hojas",
+      "rect": [
+        4,
+        468,
+        340,
+        341
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo dorado de flores azules y hojas.",
+      "motivos": [
+        "anillo",
+        "flores",
+        "hojas",
+        "ramas"
+      ],
+      "paleta": [
+        "dorado",
+        "azul"
+      ]
+    },
+    {
+      "id": "dec-006-p08",
+      "recurso": "dec-006",
+      "nombre": "Anillo de hojas doradas con gema verde",
+      "rect": [
+        350,
+        468,
+        341,
+        341
+      ],
+      "categoria": "joyas",
+      "descripcion": "Anillo de hojas doradas con gema verde.",
+      "motivos": [
+        "anillo",
+        "hojas",
+        "gema"
+      ],
+      "paleta": [
+        "dorado",
+        "verde"
+      ]
+    },
+    {
+      "id": "dec-019-p01",
+      "recurso": "dec-019",
+      "nombre": "Glifo A",
+      "rect": [
+        31,
+        44,
+        91,
+        143
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra A en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra A"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "A",
+        "espanol": "A",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p02",
+      "recurso": "dec-019",
+      "nombre": "Glifo B",
+      "rect": [
+        31,
+        200,
+        91,
+        106
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra B en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra B"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "B",
+        "espanol": "B",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p03",
+      "recurso": "dec-019",
+      "nombre": "Glifo C",
+      "rect": [
+        31,
+        327,
+        91,
+        68
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra C en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra C"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "C",
+        "espanol": "C",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p04",
+      "recurso": "dec-019",
+      "nombre": "Glifo D",
+      "rect": [
+        31,
+        426,
+        91,
+        115
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra D en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra D"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "D",
+        "espanol": "D",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p05",
+      "recurso": "dec-019",
+      "nombre": "Glifo E",
+      "rect": [
+        31,
+        557,
+        96,
+        123
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra E en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra E"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "E",
+        "espanol": "E",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p06",
+      "recurso": "dec-019",
+      "nombre": "Glifo F",
+      "rect": [
+        27,
+        704,
+        85,
+        117
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra F en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra F"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "F",
+        "espanol": "F",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p07",
+      "recurso": "dec-019",
+      "nombre": "Glifo G",
+      "rect": [
+        30,
+        876,
+        73,
+        93
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra G en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra G"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "G",
+        "espanol": "G",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p08",
+      "recurso": "dec-019",
+      "nombre": "Glifo H",
+      "rect": [
+        31,
+        1002,
+        78,
+        100
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra H en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra H"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "H",
+        "espanol": "H",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p09",
+      "recurso": "dec-019",
+      "nombre": "Glifo I",
+      "rect": [
+        31,
+        1133,
+        77,
+        128
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra I en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra I"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "I",
+        "espanol": "I",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p10",
+      "recurso": "dec-019",
+      "nombre": "Glifo J",
+      "rect": [
+        241,
+        60,
+        69,
+        98
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra J en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra J"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "J",
+        "espanol": "J",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p11",
+      "recurso": "dec-019",
+      "nombre": "Glifo K",
+      "rect": [
+        244,
+        181,
+        89,
+        129
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra K en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra K"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "K",
+        "espanol": "K",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p12",
+      "recurso": "dec-019",
+      "nombre": "Glifo L",
+      "rect": [
+        244,
+        313,
+        85,
+        102
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra L en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra L"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "L",
+        "espanol": "L",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p13",
+      "recurso": "dec-019",
+      "nombre": "Glifo M",
+      "rect": [
+        243,
+        435,
+        91,
+        91
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra M en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra M"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "M",
+        "espanol": "M",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p14",
+      "recurso": "dec-019",
+      "nombre": "Glifo N",
+      "rect": [
+        245,
+        559,
+        78,
+        113
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra N en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra N"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "N",
+        "espanol": "N",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p15",
+      "recurso": "dec-019",
+      "nombre": "Glifo O",
+      "rect": [
+        231,
+        706,
+        90,
+        139
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra O en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra O"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "O",
+        "espanol": "O",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p16",
+      "recurso": "dec-019",
+      "nombre": "Glifo P",
+      "rect": [
+        232,
+        883,
+        78,
+        92
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra P en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra P"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "P",
+        "espanol": "P",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p17",
+      "recurso": "dec-019",
+      "nombre": "Glifo R",
+      "rect": [
+        241,
+        989,
+        64,
+        111
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra R en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra R"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "R",
+        "espanol": "R",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p18",
+      "recurso": "dec-019",
+      "nombre": "Glifo S",
+      "rect": [
+        248,
+        1134,
+        55,
+        121
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra S en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra S"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "S",
+        "espanol": "S",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p19",
+      "recurso": "dec-019",
+      "nombre": "Glifo T",
+      "rect": [
+        475,
+        72,
+        87,
+        78
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra T en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra T"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "T",
+        "espanol": "T",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p20",
+      "recurso": "dec-019",
+      "nombre": "Glifo U",
+      "rect": [
+        472,
+        186,
+        85,
+        115
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra U en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra U"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "U",
+        "espanol": "U",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p21",
+      "recurso": "dec-019",
+      "nombre": "Glifo V",
+      "rect": [
+        459,
+        300,
+        99,
+        112
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra V en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra V"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "V",
+        "espanol": "V",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p22",
+      "recurso": "dec-019",
+      "nombre": "Glifo W",
+      "rect": [
+        463,
+        407,
+        69,
+        113
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra W en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra W"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "W",
+        "espanol": "W",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p23",
+      "recurso": "dec-019",
+      "nombre": "Glifo X",
+      "rect": [
+        456,
+        532,
+        87,
+        136
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra X en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra X"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "X",
+        "espanol": "X",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p24",
+      "recurso": "dec-019",
+      "nombre": "Glifo Y",
+      "rect": [
+        457,
+        705,
+        95,
+        130
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra Y en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra Y"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "Y",
+        "espanol": "Y",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p25",
+      "recurso": "dec-019",
+      "nombre": "Glifo Z",
+      "rect": [
+        465,
+        857,
+        84,
+        158
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra Z en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra Z"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "Z",
+        "espanol": "Z",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-019-p26",
+      "recurso": "dec-019",
+      "nombre": "Glifo Q",
+      "rect": [
+        477,
+        1022,
+        89,
+        122
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo asociado a la letra Q en la lámina.",
+      "motivos": [
+        "glifo",
+        "letra Q"
+      ],
+      "paleta": [
+        "turquesa",
+        "negro"
+      ],
+      "correspondencia": {
+        "etiqueta": "Q",
+        "espanol": "Q",
+        "grupo": "alfabeto"
+      }
+    },
+    {
+      "id": "dec-020-p01",
+      "recurso": "dec-020",
+      "nombre": "Esperanza (Hope)",
+      "rect": [
+        17,
+        131,
+        61,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Hope» en la lámina; lectura en español: esperanza.",
+      "motivos": [
+        "glifo",
+        "esperanza",
+        "hope"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Hope",
+        "espanol": "Esperanza",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p02",
+      "recurso": "dec-020",
+      "nombre": "Tierra (Earth)",
+      "rect": [
+        87,
+        132,
+        63,
+        62
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Earth» en la lámina; lectura en español: tierra.",
+      "motivos": [
+        "glifo",
+        "tierra",
+        "earth"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Earth",
+        "espanol": "Tierra",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p03",
+      "recurso": "dec-020",
+      "nombre": "Equilibrio (Balance)",
+      "rect": [
+        170,
+        131,
+        65,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Balance» en la lámina; lectura en español: equilibrio.",
+      "motivos": [
+        "glifo",
+        "equilibrio",
+        "balance"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Balance",
+        "espanol": "Equilibrio",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p04",
+      "recurso": "dec-020",
+      "nombre": "Energía (Energy)",
+      "rect": [
+        259,
+        131,
+        64,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Energy» en la lámina; lectura en español: energía.",
+      "motivos": [
+        "glifo",
+        "energía",
+        "energy"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Energy",
+        "espanol": "Energía",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p05",
+      "recurso": "dec-020",
+      "nombre": "Poder (Power)",
+      "rect": [
+        332,
+        131,
+        70,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Power» en la lámina; lectura en español: poder.",
+      "motivos": [
+        "glifo",
+        "poder",
+        "power"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Power",
+        "espanol": "Poder",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p06",
+      "recurso": "dec-020",
+      "nombre": "Fuego (Fire)",
+      "rect": [
+        411,
+        131,
+        59,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Fire» en la lámina; lectura en español: fuego.",
+      "motivos": [
+        "glifo",
+        "fuego",
+        "fire"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Fire",
+        "espanol": "Fuego",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p07",
+      "recurso": "dec-020",
+      "nombre": "Agua (Water)",
+      "rect": [
+        476,
+        131,
+        66,
+        63
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Water» en la lámina; lectura en español: agua.",
+      "motivos": [
+        "glifo",
+        "agua",
+        "water"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Water",
+        "espanol": "Agua",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p08",
+      "recurso": "dec-020",
+      "nombre": "Aire (Air)",
+      "rect": [
+        23,
+        227,
+        49,
+        58
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Air» en la lámina; lectura en español: aire.",
+      "motivos": [
+        "glifo",
+        "aire",
+        "air"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Air",
+        "espanol": "Aire",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p09",
+      "recurso": "dec-020",
+      "nombre": "Luz (Light)",
+      "rect": [
+        91,
+        227,
+        58,
+        58
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Light» en la lámina; lectura en español: luz.",
+      "motivos": [
+        "glifo",
+        "luz",
+        "light"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Light",
+        "espanol": "Luz",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p10",
+      "recurso": "dec-020",
+      "nombre": "Corona (Crown)",
+      "rect": [
+        173,
+        225,
+        60,
+        60
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Crown» en la lámina; lectura en español: corona.",
+      "motivos": [
+        "glifo",
+        "corona",
+        "crown"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Crown",
+        "espanol": "Corona",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p11",
+      "recurso": "dec-020",
+      "nombre": "Oscuridad (Dark)",
+      "rect": [
+        254,
+        228,
+        69,
+        56
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Dark» en la lámina; lectura en español: oscuridad.",
+      "motivos": [
+        "glifo",
+        "oscuridad",
+        "dark"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Dark",
+        "espanol": "Oscuridad",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p12",
+      "recurso": "dec-020",
+      "nombre": "Espada (Sword)",
+      "rect": [
+        340,
+        230,
+        49,
+        53
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Sword» en la lámina; lectura en español: espada.",
+      "motivos": [
+        "glifo",
+        "espada",
+        "sword"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Sword",
+        "espanol": "Espada",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p13",
+      "recurso": "dec-020",
+      "nombre": "Caballo (Horse)",
+      "rect": [
+        414,
+        229,
+        59,
+        55
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Horse» en la lámina; lectura en español: caballo.",
+      "motivos": [
+        "glifo",
+        "caballo",
+        "horse"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Horse",
+        "espanol": "Caballo",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p14",
+      "recurso": "dec-020",
+      "nombre": "Miedo (Fear)",
+      "rect": [
+        473,
+        230,
+        80,
+        54
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Fear» en la lámina; lectura en español: miedo.",
+      "motivos": [
+        "glifo",
+        "miedo",
+        "fear"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Fear",
+        "espanol": "Miedo",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p15",
+      "recurso": "dec-020",
+      "nombre": "Vida (Life)",
+      "rect": [
+        98,
+        329,
+        37,
+        67
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Life» en la lámina; lectura en español: vida.",
+      "motivos": [
+        "glifo",
+        "vida",
+        "life"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Life",
+        "espanol": "Vida",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p16",
+      "recurso": "dec-020",
+      "nombre": "Tiempo (Time)",
+      "rect": [
+        157,
+        334,
+        56,
+        62
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Time» en la lámina; lectura en español: tiempo.",
+      "motivos": [
+        "glifo",
+        "tiempo",
+        "time"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Time",
+        "espanol": "Tiempo",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p17",
+      "recurso": "dec-020",
+      "nombre": "Sangre (Blood)",
+      "rect": [
+        238,
+        331,
+        60,
+        64
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Blood» en la lámina; lectura en español: sangre.",
+      "motivos": [
+        "glifo",
+        "sangre",
+        "blood"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Blood",
+        "espanol": "Sangre",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p18",
+      "recurso": "dec-020",
+      "nombre": "Voluntad (Will)",
+      "rect": [
+        321,
+        333,
+        61,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Will» en la lámina; lectura en español: voluntad.",
+      "motivos": [
+        "glifo",
+        "voluntad",
+        "will"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Will",
+        "espanol": "Voluntad",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p19",
+      "recurso": "dec-020",
+      "nombre": "Muerte (Death)",
+      "rect": [
+        403,
+        344,
+        65,
+        53
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Death» en la lámina; lectura en español: muerte.",
+      "motivos": [
+        "glifo",
+        "muerte",
+        "death"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Death",
+        "espanol": "Muerte",
+        "grupo": "conceptos"
+      }
+    },
+    {
+      "id": "dec-020-p20",
+      "recurso": "dec-020",
+      "nombre": "Luna nueva (New Moon)",
+      "rect": [
+        92,
+        450,
+        74,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «New Moon» en la lámina; lectura en español: luna nueva.",
+      "motivos": [
+        "fase lunar",
+        "luna nueva",
+        "new moon"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "New Moon",
+        "espanol": "Luna nueva",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p21",
+      "recurso": "dec-020",
+      "nombre": "Luna creciente (Waxing Crescent)",
+      "rect": [
+        185,
+        450,
+        77,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Waxing Crescent» en la lámina; lectura en español: luna creciente.",
+      "motivos": [
+        "fase lunar",
+        "luna creciente",
+        "waxing crescent"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Waxing Crescent",
+        "espanol": "Luna creciente",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p22",
+      "recurso": "dec-020",
+      "nombre": "Cuarto creciente (First Quarter)",
+      "rect": [
+        286,
+        450,
+        71,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «First Quarter» en la lámina; lectura en español: cuarto creciente.",
+      "motivos": [
+        "fase lunar",
+        "cuarto creciente",
+        "first quarter"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "First Quarter",
+        "espanol": "Cuarto creciente",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p23",
+      "recurso": "dec-020",
+      "nombre": "Gibosa creciente (Waxing Gibbous)",
+      "rect": [
+        372,
+        450,
+        79,
+        70
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Waxing Gibbous» en la lámina; lectura en español: gibosa creciente.",
+      "motivos": [
+        "fase lunar",
+        "gibosa creciente",
+        "waxing gibbous"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Waxing Gibbous",
+        "espanol": "Gibosa creciente",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p24",
+      "recurso": "dec-020",
+      "nombre": "Luna llena (Full Moon)",
+      "rect": [
+        96,
+        587,
+        70,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Full Moon» en la lámina; lectura en español: luna llena.",
+      "motivos": [
+        "fase lunar",
+        "luna llena",
+        "full moon"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Full Moon",
+        "espanol": "Luna llena",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p25",
+      "recurso": "dec-020",
+      "nombre": "Gibosa menguante (Waning Gibbous)",
+      "rect": [
+        187,
+        587,
+        75,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Waning Gibbous» en la lámina; lectura en español: gibosa menguante.",
+      "motivos": [
+        "fase lunar",
+        "gibosa menguante",
+        "waning gibbous"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Waning Gibbous",
+        "espanol": "Gibosa menguante",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p26",
+      "recurso": "dec-020",
+      "nombre": "Cuarto menguante (Last Quarter)",
+      "rect": [
+        281,
+        587,
+        58,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Last Quarter» en la lámina; lectura en español: cuarto menguante.",
+      "motivos": [
+        "fase lunar",
+        "cuarto menguante",
+        "last quarter"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Last Quarter",
+        "espanol": "Cuarto menguante",
+        "grupo": "fases-lunares"
+      }
+    },
+    {
+      "id": "dec-020-p27",
+      "recurso": "dec-020",
+      "nombre": "Luna menguante (Waning Crescent)",
+      "rect": [
+        375,
+        587,
+        74,
+        65
+      ],
+      "categoria": "glifos",
+      "descripcion": "Signo rotulado «Waning Crescent» en la lámina; lectura en español: luna menguante.",
+      "motivos": [
+        "fase lunar",
+        "luna menguante",
+        "waning crescent"
+      ],
+      "paleta": [
+        "negro",
+        "beige"
+      ],
+      "correspondencia": {
+        "etiqueta": "Waning Crescent",
+        "espanol": "Luna menguante",
+        "grupo": "fases-lunares"
+      }
+    }
+  ],
+  "entregas": [
+    {
+      "archivo": "image(20261210-052341).webp",
+      "recurso": "dec-001",
+      "duplicadoExacto": false,
+      "sha256": "bb121197eb6f7e870ee8c5971bbd564b666ec060cb946d23137e82068766430a"
+    },
+    {
+      "archivo": "image(20261210-052346).webp",
+      "recurso": "dec-002",
+      "duplicadoExacto": false,
+      "sha256": "9e1858540d2b44e20f91ca29c01ac2b078b955397966a7979a554f26aa2ae52a"
+    },
+    {
+      "archivo": "image(20261210-052347).webp",
+      "recurso": "dec-003",
+      "duplicadoExacto": false,
+      "sha256": "c244435d8f898666ffcebead1cb3cd326700c70005207b3bc0856d17398a4afd"
+    },
+    {
+      "archivo": "image(20261210-052351).webp",
+      "recurso": "dec-004",
+      "duplicadoExacto": false,
+      "sha256": "703c5202fcd4950af33be9da0d771e0ff712bcd14a095a0eed54dfc89bca7a87"
+    },
+    {
+      "archivo": "image(20261210-052430).png",
+      "recurso": "dec-005",
+      "duplicadoExacto": false,
+      "sha256": "7a78015920a8386048cba40e31923cebb87d7a2afc51a00c8b47d117da404ac7"
+    },
+    {
+      "archivo": "image(20261210-052442).png",
+      "recurso": "dec-006",
+      "duplicadoExacto": false,
+      "sha256": "633c2e5e7db50a3269faeda44b7efbd3d01ec60132365245828541ef52c6a422"
+    },
+    {
+      "archivo": "image(20261210-052454).png",
+      "recurso": "dec-007",
+      "duplicadoExacto": false,
+      "sha256": "72126f731ebd6796663c86883415daf9b0f3329a92588cf43854be1b2c449c15"
+    },
+    {
+      "archivo": "image(20261210-052459).png",
+      "recurso": "dec-008",
+      "duplicadoExacto": false,
+      "sha256": "6b7b82f5c4e5d2355989ef3e775a82b77b89f8128cedb07df5e2ce591f9ec62c"
+    },
+    {
+      "archivo": "image(20261210-052459-83758507).png",
+      "recurso": "dec-009",
+      "duplicadoExacto": false,
+      "sha256": "21a7c0874fcea974fc2517b592db845b4c5e4fdc2a9184e0cdfe603e9b2f10f0"
+    },
+    {
+      "archivo": "image(20261210-052500).png",
+      "recurso": "dec-010",
+      "duplicadoExacto": false,
+      "sha256": "777199da015a1848499c586a03d52e1d8e046e61dbd5515f5380a5d621929fcd"
+    },
+    {
+      "archivo": "image(20261210-052500-57408696).png",
+      "recurso": "dec-011",
+      "duplicadoExacto": false,
+      "sha256": "61655e9919b05a9c4e35555adc01a4df9e95768d6181ee346a2b9a593b0d34c9"
+    },
+    {
+      "archivo": "image(20261210-052500-97916923).png",
+      "recurso": "dec-012",
+      "duplicadoExacto": false,
+      "sha256": "620842ffa6a213a8ddfe4fd260afa9a5e9bc406f1a67874a0e583c64ffdbe9a1"
+    },
+    {
+      "archivo": "image(20261210-052501).webp",
+      "recurso": "dec-013",
+      "duplicadoExacto": false,
+      "sha256": "79f1622cbdfd5acb8599dc369bcd56be2481d90b60e31ceb60bb7280ef82a349"
+    },
+    {
+      "archivo": "image(20261210-052501-33918780).webp",
+      "recurso": "dec-014",
+      "duplicadoExacto": false,
+      "sha256": "e6ecf6276e3feca28a57a2d574c16b960d4b8cc5382fe06b076b7656036fdfb4"
+    },
+    {
+      "archivo": "image(20261210-052556).png",
+      "recurso": "dec-015",
+      "duplicadoExacto": false,
+      "sha256": "23a28819a3ac7fe8a4a9e9dd19aab64ebdcf508c5fab173fadc0c266ad891759"
+    },
+    {
+      "archivo": "image(20261210-052602).png",
+      "recurso": "dec-016",
+      "duplicadoExacto": false,
+      "sha256": "6dcc6a9a03fd02b67835f3aa5af383dbf933fb54e9043955f995b81bf9d0d9e4"
+    },
+    {
+      "archivo": "image(20261210-052634).png",
+      "recurso": "dec-017",
+      "duplicadoExacto": false,
+      "sha256": "6f1c4abae415f3ca8bab01946efa8c95def8da1c220116403db07a1e888a2772"
+    },
+    {
+      "archivo": "image(20261210-052635).png",
+      "recurso": "dec-015",
+      "duplicadoExacto": true,
+      "sha256": "23a28819a3ac7fe8a4a9e9dd19aab64ebdcf508c5fab173fadc0c266ad891759"
+    },
+    {
+      "archivo": "image(20261210-052635-60506162).png",
+      "recurso": "dec-019",
+      "duplicadoExacto": false,
+      "sha256": "454ed161aae04826fcb3ebc80437b8c7f480302f9d30be5bf0d490afaa99dac1"
+    },
+    {
+      "archivo": "image(20261210-052639).png",
+      "recurso": "dec-020",
+      "duplicadoExacto": false,
+      "sha256": "403cb60dae351a9d59b52e1212cf3f14309ee27aebf50286a94639a6b8610ca5"
+    },
+    {
+      "archivo": "image(20261210-053620).webp",
+      "recurso": "dec-021",
+      "duplicadoExacto": false,
+      "sha256": "79077c9b8e42d0d561e31b4a95700c8993ae34608f4f376afb8aa312557e588e"
+    },
+    {
+      "archivo": "image(20261210-053649).webp",
+      "recurso": "dec-022",
+      "duplicadoExacto": false,
+      "sha256": "4f0b10384be6c6fb57186759133e09051ea5e7d8bda61e0d84c5951a654f6275"
+    },
+    {
+      "archivo": "image(20261210-053652).webp",
+      "recurso": "dec-023",
+      "duplicadoExacto": false,
+      "sha256": "9871d9566a8810aacff26256eea8defa5e63db31a5bf9ed537d0d1776d524127"
+    },
+    {
+      "archivo": "image(20261210-053657).webp",
+      "recurso": "dec-024",
+      "duplicadoExacto": false,
+      "sha256": "5502d94368b575cff11cd7e13c2643c777ec0f6086acd7182dbdcf6c3251886e"
+    },
+    {
+      "archivo": "image(20261210-053701).webp",
+      "recurso": "dec-025",
+      "duplicadoExacto": false,
+      "sha256": "561abd6ce49c4b70c04176a9decacc18ab82ee2873781f5bdbdb31d1d2ee1c53"
+    },
+    {
+      "archivo": "image(20261210-053706).webp",
+      "recurso": "dec-026",
+      "duplicadoExacto": false,
+      "sha256": "9eb33b34d585f081e97c61f637af25386110b63823f4e46c639289baf841d162"
+    },
+    {
+      "archivo": "image(20261210-053709).webp",
+      "recurso": "dec-027",
+      "duplicadoExacto": false,
+      "sha256": "28e0bdfadbfd9f1440691e5db6cb1b8a871f13c39e05f6701445e392baaa161d"
+    },
+    {
+      "archivo": "image(20261210-053713).webp",
+      "recurso": "dec-028",
+      "duplicadoExacto": false,
+      "sha256": "477fc68f506bff21709564d0f694e51bb9570e6a8a784ed236ddb7afb753c436"
+    },
+    {
+      "archivo": "image(20261210-053717).webp",
+      "recurso": "dec-029",
+      "duplicadoExacto": false,
+      "sha256": "bd5fa304ee8c82ce96d80d8e99991ea299c7a5bce3fa9b308fde51a0b4c9f83a"
+    },
+    {
+      "archivo": "image(20261210-053720).webp",
+      "recurso": "dec-030",
+      "duplicadoExacto": false,
+      "sha256": "950a18b42c49ac14caed9ae469483150c1f6f86d997b1db26640edf2847278d7"
+    },
+    {
+      "archivo": "image(20261210-053725).webp",
+      "recurso": "dec-031",
+      "duplicadoExacto": false,
+      "sha256": "87fe0c6bb183b50720ef6efaf972759279a3b4372d2f5ea7f1db716c43fee978"
+    },
+    {
+      "archivo": "image(20261210-053727).webp",
+      "recurso": "dec-032",
+      "duplicadoExacto": false,
+      "sha256": "1c9cbbb6ba05f0b8a49d8a32c1eb44c64e7b40c3c86d921ae561aa123c592952"
+    },
+    {
+      "archivo": "image(20261210-053732).webp",
+      "recurso": "dec-033",
+      "duplicadoExacto": false,
+      "sha256": "b21afa67ab336e0d6162d177fbfd08bb323a928ed291c0cbf20240078c5897a2"
+    },
+    {
+      "archivo": "image(20261210-053734).webp",
+      "recurso": "dec-034",
+      "duplicadoExacto": false,
+      "sha256": "7c983e35346cb229f51980ec6eec4e8efcec39cb678ec0609e8672796b091ee7"
+    },
+    {
+      "archivo": "image(20261210-053739).webp",
+      "recurso": "dec-035",
+      "duplicadoExacto": false,
+      "sha256": "bcae13c1625fe8ec7579c405918d7e83f189fec952cf73701eb15b2bf4623930"
+    },
+    {
+      "archivo": "image(20261210-053742).webp",
+      "recurso": "dec-036",
+      "duplicadoExacto": false,
+      "sha256": "2664c2bc90911042877ec6599d082a01a9022484fb42dfa3cc1e9630692f7dcb"
+    },
+    {
+      "archivo": "image(20261210-053747).webp",
+      "recurso": "dec-037",
+      "duplicadoExacto": false,
+      "sha256": "466a514ae6f7ee58398d63484d40581261f960c80e59b002d136b3bf8ed32695"
+    },
+    {
+      "archivo": "image(20261210-053750).webp",
+      "recurso": "dec-038",
+      "duplicadoExacto": false,
+      "sha256": "ef6f3a9ec21dc6ce963ecdbb108d5d4c99cbeaac26b588c8da474285e7fbe989"
+    },
+    {
+      "archivo": "image(20261210-053754).webp",
+      "recurso": "dec-039",
+      "duplicadoExacto": false,
+      "sha256": "ab60a3e32e4b6843fc867e41e8b83d2b2e3401a8c2c8dde4967a3280cfddb1cd"
+    },
+    {
+      "archivo": "image(20261210-053804).webp",
+      "recurso": "dec-040",
+      "duplicadoExacto": false,
+      "sha256": "7e32a88085b7de8f419ad6b2f61a78e56f04c0e40e5d31c6e31d7a250abcdcd5"
+    },
+    {
+      "archivo": "image(20261210-053814).webp",
+      "recurso": "dec-041",
+      "duplicadoExacto": false,
+      "sha256": "702caf64cc63fc03c72c76c8c6fd89d4378dfe8e4bfcb6db62402fbda8f75f48"
+    },
+    {
+      "archivo": "image(20261210-053824).webp",
+      "recurso": "dec-042",
+      "duplicadoExacto": false,
+      "sha256": "2adba6d79043970c8cbb6f75bd39f0f76818ee8eabca69d1f03fca40f9967d26"
+    },
+    {
+      "archivo": "image(20261210-053825).webp",
+      "recurso": "dec-043",
+      "duplicadoExacto": false,
+      "sha256": "92684d80b6a6dbbc0b4d639e75ba790489063d135cf71e781eb8f9dc1b4e79a3"
+    },
+    {
+      "archivo": "image(20261210-053835).webp",
+      "recurso": "dec-044",
+      "duplicadoExacto": false,
+      "sha256": "4465da5dedb8e17ec5a2cd2d036d32a1b7a2dc142f6c0f3d97caf24d3b6325b7"
+    },
+    {
+      "archivo": "image(20261210-053839).webp",
+      "recurso": "dec-045",
+      "duplicadoExacto": false,
+      "sha256": "95c0c40865b78d1471d638907878d9b470d8591029dda6d10275fcb94816d047"
+    },
+    {
+      "archivo": "image(20261210-053842).webp",
+      "recurso": "dec-046",
+      "duplicadoExacto": false,
+      "sha256": "bd8893468cbe5824db602f2a06863392a5c97e16d4baf8a332ea550fa241c9cd"
+    },
+    {
+      "archivo": "image(20261210-053848).webp",
+      "recurso": "dec-047",
+      "duplicadoExacto": false,
+      "sha256": "42faa87a46408e962774f70e555f2e5134a3b48a4117543f8245ad03fbb527af"
+    },
+    {
+      "archivo": "image(20261210-053854).webp",
+      "recurso": "dec-048",
+      "duplicadoExacto": false,
+      "sha256": "be35b841acffe823c3fa6d6f718a00c5d58e297db172ffcc33d0d5fb9a5e3ea1"
+    },
+    {
+      "archivo": "image(20261210-053857).webp",
+      "recurso": "dec-049",
+      "duplicadoExacto": false,
+      "sha256": "9c17b28ecbcd63b46f2cdcf37c480710852a1a564e634385b215b6faa6c326a0"
+    },
+    {
+      "archivo": "image(20261210-053902).webp",
+      "recurso": "dec-050",
+      "duplicadoExacto": false,
+      "sha256": "3a36221d94f150359e60bb985107da85d00894d3de98509fd7f126c1c8699ad4"
+    },
+    {
+      "archivo": "image(20261210-053906).webp",
+      "recurso": "dec-051",
+      "duplicadoExacto": false,
+      "sha256": "66687d00079b431584296b91cba895cf20bd8beef1f273fd31e9c6532cab17ee"
+    },
+    {
+      "archivo": "image(20261210-053912).webp",
+      "recurso": "dec-052",
+      "duplicadoExacto": false,
+      "sha256": "3f829942f6f1a3eb01885310fe25313d69956259fe5c9a8d1de2be8666424046"
+    },
+    {
+      "archivo": "image(20261210-053912-10153334).webp",
+      "recurso": "dec-053",
+      "duplicadoExacto": false,
+      "sha256": "f6c6a3411541eb7f5a37d42c0e4ffa592442e18e11babaf74abf8eabc88d7a55"
+    },
+    {
+      "archivo": "image(20261210-053917).webp",
+      "recurso": "dec-054",
+      "duplicadoExacto": false,
+      "sha256": "27fc82d2b9aba3c30e666b1aed2a36c61c0d5d204c92b582e2e8a664963370b3"
+    },
+    {
+      "archivo": "image(20261210-053920).webp",
+      "recurso": "dec-055",
+      "duplicadoExacto": false,
+      "sha256": "8b28bf85561db1c7c1fbd73572e09c2f22b5e557cdd1930a4251937993ae7440"
+    },
+    {
+      "archivo": "image(20261210-053929).webp",
+      "recurso": "dec-056",
+      "duplicadoExacto": false,
+      "sha256": "bb52178e34e4a45745c948e1b1a717664a5866c4bb43013e14a3d52006a178ed"
+    }
+  ],
+  "almacenamiento": {
+    "originalesEnDecoracion": 19,
+    "originalesCompartidosConExplorador": 36,
+    "bytesEnDecoracion": 19167655,
+    "bytesCompartidos": 3229932
+  }
+}

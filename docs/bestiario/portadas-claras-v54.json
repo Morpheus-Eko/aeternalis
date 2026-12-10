@@ -1,0 +1,47 @@
+{
+  "version": "v54",
+  "date": "2026-12-10",
+  "tool": "image_gen.imagegen (built-in)",
+  "request": "Aclarar las cubiertas Amarant, humanos y enanos para apreciar las texturas impresas.",
+  "covers": [
+    {
+      "id": "amarant",
+      "source": "assets/bestiario/amarant/portada-simbolo-v52.webp",
+      "output": "assets/bestiario/amarant/portada-simbolo-v54-salvia.webp",
+      "generatedSource": "exec-4cba5a0c-1a6b-4098-a01f-d4efaa066b22.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: precise-object-edit.\nAsset type: final existing antique fantasy book front cover texture, 1024x1536 portrait 2:3, full bleed.\nInput image 1 is the EDIT TARGET. This is a color and tonal visibility edit of the SAME cover, not a redesign.\nPreserve EXACT composition, framing, all emblems, dimensions, ornate corners, stitching, borders, engraved landscapes, leather grain and every existing decorative motif. Keep the aged handcrafted physical material and restrained heraldic design. The entire front face still fills the image edge to edge. No desk, no external background, no extra objects.\nThe user specifically asks for LIGHTER COLORS so the printed / blind-tooled textures are easy to appreciate. Lighten the broad leather material substantially, lift crushed shadows, use soft raking illumination and delicate local contrast to reveal the existing leather grain and pressed scenery. Maintain true shallow embossed relief, midtone richness and believable patina: neither washed out nor flat, not overexposed.\nABSOLUTELY NO letters, words, titles, numbers, runes, writing, labels, signature or watermark. Do not add new motifs.\nPalette edit: replace the near-black forest-green leather with a visibly LIGHT SAGE / soft moss / muted celadon green, elegant botanical tones. Gentle pale green highlights, medium moss in recessed veins. Keep the antique bronze-copper snake coiled around the heart-shaped leaf and curling root, and its oval ring, exactly as drawn and darker than the new green leather. Reveal the existing lower jungle canopy/root engravings through subtle midtone contrast. Keep corner leaves and delicate vines. No pink, no cyan, no dark-black green leather.",
+      "processing": "Conversión PNG a WebP, calidad 92; sin recortes, redimensionado ni retoque cromático adicional.",
+      "visualReview": "Emblema, textura, grabado inferior y encuadre conservados. Cubierta sustancialmente aclarada; sin letras ni números."
+    },
+    {
+      "id": "humanos",
+      "source": "assets/bestiario/humanos/portada-simbolo-v52.webp",
+      "output": "assets/bestiario/humanos/portada-simbolo-v54-miel.webp",
+      "generatedSource": "exec-649693ef-a3e4-40f6-9d9d-249ef0d31372.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: precise-object-edit.\nAsset type: final existing antique fantasy book front cover texture, 1024x1536 portrait 2:3, full bleed.\nInput image 1 is the EDIT TARGET. This is a color and tonal visibility edit of the SAME cover, not a redesign.\nPreserve EXACT composition, framing, all emblems, dimensions, ornate corners, stitching, borders, engraved landscapes, leather grain and every existing decorative motif. Keep the aged handcrafted physical material and restrained heraldic design. The entire front face still fills the image edge to edge. No desk, no external background, no extra objects.\nThe user specifically asks for LIGHTER COLORS so the printed / blind-tooled textures are easy to appreciate. Lighten the broad leather material substantially, lift crushed shadows, use soft raking illumination and delicate local contrast to reveal the existing leather grain and pressed scenery. Maintain true shallow embossed relief, midtone richness and believable patina: neither washed out nor flat, not overexposed.\nABSOLUTELY NO letters, words, titles, numbers, runes, writing, labels, signature or watermark. Do not add new motifs.\nPalette edit: replace the very dark oxblood-burgundy leather with LIGHT WARM HONEY-TAN / pale chestnut / natural buff leather with a slight warm terracotta undertone. Rich warm antique saddle leather, clearly light enough to reveal all grain and the existing lower river, cultivated field, winding-road and castle impressions. Preserve the exact heraldic griffin in its round medallion, branches, border and brass corners. Brass remains aged and slightly darker/recessed to contrast with the lighter leather. Keep the medieval human kingdoms character. Not yellow neon, not red-black, not flat beige.",
+      "processing": "Conversión PNG a WebP, calidad 92; sin recortes, redimensionado ni retoque cromático adicional.",
+      "visualReview": "Emblema, textura, grabado inferior y encuadre conservados. Cubierta sustancialmente aclarada; sin letras ni números."
+    },
+    {
+      "id": "enanos",
+      "source": "assets/bestiario/enanos/portada-simbolo-v52.webp",
+      "output": "assets/bestiario/enanos/portada-simbolo-v54-piedra.webp",
+      "generatedSource": "exec-96041a77-a6e9-4d8f-829a-834990c4ed33.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: precise-object-edit.\nAsset type: final existing antique fantasy book front cover texture, 1024x1536 portrait 2:3, full bleed.\nInput image 1 is the EDIT TARGET. This is a color and tonal visibility edit of the SAME cover, not a redesign.\nPreserve EXACT composition, framing, all emblems, dimensions, ornate corners, stitching, borders, engraved landscapes, leather grain and every existing decorative motif. Keep the aged handcrafted physical material and restrained heraldic design. The entire front face still fills the image edge to edge. No desk, no external background, no extra objects.\nThe user specifically asks for LIGHTER COLORS so the printed / blind-tooled textures are easy to appreciate. Lighten the broad leather material substantially, lift crushed shadows, use soft raking illumination and delicate local contrast to reveal the existing leather grain and pressed scenery. Maintain true shallow embossed relief, midtone richness and believable patina: neither washed out nor flat, not overexposed.\nABSOLUTELY NO letters, words, titles, numbers, runes, writing, labels, signature or watermark. Do not add new motifs.\nPalette edit: replace the near-black blue charcoal leather with LIGHT COOL STONE GREY / pale slate / silver-grey weathered leather, with restrained blue mineral undertones. The broad leather field should read as medium-light, not charcoal. Retain natural leather grain. Preserve the EXACT symmetrical ram head, curled horns, mountain crest, geometric medallion, border and riveted corners in aged dark copper/bronze so they stand out clearly. Reveal the existing engraved underground arches and angular rock strata in the lower section with fine darker grey recessed lines and soft highlights. Keep subtle small mineral-blue patina. No new gemstones, no new symbols, no dominant dark-black areas.",
+      "processing": "Conversión PNG a WebP, calidad 92; sin recortes, redimensionado ni retoque cromático adicional.",
+      "visualReview": "Emblema, textura, grabado inferior y encuadre conservados. Cubierta sustancialmente aclarada; sin letras ni números."
+    }
+  ]
+}

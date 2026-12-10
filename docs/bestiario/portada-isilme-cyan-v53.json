@@ -1,0 +1,18 @@
+{
+  "schema": "aeternalis-cover-edit-v1",
+  "book": "Isilme · Altos Elfos",
+  "revision": "2026-12-10-v53-cyan",
+  "request": "Cambiar la portada a un tono cyan claro, conservando la composición.",
+  "tool": "image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "source": "assets/bestiario/elfos/portada-simbolo-v52.webp",
+  "target": "assets/bestiario/elfos/portada-simbolo-v53-cyan.webp",
+  "prompt": "Use case: precise-object-edit. Asset type: front cover of the Isilme elven bestiary, portrait 2:3, production book-cover asset. Input image 1 is the exact edit target. Primary request: change ONLY the color palette of this existing cover from dark teal leather to a clearly LIGHT CYAN, luminous pale aqua and ice-cyan leather, while preserving the original design, geometry, embossing, texture, shadows and all ornamental forms. The cyan must read as LIGHT CYAN at first glance, not dark petrol green and not navy blue. Keep fine aged-leather grain. Preserve precisely the central noble stag head, its elaborate tree-like antlers and surrounding branch circle, silver metal relief, leafy corner guards, ivory cabochons, thin frame and stitched book edge, and the subtly embossed woodland and meandering river near the bottom. Silver details retain enough darker engraving to contrast against the light cyan leather. Same framing, front-facing camera, placement, aspect ratio 2:3, no crop, no perspective or rearrangement. No title, NO letters, NO numbers, NO text, no added emblems, no watermark, no new objects. The existing design is approved; only recolor the material to a refined pale cyan bookbinding.",
+  "transparent_background": false,
+  "format_conversion": "PNG a WebP lossless, sin redimensionado, recorte ni cambio de color.",
+  "visual_review": "Cyan claro luminoso, ciervo y astas arborescentes conservados, plata, esquineros y paisaje grabado presentes; sin letras.",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 2370762,
+  "sha256": "d450317cd6dd64eb93a58f2233c5cfaa095c766a1c419450b3866f7fc3314ee1"
+}

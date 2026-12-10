@@ -1,0 +1,5 @@
+.aex-related{box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 24px;max-width:1280px;margin:18px auto;padding:14px 22px;border:1px solid #9b895751;background:#18231dec;color:#d9ceaf;font:12px/1.6 Georgia,serif;text-align:center}
+.aex-related>span{color:#b8bc9c;font:10px/1.5 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.aex-related>a{color:#e2c68c!important;text-decoration:underline;text-underline-offset:4px;white-space:normal}
+.aex-related>a:hover{color:#fff0c8!important}.aex-related>a:focus-visible{outline:2px solid #dfc58b;outline-offset:5px}
+@media(max-width:600px){.aex-related{margin:12px auto;padding:12px 16px;gap:8px 18px;font-size:11px}.aex-related>span{flex-basis:100%}}

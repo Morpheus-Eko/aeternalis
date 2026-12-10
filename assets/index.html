@@ -16,11 +16,11 @@ figure{height:175px;margin:0;padding:8px;display:flex;justify-content:center;ali
 figure img{max-width:100%;max-height:100%;object-fit:contain}
 .external{font-size:13px;text-align:center;color:#c1b099;line-height:1.5;padding:16px}
 .info{padding:13px}h2{font-size:15px;line-height:1.3;min-height:36px;margin:0 0 8px;overflow-wrap:anywhere}
-.meta{font-size:12px;color:#b5a48b}.actions{display:flex;gap:7px;margin-top:12px}
+.meta{font-size:12px;color:#b5a48b}.actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
 .actions a,.actions button{font:12px system-ui,sans-serif;border:1px solid #65543a;border-radius:5px;text-decoration:none;background:#2e2922;color:#eacb91;padding:7px 8px;flex:1;text-align:center}
 #more{display:block;margin:30px auto}#counter{font:13px system-ui;color:#b3a791}
 </style></head><body>
-<header><div><h1>Archivo de recursos · Aeternalis</h1><p>Biblioteca gráfica para los módulos del foro</p></div><div class="links"><a href="./heraldica/">Archivo heráldico</a> &nbsp; · &nbsp; <a href="./historicos-migracion.json" title="Consultar correspondencias entre imágenes antiguas y actuales">Recursos históricos</a> &nbsp; · &nbsp; <a href="https://github.com/Morpheus-Eko/aeternalis/tree/main/assets">Abrir repositorio</a></div></header>
+<header><div><h1>Archivo de recursos · Aeternalis</h1><p>Biblioteca gráfica para los módulos del foro</p></div><div class="links"><a href="../cuadernos-explorador.html">Cuadernos del explorador</a> &nbsp; · &nbsp; <a href="./heraldica/">Archivo heráldico</a> &nbsp; · &nbsp; <a href="./decoracion/">Archivo decorativo</a> &nbsp; · &nbsp; <a href="./decoracion/?categoria=glifos#collection">Alfabetos y glifos</a> &nbsp; · &nbsp; <a href="../biblioteca/">Códex</a> &nbsp; · &nbsp; <a href="./historicos-migracion.json" title="Consultar correspondencias entre imágenes antiguas y actuales">Recursos históricos</a> &nbsp; · &nbsp; <a href="https://github.com/Morpheus-Eko/aeternalis/tree/main/assets">Abrir repositorio</a></div></header>
 <div class="filters"><input id="q" type="search" placeholder="Buscar runa, pergamino, lobo…" aria-label="Buscar recursos"><select id="category" aria-label="Categoría"><option value="">Todas las categorías</option></select><select id="hosting" aria-label="Alojamiento"><option value="">Todos los recursos</option><option value="archivo">Archivos en GitHub</option><option value="enlace-externo">Referencias externas</option></select></div>
 <p id="counter">Cargando catálogo…</p><main id="grid" class="grid"></main><button id="more" hidden>Mostrar más recursos</button>
 <script>
@@ -31,6 +31,7 @@ if(x.tipo==='archivo'){const img=document.createElement('img');img.src=x.url;img
 li.append(pic);const info=document.createElement('div');info.className='info';const h=document.createElement('h2');h.textContent=x.nombre;info.append(h);
 const meta=document.createElement('div');meta.className='meta';meta.textContent=x.categoria+' · '+x.subcategoria+(x.transparencia===true?' · Transparente':'');info.append(meta);
 const actions=document.createElement('div');actions.className='actions';const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Abrir';actions.append(a);
+if(x.catalogo){const detail=document.createElement('a');detail.href=x.catalogo;detail.textContent='Leer ficha';actions.append(detail);}
 const b=document.createElement('button');b.textContent='Copiar URL';b.onclick=()=>{navigator.clipboard?.writeText(x.url).then(()=>b.textContent='Copiado').catch(()=>prompt('Copia la dirección:',x.url))};actions.append(b);info.append(actions);li.append(info);return li};
 function draw(){const next=filtered.slice(cursor,cursor+24);const frag=document.createDocumentFragment();for(const x of next)frag.append(card(x));$('#grid').append(frag);cursor+=next.length;$('#more').hidden=cursor>=filtered.length;$('#counter').textContent=filtered.length+' recursos coinciden · '+cursor+' visibles'}
 function refresh(){let q=$('#q').value.trim().toLocaleLowerCase(),cat=$('#category').value,hosting=$('#hosting').value;

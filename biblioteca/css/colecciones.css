@@ -1,0 +1,21 @@
+/* Accesos a las colecciones gráficas desde el salón del Códex. */
+.aet-codex .aet-codex-collections{padding:27px 3% 30px;border-top:1px solid #87623e80;background:linear-gradient(140deg,#201820,#141019);color:#ead9b8}
+.aet-codex .aet-codex-collections__heading{margin:0 0 18px}
+.aet-codex .aet-codex-collections__heading>span{display:block;font:10px/1.5 'Marcellus',Georgia,serif;letter-spacing:.17em;text-transform:uppercase;color:#bca57e}
+.aet-codex .aet-codex-collections__heading h2{margin:5px 0 0;font:400 clamp(20px,2.2vw,27px)/1.3 'Cinzel Decorative',Georgia,serif;color:#e2c896;letter-spacing:.01em}
+.aet-codex .aet-codex-collections__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.aet-codex a.aet-codex-collection{display:flex;align-items:center;gap:20px;min-width:0;padding:23px 24px;border:1px solid #8b67456e;border-radius:5px;background:linear-gradient(125deg,#39252c88,#221922);color:#e4cfaa;text-decoration:none;box-shadow:inset 0 0 0 4px #221820,0 5px 15px #0002;transition:border-color .2s,background .2s}
+.aet-codex a.aet-codex-collection:hover{border-color:#c79b5f;background:linear-gradient(125deg,#4a3035,#281c24);text-decoration:none;color:#f1dfb8}
+.aet-codex a.aet-codex-collection:focus-visible{outline:3px solid #f7d28c;outline-offset:3px}
+.aet-codex .aet-codex-collection__mark{display:grid;place-items:center;flex:0 0 56px;height:65px;border:1px solid #b18a514f;border-radius:40% 40% 50% 50%/18% 18% 65% 65%;color:#cda76a;background:radial-gradient(ellipse,#78563430,#17121b);font:41px/1 Georgia,serif;text-shadow:0 2px 8px #0008}
+.aet-codex .aet-codex-collection--ornaments .aet-codex-collection__mark{font-size:45px;border-radius:50%}
+.aet-codex .aet-codex-collection__copy{display:block;min-width:0}
+.aet-codex .aet-codex-collection__copy strong{display:block;font:400 clamp(18px,1.7vw,23px)/1.3 'Marcellus',Georgia,serif;color:#ead5ae;margin:0 0 7px}
+.aet-codex .aet-codex-collection__copy>span{display:block;font:12px/1.65 'Marcellus',Georgia,serif;color:#bcaca1;overflow-wrap:anywhere}
+.aet-codex .aet-codex-collection__copy small{display:block;margin-top:14px;color:#d4b681;font:10px/1.4 'Marcellus',Georgia,serif;letter-spacing:.055em}
+.aet-codex .aet-codex-collection__copy small span{margin-left:5px}
+@media(max-width:730px){.aet-codex .aet-codex-collections{padding:23px 15px 26px}.aet-codex .aet-codex-collections__grid{grid-template-columns:1fr;gap:12px}.aet-codex a.aet-codex-collection{padding:20px;gap:17px}.aet-codex .aet-codex-collection__copy strong{font-size:21px}.aet-codex .aet-codex-collections__heading>span{font-size:9px;letter-spacing:.12em}}
+@media(max-width:380px){.aet-codex a.aet-codex-collection{padding:17px 14px;gap:13px}.aet-codex .aet-codex-collection__mark{flex-basis:42px;height:54px;font-size:32px}.aet-codex .aet-codex-collection--ornaments .aet-codex-collection__mark{font-size:36px}.aet-codex .aet-codex-collection__copy strong{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.aet-codex a.aet-codex-collection{transition:none}}
+
+@media(min-width:731px) and (max-width:1000px){.aet-codex .aet-codex-collections__grid{grid-template-columns:1fr}.aet-codex a.aet-codex-collection{padding:20px}}
