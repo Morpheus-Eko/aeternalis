@@ -142,22 +142,60 @@ function renderDetails(){
   const r=REGION[state.region];
   const themed=themeForVolume(state.region,state.volume);
   const icons=chooseTrophies(spec);
+  const trophies=icons.length?`<div class="aeb-trophy-row"><span class="aeb-trophy-label">Rastros del cazador</span><div class="aeb-trophies">${icons.map(k=>`<div class="aeb-trophy" title="${escapeHtml(ASSETS[k].nombre)}">${assetTag(k,'aeb-trophy-icon',ASSETS[k].nombre)}<span>${escapeHtml(shortTrophyName(ASSETS[k].nombre))}</span></div>`).join('')}</div></div><div class="aeb-notloot">Iconografía de estudio · no equivale a materiales obtenibles en el juego</div>`:"";
   const facts=spec.facts.map(([k,v])=>`<div class="aeb-fact"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('');
   const blocks=(spec.blocks||[]).map(b=>b.type==='h'?'<h3>'+escapeHtml(b.text)+'</h3>':'<p>'+escapeHtml(b.text)+'</p>').join('');
  const note=spec.explorerNote?'<aside class="aeb-explorer-note"><strong>✎ Nota del explorador</strong><p>'+escapeHtml(spec.explorerNote)+'</p></aside>':'';
-  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div><div class="aeb-trophy-row"><span class="aeb-trophy-label">Rastros del cazador</span><div class="aeb-trophies">${icons.map(k=>`<div class="aeb-trophy" title="${escapeHtml(ASSETS[k].nombre)}">${assetTag(k,'aeb-trophy-icon',ASSETS[k].nombre)}<span>${escapeHtml(shortTrophyName(ASSETS[k].nombre))}</span></div>`).join('')}</div></div><div class="aeb-notloot">Iconografía de estudio · no equivale a materiales obtenibles en el juego</div></div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}${note}</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/${totalRegion(state.region)} · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
+  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div>${trophies}</div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}${note}</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/${totalRegion(state.region)} · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
 }
 function chooseTrophies(spec){
-  const t=(spec.name+' '+spec.subtitle+' '+spec.facts.map(a=>a.join(' ')).join(' ')).toLocaleLowerCase();
-  if(/ave|cuervo|águila|murciélago|tengu|valravn|garza|basan|halcón|pájaro|emplumad/.test(t))return [28,33,32];
-  if(/lobo|huargo|amarok|garm|canino|perro|zorro|kitsune|okuri/.test(t))return [25,35,40];
-  if(/felino|lince|tigre|gato|nekomata|dientesable/.test(t))return [26,31,35];
-  if(/alce|cabra|ciervo|uro|bóvido|caprin|cérvid|baku|kirin/.test(t))return [27,35,40];
-  if(/serpiente|dragón|saurio|reptil|basilisco|lagarto|lindwurm|gusano|mizuchi|wani/.test(t))return [29,34,39];
-  if(/araña|ciempiés|insecto|caparazón|escarabajo|crustáceo|cangrejo/.test(t))return [37,36,31];
-  if(/oso|grendel|oni|trol|krampus|simio|yamawaro/.test(t))return [40,35,31];
-  if(/mar|pez|kraken|pulpo|tiburón|cetáceo|ballena|calamar|acuático|selkie|foca/.test(t))return [34,36,39];
-  return [31,39,44];
+  // Clasificar la criatura, no sus presas, su hábitat ni fragmentos de palabras.
+  const normal=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const name=normal(spec.name),kind=normal(spec.illustrationKind);
+  const femaleDeer=/^(?:corza|cierva)\b/.test(name);
+  const fur=[35],feather=[33];
+  // Los dibujos son específicos: 28 es una rapaz, 36 una concha de molusco
+  // y 37 un élitro. No representan cualquier ave, caparazón o insecto.
+  const kinds={
+    wolf:[25,35],fox:fur,cat:[26,31,35],bear:[40,35,31],
+    deer:femaleDeer?fur:[27,35],
+    badger:fur,hare:fur,ram:fur,mole:fur,hedgehog:fur,boar:fur,
+    weasel:fur,squirrel:fur,goat:fur,bison:fur,otter:fur,tapir:fur,
+    capybara:fur,monkey:fur,anteater:fur,horse:fur,sheep:fur,
+    donkey:fur,bull:fur,aurochs:fur,gazelle:fur,marmot:fur,
+    bat:fur,seal:fur,wolverine:fur,rat:fur,
+    raptor:[28,33],owl:feather,raven:[33,32],
+    bird:feather,seabird:feather,heron:feather,swallow:feather,
+    kingfisher:feather,parrot:feather,toucan:feather,
+    hummingbird:feather,swift:feather,crane:feather,
+    beetle:[37],firefly:[37],snake:[29,34],lizard:[29,34],crocodile:[29,34],
+    fish:/^esturion\b/.test(name)?[]:[34]
+  };
+  // Un tipo explícito sin símbolo adecuado no debe recibir un comodín.
+  if(kind)return Object.prototype.hasOwnProperty.call(kinds,kind)?kinds[kind]:[];
+  const facts=Array.isArray(spec.facts)?spec.facts:[];
+  const classification=normal(facts.find(row=>Array.isArray(row)&&normal(row[0])==='clasificacion')?.[1]);
+  const subtitle=normal(String(spec.subtitle||'').split('·')[0]);
+  const legacyTaxon=/^(?:(?:gran|pequeno|grande|colosal)\s+)*(?:mamifero|canido|ursido|felino|suido|cervido|bovido|caprino|mustelido|roedor|lagomorfo|quiroptero|ave|corvido|reptil|pez)\b/.test(subtitle)?subtitle:'';
+  const taxon=classification||legacyTaxon;
+  // Exclusiones anatómicas explícitas; lo acuático no implica escamas.
+  if(/\b(?:cetaceo|cnidario|agnato|cefalopodo|crustaceo|gasteropodo|cartilaginoso|anguiliforme)\b/.test(taxon))return [];
+  if(/^oso hormiguero\b/.test(name))return fur;
+  if(/\bursido\b/.test(taxon)||/^oso\b/.test(name))return [40,35,31];
+  if(/\bcorvido\b/.test(taxon))return [33,32];
+  if(/\bave\b/.test(taxon)){
+    if(/^(?:lechuza|buho)\b/.test(name))return feather;
+    return /\brapaz\b/.test(taxon)?[28,33]:feather;
+  }
+  if(/\bcervido\b/.test(taxon)||/^(?:alce|ciervo|gamo|reno|shika|corza|cierva)\b/.test(name))return femaleDeer?fur:[27,35];
+  if(/\bfelino\b/.test(taxon))return [26,31,35];
+  if(/\bcanido\b/.test(taxon))return /^(?:lobo|huargo|amarok|garm)\b/.test(name)?[25,35]:fur;
+  if(/\b(?:suido|bovido|caprino|mustelido|roedor|lagomorfo|quiroptero)\b/.test(taxon))return fur;
+  if(/^(?:cabra|carnero|uro)\b/.test(name))return fur;
+  if(/\bmamifero\b/.test(taxon))return /\b(?:marino|acorazado)\b/.test(taxon)?[]:fur;
+  if(/\breptil\b/.test(taxon))return /^(?:tortuga|galapago)\b/.test(name)?[]:[29,34];
+  if(/\bpez\b/.test(taxon))return /^(?:lamprea|bagre|esturion|morena)\b/.test(name)?[]:[34];
+  return [];
 }
 function shortTrophyName(name){return name.replace(/^Cráneo (de |con )?/,'Cráneo ').replace(/^Fragmento de /,'').replace(/^Trozo de /,'').slice(0,24);}
 function renderNav(){
