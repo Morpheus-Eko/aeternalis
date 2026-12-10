@@ -1,0 +1,44 @@
+{
+  "version": "v52",
+  "date": "2026-12-10",
+  "method": "Built-in image_gen",
+  "reference": "assets/bestiario/suplemento/portada-faeandir-v51.webp",
+  "goal": "Cubiertas sin letras con símbolo central, materiales físicos y ornamentación sobria de cada región.",
+  "constraints": [
+    "Sin letras ni títulos dentro de la cubierta",
+    "Sin escritura, runas ni números",
+    "Cubierta frontal completa 2:3",
+    "Un emblema focal",
+    "Faëandir conservada sin cambios"
+  ],
+  "covers": [
+    {
+      "id": "elfos",
+      "prompt": "Use case: product-mockup.\nAsset: final front cover texture for a beautiful old fantasy codex, a real handcrafted closed book, portrait 2:3, ideally 1024x1536.\nImage 1 is only a STYLE REFERENCE: match its real leather grain, finely worked metal, restrained composition, age and tactile craftsmanship. Do not copy its emblem.\nCreate the High Elven Isilme regional bestiary cover: deeply dyed petrol blue and cool dark green leather, antique silver fittings with small ivory inlays. ONE prominent central embossed silver emblem: a serene stylized stag head with antlers branching like a living tree, enclosed by an elegant slender crescent arc so the whole composition is a single coherent seal. The stag is an embossed heraldic symbol in worked metal, not a living animal portrait. Delicate branches and tiny leaves are incised sparsely into the border. Very faint ancient forest and river contours can be tooled into the lower leather, tone on tone, subsidiary to the seal. Leave generous quiet leather around the emblem. Subtle wear, stitching, metal corner guards, refined relief shadows make it physically convincing. Elegant, sober, ancient.\nComposition: perfectly straight-on flat front cover, all four edges visible exactly at the canvas boundary, full bleed, no surrounding desk, no background, no tilted perspective, no spine protruding, no open pages. The front face fills the entire image.\nABSOLUTELY NO text, letters, words, title, numbers, writing, runes, glyphs, typographic marks, labels, banners or blank title plaques anywhere. No watermark or signature. No bright cinematic landscape painting. No extra focal emblems or busy illustration montage. Only the central seal and understated craftsmanship across the cover.",
+      "output": "assets/bestiario/elfos/portada-simbolo-v52.webp",
+      "source": "exec-8a2052ee-40fc-4630-b96c-dcb44ea7d5be.png",
+      "materials": "Cuero azul petróleo, plata envejecida e incrustaciones de marfil",
+      "symbol": "Ciervo de astas arborescentes dentro de arco lunar",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "conversion": "WebP quality91 method6; sin recorte ni retoque",
+      "visualReview": "Sin letras; símbolo central completo; encuadernación frontal con herrajes finos; paisaje grabado discreto."
+    },
+    {
+      "id": "amarant",
+      "prompt": "Use case: product-mockup.\nAsset: final front cover texture for a beautiful old fantasy codex, a real handcrafted closed book, portrait 2:3, ideally 1024x1536.\nImage 1 is only a STYLE REFERENCE: match its real leather grain, finely worked metal, restrained composition, age and tactile craftsmanship. Do not copy its emblem.\nCreate the Elenya / Amarant jungle regional bestiary cover: richly grained deep emerald green leather, antique bronze and warm copper fittings with subtle verdigris patina. ONE prominent central embossed emblem in warm aged metal: a single elegant coiled serpent wrapping around one broad heart-shaped leaf and its curling root, arranged as one harmonious oval seal. The snake and leaf are a sculpted heraldic symbol, not a living creature illustration. Thin organic vine tooling follows the cover edges; a few shallow embossed leaves at the corners, beautiful but very restrained. A whisper of jungle root and canopy contours can be pressed into the lower leather, barely visible tone on tone. Large calm areas of green leather around the central emblem. Subtle stitching, mild age wear, thin corner guards, realistic metal thickness and relief shadows. Luxurious, earthy and credible.\nComposition: perfectly straight-on flat front cover, all four edges visible exactly at the canvas boundary, full bleed, no surrounding desk, no background, no tilted perspective, no spine protruding, no open pages. The front face fills the entire image.\nABSOLUTELY NO text, letters, words, title, numbers, writing, runes, glyphs, typographic marks, labels, banners or blank title plaques anywhere. No watermark or signature. No photoreal creature scene, no bright jungle painting, no extra animal motifs. Avoid overloaded decoration. Only the central seal and subtle craftsmanship.",
+      "output": "assets/bestiario/amarant/portada-simbolo-v52.webp",
+      "source": "exec-679d301f-5576-4eac-a986-6f06008dea3a.png",
+      "materials": "Cuero verde esmeralda y bronce con pátina",
+      "symbol": "Serpiente enroscada en una hoja y raíz dentro de sello oval",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "conversion": "WebP quality91 method6; sin recorte ni retoque",
+      "visualReview": "Sin letras; un emblema dominante; lianas discretas y grandes zonas de cuero; selva en relieve tenue."
+    }
+  ]
+}

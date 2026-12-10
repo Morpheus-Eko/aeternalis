@@ -1,0 +1,44 @@
+{
+  "revision": "2026-12-10-portadas-simbolos-v52",
+  "tool": "image_gen.imagegen (built-in)",
+  "reference": "assets/bestiario/suplemento/portada-faeandir-v51.webp",
+  "intent": "Cubiertas sin letras con un único emblema central, textura de encuadernación y decoración discreta.",
+  "covers": [
+    {
+      "id": "humanos",
+      "output": "assets/bestiario/humanos/portada-simbolo-v52.webp",
+      "source": "exec-4f5b4edf-e97e-471c-9425-d2d8b39a2b8e.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: product-mockup. Asset type: final fantasy book binding cover texture for an interactive bestiary. Use the attached Faëandir cover ONLY as a style/material/framing reference, not a subject to reproduce. Create one beautiful real antique bound-book front cover, full-bleed portrait 2:3 (1024x1536), perfectly straight-on flat orthographic view; the whole cover fills the entire image edge to edge. Rich tactile leather, hand-tooled lines, believable shallow embossed relief, small metal corner fittings, lightly worn edges. ONE coherent central emblem is the focal point, generous open leather around it, elegant restrained frame. NO letters, NO text, NO titles, NO typography, NO numbers, NO runes, NO writing, NO blank title panels, NO banners, NO watermark, no tabletop, no external background, no perspective, no spine, no open pages. This must read as a crafted physical bookbinding, not a printed illustrated poster. All secondary art must be extremely subtle engraved or blind-tooled low-contrast detail integrated into the leather. Lighting reveals grain and relief without harsh glare. Specific edition: Ávalon's human kingdoms, but DO NOT write this or any other words. Deep oxblood burgundy and chestnut leather, aged warm brass corners and narrow ornamental border. The single central emblem is a finely sculpted heraldic griffin rampant in a round aged brass medallion, in profile with proud hooked beak, folded lifted wing and leonine body; an immediately legible heraldic symbol, not a living animal portrait. Subtle incised rivers, rolling fields and winding roads fade across the lower third as tone-on-tone tooling, never full-color landscape. Gentle small oak-leaf flourishes at corners. Balanced solemn medieval craftsmanship, exquisite detail and plenty of quiet leather.",
+      "processing": "Conversión de PNG a WebP, calidad 90; sin recortes, redimensionado ni alteraciones de la imagen.",
+      "visualReview": "Sin letras ni números visibles. Emblema central, encuadre frontal y materiales de encuadernación verificados."
+    },
+    {
+      "id": "enanos",
+      "output": "assets/bestiario/enanos/portada-simbolo-v52.webp",
+      "source": "exec-f3e90dc1-45b5-4691-801a-0d2105fea5ee.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: product-mockup. Asset type: final fantasy book binding cover texture for an interactive bestiary. Use the attached Faëandir cover ONLY as a style/material/framing reference, not a subject to reproduce. Create one beautiful real antique bound-book front cover, full-bleed portrait 2:3 (1024x1536), perfectly straight-on flat orthographic view; the whole cover fills the entire image edge to edge. Rich tactile leather, hand-tooled lines, believable shallow embossed relief, small metal corner fittings, lightly worn edges. ONE coherent central emblem is the focal point, generous open leather around it, elegant restrained frame. NO letters, NO text, NO titles, NO typography, NO numbers, NO runes, NO writing, NO blank title panels, NO banners, NO watermark, no tabletop, no external background, no perspective, no spine, no open pages. This must read as a crafted physical bookbinding, not a printed illustrated poster. All secondary art must be extremely subtle engraved or blind-tooled low-contrast detail integrated into the leather. Lighting reveals grain and relief without harsh glare. Specific edition: the mountain and underground book of Kargast, but DO NOT write this or any other words. Dark charcoal and deep blue-black leather with aged copper and brass geometric border, squared riveted corner protectors, small mineral-blue patina in joints. ONE central symmetrical sculptural emblem: a stern ram head with powerful curling horns merged within a geometric mountain-shaped medallion. The emblem is metalwork and embossed leather, no living animal scene. Fine understated angular strata and mineral veins blind-tooled into the outer cover, slight suggestions of subterranean stone arches in the lower third, all dark tone-on-tone. Durable, weighty, masterful dwarven craftsmanship, restrained geometry, quiet leather spaces. No gemstones as a focal point.",
+      "processing": "Conversión de PNG a WebP, calidad 90; sin recortes, redimensionado ni alteraciones de la imagen.",
+      "visualReview": "Sin letras ni números visibles. Emblema central, encuadre frontal y materiales de encuadernación verificados."
+    },
+    {
+      "id": "monturas",
+      "output": "assets/monturas/03-libro-y-decoracion/portada-simbolo-v52.webp",
+      "source": "exec-2449c32f-0772-4deb-8062-24b1319f07ad.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "prompt": "Use case: product-mockup. Asset type: final fantasy book binding cover texture for an interactive bestiary. Use the attached Faëandir cover ONLY as a style/material/framing reference, not a subject to reproduce. Create one beautiful real antique bound-book front cover, full-bleed portrait 2:3 (1024x1536), perfectly straight-on flat orthographic view; the whole cover fills the entire image edge to edge. Rich tactile leather, hand-tooled lines, believable shallow embossed relief, small metal corner fittings, lightly worn edges. ONE coherent central emblem is the focal point, generous open leather around it, elegant restrained frame. NO letters, NO text, NO titles, NO typography, NO numbers, NO runes, NO writing, NO blank title panels, NO banners, NO watermark, no tabletop, no external background, no perspective, no spine, no open pages. This must read as a crafted physical bookbinding, not a printed illustrated poster. All secondary art must be extremely subtle engraved or blind-tooled low-contrast detail integrated into the leather. Lighting reveals grain and relief without harsh glare. Specific edition: the riders and mounts travel book, but DO NOT write this or any words. Warm cognac and ochre saddle leather, golden aged bronze corners and modest braided leather border. ONE central emblem: an elegant horse head in profile with a fine bridle, sculpted in aged bronze as a shallow relief and enclosed by a single horseshoe-shaped circle. This is a coherent stylized rider's emblem, not an animal portrait painting and not a collage of multiple animals. Delicate stamped winding trails and distant mountain contours around the lower cover; a small understated compass rose near the bottom is purely a decorative geometric motif without letters. All secondary engraving remains low-contrast leather tooling. Authentic saddle stitching, soft worn touch points, warm patina. No dominant pictorial landscape, no extra animal heads.",
+      "processing": "Conversión de PNG a WebP, calidad 90; sin recortes, redimensionado ni alteraciones de la imagen.",
+      "visualReview": "Sin letras ni números visibles. Emblema central, encuadre frontal y materiales de encuadernación verificados."
+    }
+  ]
+}
