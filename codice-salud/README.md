@@ -1,4 +1,4 @@
-# Aeternalis · Tomo de Medicina v3.7.0
+# Aeternalis · Tomo de Medicina v3.8.0
 
 Libro médico ilustrado para Foroactivo. El **Códice de la Salud** absorbe en su lectura el contenido reglamentario del antiguo **Libro de las Pestilencias**, sin alterar sus umbrales, valores de pociones/hechizos, contadores de secuelas ni preguntas frecuentes.
 
@@ -11,13 +11,13 @@ El instalador maestro de Aeternalis debe estar activo una sola vez. En el mensaj
 <div id="ae-codice-salud"></div>
 ```
 
-No añadir JS ni CSS al HTML de la publicación. El maestro detecta `#ae-codice-salud` y carga `css/codice-salud.css?v=3.7.0` y `js/codice-salud/visor.js?v=3.7.0`. La vista autónoma está en [codice-salud/index.html](./index.html), servida por GitHub Pages.
+No añadir JS ni CSS al HTML de la publicación. El maestro detecta `#ae-codice-salud` y carga `css/codice-salud.css?v=3.8.0` y `js/codice-salud/visor.js?v=3.8.0`. La vista autónoma está en [codice-salud/index.html](./index.html), servida por GitHub Pages.
 
 ## Inventario del tomo
 
-- **105 folios** organizados en ocho secciones.
+- **114 folios** organizados en ocho secciones.
 - **8 razas**, con estudio del cuerpo, rasgos, hábitos y riesgos ambientales. Las láminas que no correspondan a anatomías aprobadas mantienen la advertencia editorial.
-- **16 plantas** descritas e ilustradas con una lámina principal y un detalle de archivo. Algunas imágenes son aproximaciones **preliminares**, nunca una identificación botánica canónica.
+- **16 materias de botica**, cada una con su propia lámina, otra especie para comparar, dos grabados de archivo y una escena de campo ilustrada.
 - **3 pestilencias reglamentadas**: Fiebre de Driadem, Canto de la Orquídea Marchita y Sangrenegra, cada una con historia clínica, exposición, calculadora, secuelas y etiologías disputadas.
 - **2 tablas** de consulta: umbrales y protecciones, y matriz de modificadores raciales.
 - **Calculadora de exposición 1d100** y **calculadora de porcentaje de atributo efectivo** (redondeo hacia arriba). Ninguna realiza tiradas oficiales ni modifica una ficha.
@@ -31,11 +31,12 @@ No añadir JS ni CSS al HTML de la publicación. El maestro detecta `#ae-codice-
 | `css/codice-salud.css` | Maquetación de folios, grabados marginales, tablas y controles |
 | `data/codice-salud/compendio.json` | Anatomías, pueblos, territorios, botica y archivo |
 | `data/pestilencias/enfermedades.json` | Fuente de verdad del reglamento antiguo: sin reescrituras |
-| `data/codice-salud/iconografia-clinica-v01.json` | Selección gráfica para las 16 plantas, tres expedientes patológicos y mesa de cuidados |
+| `data/codice-salud/iconografia-clinica-v01.json` | Objetos de las 16 escenas de botica, tres expedientes patológicos y mesa de cuidados |
 | `codice-salud/iconografia.html` | Gabinete para revisión visual de grabados y utensilios; separado del libro principal |
 | `assets/medicina/atlas-v01/` | Grabados anatómicos históricos, con etiquetas de estado editorial |
 | `assets/medicina/atlas-recortes-v01/manifest.json` | Catálogo de 329 recortes individuales, disponibles en pergamino y tinta transparente |
 | `assets/medicina/atlas-recortes-v01/indice-visor-racial.json` | Selección editorial de figuras y detalles separados para las ocho razas |
+| `assets/medicina/herbario-v55/` | Dos pliegos de ocho ilustraciones, indexados por rectángulos en el compendio |
 | `assets/medicina/herbario-v01/` | Recortes botánicos, con manifiesto de rutas publicadas |
 | `assets/pestilencias/` | Sellos y botones de los legajos clásicos |
 
@@ -178,3 +179,16 @@ Se aplicó esta separación a introducciones del herbario y pestilencias, protec
 **No se modificó** `data/pestilencias/enfermedades.json`: umbrales, tiradas, efectos de secuela, bonos, inmunidades y preguntas originales son la fuente de reglas intacta. Las cifras siguen en las páginas y la calculadora funciona como antes.
 
 **Verificación:** la prueba funcional con DOM simulado abrió los 114 folios en 57 dobles páginas, encontró 45 apariciones `Off rol:` y no halló en el texto mostrado las antiguas expresiones «principio comunicado», «se transcribe», «sin inventar», «provisional» o «pendiente de validación». La revisión visual final dentro de Foroactivo sigue pendiente.
+
+
+## Materia médica · v3.8.0
+
+La [doble página del vaho azul](./index.html?hierba=h-05) permite consultar la especie, comparar su aspecto con la azucena de la escarcha azul y consultar los dos grabados de archivo. El [Herbario](../herbario.html#medicina) es un libro independiente que comparte las dieciséis fichas con el Códice. El [gabinete de ilustraciones](./iconografia.html) reúne las tres colecciones visuales del tratado.
+
+- Los folios 31 y 32 presentan el capítulo y el índice ilustrado. Los folios 33 a 64 conservan las dieciséis parejas de lámina y ficha. En un visor de menos de 1.070 px se alternan con los botones de cada folio.
+- La dirección autónoma admite `?hierba=h-01` hasta `?hierba=h-16`. La navegación del visor de Foroactivo conserva la dirección del foro. La API acepta `AeternalisCodiceSalud.openHerb('h-05')` y búsquedas parciales por nombre.
+- En `compendio.json` v2.5.0, cada `plate` guarda la imagen completa, sus dimensiones y `rect` con abscisa, ordenada, ancho y alto del dibujo en píxeles. El visor y el gabinete muestran esa porción mediante el atributo SVG `viewBox`. El enlace al pliego abre las ocho ilustraciones juntas.
+- `fieldStudy` identifica otra especie de los Cuadernos del explorador con su propio nombre y enlace. `note` explica cómo distinguirlas. `encounter` plantea una escena de juego y `iconografia-clinica-v01.json` v1.3.0 enlaza su objeto ilustrado. Los grabados anteriores quedan en «Dos grabados de archivo», con leyendas revisadas.
+- Las fichas pertenecen al mundo ficticio de Aeternalis. Las escenas no cambian las tiradas, los atributos ni las secuelas del reglamento.
+
+El recorrido automático con DOM simulado verificó los 114 folios, dieciséis rectángulos de imagen, enlaces de cada pareja, búsqueda por comparación, calculadora y funcionamiento sin catálogos opcionales. Se ensayaron anchos de 390, 1.069, 1.070 y 1.440 px. Queda pendiente la revisión visual del tema real de Foroactivo.

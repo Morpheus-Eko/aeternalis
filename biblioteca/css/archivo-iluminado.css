@@ -1,0 +1,427 @@
+/* Gran Archivo · edición ilustrada 1.5
+   El salón y el visor montado en el body de Foroactivo comparten únicamente
+   estas tintas. Los marcos y las viñetas son elementos de la interfaz. */
+.aet-codex{
+  --ae-scribes:'Marcellus','Palatino Linotype',Georgia,serif;
+  --ae-titles:'Cinzel Decorative','Palatino Linotype',Georgia,serif;
+  --ae-reading:'IM Fell English',Georgia,serif;
+  --ae-linen:#f2dfb5;
+  --ae-leather:#1b1213;
+  --ae-quill:url('../../assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp');
+  font-family:var(--ae-scribes);
+}
+#aet-biblioteca.aet-codex{
+  background:var(--ae-leather);border:1px solid #977144;border-radius:5px;
+  container:aet-archive / inline-size;
+}
+.aet-codex a:focus-visible{outline:3px solid #ffda8a;outline-offset:3px}
+.aet-codex .aet-codex__topbar{
+  background:
+    linear-gradient(92deg,#110f10 4%,#1e1514ed 24%,#1d14142e 49%,#170e0ecf 72%,#100e0e 94%),
+    var(--ae-quill) center 60%/min(88%,1040px) auto no-repeat,#151313;
+  padding:20px 3%;box-shadow:inset 0 5px 0 #1c16148a,inset 0 6px 0 #d7ac7052;
+  border-bottom:3px double #96673e;
+}
+.aet-codex .aet-codex__identity{gap:18px;text-shadow:0 1px 5px #000,0 1px 15px #160c0a}
+.aet-codex .aet-codex__sigil{
+  width:58px;height:58px;flex:0 0 auto;
+  background:#bc8e43 url('../../assets/heraldica/insignias/her-032-pluma-tintero-dorado.webp') center/143% auto;
+  border:2px solid #f2d197;
+  box-shadow:0 0 0 3px #361e12,0 0 0 4px #ae8246,0 2px 14px #000,inset 0 0 8px #48200f;
+}
+.aet-codex .aet-codex__eyebrow{color:#dfbe85;font:11px/1.5 var(--ae-scribes);letter-spacing:.17em}
+.aet-codex .aet-codex__identity h1{
+  margin:3px 0 0;color:#ffe7b2;font:400 clamp(24px,2.3vw,36px)/1.22 var(--ae-titles);
+  text-transform:none;letter-spacing:.012em;
+}
+.aet-codex .aet-codex__tools{min-width:0;flex:0 1 435px;gap:13px}
+.aet-codex .aet-search{
+  min-width:0;border:1px solid #d8b578;border-radius:4px;
+  background:linear-gradient(165deg,#f7e8c8eb,#e4ca96f5);
+  box-shadow:inset 0 1px 7px #62321f44,0 0 0 3px #1c1111a6,0 2px 12px #0006;
+}
+.aet-codex .aet-search:focus-within{outline:2px solid #ffd391;outline-offset:2px}
+.aet-codex #aet-index-open{font-size:24px;color:#eed094;background:#251918}
+.aet-codex #aet-index-open:hover{background:#553325}
+.aet-codex .aet-codex__scene-vignette{box-shadow:inset 0 0 0 7px #170d0840,inset 0 0 0 8px #fbd58755}
+.aet-codex .aet-codex__scene-vignette::before,.aet-codex .aet-codex__scene-vignette::after{
+  content:"";position:absolute;inset:7px auto 7px 7px;width:min(10%,80px);pointer-events:none;
+  background:
+    linear-gradient(to right,#e5b370,#eca75700) left top/100% 2px no-repeat,
+    linear-gradient(to bottom,#e5b370,#eca75700) left top/2px 15% no-repeat,
+    linear-gradient(to right,#e5b370,#eca75700) left bottom/100% 2px no-repeat,
+    linear-gradient(to top,#e5b370,#eca75700) left bottom/2px 15% no-repeat;
+}
+.aet-codex .aet-codex__scene-vignette::after{left:auto;right:7px;transform:scaleX(-1)}
+.aet-codex a.aet-result{color:var(--ae-linen);text-decoration:none}
+.aet-codex a.aet-reader__search-hit{color:#472c21;text-decoration:none}
+
+/* Estantería. Los ocho atriles del salón conservan sus coordenadas originales. */
+.aet-codex .aet-folios{
+  padding:30px 3% 36px;
+  background:radial-gradient(ellipse at top,#39241fcc,transparent 74%),linear-gradient(145deg,#211516,#130e0e);
+  border-top:1px solid #906941;
+}
+.aet-codex #aet-folios-title,.aet-codex .aet-codex-collections__heading h2{
+  color:#f1d6a5;font:400 clamp(20px,2vw,29px)/1.25 var(--ae-titles);
+  letter-spacing:.02em;text-transform:none;text-wrap:balance;
+}
+.aet-codex #aet-folios-title{
+  margin:0 auto 24px;text-align:center;display:flex;align-items:center;justify-content:center;gap:20px;
+}
+.aet-codex #aet-folios-title::before,.aet-codex #aet-folios-title::after{
+  content:"";flex:1;height:5px;background:linear-gradient(to right,transparent,#c8995f) center/100% 1px no-repeat,
+    radial-gradient(circle at right,#f1ca89 0 2px,transparent 3px);
+}
+.aet-codex #aet-folios-title::after{transform:scaleX(-1)}
+.aet-codex .aet-codex__shelf{
+  background:none;border:none;gap:17px;padding:0;margin:0;scroll-margin-top:64px;
+}
+.aet-codex a.aet-herbarium{
+  grid-column:1/-1;display:flex;align-items:center;gap:clamp(18px,3.5vw,54px);isolation:isolate;position:relative;
+  padding:13px clamp(22px,4vw,67px);text-decoration:none;min-width:0;
+  border:1px solid #ba9a63;border-radius:3px;color:#fae7bc;
+  background:linear-gradient(90deg,#0f1c1bf5,#0e2624 34%,#152e2be6 56%,#0b191a47 85%,#161b1ce6),
+    url('../../assets/explorador/flora/exp-042.webp') right 53%/49% auto no-repeat,#122621;
+  box-shadow:inset 0 0 0 4px #101a18b3,inset 0 0 0 5px #f8d29959,0 8px 17px #0004;
+}
+.aet-codex .aet-herbarium__cover{
+  width:clamp(100px,10vw,140px);height:auto;flex:none;display:block;object-fit:contain;
+  border:1px solid #c2ac7b;box-shadow:-4px 3px 0 #191713,-5px 4px 0 #887153,0 6px 18px #0009;
+  transform:rotate(-3deg);transition:transform .24s;
+}
+.aet-codex .aet-herbarium__title{min-width:0;display:grid;gap:5px;text-shadow:0 1px 5px #070e0d}
+.aet-codex .aet-herbarium__title small{
+  color:#b6d6c7;font:11px/1.4 var(--ae-scribes);text-transform:uppercase;letter-spacing:.21em;
+}
+.aet-codex .aet-herbarium__title strong{color:#f5deae;font:400 clamp(21px,2.55vw,37px)/1.3 var(--ae-titles)}
+.aet-codex .aet-herbarium__title>span{color:#f6eace;font:clamp(15px,1.3vw,19px)/1.4 var(--ae-reading)}
+.aet-codex .aet-herbarium__open{
+  flex:none;margin-left:auto;padding:11px 17px;border:1px solid #bca16c;
+  color:#ffeabb;background:#0d1919e8;font:15px/1.3 var(--ae-scribes);
+}
+.aet-codex a.aet-herbarium:is(:hover,:focus-visible){border-color:#ffe4a8;text-decoration:none}
+.aet-codex a.aet-herbarium:is(:hover,:focus-visible) .aet-herbarium__cover{transform:rotate(0) scale(1.04)}
+.aet-codex a.aet-herbarium:is(:hover,:focus-visible) .aet-herbarium__open{background:#21443b}
+.aet-codex button.aet-shelf-item{
+  display:flex;flex-direction:column;gap:0;align-items:stretch;min-width:0;
+  border:1px solid #90663f;border-radius:3px;overflow:hidden;position:relative;isolation:isolate;
+  padding:0;background:linear-gradient(135deg,#31201b,#1b1413);text-align:center;
+  box-shadow:0 4px 16px #0005,inset 0 0 0 3px #1b110f,inset 0 0 0 4px #cb945534;
+  text-transform:none;white-space:normal;transition:border-color .22s,box-shadow .22s;
+}
+.aet-codex .aet-shelf-item__scene{
+  display:flex;align-items:center;isolation:isolate;position:relative;
+  height:clamp(104px,9.3vw,142px);background:#140f11;border-bottom:1px solid #bd8c568f;
+}
+.aet-codex .aet-shelf-item__scene::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,#110c0af2,#1c0f0da6 31%,#180f0d0d 67%),linear-gradient(0deg,#160f0e8c,transparent 42%),
+    var(--aet-miniature) var(--aet-focus)/cover no-repeat;
+}
+.aet-codex .aet-shelf-item__mark{
+  width:43%;height:89%;margin-left:3.5%;object-fit:contain;flex:none;display:block;
+  filter:drop-shadow(-3px 4px 3px #070302d6);transform:rotate(-5deg);transition:transform .22s;
+}
+.aet-codex .aet-shelf-item__folio{
+  position:absolute;right:13px;top:0;min-width:29px;padding:6px 6px 14px;
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);
+  background:linear-gradient(90deg,#3f1619,#843335 42%,#4c181c);color:#ffe3ad;
+  border-inline:1px solid #cc9c65;font:13px/1.2 var(--ae-scribes);text-shadow:1px 1px 2px #210f0e;
+}
+.aet-codex .aet-shelf-item__copy{display:grid;gap:5px;padding:14px 12px 18px;text-wrap:balance}
+.aet-codex .aet-shelf-item__title{color:#f9e3b8;font:400 clamp(17px,1.32vw,22px)/1.24 var(--ae-scribes)}
+.aet-codex .aet-shelf-item__sub{display:block;color:#d6bda6;font:15px/1.35 var(--ae-reading)}
+.aet-codex button.aet-shelf-item:is(:hover,:focus-visible){
+  border-color:#ecc489;box-shadow:0 4px 18px #0007,inset 0 0 0 4px #b6804f44;
+}
+.aet-codex .aet-shelf-item:is(:hover,:focus-visible) .aet-shelf-item__mark{transform:rotate(0) scale(1.08)}
+
+/* Retratos de las tres colecciones, en el mismo orden que el catálogo. */
+.aet-codex .aet-codex-collections{padding-top:25px;background:linear-gradient(120deg,#191415,#141414)}
+.aet-codex .aet-codex-collection__piece{
+  width:clamp(73px,6.7vw,107px);height:auto;aspect-ratio:3/4;object-fit:cover;flex:none;
+  border-radius:50% 50% 4px 4px / 37% 37% 4px 4px;
+  border:1px solid #cfaf7c;outline:1px solid #916d48;outline-offset:3px;box-shadow:0 4px 13px #080709a8;
+}
+.aet-codex .aet-codex-collections a.aet-codex-collection{
+  border-color:#76573d;background:linear-gradient(135deg,#302320be,#1a1816);padding:22px 20px;
+  box-shadow:inset 0 0 0 3px #171413,inset 0 0 0 4px #b5854d40;
+}
+.aet-codex .aet-codex-collections a.aet-codex-collection:hover{background:#372720;border-color:#dbb578}
+.aet-codex .aet-codex-collection__copy>span{color:#dccbb9;font:15px/1.4 var(--ae-reading)}
+.aet-codex .aet-codex-collection__copy small{color:#eece8f;font-size:12px}
+.aet-codex .aet-codex__footbar{color:#b2987b;background:#151111}
+
+/* Interiores. Las imágenes del texto ocupan una altura conocida antes de la
+   descarga. El flujo de columnas conserva su ancho, sus foliaciones y su paso. */
+.aet-codex .aet-reader{--aet-rubric:#742e27}
+.aet-codex .aet-reader:is([data-tome="razas"],[data-tome="medicina"]){--aet-rubric:#245040}
+.aet-codex .aet-reader:is([data-tome="atlas"],[data-tome="economia"]){--aet-rubric:#23475a}
+.aet-codex .aet-reader:is([data-tome="personajes"],[data-tome="mitologia"]){--aet-rubric:#57304b}
+.aet-codex .aet-reader .aet-reader__chapter{
+  font:12px/1.45 var(--ae-scribes);letter-spacing:.15em;color:var(--aet-rubric);
+  margin:4px 0 11px;break-after:avoid;
+}
+.aet-codex .aet-reader .aet-reader__flow-viewport h2{
+  font-size:clamp(23px,2.18vw,36px);line-height:1.22;letter-spacing:-.012em;margin:0;
+}
+.aet-codex .aet-reader--title-page .aet-reader__flow-viewport h2,
+.aet-codex .aet-reader--title-page .aet-reader__chapter,
+.aet-codex .aet-reader--title-page .aet-reader__summary{text-align:center!important}
+.aet-codex .aet-reader .aet-reader__rule{margin:9px 0 13px;min-height:30px;gap:12px;break-before:avoid}
+.aet-codex .aet-reader .aet-reader__rule img{max-width:42%;max-height:42px}
+.aet-codex .aet-reader .aet-reader__rule::before,.aet-codex .aet-reader .aet-reader__rule::after{
+  content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#94613ec7);
+}
+.aet-codex .aet-reader .aet-reader__rule::after{transform:scaleX(-1)}
+.aet-codex .aet-reader .aet-reader__summary{
+  margin:0 0 15px;color:#321d15;line-height:1.45;hyphens:auto;text-wrap:pretty;
+}
+.aet-codex .aet-reader--title-page .aet-reader__summary{font-style:italic;color:var(--aet-rubric)}
+.aet-codex .aet-reader .aet-reader__description,
+.aet-codex .aet-reader .aet-reader__blocks p,
+.aet-codex .aet-reader .aet-dossier__paragraphs p{color:#302119;text-wrap:pretty}
+.aet-codex .aet-reader--title-page .aet-reader__description::first-letter{
+  font:700 1.7em/.8 var(--ae-titles);color:var(--aet-rubric);margin-right:.04em;
+}
+.aet-codex .aet-reader__flow-viewport .aet-art__chapter--illuminated{
+  width:100%;max-width:420px;padding:0;margin:13px auto 18px;
+  background:none;border:none;box-shadow:none;
+}
+.aet-codex .aet-reader__flow-viewport .aet-art__chapter--illuminated img{
+  width:100%;height:clamp(95px,21vh,180px);object-fit:cover;
+  border:4px double #785233;border-radius:48% 48% 4px 4px / 24% 24% 4px 4px;
+  padding:2px;background:#f3d8a0;filter:drop-shadow(0 4px 4px #5e3d222a);
+}
+.aet-codex .aet-reader__flow-viewport .aet-art__chapter--illuminated figcaption{
+  font:italic 15px/1.3 var(--ae-reading);letter-spacing:.015em;color:#53331e;margin:9px auto 0;
+}
+.aet-codex .aet-reader .aet-reader__section-heading,
+.aet-codex .aet-reader .aet-dossier__section-head h3{color:var(--aet-rubric)}
+.aet-codex .aet-reader .aet-reader__field-quote{
+  border-inline-start:3px double var(--aet-rubric);color:#452c20;font-style:italic;
+}
+.aet-codex .aet-reader .aet-art__index-seal{
+  position:relative;isolation:isolate;flex:none;gap:12px;color:#f6dfb6;
+  border:1px solid #795938;min-height:78px;
+  background:linear-gradient(90deg,#15100e 0%,#1e1512f5 22%,#180f0fd4 54%,#23161535),
+    var(--aet-miniature) var(--aet-focus)/cover no-repeat,#231615;
+  box-shadow:inset 0 0 0 3px #170f0c66,inset 0 0 0 4px #ffcc7840;
+}
+.aet-codex .aet-reader .aet-art__index-seal img{
+  flex:none;padding:4px;border-radius:50%;border:1px solid #b89057;
+  background:radial-gradient(ellipse,#fff1c4,#b69868);filter:drop-shadow(0 1px 3px #080505a3);
+}
+.aet-codex .aet-reader .aet-art__index-seal span{
+  max-width:68%;font:400 16px/1.35 var(--ae-scribes);letter-spacing:.045em;
+  color:#ffedc0;text-shadow:0 1px 3px #080707;text-wrap:balance;
+}
+.aet-codex .aet-reader .aet-reader__drawer .aet-reader__tabs button[aria-pressed=true]{
+  border-color:#5c3a24;color:#fff4d8;background:var(--aet-rubric);
+  box-shadow:inset 0 0 0 2px #1b0d0d36,inset 0 0 0 3px #ffe09959;
+}
+.aet-codex .aet-reader .aet-reader__drawer .aet-reader__chapter-link{
+  text-align:left;gap:11px;line-height:1.3;border-radius:2px;
+}
+.aet-codex .aet-reader .aet-reader__drawer .aet-reader__chapter-link[aria-current=true]{
+  box-shadow:inset 4px 0 var(--aet-rubric),inset 0 0 0 2px #ffedc4a6,0 3px 8px #43201120;
+}
+.aet-codex .aet-reader .aet-reader__drawer .aet-reader__chapter-link>span:not(.aet-arms){
+  flex:1;min-width:0;overflow-wrap:anywhere;
+}
+.aet-codex .aet-reader .aet-reader__drawer .aet-reader__chapter-link>small{font-variant-numeric:tabular-nums}
+
+/* Armorial. Una sola vista de cada recorte del atlas, en la página y en el índice. */
+.aet-codex .aet-city-armorial[hidden],.aet-codex .aet-herb-index[hidden]{display:none!important}
+.aet-codex .aet-city-armorial{width:100%;margin:15px auto 21px;break-inside:avoid}
+.aet-codex .aet-city-armorial__art{
+  position:relative;display:grid;place-items:center start;isolation:isolate;
+  height:clamp(96px,20vh,173px);overflow:hidden;background:#231613;
+  border:4px double #eacc90;outline:1px solid #744f33;box-shadow:0 4px 8px #5d391f33;
+}
+.aet-codex .aet-city-armorial__art::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(95deg,#120e0fee 1%,#130d0ed6 28%,#130d0e23 63%,#130d0e18);
+  box-shadow:inset 0 0 0 2px #332612,inset 0 0 0 3px var(--aet-heraldic-color,#bc965c);
+}
+.aet-codex .aet-city-armorial img.aet-city-armorial__plate{
+  position:absolute;inset:0;z-index:-2;width:100%;height:100%;max-height:none;object-fit:cover;opacity:.86;
+}
+.aet-codex .aet-city-armorial .aet-arms{
+  margin-left:8%;padding:4px;border:1px solid #d2ae69;background:#191514a8;
+  box-shadow:inset 0 0 0 2px #38271c,inset 0 0 0 3px #a3824a61,1px 3px 8px #0005;
+}
+.aet-codex .aet-arms{
+  display:flex;align-items:center;justify-content:center;flex:none;
+  width:clamp(74px,16vh,140px);height:clamp(74px,16vh,140px);filter:drop-shadow(0 2px 4px #170f0eba);
+}
+.aet-codex .aet-reader .aet-crop{position:relative;display:block;height:100%;width:100%;overflow:hidden;flex:none}
+.aet-codex .aet-crop>img{
+  display:block;max-width:none!important;max-height:none!important;width:100%;height:100%;
+  border:0;padding:0;margin:0;object-fit:contain;
+}
+.aet-codex .aet-reader__chapter-link>.aet-arms.aet-reader__chapter-icon{
+  width:40px;height:40px;flex:0 0 40px;filter:drop-shadow(0 2px 2px #57351d6b);
+}
+.aet-codex .aet-city-armorial figcaption{text-align:center;display:grid;gap:4px;margin-top:12px}
+.aet-codex .aet-city-armorial figcaption small{
+  color:var(--aet-rubric);font:11px/1.35 var(--ae-scribes);text-transform:uppercase;letter-spacing:.1em;
+}
+.aet-codex .aet-city-armorial figcaption strong{font:italic 16px/1.3 var(--ae-reading);color:#422813}
+
+/* El índice médico enlaza a la obra independiente sin cambiar las claves de lectura. */
+.aet-codex .aet-herb-index h3{margin:18px 0 6px;font:400 21px/1.3 var(--ae-scribes);color:#31462d}
+.aet-codex .aet-herb-index p{font:16px/1.4 var(--ae-reading);margin:0 0 12px;color:#362418}
+.aet-codex .aet-herb-index a{
+  display:flex;align-items:center;gap:14px;break-inside:avoid;min-height:56px;
+  text-decoration:none;overflow-wrap:anywhere;color:#412b1b;
+}
+.aet-codex .aet-herb-index a:focus-visible,.aet-codex .aet-reader a:focus-visible{
+  outline:2px solid #734521;outline-offset:1px;
+}
+.aet-codex .aet-herb-index a>span:not(.aet-herb-index__plant){display:grid;gap:3px;min-width:0}
+.aet-codex .aet-herb-index a strong{font:400 17px/1.25 var(--ae-scribes);color:inherit}
+.aet-codex .aet-herb-index a small{font:italic 15px/1.23 var(--ae-reading);color:inherit}
+.aet-codex .aet-herb-index a>img{
+  width:53px;height:53px;object-fit:cover;flex:none;border:1px solid #9f814b;
+}
+.aet-codex .aet-herb-index a.aet-herb-index__book{
+  padding:12px 13px;background:#17342e;color:#ffebc6;border:4px double #c8a773;
+}
+.aet-codex .aet-herb-index__book img{width:68px;height:68px}
+.aet-codex .aet-herb-index a.aet-herb-index__row{border-top:1px solid #8e6b445e;padding:9px 4px}
+.aet-codex .aet-herb-index__plant{
+  display:flex;align-items:center;justify-content:center;flex:none;
+  width:clamp(70px,8vw,96px);height:clamp(70px,8vw,96px);
+  background:#f8e3bc;border:1px solid #af8757;box-shadow:0 2px 4px #4c271c24;
+}
+.aet-codex .aet-herb-index__name small::first-letter{text-transform:uppercase}
+.aet-codex .aet-herb-index a.aet-herb-index__row:hover{background:#774d2614}
+.aet-codex .aet-herb-index a:hover strong{text-decoration:underline;text-underline-offset:3px}
+
+/* Las columnas del foro pueden ser más estrechas que la ventana. */
+@container aet-archive (max-width:1060px){
+  .aet-codex .aet-codex__shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aet-codex .aet-codex-collections__grid{grid-template-columns:1fr;gap:12px}
+  .aet-codex .aet-codex__tools{flex-basis:355px}
+}
+@container aet-archive (max-width:760px){
+  .aet-codex .aet-codex__topbar{display:block;padding:17px}
+  .aet-codex .aet-codex__tools{margin-top:15px}
+  .aet-codex .aet-codex__sigil{width:44px;height:44px}
+  .aet-codex .aet-codex__eyebrow{font-size:10px}
+  .aet-codex .aet-codex__shelf{gap:12px}
+  .aet-codex .aet-folios{padding:22px 15px 27px}
+  .aet-codex #aet-folios-title{gap:10px;margin-bottom:18px}
+  .aet-codex a.aet-herbarium{
+    display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;
+    background-size:auto,56% auto;background-position:center,right center;padding:17px;
+  }
+  .aet-codex .aet-herbarium__cover{grid-row:1/3;width:clamp(85px,23vw,115px)}
+  .aet-codex .aet-herbarium__title{gap:3px}
+  .aet-codex .aet-herbarium__title small{font-size:10px;letter-spacing:.11em}
+  .aet-codex .aet-herbarium__open{
+    padding:0;margin:0;background:none;font-size:14px;border:none;text-shadow:0 1px 4px #06100d;
+  }
+  .aet-codex .aet-herbarium__title strong{font-size:21px}
+  .aet-codex .aet-codex-collections{padding:20px 15px}
+}
+@container aet-archive (max-width:520px){
+  .aet-codex .aet-codex__identity{gap:14px}
+  .aet-codex .aet-codex__identity h1{font-size:21px}
+  .aet-codex .aet-codex__eyebrow{font-size:9px;letter-spacing:.08em}
+  .aet-codex .aet-codex__shelf{gap:10px}
+  .aet-codex .aet-shelf-item__scene{height:98px}
+  .aet-codex .aet-shelf-item__mark{width:57%;margin-left:3%}
+  .aet-codex .aet-shelf-item__folio{right:8px;min-width:24px;font-size:12px;padding:5px 4px 10px}
+  .aet-codex .aet-shelf-item__copy{padding:12px 9px 14px;overflow-wrap:anywhere}
+  .aet-codex .aet-shelf-item__title{font-size:16px}
+  .aet-codex .aet-shelf-item__sub{font-size:14px}
+  .aet-codex a.aet-herbarium{
+    background-image:linear-gradient(90deg,#122421,#102521e8 48%,#0a1a19b8),url('../../assets/explorador/flora/exp-042.webp');
+  }
+  .aet-codex .aet-herbarium__title strong{font-size:18px}
+  .aet-codex .aet-codex-collections a.aet-codex-collection{padding:19px 15px;gap:16px}
+  .aet-codex .aet-codex-collection__piece{width:65px}
+}
+@container aet-archive (max-width:355px){
+  .aet-codex .aet-codex__shelf{grid-template-columns:1fr}
+  .aet-codex .aet-herbarium__cover{width:72px}
+  .aet-codex .aet-codex__identity h1{font-size:19px}
+  .aet-codex .aet-codex__topbar{padding:14px}
+  .aet-codex .aet-codex-collection__piece{width:50px}
+}
+@media(max-width:730px){
+  .aet-codex .aet-reader .aet-reader__flow-viewport h2{font-size:clamp(20px,5vw,27px)}
+  .aet-codex .aet-reader .aet-reader__chapter{font-size:11px;letter-spacing:.11em}
+  .aet-codex .aet-reader .aet-reader__rule{margin:6px 0 8px}
+  .aet-codex .aet-reader .aet-reader__rule img{max-height:32px}
+  .aet-codex .aet-reader .aet-art__index-seal{min-height:69px}
+  .aet-codex .aet-reader .aet-art__index-seal span{font-size:15px}
+  .aet-codex .aet-herb-index a{gap:10px}
+  .aet-codex .aet-herb-index a strong{font-size:16px}
+}
+@media(max-height:510px){
+  .aet-codex .aet-reader__flow-viewport .aet-art__chapter--illuminated img{height:75px}
+  .aet-codex .aet-city-armorial__art{height:80px}
+  .aet-codex .aet-city-armorial .aet-arms{height:62px;width:62px}
+  .aet-codex .aet-city-armorial figcaption{margin-top:5px}
+}
+
+.aet-codex .aet-codex-collections__heading a{
+  display:inline-block;margin:9px 0 0;color:#eccea3;font:14px/1.4 var(--ae-scribes);
+  text-decoration:underline;text-underline-offset:4px;
+}
+.aet-codex #aet-opening-index[hidden]{display:none!important}
+.aet-codex #aet-opening-index{
+  display:block;margin:0 auto;text-align:center;color:#442b1f;max-width:470px;
+}
+.aet-codex #aet-opening-index>img{display:block;margin:14px auto 10px;height:clamp(66px,10vh,104px);width:auto}
+.aet-codex #aet-opening-index>h3{
+  margin:12px 0 15px;color:var(--aet-rubric);font:400 clamp(21px,1.7vw,28px)/1.25 var(--ae-titles);
+  text-align:center;letter-spacing:.012em;
+}
+.aet-codex #aet-opening-index>button{
+  break-inside:avoid;border:0;background:none;color:inherit;min-height:46px;text-transform:none;
+  font:clamp(16px,1.3vw,19px)/1.3 var(--ae-scribes);
+}
+.aet-codex #aet-opening-index>.aet-opening-index__row{
+  display:flex;align-items:center;gap:14px;padding:11px;width:100%;border-top:1px solid #88603970;text-align:left;
+}
+.aet-codex #aet-opening-index>.aet-opening-index__row small{color:var(--aet-rubric);font-size:14px}
+.aet-codex #aet-opening-index>.aet-opening-index__row::after{content:"›";margin-left:auto;color:#775838;font-size:21px}
+.aet-codex #aet-opening-index>.aet-opening-index__all{
+  display:inline-block;margin:11px auto;padding:8px 18px;background:var(--aet-rubric);font-size:15px;
+  color:#ffedc8;border:3px double #dab47b;
+}
+.aet-codex #aet-opening-index>button:focus-visible{outline:2px solid var(--aet-rubric);outline-offset:1px}
+.aet-codex #aet-opening-index>.aet-opening-index__row:hover{background:#84512015}
+@media(min-width:731px) and (min-height:810px){
+  .aet-codex #aet-opening-index{break-before:column}
+}
+/* En pantalla angosta el cuaderno se abre debajo de las acciones, manteniendo
+   el cierre del libro y el del propio cuaderno a la vista. */
+@media(max-width:1180px){
+  .aet-codex .aet-reader .aet-reader__drawer{top:113px}
+  .aet-codex .aet-reader .aet-reader__drawer-fab{display:none}
+  .aet-codex .aet-reader .aet-reader__actions{justify-content:center}
+}
+@media(max-width:720px){
+  .aet-codex .aet-reader .aet-reader__actions{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;
+    padding:4px;overflow:visible;
+  }
+  .aet-codex .aet-reader .aet-reader__actions>button.aet-reader__mini,
+  .aet-codex .aet-reader .aet-reader__actions>button.aet-reader__close{
+    width:100%;min-width:0;height:38px;min-height:38px;
+    padding:2px 5px!important;white-space:normal;line-height:1.13!important;
+    overflow-wrap:anywhere;text-align:center;
+  }
+  .aet-codex .aet-reader .aet-reader__drawer{top:142px;bottom:32px}
+}
+@media(max-height:510px) and (max-width:720px){
+  .aet-codex .aet-reader .aet-reader__actions>button.aet-reader__mini,
+  .aet-codex .aet-reader .aet-reader__actions>button.aet-reader__close{height:30px;min-height:30px}
+  .aet-codex .aet-reader .aet-reader__drawer{top:120px;bottom:8px}
+}

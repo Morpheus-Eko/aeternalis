@@ -296,3 +296,15 @@
 #aeb-bestiary .aeb-overlay[data-region="enanos"] .aeb-hero-frame{border:4px double #a17847;border-radius:0}
 #aeb-bestiary .aeb-overlay[data-region="enanos"] .aeb-page-content:before{border-radius:0}
 @media(max-width:690px){#aeb-bestiary .aeb-overlay[data-region] .aeb-page-content:before{inset:12px 9px 11px}#aeb-bestiary .aeb-overlay[data-region="elfos"] .aeb-page-content:before{border-radius:26px 26px 2px 2px}}
+
+/* La décima encuadernación abre el Herbario sin modificar el índice de fauna. */
+#aeb-bestiary .aeb-region-card.aeb-herbarium-card{background:radial-gradient(ellipse at 50% 5%,#395e4b,#16352c 58%,#0b1714);text-decoration:none;border-color:#b49662}
+#aeb-bestiary .aeb-herbarium-card .aeb-cover-frame{display:flex;align-items:center;justify-content:center;background:linear-gradient(95deg,#10291d,#24513b 6%,#123326 10%,#163729);box-shadow:inset 0 0 0 2px #765939,inset 0 0 0 5px #142919,inset 0 0 0 6px #ae9555}
+#aeb-bestiary .aeb-herbarium-card .aeb-cover-image{width:90%!important;height:auto!important;max-height:90%!important;object-fit:contain!important;outline:1px solid #cda967;outline-offset:3px}
+#aeb-bestiary .aeb-herbarium-card .aeb-cover-frame::before{inset:0;border:0;border-radius:5px;background:linear-gradient(90deg,#0d1e18 0%,#4e7359 4%,#102f25 8%,transparent 13%,#142b2244 92%,#0d1f16),linear-gradient(#1642378f,#0b3128a3),url('../assets/codex/texturas/cuero_oscuro_01.webp') center/cover;opacity:1;box-shadow:inset 0 0 0 2px #81643b,inset 0 0 0 4px #102418,inset 0 0 0 5px #b79b60}
+#aeb-bestiary .aeb-herbarium-card .aeb-cover-frame::after{content:'✧';color:#d8b676;position:absolute;bottom:1.5%;font-size:clamp(18px,2vw,33px)}
+#aeb-bestiary .aeb-herbarium-card strong{color:#f9e0ab}
+#aeb-bestiary .aeb-herbarium-card small{color:#afd2b8}
+#aeb-bestiary .aeb-herbarium-card:hover{border-color:#d8b06a;box-shadow:0 0 25px #7ec99431}
+@media(min-width:981px){#aeb-bestiary .aeb-herbarium-card:last-child{grid-column:2}}
+@media(min-width:1380px){#aeb-bestiary .aeb-shelf-volumes:has(.aeb-herbarium-card){grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}#aeb-bestiary .aeb-herbarium-card:last-child{grid-column:auto}}

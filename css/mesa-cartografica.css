@@ -1,0 +1,86 @@
+/* La cubierta, las cartas y el escritorio proceden de las colecciones de Aeternalis. */
+#ae-mesa:not([open]){display:none!important}
+#ae-mesa[open]{
+ --am-oro:#e4c181;--am-marfil:#fff0cc;
+ position:fixed;inset:0;z-index:2147483600;display:block;width:100%;height:100%;height:100dvh;
+ max-width:none;max-height:none;padding:clamp(7px,1.25vw,24px);margin:0;border:0;border-radius:0;
+ color:var(--am-marfil);background:radial-gradient(ellipse at 51% 43%,#191b1ab5,#111614dc 75%,#060f12f5),
+ url('../assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp') center 48%/cover fixed,#0e1b1d;
+ overflow:auto;overscroll-behavior:contain;text-align:center;letter-spacing:normal;
+ font:normal 17px/1.4 Georgia,'Times New Roman',serif;scrollbar-color:#ae8853 #171715
+}
+#ae-mesa::backdrop{background:#101a1e}
+#ae-mesa,#ae-mesa *{box-sizing:border-box}
+#ae-mesa .am-pliego{min-height:100%;margin:auto;display:flex;flex-direction:column;align-items:center;
+ border:1px solid #dcb67573;outline:1px solid #dfb97640;outline-offset:-5px;
+ background:linear-gradient(90deg,#13171845,transparent 40%,#13171845);
+ box-shadow:0 0 70px #0007 inset;padding:0 clamp(12px,3vw,58px)}
+#ae-mesa nav{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;
+ color:var(--am-oro);font:12px/1.4 Georgia,serif;text-transform:uppercase;letter-spacing:.25em;padding:6px 0}
+#ae-mesa nav span{display:flex;align-items:center;gap:18px}
+#ae-mesa nav span:before,#ae-mesa nav span:after{content:"";width:min(12vw,160px);height:1px;background:linear-gradient(90deg,transparent,#b59862)}
+#ae-mesa nav span:after{transform:rotate(180deg)}
+#ae-mesa a{font:16px/1.3 Georgia,serif;color:#eddbb9;text-transform:none;letter-spacing:.02em;text-decoration:none;padding:12px 3px}
+#ae-mesa a:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+#ae-mesa section{margin:auto;width:min(100%,1020px);padding:clamp(8px,2vh,24px) 0 0}
+#ae-mesa header{display:block;color:var(--am-oro);font:12px/1.2 Georgia,serif;text-transform:uppercase;letter-spacing:.33em}
+#ae-mesa h1{color:var(--am-marfil);font:normal clamp(40px,min(5.3vw,7.4vh),76px)/1.12 Georgia,serif;
+ letter-spacing:-.035em;margin:.14em 0 .15em;text-transform:none;text-shadow:0 4px 10px #070706}
+#ae-mesa button{appearance:none;cursor:pointer;text-decoration:none;background:none;border:0;
+ margin:0;min-width:0;box-shadow:none;padding:0;font:inherit;color:inherit;letter-spacing:normal;
+ text-transform:none;text-shadow:0 2px 5px #000b;line-height:1.3;height:auto;white-space:normal}
+#ae-mesa :is(a,button):focus-visible{outline:2px solid #fee5a3;outline-offset:4px}
+#ae-mesa .am-tomos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,36px);
+ align-items:end;padding:clamp(20px,4.3vh,58px) 0 clamp(26px,5vh,62px)}
+#ae-mesa .am-tomos button{display:flex;align-items:center;flex-direction:column;position:relative}
+#ae-mesa .am-tomos button[data-abrir=mapa]{grid-column:2;grid-row:1}
+#ae-mesa .am-tomos button[data-abrir=rutas]{grid-column:1;grid-row:1;--tilt:-6deg}
+#ae-mesa .am-tomos button[data-abrir=mar]{--tilt:6deg}
+#ae-mesa .am-tapa{display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate;
+ height:clamp(178px,min(24vw,33vh),325px);aspect-ratio:.68;max-width:80%;
+ margin-bottom:clamp(20px,3vh,42px);transform:rotate(var(--tilt,0deg));transition:transform .28s,filter .28s;
+ filter:drop-shadow(0 15px 10px #000a)}
+#ae-mesa .am-tapa img{display:block;height:100%;width:100%;max-width:none;max-height:none;object-fit:cover;border-radius:5% 3% 3% 5%}
+#ae-mesa button:not([data-abrir=mapa]) .am-tapa{background:#47321f;border:2px solid #967541;border-radius:5% 3% 3% 5%;
+ box-shadow:2px 2px #392515,4px 4px #be9a63,5px 5px #684931,6px 6px #c7a878,9px 9px #281a10}
+#ae-mesa button:not([data-abrir=mapa]) .am-tapa:after{content:"";position:absolute;inset:0;
+ border-radius:inherit;box-shadow:inset 1px 0 1px #ffecca5c,inset 7px 0 12px #140f0d93,inset 0 -2px 4px #1b0c09;
+ background:linear-gradient(90deg,#c4915433,transparent 4%,#180e0870 7%,#fed78d47 8%,transparent 11%)}
+#ae-mesa [data-abrir=mapa] .am-tapa{height:clamp(200px,min(28vw,38vh),366px);aspect-ratio:.947;max-width:105%}
+#ae-mesa [data-abrir=mapa] .am-tapa img{object-fit:contain}
+#ae-mesa [data-abrir=mapa] .am-tapa:before{content:"";position:absolute;inset:-12%;background:radial-gradient(ellipse,#d3a25051,transparent 70%);z-index:-1}
+#ae-mesa button:is(:hover,:focus-visible) .am-tapa{transform:translateY(-7px) rotate(0) scale(1.035);filter:brightness(1.15) drop-shadow(0 18px 12px #000c)}
+#ae-mesa .am-tomos strong{font:normal clamp(22px,2.2vw,33px)/1.18 Georgia,serif;color:var(--am-marfil)}
+#ae-mesa .am-accion{font:italic clamp(15px,1.4vw,19px)/1.3 Georgia,serif;color:var(--am-oro);margin-top:6px}
+#ae-mesa .am-tomos button:hover .am-accion{color:#fff0c9}
+#ae-mesa [data-abrir=ciudades]{display:inline-flex;align-items:center;justify-content:center;gap:clamp(16px,3.5vw,54px);
+ padding:9px 25px;border-block:1px solid #ceac6b8c;
+ background:linear-gradient(90deg,transparent,#193333da 20%,#193333da 80%,transparent);
+ font-size:clamp(19px,1.75vw,26px)}
+#ae-mesa [data-abrir=ciudades]:hover{border-color:#ffe1a3;background-color:#2946457a}
+#ae-mesa [data-abrir=ciudades] small{display:block;font:italic 15px/1.35 Georgia,serif;color:#e0c699}
+#ae-mesa [data-abrir=ciudades] img{width:51px;height:51px;border-radius:50%;border:1px solid #cfaa6a;object-fit:cover}
+#ae-mesa .am-aviso{min-height:34px;padding:7px;color:#f9e0a5;font-style:italic}
+#ae-mesa .am-aviso button{text-decoration:underline}
+#aeternalis-atlas #ae-volver-mesa{width:auto;gap:6px;padding:0 10px;font-size:14px}
+@media(max-width:1200px){#aeternalis-atlas #ae-volver-mesa span+span{display:none}#aeternalis-atlas #ae-volver-mesa{font-size:18px}}
+@media(max-width:710px){
+ #ae-mesa nav span{display:none}#ae-mesa h1{font-size:clamp(28px,7.5vw,46px)}
+ #ae-mesa section{max-width:470px}#ae-mesa .am-tomos{display:flex;flex-direction:column;gap:10px;align-items:stretch;padding:20px 0}
+ #ae-mesa .am-tomos button{display:grid;grid-template-columns:34% 1fr;grid-template-rows:1fr 1fr;
+ column-gap:5%;text-align:left;padding:8px 4px;background:linear-gradient(90deg,transparent,#211d1866,transparent)}
+ #ae-mesa .am-tomos .am-tapa,#ae-mesa .am-tomos [data-abrir=mapa] .am-tapa{grid-row:1/3;justify-self:center;
+ height:clamp(92px,15vh,140px);margin:0;max-width:100%}
+ #ae-mesa .am-tomos button[data-abrir=mapa] .am-tapa{height:clamp(98px,17vh,156px)}
+ #ae-mesa .am-tomos strong{align-self:end;font-size:clamp(19px,5.3vw,25px)}
+ #ae-mesa .am-accion{align-self:start}#ae-mesa [data-abrir=ciudades]{width:100%;padding:10px 0;gap:10px}
+ #ae-mesa [data-abrir=ciudades] img{width:37px;height:37px}
+ #ae-mesa [data-abrir=ciudades] small{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){#ae-mesa .am-tapa{transition:none}#ae-mesa button:is(:hover,:focus-visible) .am-tapa{transform:rotate(var(--tilt,0deg))}}
+#ae-mesa #ae-mesa-titulo:focus{outline:none}
+@media(max-width:640px){
+ #aeternalis-atlas .ae-atlas .ae-atlas__toolbar{gap:6px;padding:8px 9px}
+ #aeternalis-atlas .ae-atlas .ae-leaf-toolbar-actions{gap:5px}
+ #aeternalis-atlas .ae-atlas .ae-leaf-toolbar-actions button{padding:6px 9px;min-height:35px}
+}

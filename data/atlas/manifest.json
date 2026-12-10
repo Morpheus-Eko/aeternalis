@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-atlas-v1",
-  "revision": "2026-12-09-civics-global-eirae-art-v5",
+  "revision": "2026-12-10-arte-ciudades-v55",
   "counts": {
     "places": 123,
     "regions": 26,
@@ -55,6 +55,7 @@
     "realmLore": "data/atlas/reinos.json",
     "roads": "data/atlas/caminos.json",
     "civic": "data/atlas/fichas-civicas.json",
+    "cityArt": "data/atlas/arte-ciudades-v55.json",
     "locations": [
       "data/atlas/localidades/avalon.json",
       "data/atlas/localidades/bergheim.json",

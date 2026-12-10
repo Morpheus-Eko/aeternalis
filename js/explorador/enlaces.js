@@ -4,8 +4,8 @@
   if (window.AeternalisCuadernosEnlaces) {window.AeternalisCuadernosEnlaces.scan();return;}
   const base=new URL('../../',document.currentScript.src),placed=new Map();
   const groups=[
-    {selector:'#aeb-bestiary',label:'Cuadernos del explorador',links:[['Nuevas criaturas','cuadernos-explorador.html?familia=fauna'],['Herbario de campo','cuadernos-explorador.html?familia=flora']]},
-    {selector:'#ae-codice-salud',label:'Mesa del herbolario',links:[['Plantas y hongos ilustrados','cuadernos-explorador.html?familia=flora'],['Frascos e instrumentos','cuadernos-explorador.html?familia=objetos']]},
+    {selector:'#aeb-bestiary',label:'Cuadernos del explorador',links:[['Nuevas criaturas','cuadernos-explorador.html?familia=fauna'],['Herbario ilustrado','herbario.html']]},
+    {selector:'#ae-codice-salud',label:'Mesa del herbolario',links:[['Herbario medicinal','herbario.html#medicina'],['Plantas y hongos ilustrados','cuadernos-explorador.html?familia=flora'],['Frascos e instrumentos','cuadernos-explorador.html?familia=objetos']]},
     {selector:'#ae-folio-registro',label:'Repertorios ilustrados',links:[['Objetos para las historias','cuadernos-explorador.html?familia=objetos'],['Escudos y emblemas','assets/heraldica/']]},
     {selector:'#aet-biblioteca',label:'Colecciones de los viajeros',links:[['Cuadernos del explorador','cuadernos-explorador.html'],['Archivo heráldico','assets/heraldica/'],['Decoración y glifos','assets/decoracion/'],['Ilustraciones y recursos','assets/']]}
   ];
@@ -15,6 +15,7 @@
     for(const [mount,nav] of placed){if(!mount.isConnected||!nav.isConnected){nav.remove();placed.delete(mount);}}
     for(const group of groups)for(const mount of document.querySelectorAll(group.selector)){
       if(placed.has(mount))continue;
+      if(mount.id==='aet-biblioteca'&&mount.querySelector('#aet-herbarium'))continue;
       const modal=mount.dataset.aefrModal==='true';
       const footer=modal?mount.querySelector('.aefr-frame .aefr-footer'):null;
       if(modal&&!footer)continue;
@@ -26,7 +27,7 @@
     }
   }
   const schedule=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;scan();});};
-  window.AeternalisCuadernosEnlaces={version:'1.1.0',scan};
+  window.AeternalisCuadernosEnlaces={version:'1.2.0',scan};
   function start(){scan();new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();

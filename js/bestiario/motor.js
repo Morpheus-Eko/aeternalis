@@ -142,11 +142,14 @@ function renderShelf(){
  const mounts=BESTIARY_CONFIG.mounts;
  const mountsBook=mounts&&mounts.cover&&mounts.viewer?
   '<a class="aeb-region-card aeb-mounts-card" href="'+escapeHtml(cdnPath(mounts.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+mounts.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(mounts.cover,'aeb-cover-image','Cubierta del Libro de Monturas')+'</span><strong>'+escapeHtml(mounts.title)+'</strong><small>'+Number(mounts.count)+' monturas · Archivo de viajeros</small></a>':'';
+ const herbs=BESTIARY_CONFIG.herbarium;
+ const herbBook=herbs&&herbs.cover&&herbs.viewer?
+  '<a class="aeb-region-card aeb-herbarium-card" href="'+escapeHtml(cdnPath(herbs.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+herbs.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(herbs.cover,'aeb-cover-image','El árbol del Herbario')+'</span><strong>'+escapeHtml(herbs.title)+'</strong><small>'+Number(herbs.studies)+' láminas de campo · '+Number(herbs.medicinal)+' fichas medicinales</small></a>':'';
  return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DEL ATLAS · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
  '<div class="aeb-shelf-volumes">'+REGION_KEYS.map(k=>{
   const r=REGION[k],amount=totalRegion(k);
   return '<button type="button" class="aeb-region-card" data-action="choose-region" data-region="'+escapeHtml(k)+'"><span class="aeb-cover-frame">'+assetTag(r.cover,'aeb-cover-image','Cubierta de '+r.name)+'</span><strong>'+escapeHtml(r.name)+'</strong><small>'+amount+' criaturas · 3 tomos</small></button>';
- }).join('')+annex+mountsBook+'</div></div>';
+ }).join('')+annex+mountsBook+herbBook+'</div></div>';
 }
 function indexList(region){
  const names=INDEX[region]||[];

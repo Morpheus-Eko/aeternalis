@@ -9,7 +9,8 @@
 (()=>{
 'use strict';
 const CONFIG={
- CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=1.3.8',
+ CSS_URL:'https://morpheus-eko.github.io/aeternalis/css/supermapa-core.css?v=55.0.0',
+ ART_BASE:'https://morpheus-eko.github.io/aeternalis/',
  LEAFLET_CSS:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
  LEAFLET_CDN:['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js'],
  STORAGE_KEY:'AETERNALIS_CARTOGRAFIA_BORRADOR_V16_EXPLORADOR',
@@ -56,15 +57,34 @@ function loadLeaflet(){leafletCSS();if(window.L&&window.L.CRS?.Simple)return Pro
   };next();
  });
 }
+// Algunos temas conservan el cargador territorial pegado directamente en el foro.
+// Su manifiesto actualiza el motor pero ese cargador aún no conoce la mesa ni cityArt.
+async function legacyDesk(){
+ if(!ATLAS_DATA||'cityArt' in ATLAS_DATA)return;
+ const add=(node,src)=>new Promise((resolve,reject)=>{
+   node.onload=resolve;node.onerror=reject;
+   if(node.tagName==='LINK'){node.rel='stylesheet';node.href=CONFIG.ART_BASE+src;}
+   else node.src=CONFIG.ART_BASE+src;
+   document.head.appendChild(node);
+ });
+ const assets=Promise.allSettled([
+   add(document.createElement('link'),'css/mesa-cartografica.css?v=55')
+     .then(()=>add(document.createElement('script'),'js/atlas/mesa-cartografica.js?v=55')),
+   fetch(CONFIG.ART_BASE+'data/atlas/arte-ciudades-v55.json?v=55').then(r=>r.json()).then(art=>{ATLAS_DATA.cityArt=art;})
+ ]);
+ await Promise.race([assets,new Promise(resolve=>setTimeout(resolve,6000))]);
+}
 function boot(root){
  if(root.dataset.aeLeafReady==='1')return;root.dataset.aeLeafReady='1';
  // Evitamos que la skin recorte el mapa, igual que en el Atlas anterior.
  if(root.parentElement!==document.body)document.body.appendChild(root);
  document.body.classList.add('ae-atlas-page');
  root.innerHTML='<div class="ae-leaf-status-err" style="padding:20px;background:#221e1b;color:#f0d9ad">Iniciando Atlas Leaflet de Aeternalis…</div>';
- Promise.all([loadAtlasCSSFromH5(),loadLeaflet()]).then(()=>start(root)).catch(err=>{
+ Promise.all([loadAtlasCSSFromH5(),loadLeaflet(),legacyDesk()]).then(()=>start(root)).catch(err=>{
  root.innerHTML='<div class="ae-leaf-status-err" style="padding:24px;background:#321e1c;color:#f4d5b5">No se pudo iniciar el Atlas: '+escapeText(err.message)+'<p>Verifica el CSS en GitHub Pages, los cargadores anteriores y los CDN de Leaflet.</p></div>';
- console.error('[Aeternalis Leaflet]',err);});
+ delete root.dataset.aeLeafReady;
+ console.error('[Aeternalis Leaflet]',err);
+ document.dispatchEvent(new CustomEvent('ae:atlas-error'));});
 }
 function escapeText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 const ATLAS_DATA=window.__AETERNALIS_ATLAS_DATA__;
@@ -91,13 +111,34 @@ function start(root){
 
  const ORIGINAL_REGIONS=Object.fromEntries(D.regions.map(r=>[r.id,r.points]));
  const cityById=new Map(D.places.map(c=>[c.id,c]));
+ const cityArt=D.cityArt?.schema==='aeternalis-arte-ciudades-v1'?D.cityArt.places||{}:{};
+ const artPath=item=>CONFIG.ART_BASE+item.path;
+ const accent=art=>/^#[0-9a-f]{6}$/i.test(art?.accent)?art.accent:'#dfbe87';
+ function cityRealm(place){
+   return cityArt[place.id]?.realm||D.kingdomNames[regionById.get(place.regionId)?.kingdom]||factionNames[place.faction]||'Otros enclaves';
+ }
+ // Las vistas comparten una lámina original. Las proporciones se basan en sus píxeles naturales.
+ function sealFrame(id,mode='mini'){
+   const seal=cityArt[id]?.seal;
+   if(!seal)return '';
+   const {width,height,rect=[0,0,width,height]}=seal,[x,y,w,h]=rect;
+   const ratio=w/h;
+   const frame='width:'+Math.min(100,ratio*100)+'%;height:'+Math.min(100,100/ratio)+'%';
+   const crop='width:'+100*width/w+'%;height:'+100*height/h+'%;left:'+(-100*x/w)+'%;top:'+(-100*y/h)+'%';
+   return `<span class="ae-seal ae-seal--${mode}" aria-hidden="true"><span style="${frame}"><img alt="" src="${esc(artPath(seal))}" style="${crop}" decoding="async" loading="${mode==='hero'?'eager':'lazy'}"></span></span>`;
+ }
+ root.addEventListener('error',e=>{
+   // Un error aislado de un original conserva el título y los enlaces de su ficha.
+   const box=e.target.closest?.('.ae-seal,.ae-city-plate');
+   if(box)box.hidden=true;
+ },true);
  const factionNames={nordic:'Montaraces',human:'Humanos',dwarf:'Enanos',elf:'Elfos',pirate:'Archipiélago',yugen:'Yūgen',independent:'Territorio independiente'};
  const iconPaths={nordic:'<path d="m4 7 7 7-7 7m10-18 6 6-6 6"/>',human:'<path d="M12 2.5 20 5v6.5c0 5.3-3.1 8.2-8 10-4.9-1.8-8-4.7-8-10V5Z"/>',dwarf:'<path d="m4 19 15-15M9 4l11 11"/>',elf:'<path d="M20 3C9 4 4 9 4 17c7 1 16-4 16-14Z"/>',pirate:'<path d="M12 3v16m-4-9h8"/>',yugen:'<path d="M12 2c-2 5-4 7-9 10 5 1 8 3 9 10 1-7 4-9 9-10-5-3-7-5-9-10Z"/><path d="M12 5v14M5 12h14"/>',independent:'<path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6Z"/>'};
  const svgIcon=faction=>`<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${iconPaths[faction]||iconPaths.independent}</svg>`;
  root.innerHTML=`
  <section class="ae-atlas" aria-label="Supermapa de Aeternalis con Leaflet">
   <header class="ae-atlas__toolbar">
-   <div class="ae-atlas__brand"><span class="ae-atlas__kicker">ATLAS DE LOS REINOS · CARTOGRAFÍA v1.7</span><h1>Aeternalis</h1></div>
+   <div class="ae-atlas__brand"><span class="ae-atlas__kicker">ATLAS DE LOS REINOS</span><h1>Aeternalis</h1></div>
    <div class="ae-atlas__search-box"><label for="ae-map-search" class="ae-sr-only">Buscar localidad</label><input id="ae-map-search" type="search" placeholder="Buscar ciudad o región…" autocomplete="off" aria-expanded="false" aria-controls="ae-map-results"><div id="ae-map-results" class="ae-atlas__results" hidden></div></div>
    <div class="ae-leaf-toolbar-actions" role="group" aria-label="Capas y navegación del atlas">
      <button id="ae-toggle-route" class="ae-toolbar-primary" type="button" aria-pressed="false" title="Planificar viaje entre localidades">✦ Planificar viaje</button>
@@ -228,10 +269,25 @@ function start(root){
   }
   function setDragging(enabled){for(const marker of pinRefs.values()){if(enabled)marker.dragging.enable();else marker.dragging.disable();}}
  for(const p of D.places.filter(p=>!p.atlasArchiveReason)){const marker=L.marker(XY(p.x,p.y),{icon:pinIcon(p),draggable:false,keyboard:true,riseOnHover:true}).addTo(pinLayer);pinRefs.set(p.id,marker);
-  marker.bindTooltip(p.name,{direction:'top',offset:[0,-10]});
+  marker.bindTooltip(()=>`<span class="ae-city-tip" style="--ae-city-ink:${accent(cityArt[p.id])}">${sealFrame(p.id,'tip')}<span>${esc(p.name)}<small>${esc(cityRealm(p))}</small></span></span>`,{direction:'top',offset:[0,-10],className:'ae-city-tooltip',opacity:1});
   marker.on('click',()=>{if(editorEnabled){byId('ae-edit-selected').value=p.id;refreshSelected();return}openCity(p)});
   marker.on('dragend',e=>{const ll=e.target.getLatLng();p.x=Math.round(clamp(ll.lng,0,D.map.width)*10)/10;p.y=Math.round(clamp(-ll.lat,0,D.map.height)*10)/10;saveDraft();refreshSelected();rerenderRoutes();banner('Coordenadas de '+p.name+' actualizadas: '+p.x+', '+p.y,2400)});
  }
+ // A gran escala se conserva el glifo de lugar. Los sellos aparecen al acercarse al rótulo.
+ function syncSeals(){
+   const detail=map.getZoom()>=1.5;
+   atlasShell.classList.toggle('ae-city-detail',detail);
+   if(!detail)return;
+   const bounds=map.getBounds();
+   for(const [id,pin] of pinRefs){
+     if(!cityArt[id]||!bounds.contains(pin.getLatLng()))continue;
+     const label=pin.getElement()?.querySelector('.ae-leaf-pin-label');
+     if(!label||label.querySelector('.ae-seal'))continue;
+     label.insertAdjacentHTML('afterbegin',sealFrame(id,'pin'));
+     label.style.setProperty('--ae-city-ink',accent(cityArt[id]));
+   }
+ }
+ map.on('moveend',syncSeals);
  for(const r of D.regions){const coords=r.points.split(/\s+/).map(t=>t.split(',').map(Number)).filter(a=>a.length===2).map(a=>XY(a[0],a[1]));
   const pl=L.polygon(coords,{color:'rgb('+(r.rgb||'170,145,110')+')',weight:1.7,opacity:0.85,fillOpacity:0.10,interactive:true,className:'ae-leaf-region'});pl.bindTooltip(r.name,{sticky:true});pl.on('click',()=>{if(!editorEnabled)openRegion(r)});pl.addTo(regionLayer);regionRefs.set(r.id,pl)
  }
@@ -671,10 +727,11 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     return `<div class="ae-atlas__fallback-art" style="background-image:url('${esc(D.map.src)}');background-position:${x.toFixed(2)}% ${y.toFixed(2)}%"><span>Vista de la zona cartográfica</span></div>`;
   }
   function openModal(body) {
-    lastFocused=document.activeElement;
+    if(modal.hidden)lastFocused=document.activeElement;
     search.blur();
     modalBody.innerHTML=body;
     modal.hidden=false;
+    modalBody.parentElement.scrollTop=0;
     document.body.classList.add('ae-map-dialog-open');
     byId('ae-map-close').focus();
   }
@@ -763,6 +820,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     if(civic.chronicle?.text)entries.push(['chronicle','Crónicas']);
     if(civic.districts.length)entries.push(['districts','Distritos']);
     if(place.id==='place-010'&&civic.circle?.sections?.length)entries.push(['faeandir','Círculo de Faëandir']);
+    if(cityArt[place.id])entries.splice(1,0,['insignia','Sello y lámina']);
     return entries;
   }
 
@@ -800,10 +858,13 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   }
 
   function renderCityPanel(place,civic,tab) {
+    if(tab==='insignia')return cityPlates(place,civic);
     const firstImage=place.image
       ? `<img class="ae-atlas__city-banner" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración de':'Panorámica de'} ${esc(place.name)}" loading="lazy">` : '';
     if(tab==='general') {
       let description=(place.id==='place-318'&&civic.generalDescription)?civic.generalDescription:(place.description||'');
+      // La nota del esquema territorial se conserva en el archivo de trabajo.
+      description=description.replace(/ *Esta ampliación de [^\n]+? se ha desarrollado a partir del esquema territorial de Aeternalis; sus detalles no presentes en la fuente deberán confirmarse como canon\./gi,'').trim();
       // Solo Eirae: el texto original sigue intacto dentro de ATLAS_DATA.
       // El contenido de los cinco distritos aparece completo en la pestaña Distritos.
       if(place.id==='place-059'&&civic.districts.length){
@@ -943,13 +1004,37 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       <div class="ae-atlas__district-grid">${!civic.districts.length?'<p class="ae-atlas__civic-awaiting">La ciudad se organiza en distritos de identidad propia.</p>':''}${civic.districts.map((d,i)=>`<article class="ae-atlas__district-card">${d.image?`<img src="${esc(d.image)}" alt="${d.conceptualImage?'Ilustración de':'Panorámica de'} ${esc(d.name)}" loading="lazy">`:`<div class="ae-atlas__district-fallback"><span>✧</span><small>Distrito de la ciudad</small></div>`}<div class="ae-atlas__district-info"><span class="ae-atlas__district-number">Distrito ${String(i+1).padStart(2,'0')}</span><h4>${esc(d.name)}</h4><div class="ae-atlas__prose">${civicParagraphs(d.description)}</div></div></article>`).join('')}</div>`;
     return '';
   }
+  function cityPlates(place,civic) {
+    const {seal,plate,note}=cityArt[place.id];
+    const traditional=seal.id.startsWith('bergheim-');
+    const source=traditional?artPath(seal):CONFIG.ART_BASE+'assets/heraldica/#'+seal.id;
+    const plateLink=CONFIG.ART_BASE+(plate.id.startsWith('exp-')?'cuadernos-explorador.html#':'assets/decoracion/#')+plate.id;
+    return `<div class="ae-city-folio">
+      <p>${esc(note)}</p>
+      <div class="ae-city-diptych">
+        <a href="${esc(source)}" target="_blank" rel="noopener noreferrer">
+          <small>${traditional?'Blasón de Bergheim':'Sello del Atlas'}</small>
+          ${sealFrame(place.id,'folio')}<strong>${esc(seal.name)}</strong>
+          <span>${traditional?'Ampliar escudo':'Archivo heráldico'} ↗</span>
+        </a>
+        <a href="${esc(plateLink)}" target="_blank" rel="noopener noreferrer">
+          <small>Lámina de ambientación</small>
+          <img class="ae-city-plate" src="${esc(artPath(plate))}" alt="" loading="lazy" decoding="async">
+          <strong>${esc(plate.name)}</strong><span>Consultar lámina ↗</span>
+        </a>
+      </div>
+      ${traditional&&civic.heraldry?.blazon?`<p>${esc(civic.heraldry.blazon)}</p>`:''}
+    </div>`;
+  }
+
   function openCity(place) {
     if(!place)return;
     const civic=cityCivic(place),tabs=cityTabs(place,civic),prefix='ae-city-'+place.id;
-    const illustration=place.image
+    const art=cityArt[place.id];
+    const illustration=place.image&&!art
       ? `<img class="ae-atlas__art" src="${esc(place.image)}" alt="${place.imageConceptual?'Ilustración de':'Vista de'} ${esc(place.name)}" loading="lazy">`
       : mapSnapshot(place);
-    openModal(`<div class="ae-atlas__modal-grid ae-atlas__modal-grid--civic">
+    openModal(`<div class="ae-atlas__modal-grid ae-atlas__modal-grid--civic${art?' ae-city-art':''}" style="--ae-city-ink:${accent(art)}">
       <aside class="ae-atlas__modal-aside">${illustration}
         <dl class="ae-atlas__facts">
           ${fact('Población aprox.',place.population)}
@@ -961,17 +1046,21 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
         <p class="ae-atlas__panel-status">${esc(place.kind||'Localidad')} · Ficha cívica</p>
       </aside>
       <article class="ae-atlas__modal-article ae-atlas__city-v4">
-        <div class="ae-atlas__eyebrow">${svgIcon(place.faction)} ${esc(place.regionId==='ennor'?'República Democrática de Ennor':factionNames[place.faction])} · ${esc(place.kind||'Localidad')}</div>
+        <div class="ae-city-links"><button type="button" data-ae-city-index>‹ Ciudades y enclaves</button><button type="button" data-ae-city-focus="${esc(place.id)}">Ver en el mapa</button></div>
+        <div class="ae-city-title">
+        ${art?`<img class="ae-city-plate" src="${esc(artPath(art.plate))}" alt="" decoding="async">`:''}
+        <div class="ae-atlas__eyebrow">${svgIcon(place.faction)} ${esc(cityRealm(place))} · ${esc(place.kind||'Localidad')}</div>
         <div class="ae-atlas__city-heading">
           <div class="ae-atlas__city-heading__identity">
             <h2 id="ae-map-modal-title">${esc(place.name)}</h2>
             ${place.subtitle?`<p class="ae-atlas__city-subtitle">${esc(place.subtitle)}</p>`:''}
           </div>
-          ${civic.heraldry?.image
+          ${art?`<button type="button" class="ae-city-emblem" aria-label="Ver sello y lámina de ${esc(place.name)}" title="${esc(art.seal.name)}" data-ae-show-seal>${sealFrame(place.id,'hero')}<span>Ver sello</span></button>`:civic.heraldry?.image
             ? `<figure class="ae-atlas__city-shield" title="${esc(civic.heraldry.name||'Escudo de '+place.name)}">
               <img src="${esc(civic.heraldry.image)}" alt="${civic.heraldry.conceptual?'Emblema de':'Escudo de'} ${esc(place.name)}: ${esc(civic.heraldry.name||'heráldica de la ciudad')}" width="150" height="174" loading="eager" decoding="async">
             </figure>`
             : ''}
+        </div>
         </div>
         <nav class="ae-atlas__civic-tabs" role="tablist" aria-label="Secciones de ${esc(place.name)}">
           ${tabs.map(([key,label],i)=>`<button type="button" role="tab" id="${prefix}-tab-${key}" data-ae-city-tab="${key}" aria-selected="${i===0}" aria-controls="${prefix}-panel-${key}" tabindex="${i===0?0:-1}">${esc(label)}</button>`).join('')}
@@ -986,7 +1075,7 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     const isBergheim=region.id.startsWith('bergheim-');
     const content=D.realmLore?.[region.id];
     const cities=D.places.filter(p=>!p.atlasArchiveReason && p.regionId===region.id).sort((a,b)=>a.name.localeCompare(b.name,'es'));
-    const cityList=cities.map(p=>`<button type="button" class="ae-atlas__place-link" data-kind="pin" data-id="${esc(p.id)}">${esc(p.name)}<span>›</span></button>`).join('')||'<p>Territorio de tránsito y parajes naturales.</p>';
+    const cityList=cities.map(p=>`<button type="button" class="ae-atlas__place-link" data-kind="pin" data-id="${esc(p.id)}">${sealFrame(p.id)}<span>${esc(p.name)}</span><span>›</span></button>`).join('')||'<p>Territorio de tránsito y parajes naturales.</p>';
     const fullText=content ? `
       <div class="ae-atlas__prose">${content.intro.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
       ${content.sections.map((s,i)=>`<details class="ae-atlas__lore-chapter" ${i===0?'open':''}><summary>${esc(s.title)}</summary><div class="ae-atlas__prose">${s.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('')}` :
@@ -1007,6 +1096,72 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
       </article>
     </div>`);
   }
+  // El registro pagina los originales. Regresar desde una ficha conserva búsqueda, reino y folio.
+  const indexState={term:'',realm:'',page:0};
+  function openCityIndex(returnTo){
+    const size=12;
+    const cities=optionsVisible.slice().sort((a,b)=>a.name.localeCompare(b.name,'es'));
+    const realms=[...new Set(cities.map(cityRealm))].sort((a,b)=>a.localeCompare(b,'es'));
+    openModal(`<section class="ae-city-register">
+      <header><div class="ae-atlas__eyebrow">Atlas de los Reinos</div>
+        <h2 id="ae-map-modal-title">Ciudades y enclaves</h2>
+      </header>
+      <div class="ae-city-filter">
+        <label>Buscar<input id="ae-city-term" type="search" placeholder="Localidad, región o emblema…" value="${esc(indexState.term)}" autocomplete="off"></label>
+        <label>Territorio<select id="ae-city-realm"><option value="">Todos los territorios</option>${realms.map(r=>`<option value="${esc(r)}" ${r===indexState.realm?'selected':''}>${esc(r)}</option>`).join('')}</select></label>
+        <button type="button" id="ae-city-clear">Restablecer</button>
+      </div>
+      <nav class="ae-city-pages" aria-label="Folios de ciudades">
+        <button type="button" id="ae-city-prev">‹ Anterior</button><span role="status" id="ae-city-count"></span>
+        <button type="button" id="ae-city-next">Siguiente ›</button>
+      </nav>
+      <div id="ae-city-cards"></div>
+    </section>`);
+    const term=byId('ae-city-term'),realm=byId('ae-city-realm'),cards=byId('ae-city-cards');
+    const prev=byId('ae-city-prev'),next=byId('ae-city-next');
+    const render=()=>{
+      const q=normalized(indexState.term.trim());
+      const matches=cities.filter(p=>(!indexState.realm||cityRealm(p)===indexState.realm)&&
+        (!q||normalized([p.name,regionById.get(p.regionId)?.name,cityRealm(p),cityArt[p.id]?.seal.name].join(' ')).includes(q)));
+      const pages=Math.ceil(matches.length/size);
+      if(indexState.page>=pages)indexState.page=0;
+      const start=indexState.page*size;
+      prev.disabled=!indexState.page;
+      next.disabled=indexState.page+1>=pages;
+      byId('ae-city-count').textContent=matches.length?`${start+1}–${Math.min(matches.length,start+size)} de ${matches.length} · Folio ${indexState.page+1} de ${pages}`:'Sin coincidencias';
+      cards.innerHTML=matches.slice(start,start+size).map(p=>{
+        const art=cityArt[p.id],region=regionById.get(p.regionId);
+        return `<button type="button" data-ae-city-id="${esc(p.id)}" style="--ae-city-ink:${accent(art)}">
+          ${sealFrame(p.id,'index')}<span><small>${esc(cityRealm(p).split(' · ')[0])}</small>
+          <strong>${esc(p.name)}</strong><span>${esc(region?.name||p.kind||'Enclave')}</span></span></button>`;
+      }).join('')||'<p>Prueba otro nombre o elige todos los territorios.</p>';
+    };
+    function update(){
+      indexState.term=term.value;
+      indexState.realm=realm.value;
+      indexState.page=0;
+      render();
+    }
+    term.oninput=realm.onchange=update;
+    byId('ae-city-clear').onclick=()=>{term.value=realm.value='';update();term.focus()};
+    function turn(direction){
+      indexState.page+=direction;
+      render();
+      if((direction===1?next:prev).disabled)(direction===1?prev:next).focus();
+    }
+    prev.onclick=()=>turn(-1);
+    next.onclick=()=>turn(1);
+    render();
+    const previous=[...cards.children].find(el=>el.dataset.aeCityId===returnTo);
+    if(previous)previous.focus();
+  }
+  function visitPlace(place){
+    if(!place||place.atlasArchiveReason)return;
+    if(!modal.hidden)closeModal();
+    const target=XY(place.x,place.y),zoom=Math.max(map.getZoom(),1.5);
+    if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)map.setView(target,zoom,{animate:false});
+    else map.flyTo(target,zoom,{duration:.6});
+  }
   // Navegación accesible de pestañas de la tablilla cívica.
   function activateCityTab(tab, focus=false) {
     const list=tab.closest('[role="tablist"]'), article=tab.closest('.ae-atlas__city-v4');
@@ -1021,6 +1176,18 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
     tab.scrollIntoView({block:'nearest',inline:'nearest'});
   }
   modalBody.addEventListener('click', e => {
+    const action=e.target.closest('button');
+    if(!action)return;
+    if(action.hasAttribute('data-ae-show-seal')){
+      activateCityTab(modalBody.querySelector('[data-ae-city-tab="insignia"]'),true);
+      return;
+    }
+    if(action.dataset.aeCityId){openCity(cityById.get(action.dataset.aeCityId));return;}
+    if(action.dataset.aeCityFocus){visitPlace(cityById.get(action.dataset.aeCityFocus));return;}
+    if(action.hasAttribute('data-ae-city-index')){
+      openCityIndex(modalBody.querySelector('[data-ae-city-focus]')?.dataset.aeCityFocus);
+      return;
+    }
     const tab=e.target.closest('[data-ae-city-tab]');
     if(tab){activateCityTab(tab);return;}
   });
@@ -1055,12 +1222,13 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   byId('ae-map-close').addEventListener('click',closeModal);
   modal.addEventListener('click', e=>{if(e.target===modal)closeModal();});
   document.addEventListener('keydown', e=>{
+    if(byId('ae-mesa')?.hasAttribute('open'))return;
     if(e.key==='Escape'){
       if(!modal.hidden){e.preventDefault();closeModal();}
       else closeResults();
     }
     if(e.key==='Tab'&&!modal.hidden){
-      const tabbables=[...modal.querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),[tabindex]:not([tabindex="-1"])')];
+      const tabbables=[...modal.querySelectorAll('button,a[href],input,select,[tabindex]')].filter(el=>!el.disabled&&el.tabIndex>=0&&!el.closest('[hidden]'));
       if(tabbables.length){const first=tabbables[0],last=tabbables[tabbables.length-1];
         if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
         else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
@@ -1070,15 +1238,15 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
   
 
  // Bind civic tabs, popups and place links from the retained Atlas v4 source code.
- const normalized=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const normalized=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').toLowerCase();
  function closeResults(){results.hidden=true;search.setAttribute('aria-expanded','false')}
  search.addEventListener('input',()=>{const q=normalized(search.value.trim());if(q.length<2){closeResults();return};
  const places=D.places.filter(p=>!p.atlasArchiveReason && normalized(p.name).includes(q)).slice(0,17).map(p=>({id:p.id,name:p.name,kind:'pin'}));
  const regs=D.regions.filter(r=>normalized(r.name).includes(q)).slice(0,5).map(r=>({id:r.id,name:r.name,kind:'region'}));
  const items=[...places,...regs].slice(0,22);
- results.innerHTML=items.length?items.map(x=>`<button type="button" data-id="${esc(x.id)}" data-kind="${x.kind}"><span>${esc(x.name)}</span><small>${x.kind==='pin'?'Localidad':'Región'}</small></button>`).join(''):'<p>No se encontraron lugares.</p>';results.hidden=false});
+ results.innerHTML=items.length?items.map(x=>`<button type="button" data-id="${esc(x.id)}" data-kind="${x.kind}">${x.kind==='pin'?sealFrame(x.id):''}<span>${esc(x.name)}</span><small>${x.kind==='pin'?'Localidad':'Región'}</small></button>`).join(''):'<p>No se encontraron lugares.</p>';results.hidden=false;search.setAttribute('aria-expanded','true')});
  results.addEventListener('click',e=>{const btn=e.target.closest('button[data-id]');if(!btn)return;const type=btn.dataset.kind,id=btn.dataset.id;closeResults();search.value='';
- if(type==='pin'){const p=cityById.get(id);map.flyTo(XY(p.x,p.y),Math.max(map.getZoom(),.5),{duration:.6});openCity(p)}else openRegion(regionById.get(id));});
+ if(type==='pin'){const p=cityById.get(id);visitPlace(p);openCity(p)}else openRegion(regionById.get(id));});
  document.addEventListener('pointerdown',e=>{if(!e.target.closest('.ae-atlas__search-box'))closeResults()});
  // Emit diagnostic interface for offline quality assurance only.
  function updateEdgeVia(id,via,approve){
@@ -1092,6 +1260,22 @@ const fact=(label,value) => `<div class="ae-atlas__fact"><dt>${esc(label)}</dt><
  window.__AE_ATLAS_LEAFLET_DEBUG__={map,data:D,hexFromXY,hexWorld,hexDistance,polyHexDistance,edgeCost,findNetworkRoute,
   getEdges:()=>edges,getInitialEdges:()=>INITIAL_EDGES,getCurrentHex:()=>({...hex}),isEditing:()=>editorEnabled,updateEdgeVia,
   getNetworkStatus:()=>({total:edges.length,confirmed:edges.filter(e=>e.status==='confirmada').length})};
+ // Entrada pública para la mesa cartográfica. Cambiar de tomo conserva el encuadre del mapa.
+ window.AeternalisAtlas={open(view,placeId){
+   if(!['mapa','rutas','ciudades','ciudad'].includes(view))return false;
+   const place=cityById.get(placeId);
+   if(view==='ciudad'&&(!place||place.atlasArchiveReason))return false;
+   if(!modal.hidden)closeModal();
+   closeResults();
+   if(!legend.hidden)byId('ae-map-legend-close').click();
+   if(!editorPanel.hidden)togglePanel('editor',false);
+   togglePanel('route',view==='rutas');
+   map.invalidateSize({pan:false});
+   if(view==='ciudades')openCityIndex();
+   if(view==='ciudad'){visitPlace(place);openCity(place);}
+   return true;
+ }};
+ document.dispatchEvent(new CustomEvent('ae:atlas-ready'));
 }
 afterRoot(boot);
 })();

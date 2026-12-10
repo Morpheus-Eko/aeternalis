@@ -1,10 +1,11 @@
 {
   "schema": "aeternalis-maestro-v1",
-  "release": "1.10.14",
+  "release": "1.11.0",
   "description": "Activar o desactivar módulos cambiando solo este JSON. El maestro detecta los contenedores HTML y descarga exclusivamente los scripts necesarios para cada publicación.",
   "modules": {
     "tablillasRol": true,
     "atlas": true,
+    "biblioteca": true,
     "bestiario": true,
     "cronologia": true,
     "razas": true,
@@ -32,6 +33,7 @@
     "cuadernosFichas": true
   },
   "notes": [
+    "V55 incorpora la mesa de cartografía, las ciudades ilustradas, el Herbario independiente y las fichas botánicas del Códice Médico.",
     "cartografo solo se inicia cuando URL incluye ?cartografo=1, ?dibujar=1 o ?caminos=1",
     "progresion solo instala el CSS si existe el HTML original #aep-progress-book, aún pendiente de rescate",
     "No activar simultáneamente cargadores individuales antiguos junto al maestro: se pueden duplicar las escuchas y eventos",

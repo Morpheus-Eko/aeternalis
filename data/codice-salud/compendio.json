@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-codice-salud-v1",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "title": "Tomo de Medicina · El Códice de la Salud",
   "notice": "El compendio reúne anotaciones de los médicos, boticarios, parteras y viajeros de Aeternalis.",
   "intros": [
@@ -237,7 +237,7 @@
       "id": "h-01",
       "name": "Llantén de bruma · Folium nebularis",
       "region": "caminos húmedos y huertas de clima templado",
-      "description": "hojas ovales recubiertas de una película plateada al alba",
+      "description": "Las hojas ovaladas se abren a ras del camino. Una película plateada las cubre al amanecer y se desvanece cuando el sol alcanza la cuneta.",
       "preparation": "cataplasma de hojas limpias y machacadas",
       "usage": "refresca raspaduras y disminuye molestias leves en piel intacta o heridas superficiales previamente lavadas",
       "limits": "no cierra cortes hondos, no esteriliza heridas infectadas y no reemplaza la cura de un cirujano",
@@ -246,14 +246,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f06_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/llanten_de_bruma_provisional/f07_hojas.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Llantén de estudio",
+      "illustrationNote": "Dos caras de la hoja",
+      "fieldStudy": {
+        "id": "exp-042",
+        "name": "Flor de los Hilos de Rocío",
+        "image": "assets/explorador/flora/exp-042.webp",
+        "organ": "Hoja",
+        "season": "Al alba, antes de que se disipe la bruma",
+        "note": "En la flor azul, las gotas quedan prendidas de hilos que cuelgan de la corola. En el llantén, la plata se extiende de un borde al otro de la hoja.",
+        "encounter": "Dos parteras comparten un huerto y un desacuerdo. Una jura que el llantén cambió de color. La otra pide al aprendiz que dibuje la misma hoja al alba y al mediodía."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          0,
+          0,
+          444,
+          414
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-02",
       "name": "Campanilla de agua · Tincta rivularis",
       "region": "arroyos y acequias limpias, sin preferencia racial",
-      "description": "flor diminuta de seis lóbulos y tallo flexible",
+      "description": "Al borde del agua se inclina una flor diminuta. Su corola se divide en seis lóbulos y el tallo cede bajo el peso de una gota.",
       "preparation": "vapor suave de flores desecadas",
       "usage": "facilita el descanso cuando la garganta está irritada por polvo o sequedad",
       "limits": "no trata infecciones pulmonares graves ni neutraliza tóxicos inhalados",
@@ -262,14 +282,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_flor_frontal.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Campanilla de estudio",
+      "illustrationNote": "Flor en sección y de frente",
+      "fieldStudy": {
+        "id": "exp-067",
+        "name": "Campanilla de lluvia cenicienta",
+        "image": "assets/explorador/flora/exp-067.png",
+        "organ": "Flor",
+        "season": "Cuando baja el arroyo tras las lluvias",
+        "note": "La campanilla cenicienta cuelga en grupos de una rama oscura. En los dibujos de la campanilla de agua se cuentan los seis lóbulos de frente y se sigue el tallo hasta la acequia.",
+        "encounter": "En la feria, dos pliegos llevan el mismo nombre de campanilla. El encuadernador ofrece devolver el pago a quien consiga reunir cada dibujo con la voz de su herbolario."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          444,
+          0,
+          443,
+          414
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-03",
       "name": "Hoja de tres inviernos · Viridia triquetra",
       "region": "praderas y jardines conservados",
-      "description": "hoja trilobulada de color ceniza por el envés",
+      "description": "Tres lóbulos bien marcados componen cada hoja. Al darle la vuelta, el verde de la cara superior cede paso a un gris de ceniza.",
       "preparation": "infusión amarga, en pequeñas cantidades",
       "usage": "calma sensaciones leves de pesadez tras una comida",
       "limits": "no corrige envenenamientos, enfermedades del hígado ni hambruna",
@@ -278,14 +318,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f02_hoja_haz.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f02_hoja_enves.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Haz de una hoja de estudio",
+      "illustrationNote": "Envés de la hoja",
+      "fieldStudy": {
+        "id": "exp-068",
+        "name": "Lágrimas del jardín cerrado",
+        "image": "assets/explorador/flora/exp-068.png",
+        "organ": "Hoja",
+        "season": "A contraluz, cuando el jardín pierde la sombra",
+        "note": "Sobre las flores blancas del jardín cerrado asoman hojas de puntas muy separadas. Para reconocer la de tres inviernos hacen falta dos dibujos que muestren sus tres lóbulos y el gris del envés.",
+        "encounter": "Una jardinera dejó tres hojas prensadas en el libro de cuentas de una posada. Cada una tapa el nombre de un huésped. En el reverso de la última aún se lee una fecha."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          887,
+          0,
+          443,
+          414
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-04",
       "name": "Barba de pozo · Musculus putei",
       "region": "paredones, pozos no salinos y muros en sombra",
-      "description": "filamentos grisverdosos que retienen humedad",
+      "description": "En la piedra húmeda se enredan hebras grises con un matiz verdoso. El agua se reparte entre ellas en gotas tan pequeñas que el muro parece sudar.",
       "preparation": "apósito exterior, una vez limpio",
       "usage": "mantiene una compresa fresca y disminuye rozaduras bajo vendajes",
       "limits": "no cura heridas por sí mismo",
@@ -294,14 +354,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f10_inflorescencia.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f10_corte_tallo.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Flor y capullo de archivo",
+      "illustrationNote": "Fragmento de tallo y notas",
+      "fieldStudy": {
+        "id": "exp-080",
+        "name": "Medusa del suelo azul",
+        "image": "assets/explorador/flora/exp-080.webp",
+        "organ": "Filamentos",
+        "season": "A la sombra, después de una noche de lluvia",
+        "note": "Los hilos azules de la medusa nacen bajo el sombrero de un hongo. Los de la barba de pozo se agarran directamente a las juntas del muro y siguen el curso de la humedad.",
+        "encounter": "Un brocal conserva un anillo verde a la altura del antiguo cauce. La aguadora busca a alguien que baje a dibujarlo antes de que los albañiles cubran la piedra."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          1330,
+          0,
+          444,
+          414
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-05",
       "name": "Flor del vaho azul",
       "region": "escarpas de Bergheim y quebradas de los montaraces",
-      "description": "flores azuladas que solo se abren en deshielos breves",
+      "description": "Una corta ventana de deshielo basta para que se abran las flores azules. Al pie del risco, la nieve derretida corre entre ellas por las grietas de la roca.",
       "preparation": "almohadilla tibia de pétalos secos",
       "usage": "alivio pasajero de rigidez tras una marcha fría",
       "limits": "nunca sustituye calor, abrigo y alimento ante el enfriamiento peligroso",
@@ -310,14 +390,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f08_flor_frontal.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Porte de una violeta de estudio",
+      "illustrationNote": "Vista frontal de la flor",
+      "fieldStudy": {
+        "id": "exp-074",
+        "name": "Azucena de la escarcha azul",
+        "image": "assets/explorador/flora/exp-074.png",
+        "organ": "Pétalos",
+        "season": "Durante las primeras horas del deshielo",
+        "note": "La azucena alza sus pétalos sobre nieve intacta. Quien busca el vaho azul en Bergheim sigue el hilo de agua que deja la nieve al retirarse. El momento del dibujo importa tanto como el color.",
+        "encounter": "Una guía ha marcado el deshielo en una quebrada distinta cada año. Esta vez hay dos marcas en el mapa y tiempo para llegar a una sola antes del anochecer."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          0,
+          414,
+          444,
+          473
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-06",
       "name": "Raicilla de escarcha",
       "region": "praderas subalpinas de Bergheim",
-      "description": "raíz rojiza de aroma picante",
+      "description": "Bajo la hierba subalpina asoma una raíz de color rojizo. Deja en los dedos una mancha persistente y en los refugios un olor picante que delata su llegada.",
       "preparation": "decocción débil, tradicionalmente ofrecida a viajeros",
       "usage": "reconforta a personas exhaustas, sin aumentar su fuerza efectiva",
       "limits": "no impide congelación, infección ni muerte por exposición",
@@ -326,14 +426,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/raicilla_de_escarcha_provisional/f11_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/raicilla_de_escarcha_provisional/f11_raiz_corte.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Raicilla de estudio",
+      "illustrationNote": "Detalle de la raíz",
+      "fieldStudy": {
+        "id": "exp-063",
+        "name": "Bulbo de la Raíz Dorada",
+        "image": "assets/explorador/flora/exp-063.png",
+        "organ": "Raíz",
+        "season": "Cuando el suelo de la pradera vuelve a quedar al descubierto",
+        "note": "El bulbo dorado reúne las raíces bajo un cuerpo redondo. En el cuaderno de los pastores el dibujo sigue una sola raicilla rojiza hasta la punta, con una segunda vista de su interior.",
+        "encounter": "En el refugio hay una carta manchada de rojo y una taza todavía tibia. El pastor reconoce el olor de la raicilla, pero aquella letra pertenece a alguien que dejó de cruzar el paso hace años."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          444,
+          414,
+          443,
+          473
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-07",
       "name": "Alga de farol",
       "region": "ensenadas resguardadas y costas de los Yūgen",
-      "description": "fronda verde translúcida que brilla levemente bajo la luna",
+      "description": "Entre las aguas quietas de las ensenadas Yūgen flotan frondas verdes y translúcidas. Su tenue claridad se pierde en las noches sin luna.",
       "preparation": "baños salobres y fomentos, tras limpiar la piel",
       "usage": "ablanda costras secas y facilita su cuidado",
       "limits": "no revierte corrupción del Kuro ni heridas profundas",
@@ -342,14 +462,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_paisaje_ribera.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_hoja.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Paisaje de ribera",
+      "illustrationNote": "Fruto y semillas de archivo",
+      "fieldStudy": {
+        "id": "exp-056",
+        "name": "Setas del Estanque Turquesa",
+        "image": "assets/explorador/flora/exp-056.png",
+        "organ": "Fronda",
+        "season": "Con la luna alta sobre la ensenada",
+        "note": "La luz turquesa de las setas se repite en el agua al pie de la orilla. El farol viaja con su fronda. Una barquera puede seguirlo a través de los remolinos de la ensenada.",
+        "encounter": "Una niña dibujó la deriva de siete faroles desde el embarcadero. En su mapa todos regresan a una abertura del acantilado que la carta del puerto da por cerrada."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          887,
+          414,
+          443,
+          473
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-08",
       "name": "Pétalo de zafiro tardío",
       "region": "terrazas de cultivo y santuarios Yūgen",
-      "description": "flor azulado-violácea de floración breve",
+      "description": "La breve floración tiñe de azul violáceo los bancales de los santuarios Yūgen. El color que guardan los pétalos al alba palidece en las horas de mayor luz.",
       "preparation": "agua aromática para el lavado ritual de manos y utensilios",
       "usage": "aroma reconfortante y limpieza de superficie cuando el agua se ha hervido",
       "limits": "la flor no purifica agua sucia ni constituye antídoto",
@@ -358,14 +498,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f04_flor_frontal.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Violeta del archivo de cultivo",
+      "illustrationNote": "Corola de estudio",
+      "fieldStudy": {
+        "id": "exp-038",
+        "name": "Violeta de las Torres Veladas",
+        "image": "assets/explorador/flora/exp-038.webp",
+        "organ": "Pétalos",
+        "season": "Antes del alba, durante la floración tardía",
+        "note": "La violeta abre puntas largas encima de hojas anchas. El cuaderno de las terrazas ordena sus muestras de zafiro por hora. Un pétalo suelto cambia tanto de tono que la hora permite reunirlo con su flor.",
+        "encounter": "Una sacerdotisa debe escoger entre abrir hoy el jardín a los peregrinos o guardar la última floración para una comitiva cuyo barco sigue sin entrar a puerto."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-1.webp",
+        "rect": [
+          1330,
+          414,
+          444,
+          473
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-09",
       "name": "Resina de lianas quietas",
       "region": "selvas húmedas habitadas por las Amarant",
-      "description": "savia clara que espesa al aire",
+      "description": "De las lianas de la selva Amarant se desprende una savia transparente. Las primeras gotas son fluidas y las que llevan un tiempo al aire parecen cuentas de vidrio.",
       "preparation": "fina película exterior sobre tela limpia; nunca en el interior de una herida",
       "usage": "reduce rozaduras y protege vendajes frente a la humedad",
       "limits": "no sustituye sutura ni cura infección",
@@ -374,14 +534,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_raiz_suelta.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Porte de una enredadera de archivo",
+      "illustrationNote": "Raíz de enredadera",
+      "fieldStudy": {
+        "id": "exp-058",
+        "name": "Bejuco de las Costillas Pálidas",
+        "image": "assets/explorador/flora/exp-058.png",
+        "organ": "Resina",
+        "season": "Al abrirse un claro entre dos aguaceros",
+        "note": "El bejuco de la lámina se reconoce por las costillas de sus vainas. Para dejar constancia de las lianas quietas, las recolectoras dibujan el recorrido de una gota de savia por una fibra de tela.",
+        "encounter": "Una recolectora reconoce en la costura de un fardo el rastro de su propia resina. El fardo lleva el sello de otro taller y ha llegado por una ruta que nadie de su aldea utiliza."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          0,
+          0,
+          444,
+          443
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-10",
       "name": "Helecho de gota roja",
       "region": "sombra profunda de la selva Amarant",
-      "description": "nervaduras rojas y esporas muy frágiles",
+      "description": "Bajo la sombra más densa de la selva Amarant, una red de nervaduras rojas recorre las frondas. Al menor movimiento se desprende una nube tenue de esporas.",
       "preparation": "hojas lavadas, solo para baños exteriores de corta duración",
       "usage": "disminución temporal de picor por insectos",
       "limits": "no neutraliza venenos ni parásitos",
@@ -390,14 +570,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_hoja_enves.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/enredadera_carmesi_no_canon/f13_paisaje_selva.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Envés de una hoja de enredadera",
+      "illustrationNote": "Vista de la selva",
+      "fieldStudy": {
+        "id": "exp-039",
+        "name": "Lirio de las Venas Rojas",
+        "image": "assets/explorador/flora/exp-039.webp",
+        "organ": "Fronda",
+        "season": "En la penumbra del dosel, cuando el aire está quieto",
+        "note": "En el lirio, las líneas rojas atraviesan los pétalos de una corola oscura. En el helecho, la misma pista de color recorre la hoja. Los dibujos del envés resuelven la duda.",
+        "encounter": "En la bitácora de una expedición queda una impronta roja entre dos páginas. El guía cree reconocer un pétalo. La dibujante recuerda haber cerrado el libro sobre una fronda."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          444,
+          0,
+          443,
+          443
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-11",
       "name": "Candelaria de veta",
       "region": "bocas de mina y fisuras ventiladas de las tierras enanas",
-      "description": "hongo pálido que crece junto a depósitos minerales secos",
+      "description": "Un hongo pálido crece en las fisuras ventiladas junto a las vetas minerales. El tono claro destaca sobre la piedra seca de las bocas de mina enanas.",
       "preparation": "se seca y emplea como pigmento para marcar vendajes o recipientes; no se ingiere",
       "usage": "uso diagnóstico y de inventario, no medicinal directo",
       "limits": "no elimina polvo de los pulmones",
@@ -406,14 +606,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_raiz_rodajas.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_hoja_haz.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Cortes de raíz de archivo",
+      "illustrationNote": "Capullos de archivo",
+      "fieldStudy": {
+        "id": "exp-081",
+        "name": "Sombrilla del nácar húmedo",
+        "image": "assets/explorador/flora/exp-081.png",
+        "organ": "Pigmento del hongo",
+        "season": "En las galerías secas a las que llega aire del exterior",
+        "note": "La sombrilla dibujada aquí tiene bandas de nácar y un pie rodeado de hojarasca. El boticario enano anota la roca, la veta y la entrada de aire junto a cada muestra de candelaria.",
+        "encounter": "Una marca pálida se repite en tres frascos del botiquín de la galería. Al girarlos, el aprendiz descubre que las líneas forman el perfil de una veta ausente del plano."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          887,
+          0,
+          443,
+          443
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-12",
       "name": "Brezo de trébol negro",
       "region": "bosques de los altos elfos y sus lindes",
-      "description": "brotes que oscurecen en sombra; pétalos escasos",
+      "description": "Los brotes se oscurecen a medida que se adentran en la sombra de los bosques élficos. Sus pocos pétalos apenas sobresalen del follaje.",
       "preparation": "tintura aromática para ungüentos externos",
       "usage": "ayuda a enmascarar olores desagradables en curas prolongadas",
       "limits": "no combate por sí solo putrefacción o infección",
@@ -422,14 +642,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_flor_frontal.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_hoja_enves.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Violeta de estudio",
+      "illustrationNote": "Capullos y tejido vegetal",
+      "fieldStudy": {
+        "id": "exp-076",
+        "name": "Campanas del luto",
+        "image": "assets/explorador/flora/exp-076.png",
+        "organ": "Brotes",
+        "season": "Bajo la copa de los árboles, antes de que el claro reciba sol",
+        "note": "En las campanas del luto, el negro dibuja una corola colgante. En el brezo cambia el tono del brote según la sombra que recibe. Por eso los herboristas conservan dos vistas del mismo tallo.",
+        "encounter": "Un aprendiz ha ordenado los brotes del vivero del más claro al más oscuro. Mientras él duerme, las ramas del bosque cambian de posición y deshacen el catálogo."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          1330,
+          0,
+          444,
+          443
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-13",
       "name": "Yerba del sendero bajo",
       "region": "huertas y planicies Nórin",
-      "description": "tallos muy bajos de sabor fresco y hoja redondeada",
+      "description": "La yerba apenas se levanta del suelo de las planicies Nórin. De sus tallos cortos nacen hojas redondeadas que se marchitan con rapidez.",
       "preparation": "añadida a caldos nutritivos",
       "usage": "alimento leve para convalecientes con apetito reducido",
       "limits": "no restituye sangre ni sustituye reposo y dieta completa",
@@ -438,14 +678,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f07_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/llanten_de_bruma_provisional/f07_hojas.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Planta baja del archivo de huerta",
+      "illustrationNote": "Detalle de las hojas",
+      "fieldStudy": {
+        "id": "exp-088",
+        "name": "Violetas del sendero sumergido",
+        "image": "assets/explorador/flora/exp-088.png",
+        "organ": "Hojas y tallos tiernos",
+        "season": "Por la mañana, en las lindes de las huertas",
+        "note": "Las violetas ocupan las juntas de una calzada y se ven desde lejos por el color de las flores. Para dibujar la yerba del sendero hay que bajar la vista hasta las hojas redondas, casi a la altura de las piedras.",
+        "encounter": "La cocinera del barrio promete reservar un asiento en la cena a quien encuentre el viejo sendero de la huerta. La yerba baja todavía señala por dónde pasaban los vecinos."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          0,
+          443,
+          444,
+          444
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-14",
       "name": "Corteza de luz oblicua",
       "region": "valles templados Sin’hair",
-      "description": "árbol de corteza clara que exuda savia cristalina",
+      "description": "En los valles Sin’hair, la corteza clara se abre en fisuras estrechas. La luz rasante descubre en ellas pequeñas exudaciones de savia cristalina.",
       "preparation": "compresas externas de corteza humedecida",
       "usage": "protege piel de las rozaduras de cuerda y equipo",
       "limits": "no acelera sobrenaturalmente la regeneración de tejidos",
@@ -454,14 +714,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_corte_tallo.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_hoja_enves.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Corte transversal de un tallo",
+      "illustrationNote": "Envés de una hoja de archivo",
+      "fieldStudy": {
+        "id": "exp-055",
+        "name": "Árbol de las Lágrimas de Ámbar",
+        "image": "assets/explorador/flora/exp-055.png",
+        "organ": "Corteza",
+        "season": "Con la luz de la tarde de través sobre el tronco",
+        "note": "Del árbol de la lámina cuelgan grandes gotas color ámbar. En la corteza de luz oblicua, el brillo se queda en la propia grieta. Para encontrarlo, los caminantes cambian de lado hasta ver la luz correr por el tronco.",
+        "encounter": "Una caminante ha trazado una ruta con dibujos de grietas en vez de nombres. Al atardecer, el reflejo de la savia revela cuál de los dos árboles del cruce figura en la primera hoja."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          444,
+          443,
+          443,
+          444
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-15",
       "name": "Sal de junco negro",
       "region": "marismas y riberas humanas",
-      "description": "cristales que precipitan junto a juncos oscuros tras evaporarse agua salobre",
+      "description": "La sal queda prendida junto a los juncos oscuros de las marismas humanas. Al retirarse el agua, los cristales dibujan una línea irregular en la ribera.",
       "preparation": "ingrediente de conservación y limpieza de equipo, no de ingestión medicinal",
       "usage": "reduce descomposición de vendajes almacenados cuando está bien seca",
       "limits": "no desinfecta tejidos humanos ni cura fiebres",
@@ -470,14 +750,34 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_paisaje_ribera.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_tallo_floral.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Perfil de una ribera",
+      "illustrationNote": "Flor, capullo y fruto",
+      "fieldStudy": {
+        "id": "exp-089",
+        "name": "Lirios de la lluvia estelar",
+        "image": "assets/explorador/flora/exp-089.png",
+        "organ": "Cristales de la ribera",
+        "season": "Tras la bajamar, cuando se secan las pozas salobres",
+        "note": "Los lirios de la lámina multiplican sus puntos de luz sobre el agua. El destello de la sal persiste cuando la poza se seca. Los saladores copian el contorno que dejan los cristales entre los juncos.",
+        "encounter": "Dos familias de saladores reconocen el mismo borde blanco en sus cartas de propiedad. Una anciana propone esperar a la bajamar para mostrar cuánto se ha movido la marisma."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          887,
+          443,
+          443,
+          444
+        ],
+        "width": 1774,
+        "height": 887
+      }
     },
     {
       "id": "h-16",
       "name": "Avena de hierro",
       "region": "terrenos pobres próximos a caminos comerciales",
-      "description": "cereal duro de espiga bronceada",
+      "description": "En las tierras pobres que bordean las rutas comerciales se alzan espigas de reflejos bronceados. Dentro de la vaina se conserva un grano duro que exige paciencia al molinero.",
       "preparation": "gachas tras molienda y cocción prolongada",
       "usage": "alimento saciante durante recuperación",
       "limits": "no sustituye cirugía, curación mágica ni elimina secuelas",
@@ -486,8 +786,28 @@
       "status": "Registro del herbolario",
       "image": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f02_semillas.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f02_planta_completa.webp",
-      "imageStatus": "Lámina del herbolario",
-      "illustrationNote": "Observación botánica conservada en el cuaderno del herbolario."
+      "imageStatus": "Nervaduras y corte de raíz",
+      "illustrationNote": "Violeta de estudio",
+      "fieldStudy": {
+        "id": "exp-087",
+        "name": "Espiga del cristal encendido",
+        "image": "assets/explorador/flora/exp-087.png",
+        "organ": "Grano",
+        "season": "Al final de la siega, junto a los caminos de carros",
+        "note": "La espiga de cristal reúne hojas translúcidas en torno a un eje rojo. En la avena de hierro, el brillo de bronce pertenece a la vaina que resguarda el grano. Un molinero dibujaría ambas piezas por separado.",
+        "encounter": "En la posta han pagado una carga de avena que nunca llegó. Una costura rota y un reguero de granos llevan desde la báscula del patio hasta la puerta del antiguo molino."
+      },
+      "plate": {
+        "image": "assets/medicina/herbario-v55/folio-2.webp",
+        "rect": [
+          1330,
+          443,
+          444,
+          444
+        ],
+        "width": 1774,
+        "height": 887
+      }
     }
   ],
   "archives": [
@@ -558,6 +878,7 @@
   ],
   "editorialRevision": {
     "atlasArchive": "2026-11-27: el archivo anatómico contiene solo las ocho razas vigentes. Se retiran del índice comparativas no canónicas, orcos, reptilianos y anatomía no muerta como raza. Las láminas de deterioro no muerto quedan disponibles solamente como referencias patológicas no literales en la Fiebre de Driadem.",
-    "styleRevision": "2026-11-27: prosa del mundo, afirmativa. Aclaraciones técnicas deben rotularse Off rol desde el visor."
+    "styleRevision": "2026-11-27: prosa del mundo, afirmativa. Aclaraciones técnicas deben rotularse Off rol desde el visor.",
+    "materiaMedica": "2026-12-10 · Cada registro tiene lámina propia, especie de comparación, dos grabados de archivo y una escena para el juego."
   }
 }
