@@ -7,14 +7,16 @@ Bergheim se considera la unidad territorial de comparación. Verdanteyl es algo 
 
 | Área del Atlas | Libros actuales | Especies |
 |---|---|---:|
-| Bergheim | Bergheim | 47 |
-| Verdanteyl | Ennor (Nórin) 27 + Elenya (Amarant) 31 | 58 |
-| Isilme | Altos Elfos | 41 |
-| Ávalon | Humanos | 74 |
-| Kargast | Enanos | 29 |
-| Amatsura | Yūgen | 28 |
+| Bergheim | Bergheim | 50 |
+| Verdanteyl | Ennor (Nórin) 29 + Elenya (Amarant) 55 | 84 |
+| Isilme | Altos Elfos | 46 |
+| Ávalon | Humanos | 86 |
+| Kargast | Enanos | 33 |
+| Amatsura | Yūgen | 31 |
 
-Recuento de los 21 tomos canónicos: 277 criaturas. El suplemento general se mantiene aparte.
+Recuento de los 21 tomos canónicos, actualizado el 10 de diciembre de 2026: **330 criaturas**. Los 20 expedientes del suplemento y las 10 fichas de Monturas se mantienen aparte; estas últimas pueden describir especies que ya figuran en los tomos regionales. Los recuentos proceden de `data/bestiario/manifest.json` y sus tomos.
+
+Las 330 fichas tienen una ilustración activa: 279 archivos WebP locales y 51 imágenes históricas de Imgur. No quedan SVG activos como lámina de criatura. Las proporciones territoriales orientan la diversidad de hábitats; no imponen una relación aritmética entre superficie y número de especies.
 
 ## Lenguajes visuales regionales
 

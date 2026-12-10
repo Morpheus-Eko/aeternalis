@@ -6,6 +6,17 @@ Repositorio público de contenido y código del mundo de rol **Aeternalis**.
 **CSS auxiliar del Supermapa (h5, no vista del mapa):** https://aeternalis.foroactivo.com/h5-supermapa2-0  
 **Sitio de datos (cuando se active GitHub Pages):** https://morpheus-eko.github.io/aeternalis/
 
+## Cuadernos del explorador · criaturas, herbario, objetos y paisajes
+
+Colección de **183 originales** procedentes de **188 entregas**, desarrollada en fichas con descripción visual, ambientación de Aeternalis, contexto y usos narrativos. Reúne **93 entradas de fauna, 51 de flora, 35 de objetos y 4 de lugares**, con **31.876 palabras** de contenido. Las cinco entregas duplicadas comparten su original; se conservan **dos variantes relacionadas** y **25 vistas de detalle mediante CSS**.
+
+El lector permite buscar por nombre, motivo o color, filtrar por familia, compartir enlaces directos y copiar fichas en HTML o BBCode. Los objetos también ofrecen datos para el adaptador del Registro de Armas. El maestro incorpora accesos desde Bestiario, Medicina, Registro de Armas y Biblioteca, y carga los estilos de las fichas copiadas cuando aparecen en una publicación.
+
+- [Abrir los Cuadernos del explorador](https://morpheus-eko.github.io/aeternalis/cuadernos-explorador.html)
+- [Guía de integración y comprobación](docs/CUADERNOS_EXPLORADOR_V53.md)
+- [Originales y procedencia](assets/explorador/README.md)
+- [Catálogo de fichas](data/explorador/catalogo.json)
+
 ## Archivo heráldico · emblemas, escudos y estandartes
 
 Colección de **128 originales** procedentes de 131 imágenes aportadas, con **93 vistas individuales** de nueve láminas. Catálogo visual con búsqueda por motivo y color, enlaces permanentes y botones para copiar URL, HTML y BBCode. Los originales conservan sus bytes y resolución; las coincidencias exactas comparten una ficha y las cuatro variantes visuales permanecen relacionadas.

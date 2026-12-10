@@ -1,0 +1,150 @@
+{
+  "schema": "aeternalis-verificacion-cuadernos-v1",
+  "edicion": "V53",
+  "fecha": "2026-12-10",
+  "originales": 183,
+  "entregas": 188,
+  "integridad": "183 originales con SHA-256, tamaños y dimensiones comprobados; 25 encuadres válidos; 760 registros anteriores conservados en su orden original.",
+  "dom": {
+    "casos": 30,
+    "correctos": 30,
+    "fallos": 0,
+    "lector": [
+      {
+        "caso": "Carga del HTML real: 183 fichas y primera página de 24",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Paginación: 24 → 48 tarjetas sin repetir fichas",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Cuatro filtros: fauna 93, flora 51, objetos 35, lugares 4",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Búsqueda sin acentos produce las mismas fichas que con acentos",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Búsqueda de varias palabras y orden alfabético actualizan URL y contenido",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Búsqueda vacía de resultados y recuperación mediante limpiar",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Diálogo: apertura, foco, flechas, cierre por cancelar y restauración del foco",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Flechas no cambian fichas cuando se escribe en un control",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Vistas de lámina: nueve encuadres y propiedades CSS del recorte",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Copia HTML conserva encuadre, texto y URL de imagen original",
+        "resultado": "passed"
+      },
+      {
+        "caso": "BBCode exporta la lámina completa y conserva notas, crédito y enlace",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Enlaces copiados son permanentes y apuntan al original",
+        "resultado": "passed"
+      },
+      {
+        "caso": "JSON de objeto es compatible con el Registro de Armas",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Fallback de copia: texto visible, enfocado y completamente seleccionado",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Copia asíncrona resuelta después de cambiar ficha no altera la nueva",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Copia asíncrona rechazada después de cambiar ficha tampoco abre fallback",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Copia pendiente al cerrar el diálogo no restaura mensajes ni foco",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Cambios de hash abren la ficha y un hash de sección la cierra",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Reentrada explícita init() no duplica montaje, catálogo ni escuchas de carga",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Skip link apunta a la colección enfocable",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Deep link inicial conserva filtros y abre una ficha con vistas",
+        "resultado": "passed"
+      },
+      {
+        "caso": "503 inicial muestra error y un único reintento recupera las 183 fichas",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Cargador individual antes del contenedor: montaje al insertar #ae-cuadernos",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Maestro: .aex-ficha carga solo CSS y un contenedor posterior sí inicia motor",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Sin excepciones DOM ni accesos de red externos",
+        "resultado": "passed"
+      },
+      {
+        "caso": "Las fuentes examinadas no cambiaron durante la prueba",
+        "resultado": "passed"
+      }
+    ],
+    "integracion": [
+      {
+        "caso": "Four modules, stable rescans and canonical access URLs",
+        "correcto": true
+      },
+      {
+        "caso": "Dynamic Library root is discovered and stale navigation removed",
+        "correcto": true
+      },
+      {
+        "caso": "Hidden modal folio owns its navigation and rerender restores it",
+        "correcto": true
+      },
+      {
+        "caso": "Master styles copied cards without engine and starts a later notebook mount",
+        "correcto": true
+      }
+    ]
+  },
+  "alcanceDOM": "Ejecución de los scripts reales con jsdom y recursos locales; no comprueba renderizado, dimensiones visuales ni navegación nativa.",
+  "fuentesComprobadas": {
+    "js/explorador/cuadernos.js": "bfdeb38a9bfe4f0f613a9788da7fd2663ba2b71fd55d5ef49c1ee122ec0e27d0",
+    "css/cuadernos-explorador.css": "21579d1e392e5480427320c563aa5fb7085b6f3153f53165e90a67fdadb3866e",
+    "js/aeternalis-maestro.js": "840c9d5e889e6b094b62ed99165ca09bd899e00f9d5a879ba7e0389eddfbb80d",
+    "data/sistemas/maestro.json": "26bd017dc0b2424f535e40c5cd647b1d233cbdc96f29edea3ef6a8a34c2d96af",
+    "cuadernos-explorador.html": "06d76e0c173c8e91d5360380b5ad974b9646b62db3a7105e6dcd6447c972904c",
+    "data/explorador/catalogo.json": "225a3064a11f0a149751bba8e44cd84527923f53d201c92cff7548c5f822ee9e"
+  },
+  "revisionPublica": {
+    "estado": "pendiente del despliegue",
+    "vistaDispositivos": "docs/previews/cuadernos-dispositivos.html"
+  }
+}
