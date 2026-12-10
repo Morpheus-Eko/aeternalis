@@ -1,9 +1,9 @@
 {
   "schema": "aeternalis-assets-v1",
-  "revision": "2026-11-27-incluye-codice-pestilencias",
+  "revision": "2026-12-10-heraldica-lote01",
   "baseUrl": "https://morpheus-eko.github.io/aeternalis/",
   "descripcion": "Biblioteca central de recursos gráficos reutilizables del proyecto Aeternalis",
-  "total": 632,
+  "total": 760,
   "totalesPorCategoria": {
     "atlas": 2,
     "bestiario": 69,
@@ -11,20 +11,22 @@
     "codex": 218,
     "criaturas": 80,
     "grimorio": 24,
+    "heraldica": 128,
     "monturas": 43,
     "naval": 156,
+    "pestilencias": 9,
     "razas": 8,
-    "runas": 6,
-    "pestilencias": 9
+    "runas": 6
   },
   "notas": [
     "Los archivos de assets/** viven en GitHub Pages y pueden reutilizarse con su URL.",
     "Los ornamentos Imgur y las ilustraciones de criaturas se mantienen como referencias externas: no se han descargado ni convertido en archivos de GitHub.",
-    "Los originales de los archivos alojados en GitHub permanecen en los paquetes ZIP de origen indicados en cada ficha.",
+    "Los originales de las colecciones migradas permanecen en los paquetes ZIP de origen indicados en cada ficha. Heráldica conserva sin conversión los archivos aportados por el usuario.",
     "No alterar las rutas usadas por módulos de Foroactivo sin migración expresa.",
     "Códex: 218 WebP individuales, Naval: 156 WebP individuales, publicados en assets/codex y assets/naval, respectivamente.",
     "Los originales PNG permanecen en los paquetes ZIP del Códex y Naval; las rutas PNG del catálogo específico son referencias archivísticas, no URLs públicas.",
-    "30 assets navales nuevos del pack v3: 24 adornos transparentes y 6 navíos con fondo. Familias Élfica, Nórin, Sinhair, Amarant, Yūgen y Humanos."
+    "30 assets navales nuevos del pack v3: 24 adornos transparentes y 6 navíos con fondo. Familias Élfica, Nórin, Sinhair, Amarant, Yūgen y Humanos.",
+    "Heráldica: 128 originales de 131 entregas; 93 vistas individuales de láminas disponibles en assets/heraldica/. Los archivos originales se conservan sin conversión."
   ],
   "recursos": [
     {
@@ -16579,6 +16581,4598 @@
       "tipo": "archivo",
       "descripcion": "Recurso gráfico del Códice de las Pestilencias, optimizado para web.",
       "sistema": "codice-pestilencias"
+    },
+    {
+      "id": "heraldica-her-001",
+      "nombre": "Estandarte rojo de dragones y espada",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-001-estandarte-dragones-espada.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-001-estandarte-dragones-espada.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        312,
+        510
+      ],
+      "peso_bytes": 5978,
+      "sha256": "97ac988f1760a67cca3318555a6eb613feddc803ca36f41c6afae2c984ed9c71",
+      "fuente_archivo": "image(20261210-050616).webp",
+      "fuentes_archivos": [
+        "image(20261210-050616).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "dragones",
+        "espada",
+        "corona",
+        "simetría",
+        "rojo",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Paño rojo alargado con dos criaturas enfrentadas, espada central y remate inferior en punta; la barra superior termina en cabezas de dragón.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-001",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-002",
+      "nombre": "Calavera agrietada entre ramas doradas",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-002-calavera-ramas-doradas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-002-calavera-ramas-doradas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        387,
+        585
+      ],
+      "peso_bytes": 30920,
+      "sha256": "b216ee71f94b9e8e8d2a1b0030eb7fe8dbf5cdb1b8a5401e54a1d19b0338fcb1",
+      "fuente_archivo": "image(20261210-050622).webp",
+      "fuentes_archivos": [
+        "image(20261210-050622).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "calavera",
+        "grietas",
+        "ramas",
+        "marco vegetal",
+        "rojo",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Calavera central sobre fondo rojo dentro de un marco rectangular de ornamentos vegetales dorados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-002",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-003",
+      "nombre": "Estandarte del águila y los tres arcos",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-003-aguila-tres-arcos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-003-aguila-tres-arcos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1044
+      ],
+      "peso_bytes": 81694,
+      "sha256": "2891c5d470787dde7d79d83b229ff21688bb15784ca3741f31e0c201fd5800d6",
+      "fuente_archivo": "image(20261210-050628).webp",
+      "fuentes_archivos": [
+        "image(20261210-050628).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "águila bicéfala",
+        "alas",
+        "halo dentado",
+        "sol",
+        "estrella",
+        "arcos",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Composición vertical dorada con águila negra de dos cabezas, semicírculo dentado y tres paneles inferiores rematados por arcos.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-003",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-004",
+      "nombre": "Espada, serpiente y rosas bajo la luna",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-004-espada-serpiente-rosas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-004-espada-serpiente-rosas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        729
+      ],
+      "peso_bytes": 48676,
+      "sha256": "833da78b39ef0857d9d9e1f39d3dd6ab12d7252bbd1cdda2af2e433b2d3190e4",
+      "fuente_archivo": "image(20261210-050632).webp",
+      "fuentes_archivos": [
+        "image(20261210-050632).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "espada",
+        "serpiente",
+        "rosas",
+        "luna",
+        "marco",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Ilustración ornamental de una espada rodeada por una serpiente, rosas y un creciente lunar, en un marco de esquinas decoradas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-004",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-005",
+      "nombre": "Rama turquesa con anillos y puntos",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-005-rama-turquesa-anillos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-005-rama-turquesa-anillos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1003
+      ],
+      "peso_bytes": 12414,
+      "sha256": "6ed03266b9e99c47236668d5f9359d58b3aa1cc7ed8cb0e33c5573b638d1a97a",
+      "fuente_archivo": "image(20261210-050635).webp",
+      "fuentes_archivos": [
+        "image(20261210-050635).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "rama",
+        "anillos",
+        "puntos",
+        "geometría",
+        "turquesa",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Símbolo vertical de líneas turquesas sobre negro, con una ramificación central y pequeños anillos y puntos.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-005",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-006",
+      "nombre": "Rosa estelar Dream Catcher",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-006-rosa-estelar-dream-catcher.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-006-rosa-estelar-dream-catcher.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        867
+      ],
+      "peso_bytes": 70210,
+      "sha256": "867e9de8806a3b7c10a47846a97371194b334d82891fcaeef6c8b25ce411eacc",
+      "fuente_archivo": "image(20261210-050638).webp",
+      "fuentes_archivos": [
+        "image(20261210-050638).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "estrella",
+        "brújula",
+        "rosa de los vientos",
+        "marco",
+        "rosa",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Motivo de rosa de los vientos o estrella central, acompañado por un marco ornamental y el rótulo Dream Catcher.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-006",
+      "procedencia": "Rótulo visible «Dream Catcher»."
+    },
+    {
+      "id": "heraldica-her-007",
+      "nombre": "Tres cuchillos The Slaughter",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-007-tres-cuchillos-slaughter.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-007-tres-cuchillos-slaughter.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        855
+      ],
+      "peso_bytes": 36146,
+      "sha256": "0162f709518f67cc52e07beb591db5e0426c8bcc71cf95284556039b6014d53c",
+      "fuente_archivo": "image(20261210-050642).webp",
+      "fuentes_archivos": [
+        "image(20261210-050642).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "cuchillos",
+        "dagas",
+        "marco geométrico",
+        "negro",
+        "blanco",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Tres hojas cortas dispuestas dentro de una composición geométrica vertical.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-007",
+      "procedencia": "Rótulo visible «The Slaughter»."
+    },
+    {
+      "id": "heraldica-her-008",
+      "nombre": "Estandarte de la bolsa de monedas y el laurel",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-008-bolsa-monedas-laurel.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-008-bolsa-monedas-laurel.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1128
+      ],
+      "peso_bytes": 26756,
+      "sha256": "876ff460ff595269d0c3c26f83aa82391f7a7762583257353621ce7d409a142f",
+      "fuente_archivo": "image(20261210-050645).webp",
+      "fuentes_archivos": [
+        "image(20261210-050645).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "bolsa",
+        "monedas",
+        "laurel",
+        "comercio",
+        "marrón",
+        "rojo oscuro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Estandarte desgastado con bolsa abierta y monedas en la parte superior, guirnalda de laurel y terminación puntiaguda.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-008",
+      "procedencia": "Logotipo «Divinity» visible en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-009",
+      "nombre": "Yelmo de caballero en rombo floral",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-009-yelmo-rombo-floral.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-009-yelmo-rombo-floral.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        399,
+        559
+      ],
+      "peso_bytes": 38754,
+      "sha256": "37b8a8f753c72821aa52c12495cba6d2a2c9f6db3255a25832d9daad6ef6e2fc",
+      "fuente_archivo": "image(20261210-050649).webp",
+      "fuentes_archivos": [
+        "image(20261210-050649).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "yelmo",
+        "caballero",
+        "rombo",
+        "flores",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Yelmo central enmarcado por un rombo y adornos florales dorados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-009",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-010",
+      "nombre": "Insignia de múltiples ojos The Eye",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-010-ojos-the-eye.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-010-ojos-the-eye.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        878
+      ],
+      "peso_bytes": 42224,
+      "sha256": "6ee28d20d30bda8bbb20e28fecda859e0da274b17a4d956bff61549045c9ad87",
+      "fuente_archivo": "image(20261210-050653).webp",
+      "fuentes_archivos": [
+        "image(20261210-050653).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "ojos",
+        "marco geométrico",
+        "vigilancia",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Composición vertical con numerosos ojos y bordes geométricos ornamentales.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-010",
+      "procedencia": "Rótulo visible «The Eye»."
+    },
+    {
+      "id": "heraldica-her-011",
+      "nombre": "Estandarte dorado del águila blanca",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-011-estandarte-aguila-blanca.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-011-estandarte-aguila-blanca.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1002
+      ],
+      "peso_bytes": 44372,
+      "sha256": "39898364931e777fa14463d3eec81e8303babd996f39ccd97fd4a7e8d86bb6a7",
+      "fuente_archivo": "image(20261210-050657).webp",
+      "fuentes_archivos": [
+        "image(20261210-050657).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "águila",
+        "alas",
+        "ave",
+        "blanco",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila blanca con alas extendidas sobre un campo dorado de formato alargado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-011",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-012",
+      "nombre": "Tres espadas atravesando un corazón",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-012-tres-espadas-corazon.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-012-tres-espadas-corazon.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        941
+      ],
+      "peso_bytes": 73352,
+      "sha256": "f5ccd4a9b20295857fdd1c2a2b16def57af478dcd77b8c0f23b589ce0efe7f2f",
+      "fuente_archivo": "image(20261210-050701).webp",
+      "fuentes_archivos": [
+        "image(20261210-050701).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "corazón",
+        "espadas",
+        "tarot",
+        "rojo",
+        "blanco",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Carta ornamental con un corazón atravesado por tres espadas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-012",
+      "procedencia": "Rótulo visible «THREE OF SWORDS»."
+    },
+    {
+      "id": "heraldica-her-013",
+      "nombre": "Árbol plateado entre dos lobos",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-013-arbol-plateado-dos-lobos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-013-arbol-plateado-dos-lobos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1001
+      ],
+      "peso_bytes": 26162,
+      "sha256": "6b4e50eaf122ba3220062848cfaa1ecf6001634a4659e2a66e5f0d31d104639c",
+      "fuente_archivo": "image(20261210-050705).webp",
+      "fuentes_archivos": [
+        "image(20261210-050705).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "árbol",
+        "lobos",
+        "círculo",
+        "bosque",
+        "verde",
+        "plateado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Árbol plateado en un círculo, flanqueado por dos cabezas de lobo sobre un fondo verde oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-013",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-014",
+      "nombre": "Llave ornamental Reverie Key",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-014-llave-reverie-key.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-014-llave-reverie-key.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1128
+      ],
+      "peso_bytes": 64974,
+      "sha256": "4d0fa1355292652ffc680342d87624e3315ba3030db20c206463a1b0faab315e",
+      "fuente_archivo": "image(20261210-050709).webp",
+      "fuentes_archivos": [
+        "image(20261210-050709).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "llave",
+        "estrellas",
+        "rayos",
+        "marco",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Llave dorada de cabeza calada sobre rayos y pequeñas estrellas, enmarcada como una carta de objeto.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-014",
+      "procedencia": "Rótulos visibles «FATED OBJECT» y «Reverie Key»."
+    },
+    {
+      "id": "heraldica-her-015",
+      "nombre": "Carta del ratón entre flores y luna",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-015-carta-raton-flores-luna.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-015-carta-raton-flores-luna.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        463,
+        800
+      ],
+      "peso_bytes": 68764,
+      "sha256": "19aca7539ed3c9dd66abc9f887d596027992ce8f7c9af5f90c399c607df826ae",
+      "fuente_archivo": "image(20261210-050714).webp",
+      "fuentes_archivos": [
+        "image(20261210-050714).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "ratón",
+        "flores",
+        "luna",
+        "ramas",
+        "marco vegetal",
+        "gris",
+        "marfil",
+        "amarillo",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Ratón gris entre flores claras y ramas, bajo una luna creciente y dentro de un marco de madera entrelazada.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-015",
+      "procedencia": "Rótulo visible «MOUSE»."
+    },
+    {
+      "id": "heraldica-her-016",
+      "nombre": "Carta del llavero entre ramas",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-016-carta-llavero-ramas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-016-carta-llavero-ramas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        413,
+        695
+      ],
+      "peso_bytes": 43664,
+      "sha256": "5ced85ed29842d780029c420f88724f3b36dfcc7dfe6f5310b61c47c64781589",
+      "fuente_archivo": "image(20261210-050718).webp",
+      "fuentes_archivos": [
+        "image(20261210-050718).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "llaves",
+        "llavero",
+        "ramas",
+        "marco vegetal",
+        "dorado",
+        "marfil",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Conjunto de llaves en una composición botánica con marco de ramas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-016",
+      "procedencia": "Rótulo visible «KEY»."
+    },
+    {
+      "id": "heraldica-her-017",
+      "nombre": "Carta de la pluma con marco vegetal",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-017-carta-pluma-vegetal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-017-carta-pluma-vegetal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        463,
+        800
+      ],
+      "peso_bytes": 68624,
+      "sha256": "a62536c7e4dbdfefaab9cf7ed2b481ed71a963cbdf8c31e412da6697486f495a",
+      "fuente_archivo": "image(20261210-050723).webp",
+      "fuentes_archivos": [
+        "image(20261210-050723).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "pluma",
+        "ramas",
+        "flores",
+        "marco vegetal",
+        "marfil",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Pluma central acompañada por elementos vegetales en una carta de marco entrelazado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-017",
+      "procedencia": "Rótulo visible «FEATHER»."
+    },
+    {
+      "id": "heraldica-her-018",
+      "nombre": "Carta de la espada con marco vegetal",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-018-carta-espada-vegetal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-018-carta-espada-vegetal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        463,
+        800
+      ],
+      "peso_bytes": 52084,
+      "sha256": "900aeff569fa769268d3025be587d3274df0b997599bdb8c9eb200ee56283b7a",
+      "fuente_archivo": "image(20261210-050730).webp",
+      "fuentes_archivos": [
+        "image(20261210-050730).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "espada",
+        "ramas",
+        "flores",
+        "marco vegetal",
+        "plateado",
+        "marfil",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Espada central acompañada por elementos vegetales y un marco de ramas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-018",
+      "procedencia": "Rótulo visible «SWORD»."
+    },
+    {
+      "id": "heraldica-her-019",
+      "nombre": "Estandarte ocre del navío",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-019-estandarte-ocre-navio.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-019-estandarte-ocre-navio.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        389,
+        671
+      ],
+      "peso_bytes": 20408,
+      "sha256": "fbe667fcacb305258669887b2b2702d752cd33c5f410d2aa408f98a8b90b128c",
+      "fuente_archivo": "image(20261210-050810).webp",
+      "fuentes_archivos": [
+        "image(20261210-050810).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "barco",
+        "velero",
+        "mar",
+        "tela rasgada",
+        "ocre",
+        "marrón",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Estandarte de tejido envejecido y bordes rasgados con una silueta de navío.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-019",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-020",
+      "nombre": "Estandarte claro de la hoja",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-020-estandarte-hoja-clara.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-020-estandarte-hoja-clara.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        331,
+        474
+      ],
+      "peso_bytes": 8070,
+      "sha256": "1d832cf1972590f802cbac365f66dbbdb543054b55c89275e8e6a7bec884a1e8",
+      "fuente_archivo": "image(20261210-050816).webp",
+      "fuentes_archivos": [
+        "image(20261210-050816).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "hoja",
+        "vegetal",
+        "verde agua",
+        "marfil",
+        "gris"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Paño claro de tonos acuosos con una hoja central estilizada.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-020",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-021",
+      "nombre": "Pequeño estandarte morado de la estrella",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-021-estandarte-morado-estrella.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-021-estandarte-morado-estrella.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        187,
+        208
+      ],
+      "peso_bytes": 3808,
+      "sha256": "cdcf0f640c34300290eb1365e8d8600e61741f42508226653654eab75673bc58",
+      "fuente_archivo": "image(20261210-050819).webp",
+      "fuentes_archivos": [
+        "image(20261210-050819).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "estrella",
+        "paño",
+        "morado",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Referencia de baja resolución de un estandarte morado con símbolo estelar dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-021",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-022",
+      "nombre": "Creciente dorado de Alexandra Quinby",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-022-creciente-dorado-quinby.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-022-creciente-dorado-quinby.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        386,
+        659
+      ],
+      "peso_bytes": 43136,
+      "sha256": "858fff7db7a0c5f14cf4c706b9e94136037a452b09449f0eb123da5702fad449",
+      "fuente_archivo": "image(20261210-050823).webp",
+      "fuentes_archivos": [
+        "image(20261210-050823).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "luna creciente",
+        "rayos",
+        "rombos",
+        "geometría",
+        "azul oscuro",
+        "dorado",
+        "gris"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Creciente dorado formado por líneas y rombos sobre una superficie azul oscura con rayos y borde desgastado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-022",
+      "procedencia": "Dirección visible «AlexandraQuinby.com» en el borde inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-023",
+      "nombre": "Liebre astada entre lunas y follaje",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-023-liebre-astada-lunas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-023-liebre-astada-lunas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        368,
+        698
+      ],
+      "peso_bytes": 22134,
+      "sha256": "ae70c8446f96298bc972311be171a47a8e6baefd171c04af493463920c6625d2",
+      "fuente_archivo": "image(20261210-050826).webp",
+      "fuentes_archivos": [
+        "image(20261210-050826).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "liebre",
+        "astas",
+        "lunas",
+        "follaje",
+        "verde",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Liebre de fantasía con astas, acompañada por lunas y motivos vegetales en una composición vertical verde.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-023",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-024",
+      "nombre": "Búho turquesa y luna creciente",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-024-buho-turquesa-luna.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-024-buho-turquesa-luna.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        366,
+        472
+      ],
+      "peso_bytes": 20790,
+      "sha256": "9c91c76cb876a6fd888e9351c9afdde93652ad5b32e32bc6f672550d617201df",
+      "fuente_archivo": "image(20261210-050829).webp",
+      "fuentes_archivos": [
+        "image(20261210-050829).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "búho",
+        "luna creciente",
+        "ave",
+        "turquesa",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Búho dibujado con líneas ornamentales junto a un creciente lunar.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-024",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-025",
+      "nombre": "Libélula entre lunas",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-025-libelula-lunas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-025-libelula-lunas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        366,
+        439
+      ],
+      "peso_bytes": 14692,
+      "sha256": "75a86438d35e16726839e10d9b4dae414cf2764ec8decdefb3cb50abb6aeeb7d",
+      "fuente_archivo": "image(20261210-050834).webp",
+      "fuentes_archivos": [
+        "image(20261210-050834).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "libélula",
+        "lunas",
+        "alas",
+        "insecto",
+        "marfil",
+        "gris",
+        "azul"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Libélula de trazo claro con alas extendidas y pequeños motivos lunares.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-025",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-026",
+      "nombre": "Abeja dorada sobre miel",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-026-abeja-dorada-miel.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-026-abeja-dorada-miel.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        363,
+        362
+      ],
+      "peso_bytes": 12984,
+      "sha256": "ba3629ae2c015c4a215253f3952a47ccb6a634159540faf42989f39088063a87",
+      "fuente_archivo": "image(20261210-050837).webp",
+      "fuentes_archivos": [
+        "image(20261210-050837).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "abeja",
+        "alas",
+        "insecto",
+        "dorado",
+        "naranja",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Abeja simétrica de líneas doradas sobre un campo cálido de tonos miel.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-026",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-027",
+      "nombre": "Flor de loto sobre creciente",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-027-loto-creciente.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-027-loto-creciente.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        364,
+        425
+      ],
+      "peso_bytes": 22282,
+      "sha256": "f89d6292c2c2f20d80ee4e823308aec676b6fce45483dfde7b63d13e9f696753",
+      "fuente_archivo": "image(20261210-050840).webp",
+      "fuentes_archivos": [
+        "image(20261210-050840).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "loto",
+        "flor",
+        "luna creciente",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Flor de loto dorada sobre una luna creciente en una composición simétrica.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-027",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-028",
+      "nombre": "Estandarte de la serpiente y la poción",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-028-estandarte-serpiente-pocion.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-028-estandarte-serpiente-pocion.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        370,
+        746
+      ],
+      "peso_bytes": 14698,
+      "sha256": "b2fb8de389fef8465af68568264b13b91789e04407e64024dbb703628c6aa935",
+      "fuente_archivo": "image(20261210-050844).webp",
+      "fuentes_archivos": [
+        "image(20261210-050844).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "serpiente",
+        "frasco",
+        "poción",
+        "alquimia",
+        "verde",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Serpiente enrollada alrededor de un frasco de poción en una composición vertical de estandarte.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-028",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-029",
+      "nombre": "Estandarte gris del yunque y martillo",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-029-estandarte-yunque-martillo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-029-estandarte-yunque-martillo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        383,
+        665
+      ],
+      "peso_bytes": 21750,
+      "sha256": "dc4753bcc54f7aa5099a8f3a7e08e874f5ceedf1f9d5f9e1688e045fed56109d",
+      "fuente_archivo": "image(20261210-050847).webp",
+      "fuentes_archivos": [
+        "image(20261210-050847).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "yunque",
+        "martillo",
+        "forja",
+        "tela rasgada",
+        "gris",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Paño gris desgastado con un yunque y un martillo como emblema central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-029",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-030",
+      "nombre": "Estandarte marrón del sol dorado",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-030-estandarte-sol-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-030-estandarte-sol-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        296,
+        410
+      ],
+      "peso_bytes": 8950,
+      "sha256": "f0bcbc47c74240771af1f82422bdf98472980ab6146e0768cbec3d02ce6e94d0",
+      "fuente_archivo": "image(20261210-050850).webp",
+      "fuentes_archivos": [
+        "image(20261210-050850).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "sol",
+        "rayos",
+        "marrón",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Estandarte marrón de remate inferior apuntado con un sol dorado central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-030",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-031",
+      "nombre": "Estandarte rojo de la mano blanca",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-031-estandarte-mano-blanca.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-031-estandarte-mano-blanca.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        307,
+        496
+      ],
+      "peso_bytes": 7098,
+      "sha256": "c87b612518f8c9afbb27714dd7bccac7848b85e5c660de5ee7bf5878fcc3ec77",
+      "fuente_archivo": "image(20261210-050853).webp",
+      "fuentes_archivos": [
+        "image(20261210-050853).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "mano",
+        "palma",
+        "tela rasgada",
+        "rojo",
+        "blanco",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Mano blanca extendida sobre un paño rojo desgarrado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-031",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-032",
+      "nombre": "Pluma y tintero en carta dorada",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-032-pluma-tintero-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-032-pluma-tintero-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        846
+      ],
+      "peso_bytes": 133970,
+      "sha256": "244e7f44b8b6239f3c228c0ccea22beac112b8fe2d9f07d21053d9b26db469e1",
+      "fuente_archivo": "image(20261210-050858).webp",
+      "fuentes_archivos": [
+        "image(20261210-050858).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "pluma",
+        "tintero",
+        "escritura",
+        "dorado",
+        "negro",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Carta ornamental dorada con una pluma de escritura y un tintero.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-032",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-033",
+      "nombre": "Cuervo negro en aro celta rojo",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-033-cuervo-aro-celta.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-033-cuervo-aro-celta.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        1075
+      ],
+      "peso_bytes": 14912,
+      "sha256": "ea61a1685aa3eab927708341b142aa1b6dc48720ecda1bb09f77d29c06b2031a",
+      "fuente_archivo": "image(20261210-050900).webp",
+      "fuentes_archivos": [
+        "image(20261210-050900).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "cuervo",
+        "nudo celta",
+        "círculo",
+        "ave",
+        "negro",
+        "rojo",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cuervo negro enmarcado por un aro de trenzado celta sobre un círculo rojo.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-033",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-034",
+      "nombre": "Reloj de arena en carta dorada",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-034-reloj-arena-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-034-reloj-arena-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        846
+      ],
+      "peso_bytes": 125822,
+      "sha256": "5d9fcc1c7ffb07bf25b269f5a682952f87bd90ff23e0edc4cad7b85d1593ee64",
+      "fuente_archivo": "image(20261210-050903).webp",
+      "fuentes_archivos": [
+        "image(20261210-050903).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "reloj de arena",
+        "tiempo",
+        "marco",
+        "dorado",
+        "marrón",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Reloj de arena central en una carta de ornamentación dorada.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-034",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-035",
+      "nombre": "Brújula en carta verde",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-035-brujula-carta-verde.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-035-brujula-carta-verde.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        564,
+        846
+      ],
+      "peso_bytes": 120102,
+      "sha256": "91e9a5eb67d0283e3d19ec0af72ff568f28dd525440cfc3beec31b6332e08c2f",
+      "fuente_archivo": "image(20261210-050908).webp",
+      "fuentes_archivos": [
+        "image(20261210-050908).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "brújula",
+        "rosa de los vientos",
+        "navegación",
+        "verde",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Brújula o rosa de los vientos en una carta de fondo verde y marco ornamental.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-035",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-036",
+      "nombre": "Hachas cruzadas sobre franja roja",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-036-hachas-cruzadas-franja-roja.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-036-hachas-cruzadas-franja-roja.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        505,
+        1000
+      ],
+      "peso_bytes": 73020,
+      "sha256": "087c099e2bb60d8cf21fb52b5f99284e4cabe1c3ba184536c17b51e317d368d0",
+      "fuente_archivo": "image(20261210-050911).webp",
+      "fuentes_archivos": [
+        "image(20261210-050911).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "hachas",
+        "armas cruzadas",
+        "franja",
+        "negro",
+        "rojo",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos hachas cruzadas en una composición alargada con franja roja y marco negro y dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-036",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-037",
+      "nombre": "Símbolo vertical del sol y las lunas doradas",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-037-sol-lunas-doradas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-037-sol-lunas-doradas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        972,
+        1200
+      ],
+      "peso_bytes": 8574,
+      "sha256": "e6e3f913406b19c7bab65c77a17afcdd0dacd8d61a616dcc38da5ad5c07571be",
+      "fuente_archivo": "image(20261210-050915).webp",
+      "fuentes_archivos": [
+        "image(20261210-050915).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "sol",
+        "lunas",
+        "crecientes",
+        "rayos",
+        "geometría",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Símbolo astral de líneas finas doradas, organizado verticalmente con lunas, sol y rayos sobre negro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-037",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-038",
+      "nombre": "Crecientes plateados entrelazados",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-038-crecientes-plateados.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-038-crecientes-plateados.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        629,
+        1203
+      ],
+      "peso_bytes": 21598,
+      "sha256": "be6bde530a2fe4ec719951358665cf42fce8505e2e0bb03544bc73af098fb02a",
+      "fuente_archivo": "image(20261210-050917).webp",
+      "fuentes_archivos": [
+        "image(20261210-050917).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "lunas",
+        "crecientes",
+        "anillos",
+        "rayos",
+        "plateado",
+        "verde oscuro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Composición vertical de crecientes y líneas plateadas entrelazadas sobre un campo verde oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-038",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-039",
+      "nombre": "Cuervos blanco y negro en vuelo",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-039-cuervos-blanco-negro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-039-cuervos-blanco-negro.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        905,
+        640
+      ],
+      "peso_bytes": 208942,
+      "sha256": "887f308b78ced1696bf0bebe3af8bc52515cd65bef5e414f0f3997c2e3594404",
+      "fuente_archivo": "image(20261210-050926).webp",
+      "fuentes_archivos": [
+        "image(20261210-050926).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "cuervos",
+        "aves",
+        "alas",
+        "dualidad",
+        "blanco",
+        "negro",
+        "gris"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos cuervos en vuelo, uno claro y otro oscuro, sobre un fondo de manchas y contraste entre luz y sombra.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-039",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-040",
+      "nombre": "Escudo élfico negro con gema azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-040-escudo-elfico-gema-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-040-escudo-elfico-gema-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        554,
+        554
+      ],
+      "peso_bytes": 16076,
+      "sha256": "9da702a41a8030bfa11df488df82da74cf1037ea5f47d59652a15bc245b47393",
+      "fuente_archivo": "image(20261210-051012).webp",
+      "fuentes_archivos": [
+        "image(20261210-051012).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "gema",
+        "volutas",
+        "hojas",
+        "ornamento élfico",
+        "negro",
+        "dorado",
+        "azul"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo oscuro de curvas ornamentales doradas con una gema azul en su eje central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-040",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-041",
+      "nombre": "Escudo turquesa de dragón y espada alada",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-041-escudo-dragon-espada-alada.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-041-escudo-dragon-espada-alada.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        1308
+      ],
+      "peso_bytes": 101566,
+      "sha256": "03e4ddd002e4e6a55bf93cf3efa49350eb7188fed709a1b62c82ce9864238ac3",
+      "fuente_archivo": "image(20261210-051017).webp",
+      "fuentes_archivos": [
+        "image(20261210-051017).webp",
+        "image(20261210-051348).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "dragón",
+        "espada",
+        "alas",
+        "escudete",
+        "turquesa",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Composición de escudo turquesa con dragón, espada, alas doradas y un pequeño escudo central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-041",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-042",
+      "nombre": "Escudo turquesa de dragón con alas anaranjadas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-042-escudo-dragon-alas-naranjas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-042-escudo-dragon-alas-naranjas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        1308
+      ],
+      "peso_bytes": 117342,
+      "sha256": "f6600b67a847881add3927617dc1c1a89942a5cb66a3866345e42df523a53603",
+      "fuente_archivo": "image(20261210-051020).webp",
+      "fuentes_archivos": [
+        "image(20261210-051020).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "dragón",
+        "alas",
+        "volutas",
+        "turquesa",
+        "naranja",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dragón de alas anaranjadas sobre un escudo turquesa de contorno ornamental.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-042",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-043",
+      "nombre": "Cuervo rojo en marco de pergamino",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-043-cuervo-rojo-pergamino.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-043-cuervo-rojo-pergamino.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1200,
+        1800
+      ],
+      "peso_bytes": 192996,
+      "sha256": "034bf3efd0230eefd7cf79be0ead8caddad0b6bd0662b68a04724c29cb92cb4f",
+      "fuente_archivo": "image(20261210-051026).webp",
+      "fuentes_archivos": [
+        "image(20261210-051026).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "cuervo",
+        "ave",
+        "marco ornamental",
+        "pergamino",
+        "rojo",
+        "marfil",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cuervo rojo dentro de un marco profusamente decorado sobre una superficie clara de aspecto de pergamino.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-043",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-044",
+      "nombre": "Lámina de cuatro estandartes: rosa, huella, sol y luna",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-044-lamina-cuatro-estandartes.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-044-lamina-cuatro-estandartes.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1200,
+        675
+      ],
+      "peso_bytes": 26600,
+      "sha256": "e5aef4deb5b709ee258271a4ef740db11f7e9490b32f12e2a39aa7755463333c",
+      "fuente_archivo": "image(20261210-051031).webp",
+      "fuentes_archivos": [
+        "image(20261210-051031).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "estandartes",
+        "rosa",
+        "huella",
+        "flecha",
+        "sol",
+        "luna",
+        "rojo",
+        "azul",
+        "marrón",
+        "blanco",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cuatro estandartes colgantes independientes, dispuestos en una sola fila sobre fondo gris.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-044",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-045",
+      "nombre": "Arco blanco entre hojas verdes",
+      "categoria": "heraldica",
+      "subcategoria": "estandartes",
+      "ruta": "assets/heraldica/estandartes/her-045-arco-blanco-hojas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/estandartes/her-045-arco-blanco-hojas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        450,
+        743
+      ],
+      "peso_bytes": 32456,
+      "sha256": "20f60aadeab84c72055eac37c31617511d50a5a5f4bd27365033e7359d8646b0",
+      "fuente_archivo": "image(20261210-051036).webp",
+      "fuentes_archivos": [
+        "image(20261210-051036).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "estandartes",
+        "arco",
+        "flecha",
+        "hojas",
+        "marco",
+        "blanco",
+        "verde",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Arco y flecha blancos en una composición vertical de hojas verdes y marco dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-045",
+      "procedencia": ""
+    },
+    {
+      "id": "heraldica-her-046",
+      "nombre": "Lámina de ocho estandartes de High Rock",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-046-lamina-high-rock.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-046-lamina-high-rock.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        648,
+        810
+      ],
+      "peso_bytes": 81942,
+      "sha256": "fd4572647078c6e877c29bc8ddfebeccab864993424bd6f8bde516845cc6a64c",
+      "fuente_archivo": "image(20261210-051042).webp",
+      "fuentes_archivos": [
+        "image(20261210-051042).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "estandartes",
+        "llama",
+        "oso",
+        "búho",
+        "árbol",
+        "toro",
+        "cisne",
+        "rosetas",
+        "alas",
+        "verde",
+        "amarillo",
+        "morado",
+        "rojo",
+        "turquesa",
+        "blanco"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Ocho estandartes de colores distintos en dos filas, separados por el título de High Rock.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-046",
+      "procedencia": "Rótulo central visible «BEYOND SKYRIM HIGH ROCK»."
+    },
+    {
+      "id": "heraldica-her-047",
+      "nombre": "Lámina de nueve escudos de órdenes",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-047-lamina-nueve-ordenes.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-047-lamina-nueve-ordenes.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        850,
+        966
+      ],
+      "peso_bytes": 94644,
+      "sha256": "7ce7a1d289f05a6a6624addb44b6fbb159a4c3b7ac2bdb8b05e9e52cc1c1bed6",
+      "fuente_archivo": "image(20261210-051046).webp",
+      "fuentes_archivos": [
+        "image(20261210-051046).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "sol",
+        "toro",
+        "águila",
+        "rosa",
+        "león",
+        "mantis",
+        "pavo real",
+        "orca",
+        "ciervo",
+        "dorado",
+        "negro",
+        "plateado",
+        "azul",
+        "rojo",
+        "verde",
+        "morado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Nueve escudos e insignias independientes, organizados en una cuadrícula de tres por tres y acompañados por sus nombres.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-047",
+      "procedencia": "Rótulos visibles: «Golden Dawn», «Black Bull», «Silver Eagle», «Blue Rose», «Crimson Lion», «Green Mantis», «Coral Peacock», «Purple Orca» y «Azure Deer»."
+    },
+    {
+      "id": "heraldica-her-048",
+      "nombre": "Lámina de veintidós sellos de Elden Ring",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-048-lamina-sellos-elden-ring.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-048-lamina-sellos-elden-ring.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        735,
+        868
+      ],
+      "peso_bytes": 102588,
+      "sha256": "b6dc16bb83b7f728a93f1c6920ad6618f290e636aea7af5af168d19569df09ca",
+      "fuente_archivo": "image(20261210-051051).webp",
+      "fuentes_archivos": [
+        "image(20261210-051051).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "sellos",
+        "sigilos",
+        "árboles",
+        "llamas",
+        "dragones",
+        "anillos",
+        "magia",
+        "dorado",
+        "rojo",
+        "azul",
+        "turquesa",
+        "blanco",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Veintidós sellos de trazo ornamental sobre negro, distribuidos en cinco filas y rotulados individualmente.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-048",
+      "procedencia": "Rótulos visibles: Academy of Raya Lucaria; Ancient Dragon Cult; Aspects of the Crucible; Bestial Clergy; Black Flame; Blood Oath; Carian Royal Family; Deathbed Companion; Dragon Communion; Erdtree; Frenzied Flame; Golden Order Fundamentalism; Gravity; Haligtree; Mt. Gelmir; Giant’s Flame; Realm of the All-Knowing; Sellia, Town of Sorcery; Servants of Death; Servants of Rot; Stormveil; Two Fingers. La lámina no muestra un crédito de autor claramente legible."
+    },
+    {
+      "id": "heraldica-her-049",
+      "nombre": "Escudo verde del jabalí coronado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-049-escudo-jabali-coronado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-049-escudo-jabali-coronado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 104296,
+      "sha256": "7f47e0066335ab270ae2385f439010ba5c11ce25cfb4fb81f23f9b1947e95983",
+      "fuente_archivo": "image(20261210-051057).webp",
+      "fuentes_archivos": [
+        "image(20261210-051057).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "jabalí",
+        "corona",
+        "colmillos",
+        "volutas",
+        "verde oscuro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de jabalí en relieve bajo una corona, sobre un escudo verde con borde dorado remachado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-049",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-050",
+      "nombre": "Escudo de hachas cruzadas y espada",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-050-escudo-hachas-espada.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-050-escudo-hachas-espada.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 110490,
+      "sha256": "8631c98ed48800d6f6664922b0515fcb46cbb39435fca47e996403c31c6c8abc",
+      "fuente_archivo": "image(20261210-051101).webp",
+      "fuentes_archivos": [
+        "image(20261210-051101).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "hachas",
+        "espada",
+        "armas cruzadas",
+        "volutas",
+        "dorado",
+        "plateado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo ornamental con dos hachas cruzadas y una espada sobre su eje central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-050",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-051",
+      "nombre": "Escudo verde del felino blanco",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-051-escudo-felino-blanco.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-051-escudo-felino-blanco.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 97200,
+      "sha256": "b00e302c316a1a0a4d530b5a5c653cc3af6f8ece9b47bdfb6a48883411fdbfaa",
+      "fuente_archivo": "image(20261210-051104).webp",
+      "fuentes_archivos": [
+        "image(20261210-051104).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "felino",
+        "tigre blanco",
+        "colmillos",
+        "volutas",
+        "verde oscuro",
+        "blanco",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza frontal de un felino blanco de aspecto atigrado, con colmillos y ojos anaranjados, sobre un escudo verde de moldura dorada.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-051",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-052",
+      "nombre": "Escudo del cisne sobre rojo y azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-052-escudo-cisne-rojo-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-052-escudo-cisne-rojo-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 133552,
+      "sha256": "4b0da0006a8a4d12b012a28fa34c4950b68a893e7b945abe2c0eb651212624cb",
+      "fuente_archivo": "image(20261210-051107).webp",
+      "fuentes_archivos": [
+        "image(20261210-051107).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "cisne",
+        "ave",
+        "alas",
+        "volutas",
+        "rojo",
+        "azul",
+        "dorado",
+        "blanco"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo con un cisne central y ornamentación de relieve sobre campos rojos y azules.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-052",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-053",
+      "nombre": "Escudo rojo de la cabeza de oso",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-053-escudo-oso-rojo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-053-escudo-oso-rojo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 125508,
+      "sha256": "09d9a371c4ab96af939b83671a16ab891e640c3a30c1fc6ec2a6fae2e03f97f8",
+      "fuente_archivo": "image(20261210-051110).webp",
+      "fuentes_archivos": [
+        "image(20261210-051110).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "oso",
+        "cabeza",
+        "volutas",
+        "rojo",
+        "plateado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de oso en relieve sobre un escudo rojo con bordes y adornos plateados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-053",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-054",
+      "nombre": "Escudo azul de caballo y criatura alada",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-054-escudo-caballo-criatura-alada.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-054-escudo-caballo-criatura-alada.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 158900,
+      "sha256": "6a36912eafc2bb4755b2e5fcc49ac5c8d00c7ddf25546fc0861b8c8fce85977a",
+      "fuente_archivo": "image(20261210-051113).webp",
+      "fuentes_archivos": [
+        "image(20261210-051113).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "caballo",
+        "criatura alada",
+        "corona",
+        "volutas",
+        "azul",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Caballo dorado en relieve sobre un escudo azul, con una criatura alada, coronas y volutas en la parte superior.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-054",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-055",
+      "nombre": "Escudo oscuro de la cabeza de lobo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-055-escudo-lobo-oscuro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-055-escudo-lobo-oscuro.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 111070,
+      "sha256": "3386191ee9956fa06ff52961f0fc622806e29888a2e37be4b566368c9ac2c57a",
+      "fuente_archivo": "image(20261210-051120).webp",
+      "fuentes_archivos": [
+        "image(20261210-051120).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "lobo",
+        "cabeza",
+        "volutas",
+        "negro",
+        "gris",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de lobo como motivo principal de un escudo oscuro ornamentado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-055",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-056",
+      "nombre": "Escudo circular azul del caballo dorado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-056-escudo-circular-caballo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-056-escudo-circular-caballo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 131944,
+      "sha256": "74234b68ff9a40150f96b3288a96af0c200f38fc825c4a3d3ff733831996c806",
+      "fuente_archivo": "image(20261210-051127).webp",
+      "fuentes_archivos": [
+        "image(20261210-051127).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "caballo",
+        "círculo",
+        "volutas",
+        "azul",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Caballo dorado en relieve en un escudo de formato circular y campo azul.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-056",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-057",
+      "nombre": "Escudo azul de la cabeza de león dorada",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-057-escudo-leon-dorado-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-057-escudo-leon-dorado-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 144416,
+      "sha256": "6dcc83d3c915210849135d391c5e4cb1fef7fd9bee8f8df41be5973d9a4ad8ec",
+      "fuente_archivo": "image(20261210-051131).webp",
+      "fuentes_archivos": [
+        "image(20261210-051131).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "león",
+        "melena",
+        "volutas",
+        "azul",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de león de amplia melena dorada sobre un escudo azul de ornamentación en relieve.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-057",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-058",
+      "nombre": "Escudo oscuro del águila negra",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-058-escudo-aguila-negra.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-058-escudo-aguila-negra.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 133888,
+      "sha256": "fcefd8155ef191ba5c68678b73e548e1cf037e803bc82503f1009e4cc8cf6d11",
+      "fuente_archivo": "image(20261210-051135).webp",
+      "fuentes_archivos": [
+        "image(20261210-051135).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águila",
+        "alas",
+        "círculo",
+        "volutas",
+        "negro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila negra de alas extendidas sobre un escudo oscuro de cuerpo redondeado y punta inferior, con volutas y anillos dorados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-058",
+      "procedencia": "Marca circular visible «IMAGINED WITH AI» en el ángulo inferior izquierdo."
+    },
+    {
+      "id": "heraldica-her-059",
+      "nombre": "Oso polar sobre escudo azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-059-oso-polar-sobre-escudo-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-059-oso-polar-sobre-escudo-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 107604,
+      "sha256": "4caf0ebacb0a8108f22f2af55299ff06a5b900522a064d77a6eca010594799c1",
+      "fuente_archivo": "image(20261210-051141).webp",
+      "fuentes_archivos": [
+        "image(20261210-051141).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "oso polar",
+        "corona",
+        "flor de lis",
+        "nieve",
+        "azul",
+        "dorado",
+        "blanco"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Oso polar de cuerpo entero, corona y flor de lis sobre campo azul con marco dorado y cintas inferiores.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-059",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda. Las cintas muestran «KOBLE»."
+    },
+    {
+      "id": "heraldica-her-060",
+      "nombre": "Tortuga marina sobre escudo de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-060-tortuga-marina-sobre-escudo-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-060-tortuga-marina-sobre-escudo-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 157252,
+      "sha256": "e77e20291ab5239237185772077de7bf2a079bb787284d0dd2fca7c20440ee81",
+      "fuente_archivo": "image(20261210-051147).webp",
+      "fuentes_archivos": [
+        "image(20261210-051147).webp",
+        "image(20261210-051151).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "tortuga",
+        "mar",
+        "filigrana",
+        "plata",
+        "dorado",
+        "rojo",
+        "verde"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Tortuga vista desde arriba, caparazón dorado y aletas verdes sobre escudo plateado y fondo rojo.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-060",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-062",
+      "nombre": "Dos peces y corona en campo cuartelado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-062-dos-peces-y-corona-en-campo-cuartelado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-062-dos-peces-y-corona-en-campo-cuartelado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 158346,
+      "sha256": "2eb1bd760fb6d63da4de56d25153a9ca6f04e35cdf9fea056d6b3a012f4441e1",
+      "fuente_archivo": "image(20261210-051154).webp",
+      "fuentes_archivos": [
+        "image(20261210-051154).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "peces",
+        "corona",
+        "mar",
+        "cuarteles",
+        "azul",
+        "rojo",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos peces plateados encuadran un campo cuartelado rojo y azul, bajo una corona dorada.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-062",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-063",
+      "nombre": "Cabeza de kraken sobre azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-063-cabeza-de-kraken-sobre-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-063-cabeza-de-kraken-sobre-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 112442,
+      "sha256": "55127b3055dfaf2bff8913a9914c1339b2b3112f04ac22085b0b000d3590654a",
+      "fuente_archivo": "image(20261210-051157).webp",
+      "fuentes_archivos": [
+        "image(20261210-051157).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "kraken",
+        "tentáculos",
+        "mar",
+        "azul",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de criatura marina con tentáculos y ojos ámbar sobre escudo azul de marco calado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-063",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-064",
+      "nombre": "Tiburón y hojas curvas cruzadas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-064-tiburon-y-hojas-curvas-cruzadas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-064-tiburon-y-hojas-curvas-cruzadas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 106814,
+      "sha256": "767ad6a810451ae2492c183d2637426038298493cb0ae49f073956094b641037",
+      "fuente_archivo": "image(20261210-051200).webp",
+      "fuentes_archivos": [
+        "image(20261210-051200).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "tiburón",
+        "mar",
+        "armas",
+        "corona",
+        "azul grisáceo",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Tiburón plateado sobre dos hojas curvas cruzadas, con corona y marco dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-064",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-065",
+      "nombre": "Águila de plata sobre rojo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-065-aguila-de-plata-sobre-rojo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-065-aguila-de-plata-sobre-rojo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 131036,
+      "sha256": "2793b3b6588b19eaa42c68c501d30ac7a6438fe4bed52522d2b9a9026f119b37",
+      "fuente_archivo": "image(20261210-051207).webp",
+      "fuentes_archivos": [
+        "image(20261210-051207).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águila",
+        "alas",
+        "coronas",
+        "rojo",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila blanca de alas extendidas, pequeño escudo pectoral y varias coronas sobre campo rojo.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-065",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-066",
+      "nombre": "Águila de plata sobre verde",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-066-aguila-de-plata-sobre-verde.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-066-aguila-de-plata-sobre-verde.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 140404,
+      "sha256": "a5a66e9231347dc94dde745f315a2cc1c3d25fae1573f978f5cb47dfe9eb20bc",
+      "fuente_archivo": "image(20261210-051213).webp",
+      "fuentes_archivos": [
+        "image(20261210-051213).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águila",
+        "alas",
+        "corona",
+        "verde",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila de alas extendidas sobre escudo verde, rodeada de roleos plateados y rematada por una corona.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-066",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-067",
+      "nombre": "Tigre frontal sobre verde",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-067-tigre-frontal-sobre-verde.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-067-tigre-frontal-sobre-verde.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 124242,
+      "sha256": "6882ac5bdd567d4a9f8d10bba88b50277a241628d40a9f4198407dc76305e57c",
+      "fuente_archivo": "image(20261210-051218).webp",
+      "fuentes_archivos": [
+        "image(20261210-051218).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "tigre",
+        "corona",
+        "filigrana",
+        "verde",
+        "rojo",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Tigre frontal con boca abierta y patas delanteras visibles en escudo verde de borde dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-067",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-068",
+      "nombre": "Zorro sobre escudo rojo y plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-068-zorro-sobre-escudo-rojo-y-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-068-zorro-sobre-escudo-rojo-y-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 125644,
+      "sha256": "554a2cbddc1412af6a3b9e8790623ee4fdc0c3a6d690040d3607b886d133c8ca",
+      "fuente_archivo": "image(20261210-051221).webp",
+      "fuentes_archivos": [
+        "image(20261210-051221).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "zorro",
+        "corona",
+        "cintas",
+        "rojo",
+        "naranja",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Zorro frontal sobre un escudo rojo con amplios adornos y cintas plateadas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-068",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-069",
+      "nombre": "Elefante coronado sobre verde",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-069-elefante-coronado-sobre-verde.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-069-elefante-coronado-sobre-verde.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 152492,
+      "sha256": "e98dca538bde5395a68c288c4d77068086319a1ab02e6908fe8f92f8cec234f6",
+      "fuente_archivo": "image(20261210-051225).webp",
+      "fuentes_archivos": [
+        "image(20261210-051225).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "elefante",
+        "colmillos",
+        "corona",
+        "verde",
+        "dorado",
+        "marfil",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de elefante con colmillos y trompa curva en medallón verde, marco dorado y borde exterior de madera.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-069",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-070",
+      "nombre": "Serpientes doradas y espada vertical",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-070-serpientes-doradas-y-espada-vertical.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-070-serpientes-doradas-y-espada-vertical.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 124486,
+      "sha256": "27aa5e4097f72ee876f9877378453c44529d534f5a2c25084b5a83680e011649",
+      "fuente_archivo": "image(20261210-051228).webp",
+      "fuentes_archivos": [
+        "image(20261210-051228).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "serpientes",
+        "espada",
+        "escamas",
+        "azul oscuro",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos serpientes doradas entrelazadas alrededor de una espada vertical sobre escudo oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-070",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-071",
+      "nombre": "Tucán sobre medallón de madera",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-071-tucan-sobre-medallon-de-madera.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-071-tucan-sobre-medallon-de-madera.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 123368,
+      "sha256": "e9bc5fb0f8da80cd1e15f73e6f9ae5692daf80170ab4ea7bacdf8a46c933c750",
+      "fuente_archivo": "image(20261210-051232).webp",
+      "fuentes_archivos": [
+        "image(20261210-051232).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "tucán",
+        "rama",
+        "hojas",
+        "marrón",
+        "dorado",
+        "negro",
+        "amarillo"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Tucán de perfil posado sobre una rama, en medallón circular de madera con adornos vegetales.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-071",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-072",
+      "nombre": "Cabeza de rinoceronte en plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-072-cabeza-de-rinoceronte-en-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-072-cabeza-de-rinoceronte-en-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 105330,
+      "sha256": "7948506d060f5cdf543603453debae797a0fd302fa4d13bd88bfe0efa160688b",
+      "fuente_archivo": "image(20261210-051235).webp",
+      "fuentes_archivos": [
+        "image(20261210-051235).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "rinoceronte",
+        "cuernos",
+        "corona",
+        "plata",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza frontal de rinoceronte plateado en escudo negro con filigrana y coronas doradas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-072",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-073",
+      "nombre": "Rinoceronte sobre escudo circular",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-073-rinoceronte-sobre-escudo-circular.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-073-rinoceronte-sobre-escudo-circular.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 90298,
+      "sha256": "764dd77e26e5930fcfadd94d3733a72008f8f57f9d33b147e69a1167b2efa648",
+      "fuente_archivo": "image(20261210-051239).webp",
+      "fuentes_archivos": [
+        "image(20261210-051239).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "rinoceronte",
+        "madera",
+        "remaches",
+        "marrón",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Rinoceronte completo en relieve plateado sobre escudo circular de madera, remaches y cintas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-073",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-074",
+      "nombre": "Flor de fuego sobre escudo oscuro",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-074-flor-de-fuego-sobre-escudo-oscuro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-074-flor-de-fuego-sobre-escudo-oscuro.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 92996,
+      "sha256": "840d0bd04c5163c5a3a10b74cd7b06306e52b959c96a750be19a127b236ab50c",
+      "fuente_archivo": "image(20261210-051242).webp",
+      "fuentes_archivos": [
+        "image(20261210-051242).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "flor",
+        "fuego",
+        "sol",
+        "naranja",
+        "rojo",
+        "amarillo",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Flor de seis grandes pétalos ígneos sobre escudo ovalado oscuro con aro metálico.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-074",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-075",
+      "nombre": "Lobos gemelos y escudo de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-075-lobos-gemelos-y-escudo-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-075-lobos-gemelos-y-escudo-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 116216,
+      "sha256": "fa292581ecb4a1d8c40c5282da0dba9a379c9bdd7d31e526ac5bbf19c35dd759",
+      "fuente_archivo": "image(20261210-051248).webp",
+      "fuentes_archivos": [
+        "image(20261210-051248).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "lobos",
+        "corona",
+        "cintas",
+        "rojo",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos lobos sentados y orientados hacia los lados flanquean un pequeño escudo central sobre campo rojo.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-075",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-076",
+      "nombre": "Gato dorado sobre púrpura",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-076-gato-dorado-sobre-purpura.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-076-gato-dorado-sobre-purpura.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 120294,
+      "sha256": "0fae2dad444bbb0044df78cf0527b98801bf849c58f766d45d819f30d00a7af2",
+      "fuente_archivo": "image(20261210-051255).webp",
+      "fuentes_archivos": [
+        "image(20261210-051255).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "gato",
+        "corona",
+        "filigrana",
+        "púrpura",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza frontal de gato dorado, corona y roleos sobre escudo púrpura con borde plateado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-076",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-077",
+      "nombre": "Tres navíos sobre azul y rojo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-077-tres-navios-sobre-azul-y-rojo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-077-tres-navios-sobre-azul-y-rojo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 128142,
+      "sha256": "4985fc4a7ee9a39f2fc89efead319c5f106b40c4b684b3557ddf2470b7cba68f",
+      "fuente_archivo": "image(20261210-051257).webp",
+      "fuentes_archivos": [
+        "image(20261210-051257).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "barcos",
+        "velas",
+        "mar",
+        "azul",
+        "rojo",
+        "dorado",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Un gran velero central y dos menores sobre campo azul y rojo con borde y ondas doradas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-077",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-078",
+      "nombre": "Frasco ámbar entre serpientes de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-078-frasco-ambar-entre-serpientes-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-078-frasco-ambar-entre-serpientes-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 151636,
+      "sha256": "7e5f70b3c084cf542bb7b4314c0803acc068751f8da356946afe0b53aa68cd44",
+      "fuente_archivo": "image(20261210-051304).webp",
+      "fuentes_archivos": [
+        "image(20261210-051304).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "poción",
+        "alquimia",
+        "serpientes",
+        "dragones",
+        "plata",
+        "ámbar",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Frasco con líquido ámbar, flanqueado por dos serpientes de cabeza dracónica y marco plateado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-078",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda. Hay caracteres decorativos en las cintas inferiores."
+    },
+    {
+      "id": "heraldica-her-079",
+      "nombre": "Bolsa de oro con laureles y corona",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-079-bolsa-de-oro-con-laureles-y-corona.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-079-bolsa-de-oro-con-laureles-y-corona.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 107982,
+      "sha256": "f1df38f1215e585cfc2093225d23d82a588e6869b2a2dfafa44abd9e3e7d169d",
+      "fuente_archivo": "image(20261210-051312).webp",
+      "fuentes_archivos": [
+        "image(20261210-051312).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "monedas",
+        "bolsa",
+        "laurel",
+        "corona",
+        "dorado",
+        "marrón",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Bolsa de monedas doradas entre dos ramas de laurel, corona superior y marco de cintas doradas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-079",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-080",
+      "nombre": "Flor de lis alada con armaduras",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-080-flor-de-lis-alada-con-armaduras.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-080-flor-de-lis-alada-con-armaduras.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 126846,
+      "sha256": "603637deed01ed024089d563a722cb2dc8d5f9e29d75ec048dd7fcd327ba2fd7",
+      "fuente_archivo": "image(20261210-051316).webp",
+      "fuentes_archivos": [
+        "image(20261210-051316).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "flor de lis",
+        "alas",
+        "armaduras",
+        "yelmos",
+        "azul oscuro",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Pequeño escudo de flor de lis, alas blancas y armaduras ornamentales dentro de un marco circular.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-080",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-081",
+      "nombre": "Navío sobre olas en escudo azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-081-navio-sobre-olas-en-escudo-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-081-navio-sobre-olas-en-escudo-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 127208,
+      "sha256": "cff5f11e957d4ae48fa322c39c719bfb4043966acc6504fa8d8bad5f1bddc424",
+      "fuente_archivo": "image(20261210-051319).webp",
+      "fuentes_archivos": [
+        "image(20261210-051319).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "barco",
+        "velas",
+        "olas",
+        "corona",
+        "azul",
+        "rojo",
+        "dorado",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Velero de varios mástiles sobre olas azules, escudo azul con corona y cintas rojas y doradas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-081",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-082",
+      "nombre": "Pluma plateada y collar de monedas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-082-pluma-plateada-y-collar-de-monedas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-082-pluma-plateada-y-collar-de-monedas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 115432,
+      "sha256": "42323067b028aa2298aafff48e59a4f05d97ec8e01862a6f4a1978fac5b7900b",
+      "fuente_archivo": "image(20261210-051324).webp",
+      "fuentes_archivos": [
+        "image(20261210-051324).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "pluma",
+        "monedas",
+        "hojas",
+        "azul oscuro",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Gran pluma o fronda plateada en escudo azul, rodeada de hojas y una hilera inferior de monedas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-082",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-083",
+      "nombre": "Bolsa de monedas bajo corona",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-083-bolsa-de-monedas-bajo-corona.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-083-bolsa-de-monedas-bajo-corona.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 125000,
+      "sha256": "7f6308ab86d8fdc3628e3ec098c50d7b0dd3d190053cebeb15a2d5469b953e97",
+      "fuente_archivo": "image(20261210-051328).webp",
+      "fuentes_archivos": [
+        "image(20261210-051328).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "monedas",
+        "bolsa",
+        "corona",
+        "cintas",
+        "dorado",
+        "marfil",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Bolsa abierta de monedas de oro bajo una corona, sobre fondo oscuro y rodeada de cintas claras.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-083",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-084",
+      "nombre": "Llave dorada entre dos torres",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-084-llave-dorada-entre-dos-torres.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-084-llave-dorada-entre-dos-torres.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1280,
+        1280
+      ],
+      "peso_bytes": 92620,
+      "sha256": "6b43e775892bfa6809507ab1e075760078b23fd1ddae318d11813c900f73fd8c",
+      "fuente_archivo": "image(20261210-051332).webp",
+      "fuentes_archivos": [
+        "image(20261210-051332).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "llave",
+        "castillo",
+        "torres",
+        "corona",
+        "azul",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Llave vertical dorada entre dos torres plateadas sobre escudo azul con corona y roleos.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-084",
+      "procedencia": "Imagen aportada por el usuario; marca visible «IMAGINED WITH AI» en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-085",
+      "nombre": "Tres sigilos astrales de línea fina",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-085-tres-sigilos-astrales-de-linea-fina.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-085-tres-sigilos-astrales-de-linea-fina.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        523,
+        1055
+      ],
+      "peso_bytes": 43248,
+      "sha256": "665c344bbd68adbfca4c1033ca2bcc57a3aa0b6c642a9e5d5c302126034637c8",
+      "fuente_archivo": "image(20261210-051335).webp",
+      "fuentes_archivos": [
+        "image(20261210-051335).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "sol",
+        "estrellas",
+        "sigilos",
+        "geometría",
+        "negro",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Lámina vertical con tres símbolos radiantes distintos, trazados en plata tenue sobre negro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-085",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-086",
+      "nombre": "Lunas y estrellas entre círculos",
+      "categoria": "heraldica",
+      "subcategoria": "simbolos",
+      "ruta": "assets/heraldica/simbolos/her-086-lunas-y-estrellas-entre-circulos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/simbolos/her-086-lunas-y-estrellas-entre-circulos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        901,
+        1200
+      ],
+      "peso_bytes": 12348,
+      "sha256": "1539ccb0921c505783f53a4f39ea3f046adc2e0424fdb586a4076b919f729891",
+      "fuente_archivo": "image(20261210-051339).webp",
+      "fuentes_archivos": [
+        "image(20261210-051339).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "simbolos",
+        "luna",
+        "estrellas",
+        "círculos",
+        "astral",
+        "gris",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Composición vertical de lunas finas, círculos entrelazados y estrellas de cuatro puntas sobre gris oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-086",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-087",
+      "nombre": "Dos anillos solares sobre claroscuro",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-087-dos-anillos-solares-sobre-claroscuro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-087-dos-anillos-solares-sobre-claroscuro.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1080,
+        1909
+      ],
+      "peso_bytes": 143208,
+      "sha256": "8be991621f56235f130561d864783ce771bd05c2c2076949413a9bb3edf72334",
+      "fuente_archivo": "image(20261210-051344).webp",
+      "fuentes_archivos": [
+        "image(20261210-051344).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "sol",
+        "anillo",
+        "rayos",
+        "luna",
+        "negro",
+        "blanco",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos anillos solares de puntas alargadas sobre fondo pictórico negro y blanco.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-087",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-089",
+      "nombre": "Dragón de alas naranjas sobre turquesa",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-089-dragon-de-alas-naranjas-sobre-turquesa.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-089-dragon-de-alas-naranjas-sobre-turquesa.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        1308
+      ],
+      "peso_bytes": 117598,
+      "sha256": "c1730efa57d90f593097e466d06fe17072a261271098afd0e3509c053e36a07c",
+      "fuente_archivo": "image(20261210-051411).webp",
+      "fuentes_archivos": [
+        "image(20261210-051411).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "dragón",
+        "alas",
+        "fuego",
+        "turquesa",
+        "naranja",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dragón ascendente de cuerpo verde y grandes alas naranjas sobre escudo turquesa con borde dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-089",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-090",
+      "nombre": "Cabeza de león en escudo azul oblicuo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-090-cabeza-de-leon-en-escudo-azul-oblicuo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-090-cabeza-de-leon-en-escudo-azul-oblicuo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        768,
+        1152
+      ],
+      "peso_bytes": 86164,
+      "sha256": "7a6cf19024ec2a74acc1b5fd596ea504222b3b0e361e5bd35b532cbe34a93438",
+      "fuente_archivo": "image(20261210-051416).webp",
+      "fuentes_archivos": [
+        "image(20261210-051416).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "león",
+        "melena",
+        "gemas",
+        "azul",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "León dorado en alto relieve sobre escudo azul mostrado en perspectiva, con marco irregular y gema superior.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-090",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-091",
+      "nombre": "Escudo azul con dos águilas tenantes",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-091-escudo-azul-con-dos-aguilas-tenantes.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-091-escudo-azul-con-dos-aguilas-tenantes.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        800,
+        1200
+      ],
+      "peso_bytes": 84978,
+      "sha256": "90f162c7e628e7c2aaa03c9fa90b0dca3d064931e95793cc614882d5247e9fe0",
+      "fuente_archivo": "image(20261210-051423).webp",
+      "fuentes_archivos": [
+        "image(20261210-051423).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águilas",
+        "corona",
+        "rosas",
+        "gemas",
+        "azul",
+        "dorado",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo azul muy ornamentado, dos águilas laterales, joyas azules, corona y rosas en la base.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-091",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-092",
+      "nombre": "Navío púrpura con caballitos de mar",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-092-navio-purpura-con-caballitos-de-mar.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-092-navio-purpura-con-caballitos-de-mar.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 117700,
+      "sha256": "2473e8ae117e7c4be6fc4cfbfddfd09c5109d74f50d48757619d8cc3203e9348",
+      "fuente_archivo": "image(20261210-051426).webp",
+      "fuentes_archivos": [
+        "image(20261210-051426).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "barco",
+        "caballitos de mar",
+        "cuerda",
+        "cintas",
+        "púrpura",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Medallón naval circular de cuerda, con velero dorado y dos caballitos de mar plateados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-092",
+      "procedencia": "Imagen aportada por el usuario; cintas con caracteres decorativos visibles, sin autor identificado."
+    },
+    {
+      "id": "heraldica-her-093",
+      "nombre": "Pluma dorada en marco vegetal",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-093-pluma-dorada-en-marco-vegetal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-093-pluma-dorada-en-marco-vegetal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 112978,
+      "sha256": "ef86910c4bc25e1ddc8c97574d0d6928a05a0112a09a3cb9e4b7c89f8a353a3b",
+      "fuente_archivo": "image(20261210-051430).webp",
+      "fuentes_archivos": [
+        "image(20261210-051430).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "pluma",
+        "hojas",
+        "círculo",
+        "escritura",
+        "dorado",
+        "negro",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Pluma dorada vertical rodeada de hojas y círculos ornamentales sobre fondo oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-093",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-094",
+      "nombre": "Dragones gemelos y espada de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-094-dragones-gemelos-y-espada-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-094-dragones-gemelos-y-espada-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 73880,
+      "sha256": "0a2fa059349df11be18a0421a0cdf80a7ab09dbeebe2f4af3f2a818f2e9f1571",
+      "fuente_archivo": "image(20261210-051433).webp",
+      "fuentes_archivos": [
+        "image(20261210-051433).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "dragones",
+        "espada",
+        "hojas",
+        "dorado",
+        "plata",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo dividido en oro y plata, con dos dragones enfrentados hacia los lados y espada central.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-094",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-095",
+      "nombre": "Zorro de cobre con hojas y dagas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-095-zorro-de-cobre-con-hojas-y-dagas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-095-zorro-de-cobre-con-hojas-y-dagas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        627,
+        627
+      ],
+      "peso_bytes": 30724,
+      "sha256": "a071ea2c93b8a6eaadd8775438d571c92a3e47a9ae100b3e82a0c56cbd7a95f9",
+      "fuente_archivo": "image(20261210-051436).webp",
+      "fuentes_archivos": [
+        "image(20261210-051436).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "zorro",
+        "dagas",
+        "hojas",
+        "escudete",
+        "cobre",
+        "negro",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de zorro frontal, dos dagas y pequeño escudo inferior, rodeados de hojas cobrizas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-095",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-096",
+      "nombre": "Rosa roja en medallón ovalado",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-096-rosa-roja-en-medallon-ovalado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-096-rosa-roja-en-medallon-ovalado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        499,
+        736
+      ],
+      "peso_bytes": 48900,
+      "sha256": "b22e6da9763f0ebd2008b1a647cc85b5c07323390d6b888f2c697bcdfd1d4042",
+      "fuente_archivo": "image(20261210-051440).webp",
+      "fuentes_archivos": [
+        "image(20261210-051440).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "rosa",
+        "hojas",
+        "gema",
+        "rojo",
+        "dorado",
+        "púrpura",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Rosa roja con tallo y hojas dentro de un marco ovalado dorado, rematado por una gema púrpura.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-096",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-097",
+      "nombre": "Águila dorada en escudo alargado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-097-aguila-dorada-en-escudo-alargado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-097-aguila-dorada-en-escudo-alargado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        715,
+        1200
+      ],
+      "peso_bytes": 91996,
+      "sha256": "1398869c36a13658050cea4aefe0793c043b35048766e722d61aaa743a65ae3a",
+      "fuente_archivo": "image(20261210-051446).webp",
+      "fuentes_archivos": [
+        "image(20261210-051446).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águila",
+        "alas",
+        "cintas",
+        "laurel",
+        "negro",
+        "dorado",
+        "rojo"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila pequeña de alas abiertas y larga cola estilizada sobre escudo oscuro con marco vegetal y cintas rojas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-097",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-098",
+      "nombre": "León erguido con cinta sobre azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-098-leon-erguido-con-cinta-sobre-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-098-leon-erguido-con-cinta-sobre-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 150940,
+      "sha256": "a0330158377bc195cf68858f9f83595c6becd35d96cd84af0763cccf80815002",
+      "fuente_archivo": "image(20261210-051450).webp",
+      "fuentes_archivos": [
+        "image(20261210-051450).webp",
+        "image(20261210-051501).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "león",
+        "cinta",
+        "hojas",
+        "azul",
+        "dorado",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "León erguido de perfil entre cintas y ornamentos vegetales, dentro de un escudo azul de marco claro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-098",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-099",
+      "nombre": "Ancla coronada en medallón dorado",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-099-ancla-coronada-en-medallon-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-099-ancla-coronada-en-medallon-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 102362,
+      "sha256": "228fd70800ba544b7368b6318540664b1b5c21dc86cbc3f78002a904cd756869",
+      "fuente_archivo": "image(20261210-051456).webp",
+      "fuentes_archivos": [
+        "image(20261210-051456).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "ancla",
+        "corona",
+        "cuerda",
+        "mar",
+        "azul oscuro",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Gran ancla dorada en medallón ovalado, con cuerda, corona superior y marco de roleos.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-099",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-101",
+      "nombre": "Caballo de plata con tenantes equinos",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-101-caballo-de-plata-con-tenantes-equinos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-101-caballo-de-plata-con-tenantes-equinos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        768,
+        1152
+      ],
+      "peso_bytes": 75080,
+      "sha256": "a79b57da5c55f15a27b1bba4e37ff37224588bb798b99761d9366fda27c8b2f9",
+      "fuente_archivo": "image(20261210-051506).webp",
+      "fuentes_archivos": [
+        "image(20261210-051506).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "caballo",
+        "coronas",
+        "tenantes",
+        "azul",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Caballo rampante en escudete de plata sobre azul, flanqueado por cabezas equinas y amplias crines plateadas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-101",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-102",
+      "nombre": "Árbol dorado en medallón vegetal",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-102-arbol-dorado-en-medallon-vegetal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-102-arbol-dorado-en-medallon-vegetal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 123784,
+      "sha256": "f25c12e2b672fcc8a05bd0eb8aabdb20341ed0cb38354567e199700803b751bd",
+      "fuente_archivo": "image(20261210-051515).webp",
+      "fuentes_archivos": [
+        "image(20261210-051515).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "árbol",
+        "raíces",
+        "hojas",
+        "círculo",
+        "dorado",
+        "marrón",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Árbol frondoso con raíces en medallón circular oscuro, rodeado de roleos vegetales dorados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-102",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-103",
+      "nombre": "Espada alada sobre escudo carmesí",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-103-espada-alada-sobre-escudo-carmesi.png",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-103-espada-alada-sobre-escudo-carmesi.png",
+      "formato": "image/png",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 2172620,
+      "sha256": "bee1a8ea19bfd93ec57e3c89b6d12226aae99d5bee11e724726450dcea1b84f4",
+      "fuente_archivo": "image(20261210-051517).png",
+      "fuentes_archivos": [
+        "image(20261210-051517).png"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "espada",
+        "alas",
+        "hojas",
+        "rojo",
+        "dorado",
+        "plata",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Espada vertical con gran guarda alada dorada sobre escudo carmesí grabado y marco oscuro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-103",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-104",
+      "nombre": "Velero frontal entre ondas doradas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-104-velero-frontal-entre-ondas-doradas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-104-velero-frontal-entre-ondas-doradas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 63886,
+      "sha256": "84f0602f151caa2b43606f26667e8134cf409943b55c31efaf3911b399974553",
+      "fuente_archivo": "image(20261210-051523).webp",
+      "fuentes_archivos": [
+        "image(20261210-051523).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "barco",
+        "velas",
+        "olas",
+        "cintas",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Velero visto de frente, velas apiladas y ondas metálicas, dentro de un marco heráldico dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-104",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-105",
+      "nombre": "Guerrera con lanza y escudo redondo",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-105-guerrera-con-lanza-y-escudo-redondo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-105-guerrera-con-lanza-y-escudo-redondo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 77002,
+      "sha256": "b0b390f67cfaff73b8ea3f239553951a68294765d35fd75baf3cf369e1c1c8ea",
+      "fuente_archivo": "image(20261210-051528).webp",
+      "fuentes_archivos": [
+        "image(20261210-051528).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "guerrera",
+        "lanza",
+        "escudo",
+        "flores",
+        "bronce",
+        "turquesa",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Figura femenina con lanza y escudo redondo, rodeada de flores, hojas y figuras animales en relieve.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-105",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-106",
+      "nombre": "Once estandartes gráficos de fantasía",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-106-once-estandartes-graficos-de-fantasia.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-106-once-estandartes-graficos-de-fantasia.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        735,
+        576
+      ],
+      "peso_bytes": 55762,
+      "sha256": "2ecc019488823ce2e4b459cf9001b35c350522be9922a60e038c409a61be83bb",
+      "fuente_archivo": "image(20261210-051536).webp",
+      "fuentes_archivos": [
+        "image(20261210-051536).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "estandartes",
+        "calaveras",
+        "cuervos",
+        "armas",
+        "zorro",
+        "turquesa",
+        "rojo",
+        "púrpura",
+        "naranja",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Once banderines con motivos animales, calaveras y armas, distribuidos en dos filas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-106",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-107",
+      "nombre": "Doce estandartes con nombres manuscritos",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-107-doce-estandartes-con-nombres-manuscritos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-107-doce-estandartes-con-nombres-manuscritos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        735,
+        461
+      ],
+      "peso_bytes": 60712,
+      "sha256": "07bfb5622463a5146cec1d08d8116c4897e3f07577454fbe76375f61aa4f3d8f",
+      "fuente_archivo": "image(20261210-051540).webp",
+      "fuentes_archivos": [
+        "image(20261210-051540).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "estandartes",
+        "arpa",
+        "luna",
+        "árbol",
+        "ala",
+        "torre",
+        "negro",
+        "rojo",
+        "azul",
+        "verde",
+        "púrpura"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Doce diseños de banderines en dos filas, cada uno acompañado por un nombre manuscrito.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-107",
+      "procedencia": "Imagen aportada por el usuario; firma visible «ALES 2019» y nombres manuscritos bajo los banderines."
+    },
+    {
+      "id": "heraldica-her-108",
+      "nombre": "Veintidós estandartes de metal y tela",
+      "categoria": "heraldica",
+      "subcategoria": "laminas",
+      "ruta": "assets/heraldica/laminas/her-108-veintidos-estandartes-de-metal-y-tela.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/laminas/her-108-veintidos-estandartes-de-metal-y-tela.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        735,
+        1200
+      ],
+      "peso_bytes": 68826,
+      "sha256": "c742062ccd5d4b4663fe943c839e96f20af02416a9d34f036b1ecd7108a08e18",
+      "fuente_archivo": "image(20261210-051545).webp",
+      "fuentes_archivos": [
+        "image(20261210-051545).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "laminas",
+        "estandartes",
+        "árbol",
+        "ciervo",
+        "sol",
+        "espada",
+        "sigilos",
+        "azul",
+        "rojo",
+        "dorado",
+        "plata",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Veintidós estandartes en relieve dispuestos en cuatro filas, con árboles, astas, soles, armas y sellos.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-108",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-109",
+      "nombre": "Escudo rojo envejecido sin figura central",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-109-escudo-rojo-envejecido-sin-figura-central.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-109-escudo-rojo-envejecido-sin-figura-central.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        640,
+        640
+      ],
+      "peso_bytes": 36612,
+      "sha256": "7fd476ce0ef0fc117948eb8390e0834ac61fbee69539030975b43a7fb2129b49",
+      "fuente_archivo": "image(20261210-051549).webp",
+      "fuentes_archivos": [
+        "image(20261210-051549).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "escudo vacío",
+        "metal",
+        "remaches",
+        "filigrana",
+        "rojo",
+        "bronce",
+        "gris"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo rojo de aspecto gastado, borde metálico y adorno central simétrico sobre fondo blanco.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-109",
+      "procedencia": "Imagen aportada por el usuario; marcas de agua repetidas «pngtree» visibles."
+    },
+    {
+      "id": "heraldica-her-110",
+      "nombre": "Rosa azul sobre escudo de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-110-rosa-azul-sobre-escudo-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-110-rosa-azul-sobre-escudo-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        841,
+        981
+      ],
+      "peso_bytes": 49072,
+      "sha256": "e9c591f0ac31200704b8aa075179f7555334457b55c47726ad8cb7d485753dd0",
+      "fuente_archivo": "image(20261210-051616).webp",
+      "fuentes_archivos": [
+        "image(20261210-051616).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "rosa",
+        "hojas",
+        "espinas",
+        "azul",
+        "plata",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Gran rosa azul metálica con tallo y hojas, sobre escudo puntiagudo con marco plateado y espinas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-110",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-111",
+      "nombre": "Ciervo en campo verde con hojas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-111-ciervo-en-campo-verde-con-hojas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-111-ciervo-en-campo-verde-con-hojas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 39314,
+      "sha256": "6746b8c80c723a83de8432435aaf7fdf6f4475723e046ee66fd471b939f7dbac",
+      "fuente_archivo": "image(20261210-051624).webp",
+      "fuentes_archivos": [
+        "image(20261210-051624).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "ciervo",
+        "astas",
+        "hojas",
+        "corona",
+        "verde",
+        "dorado",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Ciervo de cuerpo entero sobre campo verde, corona superior, grandes astas y ramas frondosas exteriores.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-111",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-112",
+      "nombre": "Zorro de cobre con hojas y dagas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-112-zorro-de-cobre-con-hojas-y-dagas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-112-zorro-de-cobre-con-hojas-y-dagas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        627,
+        627
+      ],
+      "peso_bytes": 29496,
+      "sha256": "d95b1b8882448b2cfc6e5a52284074a9307e6014b275f937aaccf8e0ad810d31",
+      "fuente_archivo": "image(20261210-051627).webp",
+      "fuentes_archivos": [
+        "image(20261210-051627).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "zorro",
+        "dagas",
+        "hojas",
+        "escudete",
+        "cobre",
+        "negro",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de zorro frontal, dos dagas y pequeño escudo inferior, rodeados de hojas cobrizas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-112",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-113",
+      "nombre": "Búho alado con escudete dorado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-113-buho-alado-con-escudete-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-113-buho-alado-con-escudete-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 42024,
+      "sha256": "14310e706af14d4c6a9f906801cd34e9ca432f6811fb0845e37b3ce19db4f8d4",
+      "fuente_archivo": "image(20261210-051632).webp",
+      "fuentes_archivos": [
+        "image(20261210-051632).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "búho",
+        "alas",
+        "escudete",
+        "medallón",
+        "turquesa",
+        "dorado",
+        "marfil"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Búho de alas abiertas con escudete pectoral, posado sobre una cinta dentro de un escudo azul y oro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-113",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-114",
+      "nombre": "Pluma oscura sobre escudo y lanzas",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-114-pluma-oscura-sobre-escudo-y-lanzas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-114-pluma-oscura-sobre-escudo-y-lanzas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 59776,
+      "sha256": "ec33a95c88b49d1b479f0cfddce02fdd5f958142395e049aeda61200752f3640",
+      "fuente_archivo": "image(20261210-051637).webp",
+      "fuentes_archivos": [
+        "image(20261210-051637).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "pluma",
+        "escudo",
+        "lanzas",
+        "hojas",
+        "bronce",
+        "gris",
+        "marrón"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Pluma oscura inclinada sobre un pequeño escudo, lanzas cruzadas y hojas metálicas simétricas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-114",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-115",
+      "nombre": "Espada grabada entre rosas azules",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-115-espada-grabada-entre-rosas-azules.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-115-espada-grabada-entre-rosas-azules.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1080,
+        1080
+      ],
+      "peso_bytes": 124528,
+      "sha256": "911d312060a8332411d3ceb6bb9c20be588a9361b668a69e7a06cb5d0eb1d53d",
+      "fuente_archivo": "image(20261210-051641).webp",
+      "fuentes_archivos": [
+        "image(20261210-051641).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "espada",
+        "rosas",
+        "hojas",
+        "filigrana",
+        "plata",
+        "dorado",
+        "azul",
+        "púrpura"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Espada vertical grabada sobre escudo ornamentado, con rosas azules y hojas doradas a los lados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-115",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-116",
+      "nombre": "Árbol dorado en medallón vegetal",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-116-arbol-dorado-en-medallon-vegetal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-116-arbol-dorado-en-medallon-vegetal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 111170,
+      "sha256": "21e85f629b050d2dbd664739cf2d44f210a87c5508218fa7c13beb8fbbca7ff8",
+      "fuente_archivo": "image(20261210-051645).webp",
+      "fuentes_archivos": [
+        "image(20261210-051645).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "árbol",
+        "raíces",
+        "hojas",
+        "círculo",
+        "dorado",
+        "marrón",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Árbol frondoso con raíces en medallón circular oscuro, rodeado de roleos vegetales dorados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-116",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-117",
+      "nombre": "Cuervo negro en escudo de plata",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-117-cuervo-negro-en-escudo-de-plata.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-117-cuervo-negro-en-escudo-de-plata.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 79414,
+      "sha256": "e98f484bea06e0caa2ba1e8534cb046096a00236378ea72fde6fd7bb19891513",
+      "fuente_archivo": "image(20261210-051648).webp",
+      "fuentes_archivos": [
+        "image(20261210-051648).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "cuervo",
+        "corona",
+        "filigrana",
+        "negro",
+        "plata",
+        "gris"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cuervo de perfil con ala plateada, marco de plata y pequeña corona sobre fondo gris.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-117",
+      "procedencia": "Imagen aportada por el usuario; se conserva un pequeño distintivo blanco parcialmente cortado en la esquina inferior izquierda."
+    },
+    {
+      "id": "heraldica-her-118",
+      "nombre": "León dorado con dragones laterales",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-118-leon-dorado-con-dragones-laterales.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-118-leon-dorado-con-dragones-laterales.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 57692,
+      "sha256": "492596c551d3517fd708fa318df13db3fdbad517ab2a1e5a4c94c5f192996fd6",
+      "fuente_archivo": "image(20261210-051652).webp",
+      "fuentes_archivos": [
+        "image(20261210-051652).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "león",
+        "dragones",
+        "corona",
+        "monogramas",
+        "azul oscuro",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de león dorado sobre escudo azul, con dos dragones laterales, corona y dos medallones de letras.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-118",
+      "procedencia": "Imagen aportada por el usuario; letras y textos decorativos visibles en corona y medallones, sin autor identificado."
+    },
+    {
+      "id": "heraldica-her-119",
+      "nombre": "Caballo de plata con tenantes equinos",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-119-caballo-de-plata-con-tenantes-equinos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-119-caballo-de-plata-con-tenantes-equinos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        768,
+        1152
+      ],
+      "peso_bytes": 66522,
+      "sha256": "1434de9031d482fe09fdd5c0a6ea6e5bfb7835c6e2d4ad864aad681754ed97b2",
+      "fuente_archivo": "image(20261210-051701).webp",
+      "fuentes_archivos": [
+        "image(20261210-051701).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "caballo",
+        "coronas",
+        "tenantes",
+        "azul",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Caballo rampante en escudete de plata sobre azul, flanqueado por cabezas equinas y amplias crines plateadas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-119",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-120",
+      "nombre": "Águila dorada sobre escudo rojo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-120-aguila-dorada-sobre-escudo-rojo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-120-aguila-dorada-sobre-escudo-rojo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 168898,
+      "sha256": "b9f2258a9c1be255c9f3e1a62edd23ce8f07b9ee2b71a0f73de737290d37996f",
+      "fuente_archivo": "image(20261210-051710).webp",
+      "fuentes_archivos": [
+        "image(20261210-051710).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "águila",
+        "alas",
+        "cintas",
+        "rojo",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Águila dorada de alas abiertas y plumas largas sobre escudo rojo con cintas laterales.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-120",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-121",
+      "nombre": "Calavera dorada en escudo grabado",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-121-calavera-dorada-en-escudo-grabado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-121-calavera-dorada-en-escudo-grabado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 112576,
+      "sha256": "a4961756615db1a7b8cecca2ade2a2857ed3fe815512e458063f5bfefa742df7",
+      "fuente_archivo": "image(20261210-051715).webp",
+      "fuentes_archivos": [
+        "image(20261210-051715).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "calavera",
+        "flores",
+        "filigrana",
+        "dorado",
+        "bronce",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Calavera dorada central sobre escudo oscuro grabado, rodeada de flores y amplias guarniciones metálicas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-121",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-122",
+      "nombre": "Lobos gemelos separados por espada",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-122-lobos-gemelos-separados-por-espada.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-122-lobos-gemelos-separados-por-espada.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 129278,
+      "sha256": "cfda135bcdc6a79ff5ec9aae3eb47ae7ddac27608e7907599df7bf313d0f9add",
+      "fuente_archivo": "image(20261210-051719).webp",
+      "fuentes_archivos": [
+        "image(20261210-051719).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "lobos",
+        "espada",
+        "hojas",
+        "estrellas",
+        "plata",
+        "dorado",
+        "verde oscuro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dos lobos heráldicos simétricos en escudo oscuro, separados por espada vertical y rodeados de hojas y estrellas.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-122",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-123",
+      "nombre": "Dragón en medallón con escudete",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-123-dragon-en-medallon-con-escudete.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-123-dragon-en-medallon-con-escudete.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        736
+      ],
+      "peso_bytes": 52824,
+      "sha256": "174dbac9458e12b4df1fce4f9292a9606841f5f69b935dc5b28a6fec26f4d398",
+      "fuente_archivo": "image(20261210-051720).webp",
+      "fuentes_archivos": [
+        "image(20261210-051720).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "dragón",
+        "alas",
+        "escudete",
+        "monograma",
+        "bronce",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Dragón alado dentro de aro ornamental, sosteniendo un escudete central con monograma dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-123",
+      "procedencia": "Imagen aportada por el usuario; monograma decorativo visible sobre el escudete, sin autor identificado."
+    },
+    {
+      "id": "heraldica-her-124",
+      "nombre": "Lobo dorado de perfil en escudo",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-124-lobo-dorado-de-perfil-en-escudo.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-124-lobo-dorado-de-perfil-en-escudo.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        375,
+        375
+      ],
+      "peso_bytes": 18984,
+      "sha256": "fc7c53f76827371bee33d2608f7cce7552b252fe565726a35ab885ed08ec60dc",
+      "fuente_archivo": "image(20261210-051724).webp",
+      "fuentes_archivos": [
+        "image(20261210-051724).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "lobo",
+        "runas",
+        "colmillos",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de lobo de perfil y boca abierta sobre pequeño escudo negro con borde dorado y signos angulares.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-124",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-125",
+      "nombre": "Toro dorado en escudo negro",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-125-toro-dorado-en-escudo-negro.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-125-toro-dorado-en-escudo-negro.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 106034,
+      "sha256": "b4d981238bdf7477a1364dfbee8cd00e6af66b35c4b1f7495316b741c69d74cd",
+      "fuente_archivo": "image(20261210-051730).webp",
+      "fuentes_archivos": [
+        "image(20261210-051730).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "toro",
+        "cuernos",
+        "hojas",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza frontal de toro con largos cuernos y pelo lineal sobre escudo negro de borde dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-125",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-126",
+      "nombre": "Dragón negro bajo corona y paños",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-126-dragon-negro-bajo-corona-y-panos.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-126-dragon-negro-bajo-corona-y-panos.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        522,
+        513
+      ],
+      "peso_bytes": 28500,
+      "sha256": "fd7580f41f34d21400bff736b63c9b41d0ed31a246932c0bc0fb0da34c73c14a",
+      "fuente_archivo": "image(20261210-051732).webp",
+      "fuentes_archivos": [
+        "image(20261210-051732).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "dragón",
+        "corona",
+        "paños",
+        "negro",
+        "dorado",
+        "plata"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza de dragón negro en escudete coronado, dentro de un escudo mayor rodeado de paños plateados.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-126",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-127",
+      "nombre": "Escudo acuático entre olas",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-127-escudo-acuatico-entre-olas.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-127-escudo-acuatico-entre-olas.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        736,
+        741
+      ],
+      "peso_bytes": 76894,
+      "sha256": "9353de327647496bf48669e0551c7683904b8c6014e26b500287dc15eda26064",
+      "fuente_archivo": "image(20261210-051736).webp",
+      "fuentes_archivos": [
+        "image(20261210-051736).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "agua",
+        "olas",
+        "sigilo",
+        "puntas",
+        "azul",
+        "plata",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Escudo azul con símbolo lineal dorado y aro de puntas, rodeado de grandes olas y salpicaduras.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-127",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-128",
+      "nombre": "Cangrejo rojo en medallón dorado",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-128-cangrejo-rojo-en-medallon-dorado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-128-cangrejo-rojo-en-medallon-dorado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1080,
+        1080
+      ],
+      "peso_bytes": 108332,
+      "sha256": "423b79b902c6a1d90e3801d3f644d2f75ab96f26a7f8c3ccfd6e8139d5c4c24a",
+      "fuente_archivo": "image(20261210-051741).webp",
+      "fuentes_archivos": [
+        "image(20261210-051741).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "cangrejo",
+        "pinzas",
+        "gema",
+        "mar",
+        "rojo",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cangrejo rojo brillante con gran caparazón facetado y pinzas levantadas dentro de un marco ovalado dorado.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-128",
+      "procedencia": "Imagen aportada por el usuario; sello de ojo dentro de rombo y letras pequeñas visible abajo a la derecha."
+    },
+    {
+      "id": "heraldica-her-129",
+      "nombre": "Ancla dorada sobre escudo azul",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-129-ancla-dorada-sobre-escudo-azul.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-129-ancla-dorada-sobre-escudo-azul.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 88178,
+      "sha256": "a05fcde31bbad3c9eb1043b6bd8493969ae935c6e49bdc397ba5b293392a2feb",
+      "fuente_archivo": "image(20261210-051744).webp",
+      "fuentes_archivos": [
+        "image(20261210-051744).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "ancla",
+        "cuerda",
+        "corona",
+        "mar",
+        "azul",
+        "dorado"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Ancla dorada con cuerda enrollada sobre un escudo azul de textura de madera, con corona y marco vegetal.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-129",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-130",
+      "nombre": "Velero dorado en medallón ovalado",
+      "categoria": "heraldica",
+      "subcategoria": "insignias",
+      "ruta": "assets/heraldica/insignias/her-130-velero-dorado-en-medallon-ovalado.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-130-velero-dorado-en-medallon-ovalado.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 116678,
+      "sha256": "6a467bc97079e50cf3b99693fa80bf853a39c2bad2036842093f89364a7d40af",
+      "fuente_archivo": "image(20261210-051747).webp",
+      "fuentes_archivos": [
+        "image(20261210-051747).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "insignias",
+        "barco",
+        "velas",
+        "ancla",
+        "olas",
+        "hojas",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Gran velero de frente en medallón ovalado, con ondas doradas, ramas laterales y pequeña ancla superior.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-130",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
+    },
+    {
+      "id": "heraldica-her-131",
+      "nombre": "Toro dorado con filigrana frontal",
+      "categoria": "heraldica",
+      "subcategoria": "escudos",
+      "ruta": "assets/heraldica/escudos/her-131-toro-dorado-con-filigrana-frontal.webp",
+      "url": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/escudos/her-131-toro-dorado-con-filigrana-frontal.webp",
+      "formato": "image/webp",
+      "transparencia": false,
+      "dimensiones": [
+        1024,
+        1024
+      ],
+      "peso_bytes": 126274,
+      "sha256": "0a11a417d432556084607c3ea93c13bc196f3a07dfbf9fd2a5a966cd82b0c804",
+      "fuente_archivo": "image(20261210-051749).webp",
+      "fuentes_archivos": [
+        "image(20261210-051749).webp"
+      ],
+      "estado": "alojado-github",
+      "etiquetas": [
+        "heraldica",
+        "escudos",
+        "toro",
+        "cuernos",
+        "filigrana",
+        "gema",
+        "dorado",
+        "negro"
+      ],
+      "tipo": "archivo",
+      "descripcion": "Cabeza frontal de toro, grandes cuernos y ornamentación floral grabada en frente y hocico sobre escudo negro.",
+      "ficha": "https://morpheus-eko.github.io/aeternalis/assets/heraldica/#her-131",
+      "procedencia": "Imagen aportada por el usuario; sin firma o marca legible identificada."
     }
   ]
 }

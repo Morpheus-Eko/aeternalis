@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10191c">
+  <meta name="description" content="Emblemas, escudos, estandartes y ornamentos reunidos para Aeternalis. Explora la colección y copia sus enlaces para reutilizarlos.">
+  <title>Archivo heráldico · Aeternalis</title>
+  <link rel="stylesheet" href="./catalogo.css">
+  <script src="./catalogo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Saltar a la colección</a>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">✦</span><span>Aeternalis<small>Archivo de recursos</small></span></a>
+    <nav aria-label="Navegación del archivo">
+      <a href="../">Todos los recursos</a>
+      <a href="https://github.com/Morpheus-Eko/aeternalis/tree/main/assets/heraldica" target="_blank" rel="noopener noreferrer">Repositorio <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow"><span aria-hidden="true">◆</span> Colección de emblemas y ornamentos</p>
+      <h1 id="page-title">Archivo <em>heráldico</em></h1>
+      <p class="hero-description">Escudos, estandartes y símbolos para dar forma a historias, linajes y órdenes. Una colección visual para explorar, elegir y reutilizar.</p>
+      <dl id="collection-stats" class="stats" aria-label="Contenido de la colección"></dl>
+    </section>
+
+    <section id="collection" class="collection" aria-labelledby="collection-heading">
+      <div class="section-heading"><div><p class="eyebrow">El repertorio</p><h2 id="collection-heading">Encuentra un emblema</h2></div><p>Abre una pieza para verla completa<br>y copiar sus enlaces.</p></div>
+      <form id="filters" class="filters" role="search">
+        <label class="search-field" for="search">Buscar por nombre, motivo o color<input id="search" type="search" placeholder="Lobo, ancla, luna, dorado…" autocomplete="off"></label>
+        <label for="category">Familia<select id="category"><option value="">Todas las familias</option><option value="escudos">Escudos</option><option value="estandartes">Estandartes</option><option value="insignias">Insignias</option><option value="simbolos">Símbolos</option><option value="laminas">Láminas</option></select></label>
+        <label for="kind">Vista<select id="kind"><option value="">Toda la colección</option><option value="original">Originales</option><option value="vista">Piezas de láminas</option></select></label>
+        <button id="reset-filters" class="text-button" type="reset">Limpiar filtros</button>
+      </form>
+      <div class="results-heading"><p id="result-count" role="status" aria-live="polite">Reuniendo la colección…</p><span class="gallery-note">Imágenes completas · vistas ampliables</span></div>
+      <div id="gallery" class="gallery" aria-busy="true"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">✦</span><h3>No hay piezas con esos filtros</h3><p>Prueba otro motivo o amplía la selección de familias.</p><button id="empty-reset" class="button" type="button">Ver toda la colección</button></div>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <button id="show-more" class="button more-button" type="button" hidden>Mostrar más piezas</button>
+      <noscript><p class="load-error">Activa JavaScript para explorar las piezas. También puedes consultar el <a href="./catalogo.json">catálogo completo</a> o abrir la <a href="https://github.com/Morpheus-Eko/aeternalis/tree/main/assets/heraldica">carpeta de imágenes</a>.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>Aeternalis <span aria-hidden="true">·</span> Heráldica y ornamento</span><a href="./catalogo.json">Consultar catálogo</a><a href="../">Volver al archivo de recursos</a></footer>
+
+  <dialog id="piece-dialog" class="piece-dialog" aria-labelledby="detail-title" aria-describedby="detail-description">
+    <div class="dialog-shell">
+      <button id="close-dialog" class="close-button" type="button" aria-label="Cerrar detalle">×</button>
+      <div id="detail-art" class="detail-art"></div>
+      <div class="detail-info">
+        <p id="detail-kicker" class="eyebrow"></p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description" class="detail-description"></p>
+        <p id="detail-specs" class="detail-specs"></p>
+        <div id="detail-tags" class="detail-tags" aria-label="Motivos y colores"></div>
+        <div id="detail-parent" class="detail-parent" hidden></div>
+        <p id="detail-provenance" class="detail-provenance" hidden></p>
+        <details id="detail-filedata" class="detail-filedata"><summary>Datos del archivo</summary><dl id="detail-file-metadata"></dl><p>Archivos recibidos</p><ul id="detail-sources"></ul></details>
+        <div id="detail-actions" class="detail-actions"></div>
+        <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+        <div id="copy-fallback" class="copy-fallback" hidden><label for="copy-text">Selecciona y copia este contenido:</label><textarea id="copy-text" rows="5" readonly spellcheck="false"></textarea></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
