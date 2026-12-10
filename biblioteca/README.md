@@ -135,3 +135,23 @@ La transparencia de las láminas completas se redujo a 30 % en escritorio,
 `biblioteca/css/laminas-v148.css` también restituye los pies de página
 anclados al borde inferior. Se publica mediante revisión de caché `1.4.9`,
 sin modificar textos, datos, marcadores ni CSS base de Foroactivo.
+
+## Edición ilustrada 1.5.0
+
+Las ocho cubiertas del salón conservan sus puntos de acceso. El estante y el cuaderno comparten una ilustración distinta para cada tomo. Los frontispicios enlazan los primeros cinco capítulos y el índice completo. Las viñetas de los capítulos son motivos editoriales. Se conservan los retratos, las láminas anatómicas y las referencias del texto.
+
+El [Herbario ilustrado](../herbario.html) tiene cubierta y enlace propios. También aparece en las búsquedas generales del salón y del lector. El enlace histórico [Herbario medicinal](./index.html#codex/medicina/herbario) mantiene su clave de marcas y notas. Su índice toma los nombres, hábitats, ilustraciones y recortes de las 16 fichas de [Salud](../data/codice-salud/compendio.json). Cada fila lleva al folio correspondiente del libro independiente.
+
+El Atlas consulta [el registro del Supermapa](../data/atlas/arte-ciudades-v55.json) por identificador de localidad. Las 114 fichas coincidentes tienen acceso a la ciudad, escudo en el índice y lámina en la lectura. Las fichas sin correspondencia conservan el mapa general. Los dos catálogos son opcionales para el lector y se cargan solo al consultar su contenido.
+
+La página independiente y el fragmento de Foroactivo incluyen la hoja [archivo-iluminado.css](css/archivo-iluminado.css). El cargador usa la revisión 1.5.0. A partir del ancho disponible, la estantería distribuye los libros en cuatro, dos o una columna. En el lector móvil, la barra dispone los seis controles en dos filas. El cierre del libro y el del cuaderno quedan a la vista.
+
+### Comprobación local
+
+Con Node 24 y jsdom 31 disponibles, ejecutar desde la raíz del proyecto.
+
+~~~sh
+node --test biblioteca/pruebas/archivo-iluminado.test.cjs
+~~~
+
+La prueba abre el salón y simula el cargador en otro dominio. Revisa los índices, las láminas, los dos buscadores, las marcas y las notas, además del comportamiento sin catálogo de arte. La paginación visual requiere un navegador.

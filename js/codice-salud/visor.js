@@ -1,16 +1,17 @@
-/* AETERNALIS · Tomo de Medicina · Códice de la Salud v3.7.0 · Folios delimitados; CSS y datos separados. */
+/* AETERNALIS · Tomo de Medicina · Códice de la Salud v3.8.0 · Folios delimitados; CSS y datos separados. */
 (function initCodiceSalud(){
  'use strict';
  const root=document.getElementById('ae-codice-salud');
  if(!root||root.dataset.acsBoot)return;
  root.dataset.acsBoot='loading';
- const BASE='https://morpheus-eko.github.io/aeternalis/';
- const DATA=BASE+'data/codice-salud/compendio.json?v=2.4.0';
+ const BASE=root.hasAttribute('data-standalone')?new URL('../',window.location.href).href:'https://morpheus-eko.github.io/aeternalis/';
+ const HERBARIUM=BASE+'herbario.html#';
+ const DATA=BASE+'data/codice-salud/compendio.json?v=2.5.0';
  const GLOSSES_DATA=BASE+'data/codice-salud/apostillas-facultativo-v01.json?v=1.3.0';
  const COMPLETE_ARCHIVE_DATA=BASE+'data/codice-salud/archivo-laminas-completas-v01.json?v=1.1.0';
  const THEME_DATA=BASE+'assets/medicina/tomo-v02/catalogo-tematico.json?v=1.1.0';
  const ANATOMY_DATA=BASE+'assets/medicina/atlas-recortes-v01/indice-visor-racial.json?v=1.0.0';
- const CLINICAL_DATA=BASE+'data/codice-salud/iconografia-clinica-v01.json?v=1.2.0';
+ const CLINICAL_DATA=BASE+'data/codice-salud/iconografia-clinica-v01.json?v=1.3.0';
  const DISEASE=BASE+'data/pestilencias/enfermedades.json?v=1.4.0';
  const ART=BASE+'assets/codex/botones/gotico/';
  const SCULPT=BASE+'assets/codex/esculturas/';
@@ -64,9 +65,19 @@
   if(!panels.length)return '';
   return '<div class="ac-pathology-art ac-pathology-art--'+esc(d.id)+(panels.length===1?' ac-pathology-art--single':'')+'" role="group" aria-label="Láminas originales sobre '+esc(d.name)+'">'+panels.join('')+'</div>';
  }
+ function isBoticaArt(path){
+  return isClinicalAsset(path)||typeof path==='string'&&/^assets\/(?:explorador\/objetos\/exp-\d{3}|decoracion\/escenas\/dec-\d{3}-[a-z0-9-]+)\.webp$/.test(path);
+ }
+ function studyOf(h){
+  const s=h.fieldStudy;
+  return s&&/^exp-\d{3}$/.test(s.id)&&typeof s.image==='string'&&
+   (s.image==='assets/explorador/flora/'+s.id+'.webp'||s.image==='assets/explorador/flora/'+s.id+'.png')?s:null;
+ }
  function herbInstrument(h){
-  const item=clinicalAssets.herbs[h.id];if(!item||!isClinicalAsset(item.instrument))return '';
-  return '<aside class="ac-herbal-apparatus"><a href="'+esc(url(item.instrument))+'" target="_blank" rel="noopener noreferrer" title="Ampliar objeto de botica">'+img(item.instrument,'Mortero, frasco o utensilio de botica de archivo')+'</a><p><strong>Mesa del herbolario</strong><span>Una muestra del instrumental que suele hallarse junto a los frascos y las hierbas del camino.</span></p></aside>';
+  const item=clinicalAssets.herbs[h.id],s=studyOf(h);
+  if(!s||!s.encounter)return '';
+  const drawing=item&&isBoticaArt(item.instrument)?'<a href="'+esc(url(item.instrument))+'" target="_blank" rel="noopener noreferrer" title="Ampliar detalle">'+img(item.instrument,item.instrumentLabel||'Objeto del cuaderno de campo')+'</a>':'';
+  return '<aside class="ac-field-tale">'+drawing+'<div><strong>Al margen del camino</strong><p>'+esc(s.encounter)+'</p></div></aside>';
  }
  function careInstruments(d){
   const care=clinicalAssets.care;if(!care)return '';
@@ -151,11 +162,12 @@
   });
   handbook.lineage.forEach(x=>add('linajes','essay',x.title,{subtitle:x.subtitle,voice:x.voice,text:x.text,image:x.image,status:'Cuaderno de genealogías'}));
   handbook.environments.forEach(x=>add('territorios','territory',x.title,{theme:TERRITORY_THEMES[x.title]||'general',territory:x,subtitle:x.place,voice:x.narrator,image:x.image,status:'Observación geográfica, no regla de enfermedad'}));
-  add('herbario','essay','De las hierbas humildes',{subtitle:'Las hojas, las raíces y su oficio',voice:'Apostilla del boticario',text:['En toda comarca se encuentran hojas y raíces que reconfortan. La planta que alivia una herida no detiene todas las fiebres, y un remedio mal preparado puede perjudicar a quien debía auxiliar.','Las manos de los herbolarios conservan noticias sobre estaciones, tallos, mezclas y cuidados. Cada preparación tiene su propósito y sus límites, que se examinan en las páginas siguientes.'],offrol:'Las plantas de este herbario son elementos narrativos y no conceden bonificaciones automáticas, ni revierten secuelas, ni modifican atributos.',image:'assets/codex/paginas/pergamino_arbol_01.webp',status:'Cuaderno del herbolario'});
+  add('herbario','herb-preface','De las hierbas humildes',{subtitle:'Las hojas, las raíces y su oficio',voice:'Apostilla del boticario',text:['En mi primera temporada dibujé una flor azul y apunté junto a ella la palabra «nieve». La guía me devolvió el cuaderno. Quería saber si la nieve seguía entera o si corría ya entre las piedras. De aquella pregunta dependía que volviéramos al risco en busca del vaho azul.','Desde entonces dibujo cada materia de botica en el centro de la hoja. Debajo dejo sitio para otra especie que pueda llevar a engaño. El ojo aprende pronto a reconocer un parecido. Distinguir en qué se apartan las dos me ha costado años.'],offrol:'Estas materias ficticias sirven para narrar escenas en Aeternalis. Sus usos carecen de efectos automáticos sobre atributos, secuelas o tiradas.',image:'assets/codex/paginas/pergamino_arbol_01.webp',status:'Cuaderno del herbolario'});
+  add('herbario','herb-index','Índice de la botica',{subtitle:'De las plantas, los hongos y las sales',voice:'Cuaderno del herbolario'});
   alignSpread('herbario');
   handbook.herbs.forEach((h,i)=>{
    const meta={theme:HERB_THEMES[h.name]||'general',herb:h,subtitle:i<4?'Hierbas de botica y camino':'Hierbas de comarca',voice:h.source,status:h.status,image:h.image,marginImage:h.detail,caption:'Lámina botánica del herbolario'};
-   add('herbario','herb-plate',h.name.replace(/\*/g,''),Object.assign({},meta,{subtitle:'Lámina del herbolario · dibujo de estudio'}));
+   add('herbario','herb-plate',h.name.replace(/\*/g,''),Object.assign({},meta,{subtitle:'Cuaderno de campo · estudio botánico'}));
    add('herbario','herb',h.name.replace(/\*/g,''),meta);
   });
   add('pestilencias','essay','De las enfermedades conocidas',{subtitle:'Las tres pestilencias del mundo conocido',voice:'Del libro de afecciones y testigos',text:['Tres expedientes reúnen las dolencias que los viajeros temen nombrar: la Fiebre de Driadem, el Canto de la Orquídea Marchita y la Sangrenegra.','Los testimonios conservan sus síntomas, los lugares donde fueron observadas y las secuelas que dejan a su paso. Los facultativos discuten las causas cuando estas permanecen ocultas.'],offrol:'Los umbrales, modificadores y secuelas se rigen por el reglamento de pestilencias. Las calculadoras muestran probabilidades, no efectúan tiradas oficiales y no modifican fichas de personaje.',image:'assets/medicina/atlas-v01/02_figuras_pergamino/anatomia_no_muerta/tejido_necrosado.webp',status:'Archivo de enfermedades'});
@@ -209,9 +221,62 @@
  function cover(p){return '<div class="ac-cover-ornament">✥ · ✥ · ✥</div><p class="ac-cover-sub">'+esc(p.subtitle)+'</p><div class="ac-opening-medical-art" aria-hidden="true">'+img('assets/medicina/atlas-v01/03_figuras_tinta_transparente/humanos/corazon.webp','','ac-opening-medical-art__heart')+img('assets/codex/separadores/craneo_astrolabio_01.webp','','ac-opening-medical-art__skull')+img('assets/codex/objetos/libro_grimorio_01.webp','','ac-opening-medical-art__book')+'</div>'+paragraphs(p.text)+glossPage(p,'section');}
  function anatomy(p){const r=p.race,plates=atlasGallery(r,'figura');return '<div class="ac-folio-display">'+(plates||imageFigure(p.image,p.caption,'anatomy'))+'</div><dl class="ac-facts">'+field('Proporción',r.measure)+field('Duración de la vida',r.life)+'</dl>'+glossPage(p,'figure');}
  function raceNotes(p){const r=p.race,group=anatomyAssets[r.id],f=group&&group.femenino,margin=f&&f.detalle&&f.detalle.tinta;return insetFigure(isAtlasImage(margin)?margin:(r.inset||r.detail),'Dibujo marginal · estudio comparado')+'<h3>Del cuerpo y su entorno</h3>'+paragraphs([r.shape])+'<dl class="ac-facts">'+field('Territorios',r.habitat)+'</dl><h3>Costumbres y entorno</h3>'+paragraphs([r.habits])+'<h3>Riesgos observados</h3>'+paragraphs([r.risks])+glossPage(p,'notes');}
- function herbPlate(p){const h=p.herb;return '<div class="ac-herb-engraving">'+imageFigure(p.image,h.name+' · plancha botánica','botanical')+'</div><div class="ac-herb-caption">'+img('assets/codex/separadores/silvestre_hojas_jade_01.webp','')+'<p>'+esc(h.region)+'</p></div>'+insetFigure(p.marginImage,'Hoja o estructura · estudio de morfología')+glossPage(p,'plate');}
+ function herbArt(h,thumbnail){
+  const plate=h.plate;
+  if(!plate||!/^assets\/medicina\/herbario-v55\/folio-[12]\.webp$/.test(plate.image)||
+     !Array.isArray(plate.rect)||plate.rect.length!==4||!plate.rect.every(Number.isInteger)||
+     !Number.isInteger(plate.width)||!Number.isInteger(plate.height))return '';
+  const [x,y,w,height]=plate.rect;
+  if(x<0||y<0||w<=0||height<=0||x+w>plate.width||y+height>plate.height)return '';
+  const label=thumbnail?'aria-hidden="true"':'role="img" aria-label="'+esc(h.name)+'"';
+  return '<svg class="ac-botanical-cut" viewBox="'+plate.rect.join(' ')+'" width="'+w+'" height="'+height+'" overflow="hidden" focusable="false" '+label+' xmlns="http://www.w3.org/2000/svg">'+
+   '<image href="'+esc(url(plate.image))+'" width="'+plate.width+'" height="'+plate.height+'"/></svg>';
+ }
+ function herbIndex(){
+  const list=state.pages.map((p,i)=>{
+   if(p.type!=='herb-plate')return '';
+   const h=p.herb,s=studyOf(h);
+   const icon=herbArt(h,true)||img(SECTION_ART.herbario.icon,'');
+   return '<button type="button" data-jump="'+i+'">'+icon+'<span><strong>'+esc(h.name.split(' · ')[0])+'</strong><small>'+esc(s?s.organ:'Materia médica')+' · f. '+p.number+'</small></span></button>';
+  }).join('');
+  return '<nav class="ac-botica-list" aria-label="Materias de botica">'+list+'</nav>';
+ }
+ function herbPreface(p){
+  const index=state.pages.findIndex(x=>x.type==='herb-index');
+  return paragraphs(p.text)+'<a class="ac-herb-volume" href="'+esc(HERBARIUM+'medicina')+'" target="_blank" rel="noopener noreferrer">'+
+   img('assets/decoracion/libros/dec-003-libro-arbol-medallon-turquesa.webp','')+'<span><small>Volumen independiente</small><strong>Abrir el Herbario</strong><em>Láminas de campo y materias de botica</em></span></a>'+
+   (isSingle()?'<button class="ac-herb-skip" type="button" data-jump="'+index+'">Ver el índice de la botica</button>':'')+offrol(p.offrol)+glossPage(p,'section');
+ }
+ function herbNav(p){
+  const index=state.pages.findIndex(x=>x.type==='herb-index');
+  const plate=p.type==='herb-plate';
+  const other=plate?p.number:p.number-2;
+  return '<nav class="ac-herb-nav" aria-label="Consultar esta materia">'+
+   (isSingle()?'<button type="button" data-jump="'+other+'">'+(plate?'Ver ficha medicinal':'Ver lámina comparada')+'</button>':'')+
+   '<button type="button" data-jump="'+index+'">Índice de botica</button>'+
+   '<a href="'+esc(HERBARIUM+p.herb.id)+'" target="_blank" rel="noopener noreferrer">Abrir en el Herbario</a></nav>';
+ }
+ function herbPlate(p){
+  const h=p.herb,s=studyOf(h);
+  if(!s)return imageFigure(h.image,h.imageStatus,'botanical')+glossPage(p,'plate');
+  const cut=herbArt(h,false);
+  const portrait=cut?'<figure class="ac-herb-portrait"><a href="'+esc(url(h.plate.image))+'" target="_blank" rel="noopener noreferrer" title="Ver las ocho materias del pliego" aria-label="Ver el pliego completo de '+esc(h.name)+'">'+cut+'</a>'+
+   '<figcaption><strong>'+esc(s.organ)+'</strong><span>'+esc(h.region)+'</span></figcaption></figure>':'';
+  const parallel='<aside class="ac-field-comparison"><a class="ac-field-print" href="'+esc(url(s.image))+'" target="_blank" rel="noopener noreferrer" title="Ampliar lámina de comparación">'+img(s.image,s.name+' · especie de comparación')+'</a>'+
+   '<small>Especie de comparación</small><a class="ac-field-name" href="'+esc(HERBARIUM+s.id)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+'</a>'+
+   '<p>'+esc(s.note)+'</p></aside>';
+  const archives='<details class="ac-herb-archive"><summary>Dos grabados de archivo</summary><div>'+
+   imageFigure(h.image,h.imageStatus,'archive')+imageFigure(h.detail,h.illustrationNote,'archive')+'</div></details>';
+  return portrait+parallel+archives+herbNav(p)+glossPage(p,'plate');
+ }
  function interleaf(p){const art=SECTION_ART[p.section]||SECTION_ART.guarda;return '<div class="ac-interleaf">'+img(art.decor,'')+'<div class="ac-interleaf__line">'+img('assets/codex/separadores/filigrana_dorada_01.webp','')+'</div><p>Del arte de observar y conservar el conocimiento.</p></div>';}
- function herbPage(p){const h=p.herb;return insetFigure(p.marginImage,'Detalle de la planta · lupa del herbolario')+'<dl class="ac-facts">'+field('Hábitat',h.region)+field('Aspecto',h.description)+field('Preparación tradicional',h.preparation)+field('Uso referido',h.usage)+field('Límite',h.limits)+field('Precaución',h.risk)+'</dl>'+herbInstrument(h)+glossPage(p,'page');}
+ function herbPage(p){
+  const h=p.herb,s=studyOf(h);
+  const study=s?field('Parte de interés',s.organ)+field('Observación',s.season):'';
+  return '<div class="ac-herb-profile"><p>'+esc(h.description)+'</p></div>'+
+   '<dl class="ac-facts">'+field('Hábitat',h.region)+study+field('Preparación tradicional',h.preparation)+field('Uso referido',h.usage)+field('Límite',h.limits)+field('Precaución',h.risk)+'</dl>'+
+   herbInstrument(h)+(isSingle()?herbNav(p):'')+glossPage(p,'page');
+ }
  function diseasePage(p){const d=p.disease;return '<div class="ac-disease-seal">'+imageFigure(p.image,d.name+' · sello patológico','seal')+'</div>'+(specificStudies(d,['patient','signs'])||clinicalStudies(d,['anatomy']))+paragraphs([d.summary])+glossDisease(d,'disease');}
  function pathologyDeterioration(d,context){
   if(!d||d.id!=='fd')return '';
@@ -255,7 +320,7 @@
  function exposurePage(p){const d=p.disease;return imageFigure(p.image,'Emblema de expediente · '+d.name,'seal')+'<h3>Condición de exposición</h3>'+offrol(d.exposure)+'<h3>Inmunidad contemplada</h3>'+offrol(d.immunityText.replace(/, seg[uú]n el texto original\.?/i,'.'))+offrol('El resultado total se resuelve al cierre del tema, aplicando los modificadores correspondientes.')+'<div class="ac-table-scroll"><table class="ac-med-table"><caption>Registro mínimo de exposición</caption><tbody><tr><th scope="row">Tirada</th><td>1d100</td></tr><tr><th scope="row">Objetivo</th><td>Superar '+d.target+'</td></tr><tr><th scope="row">Exposiciones previas</th><td>+5 por cada exposición previa, dentro del cálculo orientativo</td></tr><tr><th scope="row">Inmunidad</th><td>Al menos '+d.immunity+' exposiciones</td></tr></tbody></table></div>'+glossDisease(d,'exposure');}
  function carePage(p){const d=p.disease,c=clinicalAssets.care,visual=c&&c.followup&&isClinicalAsset(c.followup.path)?c.followup.path:p.marginImage;return imageFigure(p.image,'Sello clínico de '+d.name,'seal')+specificStudies(d,['care'])+careInstruments(d)+insetFigure(visual,'Instrumentos y paños de asistencia')+'<h3>Protecciones contempladas</h3>'+offrol('Ouriler y Astarax modifican la tirada de exposición, pero no revierten contadores de secuela.')+'<dl class="ac-facts">'+field(rules.rules.potion,'+'+d.potion+' al cálculo de exposición')+field(rules.rules.spell,'+'+d.spell+' al cálculo de exposición')+'</dl><h3>En el lecho del enfermo</h3><p>Los sanadores registran los cambios del pulso, el sueño y el aspecto de la piel; cuidan los paños, las bebidas y el descanso mientras atienden las necesidades de cada paciente.</p><p>El facultativo conserva los cambios del enfermo en cada visita y sigue la evolución de sus secuelas.</p>'+offrol('La enfermedad presenta '+d.stages.length+' niveles de secuela y el desenlace mortal se alcanza en el contador '+d.deathAt+'.')+''+glossDisease(d,'care');}
  function attributesPage(p){const result=state.statReport;return insetFigure(p.image,'Estudio anatómico del corazón · ornamento')+offrol('Las penalizaciones se aplican al atributo efectivo y se redondean hacia arriba: con −25 %, un atributo de 40 equivale a 30 puntos efectivos y uno de 50 equivale a 38.')+'<div class="ac-form-grid"><label>Puntos base<input data-field="statBase" type="number" min="0" max="99999" step="1" value="'+state.statBase+'"></label><label>Penalización porcentual<input data-field="statPenalty" type="number" min="0" max="100" step="1" value="'+state.statPenalty+'"></label></div><button class="ac-calculate" type="button" data-action="calc-stat">Calcular atributo efectivo</button>'+(result===null?'':'<div class="ac-result" role="status"><strong>Atributo efectivo: '+fmt(result)+'</strong><span>El valor base no se modifica; el porcentaje se aplica al consultar el atributo.</span></div>')+glossGeneral('attributes');}
- function inside(p){switch(p.type){case 'cover':return cover(p);case 'contents':return tableOfContents();case 'interleaf':return interleaf(p);case 'race-figure':return anatomy(p);case 'race-notes':return raceNotes(p);case 'herb-plate':return herbPlate(p);case 'herb':return herbPage(p);case 'disease-table':return diseaseTable(p);case 'race-matrix':return raceMatrix(p);case 'clinical':return clinicalPage(p);case 'exposure':return exposurePage(p);case 'care':return carePage(p);case 'attributes':return attributesPage(p);case 'disease':return diseasePage(p);case 'calculate':return formPage(p);case 'stages':return stagesPage(p);case 'theory':return theoryPage(p);case 'faq':return '<h3>'+esc(p.faq.question)+'</h3>'+offrol(p.faq.answer)+glossPage(p,'faq');case 'territory':return paragraphs([p.territory.text])+glossPage(p,'section');case 'archive':case 'archive-plate':return archiveRace(p);default:return p.type==='essay'?loreAndRules(p):paragraphs(p.text);}}
+ function inside(p){switch(p.type){case 'cover':return cover(p);case 'contents':return tableOfContents();case 'interleaf':return interleaf(p);case 'race-figure':return anatomy(p);case 'race-notes':return raceNotes(p);case 'herb-index':return herbIndex();case 'herb-preface':return herbPreface(p);case 'herb-plate':return herbPlate(p);case 'herb':return herbPage(p);case 'disease-table':return diseaseTable(p);case 'race-matrix':return raceMatrix(p);case 'clinical':return clinicalPage(p);case 'exposure':return exposurePage(p);case 'care':return carePage(p);case 'attributes':return attributesPage(p);case 'disease':return diseasePage(p);case 'calculate':return formPage(p);case 'stages':return stagesPage(p);case 'theory':return theoryPage(p);case 'faq':return '<h3>'+esc(p.faq.question)+'</h3>'+offrol(p.faq.answer)+glossPage(p,'faq');case 'territory':return paragraphs([p.territory.text])+glossPage(p,'section');case 'archive':case 'archive-plate':return archiveRace(p);default:return p.type==='essay'?loreAndRules(p):paragraphs(p.text);}}
  function leaf(index){
   const p=state.pages[index];if(!p)return '<div class="ac-leaf ac-leaf--blank" aria-hidden="true"></div>';
   const theme=p.race&&p.race.id||p.theme||'general',asset=themeAssets[theme],decor=themeDecor[theme],chapter=SECTION_ART[p.section]||SECTION_ART.guarda;
@@ -265,6 +330,11 @@
   if(decor)themedStyle+='--ac-race-ornament:url(&quot;'+esc(decor.ornament)+'&quot;);--ac-race-divider:url(&quot;'+esc(decor.divider)+'&quot;);--ac-race-accent:'+esc(decor.accent)+';';
   return '<section class="ac-leaf" data-section="'+esc(p.section)+'" data-layout="'+esc(p.type)+'" data-theme="'+esc(theme)+'"'+(asset?' data-art-ready="1"':'')+' style="'+themedStyle+'" aria-label="Folio '+p.number+' · '+esc(p.title)+'"><div class="ac-leaf__frame"><div class="ac-folio-corner" aria-hidden="true">'+img(chapter.icon,'')+'</div><header class="ac-leaf__heading">'+label(SECTION_NAMES[p.section]+' · '+p.number)+'<h2>'+esc(p.title)+'</h2>'+(p.subtitle?'<p class="ac-subtitle">'+esc(p.subtitle)+'</p>':'')+'</header><div class="ac-leaf__body">'+inside(p)+'</div><footer class="ac-leaf__foot"><span>'+esc(p.voice||'Archivo del facultativo')+'</span><span>✥ '+p.number+' ✥</span></footer></div></section>';
  }
+ function searchTerms(p){
+  const h=p.herb,s=h&&studyOf(h);
+  return [p.title,p.section,p.subtitle,h&&h.region,s&&s.organ,s&&s.name].filter(Boolean).join(' ');
+ }
+ function normalized(text){return text.toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
  function drawer(){
   if(!state.drawer)return '';
   const p=state.pages[visibleFirst()]||state.pages[0];
@@ -273,7 +343,7 @@
    return '<aside id="ac-compass-panel" class="ac-drawer ac-drawer--notes is-open" aria-label="Notas del facultativo"><div class="ac-drawer__head"><h2>Notas del facultativo</h2><button type="button" data-action="notes" aria-label="Cerrar anotaciones">'+img('assets/codex/botones/gotico/boton_cerrar_gotico_01.webp','')+'</button></div>'+img('assets/codex/separadores/pluma_dorada_01.webp','')+'<h3>'+esc(p.title)+'</h3>'+(glossPage(p,glossType)||'<p>No se conserva una apostilla independiente para este folio.</p>')+'<button type="button" class="ac-drawer__return" data-action="compass">Consultar el índice</button></aside>';
   }
   const busts=[['Humanos','assets/medicina/atlas-v01/03_figuras_tinta_transparente/humanos/corazon.webp','humanos'],['Elfos','assets/codex/separadores/flor_lirio_01.webp','elfos'],['Enanos','assets/codex/separadores/craneo_astrolabio_01.webp','enanos'],['Pestilencias','assets/pestilencias/emblema-fiebre-driadem.webp','pestilencias']];
-  return '<aside id="ac-compass-panel" class="ac-drawer is-open" aria-label="Brújula Arcana"><div class="ac-drawer__head"><h2>Brújula Arcana</h2><button type="button" data-action="compass" aria-label="Cerrar brújula">'+img('assets/codex/botones/gotico/boton_cerrar_gotico_01.webp','')+'</button></div><p>Índice, ilustraciones y notas del compilador.</p><div class="ac-busts">'+busts.map(([name,pic,id])=>{const k=state.pages.findIndex(p=>p.race&&p.race.id===id||id==='pestilencias'&&p.section==='pestilencias');return '<button type="button" data-jump="'+k+'" aria-label="Abrir '+esc(name)+'">'+img(pic,name)+'<span>'+esc(name)+'</span></button>';}).join('')+'</div><label class="ac-search">Buscar entre folios<input data-search type="search" placeholder="Raza, planta, enfermedad…" autocomplete="off"></label><div class="ac-drawer__links">'+state.sections.map(s=>'<button type="button" data-jump="'+s.page+'" data-search-label="'+esc(s.title.toLowerCase())+'"><strong>'+esc(s.title)+'</strong><span>'+String(s.page+1).padStart(2,'0')+'</span></button>').join('')+'</div><details class="ac-drawer__full-index"><summary>Todos los folios ('+state.pages.length+')</summary><div class="ac-drawer__links">'+state.pages.map((p,i)=>'<button type="button" data-jump="'+i+'" data-search-label="'+esc((p.title+' '+p.section+' '+(p.subtitle||'')).toLowerCase())+'"><span>'+esc(p.title)+'</span><em>'+p.number+'</em></button>').join('')+'</div></details></aside>';
+  return '<aside id="ac-compass-panel" class="ac-drawer is-open" aria-label="Brújula Arcana"><div class="ac-drawer__head"><h2>Brújula Arcana</h2><button type="button" data-action="compass" aria-label="Cerrar brújula">'+img('assets/codex/botones/gotico/boton_cerrar_gotico_01.webp','')+'</button></div><p>Índice, ilustraciones y notas del compilador.</p><div class="ac-busts">'+busts.map(([name,pic,id])=>{const k=state.pages.findIndex(p=>p.race&&p.race.id===id||id==='pestilencias'&&p.section==='pestilencias');return '<button type="button" data-jump="'+k+'" aria-label="Abrir '+esc(name)+'">'+img(pic,name)+'<span>'+esc(name)+'</span></button>';}).join('')+'</div><label class="ac-search">Buscar entre folios<input data-search type="search" placeholder="Raza, planta, enfermedad…" autocomplete="off"></label><div class="ac-drawer__links">'+state.sections.map(s=>'<button type="button" data-jump="'+s.page+'" data-search-label="'+esc(s.title.toLowerCase())+'"><strong>'+esc(s.title)+'</strong><span>'+String(s.page+1).padStart(2,'0')+'</span></button>').join('')+'</div><details class="ac-drawer__full-index"><summary>Todos los folios ('+state.pages.length+')</summary><div class="ac-drawer__links">'+state.pages.map((p,i)=>'<button type="button" data-jump="'+i+'" data-search-label="'+esc(searchTerms(p))+'"><span>'+esc(p.title)+'</span><em>'+p.number+'</em></button>').join('')+'</div></details></aside>';
  }
  function renderCover(){
   const cover=themeAssets.cubierta;
@@ -293,7 +363,14 @@
  function navigate(i){
  const value=Math.max(-1,Math.min(state.pages.length-1,Number(i)||0));if(turning||value===state.current)return;
  const start=visibleFirst(),direction=value>state.current?'next':'prev';
- const commit=()=>{state.current=value;state.drawer=false;state.report=null;render();const box=root.querySelector('.ac-volume');if(box&&box.scrollIntoView)box.scrollIntoView({behavior:'auto',block:'start'});};
+ const commit=()=>{state.current=value;state.drawer=false;state.report=null;
+  if(root.hasAttribute('data-standalone')&&window.history&&window.history.replaceState){
+   const loc=new URL(window.location.href),current=state.pages[value];
+   if(current&&current.herb)loc.searchParams.set('hierba',current.herb.id);
+   else loc.searchParams.delete('hierba');
+   if(loc.href!==window.location.href&&/^https?:$/.test(loc.protocol))window.history.replaceState(window.history.state,'',loc.href);
+  }
+  render();const box=root.querySelector('.ac-volume');if(box&&box.scrollIntoView)box.scrollIntoView({behavior:'auto',block:'start'});};
  const spread=root.querySelector('.ac-spread'),reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
  if(value<0||!spread||reduce||Math.abs(value-start)>(isSingle()?1:2)||typeof document.createElement!=='function'){commit();return;}
  const leaves=spread.querySelectorAll('.ac-leaf'),outgoing=direction==='next'?(leaves[1]||leaves[0]):leaves[0];
@@ -308,11 +385,20 @@
   switch(a.dataset.action){case 'open-book':{if(turning)return;const cover=root.querySelector('.ac-book-cover'),reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(!cover||reduced){navigate(0);return;}turning=true;cover.classList.add('is-opening');let done=false;const next=()=>{if(done)return;done=true;turning=false;navigate(0);};cover.addEventListener('animationend',next,{once:true});setTimeout(next,920);return;}case 'close-book':navigate(-1);return;case 'index':navigate(0);return;case 'tools':{const k=state.pages.findIndex(x=>x.type==='calculate');if(k>=0)navigate(k);return;}case 'notes':{state.drawer=state.drawerMode!=='notes'||!state.drawer;state.drawerMode='notes';render();return;}case 'compass':state.drawer=state.drawerMode!=='index'||!state.drawer;state.drawerMode='index';render();if(state.drawer){const b=root.querySelector('.ac-search input');if(b)b.focus();}return;case 'prev':navigate(visibleFirst()-(isSingle()?1:2));return;case 'next':navigate(visibleFirst()+(isSingle()?1:2));return;case 'calc-stat':{state.statReport=Math.ceil(state.statBase*(1-state.statPenalty/100));render();return;}case 'calculate':{const p=currentDisease();if(!p)return;const r=calc(p.disease);state.report={disease:p.disease.id,value:r};render();const n=root.querySelector('.ac-result');if(n&&n.scrollIntoView)n.scrollIntoView({behavior:'auto',block:'nearest'});return;}}
  });
  root.addEventListener('change',ev=>{const f=ev.target.closest('[data-field]');if(!f)return;const name=f.dataset.field;if(name==='vit')state.vit=Math.max(0,Math.min(9999,Math.trunc(Number(f.value)||0)));if(name==='race'&&rules.races.some(x=>x.id===f.value))state.race=f.value;if(name==='prior')state.prior=Math.max(0,Math.min(4,Math.trunc(Number(f.value)||0)));if(name==='potion'||name==='spell')state[name]=f.checked;if(name==='statBase')state.statBase=Math.max(0,Math.min(99999,Math.trunc(Number(f.value)||0)));if(name==='statPenalty')state.statPenalty=Math.max(0,Math.min(100,Math.trunc(Number(f.value)||0)));state.statReport=null;state.report=null;const result=root.querySelector('.ac-result');if(result)result.textContent='Datos modificados. Realiza de nuevo el cálculo.';});
- root.addEventListener('input',ev=>{if(!ev.target.matches('[data-search]'))return;const term=ev.target.value.trim().toLocaleLowerCase('es');root.querySelectorAll('[data-search-label]').forEach(el=>{el.hidden=!!term&&!el.dataset.searchLabel.toLocaleLowerCase('es').includes(term);});const full=root.querySelector('.ac-drawer__full-index');if(full&&term)full.open=true;});
+ root.addEventListener('input',ev=>{if(!ev.target.matches('[data-search]'))return;const term=normalized(ev.target.value.trim());root.querySelectorAll('[data-search-label]').forEach(el=>{el.hidden=!!term&&!normalized(el.dataset.searchLabel).includes(term);});const full=root.querySelector('.ac-drawer__full-index');if(full&&term)full.open=true;});
  root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&state.drawer){state.drawer=false;render();const b=root.querySelector('.ac-compass');if(b)b.focus();return;}if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;if(ev.target.closest('input,textarea,select,summary,[contenteditable="true"]'))return;if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();navigate(visibleFirst()+(ev.key==='ArrowRight'?1:-1)*(isSingle()?1:2));}});
  let oldSingle=null;function resized(){if(!state.loaded)return;const now=isSingle();if(oldSingle!==now){oldSingle=now;render();}};
  if(window.addEventListener)window.addEventListener('resize',resized);
- function load(){root.innerHTML='<div class="ac-wait" role="status">Abriendo los pliegos del tratado…</div>';Promise.all([fetch(DATA,{mode:'cors',credentials:'omit'}),fetch(DISEASE,{mode:'cors',credentials:'omit'})]).then(async rr=>{for(const r of rr)if(!r.ok)throw Error('HTTP '+r.status);return Promise.all(rr.map(r=>r.json()));}).then(([h,r])=>{if(h.schema!=='aeternalis-codice-salud-v1'||r.schema!=='aeternalis-pestilencias-v1'||h.races.length!==8||r.diseases.length!==3)throw Error('Versiones de datos incompatibles');handbook=h;rules=r;buildPages();state.loaded=true;oldSingle=isSingle();render();window.AeternalisCodiceSalud={version:'3.7.0',getState:()=>({page:state.current+1,total:state.pages.length,open:state.drawer}),openPage:(i)=>navigate(Number(i)-1),openDisease:(id)=>{const at=state.pages.findIndex(x=>x.disease&&x.disease.id===id);if(at>=0)navigate(at);},openHerb:(i)=>{const at=state.pages.findIndex(x=>x.herb&&(x.herb.name===i||x.herb.name.includes(i)));if(at>=0)navigate(at);}};}).catch(err=>{root.dataset.acsBoot='error';root.innerHTML='<div class="ac-error" role="alert"><h2>No se pudo abrir el Códice</h2><p>'+esc(err.message)+'</p><button type="button" data-action="retry">Reintentar</button></div>';console.error('[Aeternalis/CodiceSalud]',err);});}
+ if(window.ResizeObserver)new ResizeObserver(resized).observe(root);
+ function herbPosition(id){
+  const term=normalized(String(id||'').trim());
+  if(!term)return -1;
+  return state.pages.findIndex(p=>p.type==='herb-plate'&&(p.herb.id===term||normalized(p.herb.name).includes(term)));
+ }
+ function load(){root.innerHTML='<div class="ac-wait" role="status">Abriendo los pliegos del tratado…</div>';Promise.all([fetch(DATA,{mode:'cors',credentials:'omit'}),fetch(DISEASE,{mode:'cors',credentials:'omit'})]).then(async rr=>{for(const r of rr)if(!r.ok)throw Error('HTTP '+r.status);return Promise.all(rr.map(r=>r.json()));}).then(([h,r])=>{if(h.schema!=='aeternalis-codice-salud-v1'||r.schema!=='aeternalis-pestilencias-v1'||h.races.length!==8||r.diseases.length!==3)throw Error('Versiones de datos incompatibles');handbook=h;rules=r;buildPages();
+ const requested=new URLSearchParams(window.location.search).get('hierba');
+ if(requested&&/^h-\d{2}$/.test(requested))state.current=herbPosition(requested);
+ state.loaded=true;oldSingle=isSingle();render();window.AeternalisCodiceSalud={version:'3.8.0',getState:()=>({page:state.current+1,total:state.pages.length,open:state.drawer}),openPage:(i)=>navigate(Number(i)-1),openDisease:(id)=>{const at=state.pages.findIndex(x=>x.disease&&x.disease.id===id);if(at>=0)navigate(at);},openHerb:(i)=>{const at=herbPosition(i);if(at>=0)navigate(at);}};}).catch(err=>{root.dataset.acsBoot='error';root.innerHTML='<div class="ac-error" role="alert"><h2>No se pudo abrir el Códice</h2><p>'+esc(err.message)+'</p><button type="button" data-action="retry">Reintentar</button></div>';console.error('[Aeternalis/CodiceSalud]',err);});}
  fetch(GLOSSES_DATA,{mode:'cors',credentials:'omit',cache:'no-cache'}).then(r=>r.ok?r.json():null).then(index=>{
   if(!index||index.schema!=='aeternalis-codice-glosas-v1'||!index.sections||!index.races||!index.herbs||!index.diseases||!index.general)return;
   apostillas=index;
@@ -359,8 +445,8 @@
  fetch(CLINICAL_DATA,{mode:'cors',credentials:'omit',cache:'no-cache'}).then(r=>r.ok?r.json():null).then(index=>{
   if(!index||index.schema!=='aeternalis-codice-salud-iconografia-v1'||!index.herbs||!index.diseases)return;
   for(const [id,item] of Object.entries(index.herbs)){
-   if(!/^h-\d{2}$/.test(id)||!item||!isClinicalAsset(item.instrument))continue;
-   clinicalAssets.herbs[id]={instrument:item.instrument};
+   if(!/^h-\d{2}$/.test(id)||!item||!isBoticaArt(item.instrument))continue;
+   clinicalAssets.herbs[id]={instrument:item.instrument,instrumentLabel:item.instrumentLabel};
   }
   for(const id of ['fd','com','sn']){
    const p=index.diseases[id];if(!p)continue;

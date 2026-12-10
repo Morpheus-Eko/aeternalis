@@ -1,6 +1,6 @@
 {
   "schema": "aeternalis-bestiario-v3",
-  "revision": "2026-12-10-portadas-claras-v54",
+  "revision": "2026-12-10-estanteria-herbario-v55",
   "totalCreatures": 330,
   "totalVolumes": 21,
   "visualAssets": "data/bestiario/assets.json",
@@ -414,6 +414,13 @@
     "creatures": 20,
     "status": "avistamientos-no-confirmados",
     "viewer": "bestiario-suplemento-preview.html"
+  },
+  "herbarium": {
+    "title": "Herbario de Aeternalis",
+    "cover": "assets/decoracion/libros/dec-003-libro-arbol-medallon-turquesa.webp",
+    "viewer": "herbario.html",
+    "studies": 51,
+    "medicinal": 16
   },
   "mounts": {
     "title": "Libro de Monturas",

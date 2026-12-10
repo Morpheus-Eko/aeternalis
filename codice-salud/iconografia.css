@@ -32,3 +32,11 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d0a9
 .gabinete__footer{border-top:1px solid #9b76544f;text-align:center;margin-top:35px;padding-top:20px;color:#b29d81;font-size:13px;line-height:1.6}
 @media(max-width:1150px){.gabinete__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:670px){.gabinete__grid{grid-template-columns:minmax(0,1fr)}.gabinete__filters button{flex:1 1 100%}.gabinete__plates img{height:150px}.gabinete__card{padding:14px}}
+.gabinete__plates .gabinete__color img{filter:none;mix-blend-mode:normal}
+.gabinete__card--herb .gabinete__plates figure:first-child{border:1px solid #786441;background:#1b332c}
+.gabinete__card--herb .gabinete__plates figure:first-child figcaption{color:#f8e7bf}
+.gabinete__links{display:flex;flex-wrap:wrap;gap:9px 22px;padding:9px 0 3px;border-top:1px solid #8b704b8c}
+.gabinete__links a{color:#183e32;text-underline-offset:4px;line-height:1.5;font-weight:600}
+.gabinete__links a:hover{text-decoration-thickness:2px}
+.gabinete__herb-plate{display:block;max-width:340px;margin:0 auto 17px;border:1px solid #6f5935;padding:6px;background:#234e42;outline:1px solid #dfc48e;outline-offset:-4px}
+.gabinete__herb-plate svg{display:block;width:100%;height:auto;overflow:hidden}

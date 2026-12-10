@@ -8,7 +8,7 @@
   'use strict';
   if(window.AeternalisMaestro && window.AeternalisMaestro.version)return;
   var BASE='https://morpheus-eko.github.io/aeternalis/';
-  var RELEASE='1.10.14';
+  var RELEASE='1.11.0';
   var CONFIG_URL=BASE+'data/sistemas/maestro.json';
   var modules=Object.create(null);
   var statuses=Object.create(null);
@@ -95,7 +95,7 @@
   modules.atlas={
     root:'#aeternalis-atlas',
     guard:function(){return !!window.__AETERNALIS_EXTERNAL_LOADING__||!!window.__AE_ATLAS_LEAFLET_DEBUG__||!!doc.querySelector('#aeternalis-atlas[data-ae-leaf-ready="1"]');},
-    start:function(){return js('foroactivo/SUPERMAPA_CARGADOR_PARA_FOROACTIVO.js','ae-master-atlas-loader','1.1.1');}
+    start:function(){return js('foroactivo/SUPERMAPA_CARGADOR_PARA_FOROACTIVO.js','ae-master-atlas-loader','1.2.0');}
   };
   modules.cuadernos={
     root:'#ae-cuadernos',
@@ -109,7 +109,7 @@
   modules.cuadernosEnlaces={
     root:'#aeb-bestiary, #ae-codice-salud, #ae-folio-registro, #ae-biblioteca-app, #aet-biblioteca',
     guard:function(){return !!window.AeternalisCuadernosEnlaces;},
-    start:function(){return js('js/explorador/enlaces.js','ae-cuadernos-enlaces-js','54');}
+    start:function(){return js('js/explorador/enlaces.js','ae-cuadernos-enlaces-js','55');}
   };
   modules.bestiario={
     root:'#aeb-bestiary',
@@ -136,8 +136,8 @@
     root:'#ae-biblioteca-app',
     guard:function(){var r=doc.getElementById('ae-biblioteca-app');return !!(r && r.dataset.aetBibliotecaBoot);},
     start:function(){
-      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v1414',
-        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v1414','1.4.14')
+      return withStyles('biblioteca/css/biblioteca.css','ae-biblioteca-css-v150',
+        'biblioteca/loader-foroactivo.js','ae-biblioteca-loader-v150','1.5.0')
         .then(function(){
           return new Promise(function(resolve,reject){
             var started=Date.now();
@@ -158,7 +158,7 @@
   modules.salud={
     root:'#ae-codice-salud',
     guard:function(){var r=doc.getElementById('ae-codice-salud');return !!window.AeternalisCodiceSalud||!!(r&&r.dataset.acsBoot);},
-    start:function(){return withStyles('css/codice-salud.css','ae-codice-salud-css-v37','js/codice-salud/visor.js','ae-codice-salud-js-v37','3.7.0');}
+    start:function(){return withStyles('css/codice-salud.css','ae-codice-salud-css-v38','js/codice-salud/visor.js','ae-codice-salud-js-v38','3.8.0');}
   };
   // Normativa: se activa únicamente en el contenedor del post de reglas.
   // Medallero: catálogo de 90 distinciones, renderizado solo con #ae-medallero-app.

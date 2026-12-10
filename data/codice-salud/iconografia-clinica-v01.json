@@ -1,11 +1,11 @@
 {
   "schema": "aeternalis-codice-salud-iconografia-v1",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "estudio_editorial_no_canon",
   "note": "Índice de grabados existentes para el tomo. Ninguna ilustración acredita por sí misma anatomía, morfología botánica, manifestación patológica, causa o eficacia clínica canónicas; los assets no modifican el reglamento.",
   "assetPolicy": {
     "texts": "texto HTML con tipografía heredada de Foroactivo",
-    "assets": "grabados WebP ya publicados",
+    "assets": "Grabados de archivo y objetos del catálogo decorativo. Las láminas comparativas se registran en el compendio.",
     "transparency": "selección conservadora; tinta solo cuando se encuentra en catálogo",
     "visibility": "carga diferida por folio",
     "officialRules": "data/pestilencias/enfermedades.json"
@@ -15,161 +15,177 @@
       "name": "Llantén de bruma · Folium nebularis",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f06_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/llanten_de_bruma_provisional/f07_hojas.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f06_utensilios.webp",
+      "instrument": "assets/explorador/objetos/exp-021.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Vidrio verde y hojas de filigrana"
     },
     "h-02": {
       "name": "Campanilla de agua · Tincta rivularis",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_flor_frontal.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_utensilios.webp",
+      "instrument": "assets/explorador/objetos/exp-001.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Volumen abierto del encuadernador"
     },
     "h-03": {
       "name": "Hoja de tres inviernos · Viridia triquetra",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f02_hoja_haz.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f02_hoja_enves.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_mortero.webp",
+      "instrument": "assets/explorador/objetos/exp-016.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": false
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Libro de cuentas y copa de la posada"
     },
     "h-04": {
       "name": "Barba de pozo · Musculus putei",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f10_inflorescencia.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f10_corte_tallo.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f10_mortero.webp",
+      "instrument": "assets/explorador/objetos/exp-023.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Frasco de la aguadora"
     },
     "h-05": {
       "name": "Flor del vaho azul",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f08_flor_frontal.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-003.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Mapa y brújulas de montaña"
     },
     "h-06": {
       "name": "Raicilla de escarcha",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/raicilla_de_escarcha_provisional/f11_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/raicilla_de_escarcha_provisional/f11_raiz_corte.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/raicilla_de_escarcha_provisional/f11_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-020.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Vidrio con motivos de escarcha"
     },
     "h-07": {
       "name": "Alga de farol",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_paisaje_ribera.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_hoja.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_mortero.webp",
+      "instrument": "assets/explorador/objetos/exp-002.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Carta de navegación"
     },
     "h-08": {
       "name": "Pétalo de zafiro tardío",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f04_flor_frontal.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_mortero_y_frasco.webp",
+      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_mortero_y_frasco.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Cuenco y frasco de las terrazas"
     },
     "h-09": {
       "name": "Resina de lianas quietas",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_raiz_suelta.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-004.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Sello y lacre del taller"
     },
     "h-10": {
       "name": "Helecho de gota roja",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_hoja_enves.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/enredadera_carmesi_no_canon/f13_paisaje_selva.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/enredadera_carmesi_no_canon/f13_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-017.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Bitácora de la expedición"
     },
     "h-11": {
       "name": "Candelaria de veta",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_raiz_rodajas.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_hoja_haz.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-022.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Frasco del botiquín de la galería"
     },
     "h-12": {
       "name": "Brezo de trébol negro",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_flor_frontal.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_hoja_enves.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f08_mortero_y_frasco.webp",
+      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f05_mortero_y_frasco.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Mortero de los herboristas"
     },
     "h-13": {
       "name": "Yerba del sendero bajo",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f07_planta_completa.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/llanten_de_bruma_provisional/f07_hojas.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/llanten_de_bruma_provisional/f07_mortero_de_piedra.webp",
+      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_mortero_y_frasco.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Mesa de la cocina comunal"
     },
     "h-14": {
       "name": "Corteza de luz oblicua",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_corte_tallo.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_hoja_enves.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f04_mortero_y_frasco.webp",
+      "instrument": "assets/explorador/objetos/exp-025.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Árbol de vidrio del caminante"
     },
     "h-15": {
       "name": "Sal de junco negro",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_paisaje_ribera.webp",
       "detail": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_tallo_floral.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f03_utensilios.webp",
+      "instrument": "assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": true
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Mesa de cartas de la marisma"
     },
     "h-16": {
       "name": "Avena de hierro",
       "principal": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f02_semillas.webp",
       "detail": "assets/medicina/herbario-v01/03_figuras_tinta_transparente/violetas_de_estudio/f02_planta_completa.webp",
-      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/campanilla_de_agua_provisional/f09_mortero.webp",
+      "instrument": "assets/medicina/herbario-v01/02_figuras_pergamino/violetas_de_estudio/f12_mortero_y_frasco.webp",
       "source": "lámina botánica de estudio",
       "status": "ilustración no identificativa; especie pendiente de validación",
-      "instrumentStatus": "útil de botica ilustrativo; la herramienta no acredita la preparación particular",
-      "sourceMatch": false
+      "instrumentStatus": "Objeto ilustrativo de la escena de campo",
+      "sourceMatch": false,
+      "instrumentLabel": "Saquillo de muestras del molino"
     }
   },
   "diseases": {

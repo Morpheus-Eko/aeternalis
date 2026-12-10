@@ -1,4 +1,4 @@
-// Integración de las láminas aportadas: una ficha por criatura, nueve libros.
+// Integración de las láminas aportadas: una ficha por criatura, diez libros.
 // Ejecutar desde la raíz: node tests/bestiario-avistamientos-v51.test.mjs
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
@@ -20,8 +20,8 @@ assert.equal(byId.size,all.length,'IDs únicos entre tomos y suplemento');
 assert.equal(archive.schema,'aeternalis-bestiario-suplemento-v2');
 assert.equal(archive.creatures.length,archive.totalCreatures);
 assert.equal(archive.totalCreatures,manifest.supplement.creatures);
-assert.equal(Object.keys(manifest.regions).length+Number(!!manifest.supplement)+Number(!!manifest.mounts),9);
-for(const book of [manifest.supplement,manifest.mounts]){
+assert.equal(Object.keys(manifest.regions).length+Number(!!manifest.supplement)+Number(!!manifest.mounts)+Number(!!manifest.herbarium),10);
+for(const book of [manifest.supplement,manifest.mounts,manifest.herbarium]){
   assert.ok(existsSync(path.join(root,book.cover)),book.cover);
   assert.ok(existsSync(path.join(root,book.viewer)),book.viewer);
 }
@@ -101,8 +101,9 @@ const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;
 const context=vm.createContext({BESTIARY_CONFIG:manifest,REGION:manifest.regions,REGION_KEYS:Object.keys(manifest.regions),totalRegion:key=>manifest.regions[key].creatures,escapeHtml,cdnPath:p=>p,assetTag:(p,cls,alt)=>'<img class="'+cls+'" src="'+escapeHtml(p)+'" alt="'+escapeHtml(alt)+'">'});
 vm.runInContext(extract(motor,'renderShelf'),context);
 const shelf=vm.runInContext('renderShelf()',context);
-assert.equal((shelf.match(/class="aeb-region-card/g)||[]).length,9);
+assert.equal((shelf.match(/class="aeb-region-card/g)||[]).length,10);
 assert.ok(shelf.indexOf('aeb-supplement-card')<shelf.indexOf('aeb-mounts-card'),'Monturas es el noveno libro');
+assert.ok(shelf.indexOf('aeb-herbarium-card')>shelf.indexOf('aeb-mounts-card')&&shelf.includes(manifest.herbarium.viewer));
 assert.ok(shelf.includes(manifest.supplement.viewer)&&shelf.includes(manifest.mounts.viewer));
 
-console.log(JSON.stringify({ok:true,books:9,regionalCreatures:regional.length,archiveDossiers:archive.totalCreatures,mounts:mounts.length,originals:reference.originalCount,individualViews:panels,newRegionalSpecies:regionalIds.size,matchedDossiers:supplementIds.size},null,2));
+console.log(JSON.stringify({ok:true,books:10,regionalCreatures:regional.length,archiveDossiers:archive.totalCreatures,mounts:mounts.length,originals:reference.originalCount,individualViews:panels,newRegionalSpecies:regionalIds.size,matchedDossiers:supplementIds.size},null,2));

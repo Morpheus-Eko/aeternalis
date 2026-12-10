@@ -1169,3 +1169,211 @@ body.ae-map-dialog-open { overflow:hidden !important; }
 @media(max-width:650px){
   #aeternalis-atlas .ae-atlas__civic-panel:is([id$="-panel-ordinances"],[id$="-panel-institutions"],[id$="-panel-customs"],[id$="-panel-local-chronicles"],[id$="-panel-strategic"]) .ae-atlas__strategic-row{padding:17px 15px}
 }
+
+/* V55 · Ciudades del Atlas. Reproducciones a escala de originales y vistas del archivo. */
+#aeternalis-atlas .ae-seal {
+  display:flex; align-items:center; justify-content:center; flex:none;
+  width:var(--seal-size,32px); height:var(--seal-size,32px); pointer-events:none;
+}
+#aeternalis-atlas .ae-seal>span {
+  display:block; position:relative; overflow:hidden; border-radius:4px;
+}
+#aeternalis-atlas .ae-seal>span>img {
+  position:absolute; display:block; max-width:none!important; max-height:none!important;
+  margin:0; border:0; padding:0; box-shadow:none; object-fit:fill; pointer-events:none;
+}
+#aeternalis-atlas .ae-seal--tip { --seal-size:51px }
+#aeternalis-atlas .ae-seal--pin { --seal-size:25px; display:none }
+#aeternalis-atlas .ae-city-detail .ae-leaf-pin-label:has(.ae-seal) {
+  display:inline-flex; align-items:center; gap:5px; padding:2px 6px 2px 2px;
+  color:#ffefd6; border-color:var(--ae-city-ink); background:#151315f5;
+}
+#aeternalis-atlas .ae-city-detail .ae-seal--pin { display:flex }
+#aeternalis-atlas .leaflet-tooltip.ae-city-tooltip {
+  padding:0; color:#fdeccd; background:#1c1a1a; border:1px solid #a6875a;
+  box-shadow:0 8px 20px #0d0b0b90; border-radius:5px; pointer-events:none;
+}
+#aeternalis-atlas .leaflet-tooltip-top.ae-city-tooltip::before { border-top-color:#a6875a }
+#aeternalis-atlas .ae-city-tip {
+  display:flex; align-items:center; gap:9px; max-width:260px; padding:7px 12px 7px 8px;
+  font:17px/1.12 Georgia,serif; white-space:normal;
+}
+#aeternalis-atlas .ae-city-tip small { display:block; margin-top:4px; color:var(--ae-city-ink); font:11px/1.3 system-ui,sans-serif }
+#aeternalis-atlas .ae-atlas__place-link { align-items:center; gap:9px; min-width:0; text-align:left }
+#aeternalis-atlas .ae-atlas__place-link>span:last-child,
+#aeternalis-atlas .ae-atlas__results button small { margin-left:auto }
+#aeternalis-atlas .ae-atlas__place-link>span,
+#aeternalis-atlas .ae-atlas__results button>span { overflow-wrap:anywhere }
+
+/* Tablilla ilustrada y díptico. El mapa de referencia y la panorámica conservan sus leyendas. */
+#aeternalis-atlas .ae-city-art .ae-atlas__modal-article { padding-top:22px }
+#aeternalis-atlas .ae-city-links {
+  display:flex; gap:7px 18px; align-items:center; flex-wrap:wrap; margin:0 46px 12px 0;
+}
+#aeternalis-atlas .ae-city-links button {
+  min-height:36px; padding:0; background:none; border:0; font:600 12px/1.4 system-ui,sans-serif;
+  color:var(--ae-city-ink); cursor:pointer; text-underline-offset:4px;
+}
+#aeternalis-atlas .ae-city-links button:hover { color:#fff1d9; text-decoration:underline }
+#aeternalis-atlas .ae-city-art .ae-city-title {
+  isolation:isolate; position:relative; overflow:hidden; padding:clamp(16px,2vw,28px);
+  border:1px solid #a78d69; border-radius:4px;
+  background:#191718; box-shadow:0 10px 28px #0806065c;
+}
+#aeternalis-atlas .ae-city-title>.ae-city-plate {
+  display:block; position:absolute; inset:0; z-index:-2; width:100%; height:100%;
+  object-fit:cover; object-position:50% 44%; margin:0; border:0;
+}
+#aeternalis-atlas .ae-city-art .ae-city-title::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(100deg,#121112f7 0%,#141215cb 30%,#0d101338 74%,#0a0b0ee0),
+    linear-gradient(0deg,#111013b8,transparent 65%,#11101360);
+  outline:1px solid #efd8a854; outline-offset:-7px;
+}
+#aeternalis-atlas .ae-city-title .ae-atlas__eyebrow {
+  color:var(--ae-city-ink); letter-spacing:.11em; font-size:10px; text-shadow:0 1px 4px #000;
+}
+#aeternalis-atlas .ae-city-title .ae-atlas__eyebrow svg { flex-shrink:0 }
+#aeternalis-atlas .ae-city-title .ae-atlas__city-heading { margin-top:9px; gap:15px }
+#aeternalis-atlas .ae-city-title .ae-atlas__city-heading__identity h2 {
+  color:#fff2d9; font-size:clamp(28px,3.25vw,52px); text-shadow:0 2px 7px #000;
+}
+#aeternalis-atlas .ae-city-title .ae-atlas__city-subtitle {
+  color:#f4e2c7; font:italic 16px/1.5 Georgia,serif; text-align:left; text-shadow:0 1px 3px #000;
+}
+#aeternalis-atlas .ae-city-emblem {
+  --seal-size:clamp(92px,9vw,142px); flex:none; display:flex; flex-direction:column;
+  align-items:center; gap:6px; color:var(--ae-city-ink); cursor:pointer;
+  margin:0; padding:6px; border:1px solid currentColor; border-radius:4px; background:#121114e6;
+  box-shadow:inset 0 0 14px #c69b5d20,0 5px 19px #080707aa;
+}
+#aeternalis-atlas .ae-city-emblem>span:last-child {
+  font:600 10px/1.25 system-ui,sans-serif; text-transform:uppercase; letter-spacing:.12em;
+}
+#aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs button[aria-selected="true"] {
+  border-color:var(--ae-city-ink);
+  background:#39312e; color:#fff2db; box-shadow:inset 0 -2px var(--ae-city-ink);
+}
+#aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs button { min-height:39px; border-radius:4px }
+#aeternalis-atlas .ae-city-art .ae-atlas__fact dt,
+#aeternalis-atlas .ae-city-art .ae-atlas__civic-panel>h3:first-child { color:var(--ae-city-ink) }
+#aeternalis-atlas .ae-city-folio>p {
+  text-align:left; font:italic 18px/1.55 Georgia,serif; color:#efe4cf;
+  border-left:2px solid var(--ae-city-ink); padding-left:16px; margin:16px 0 20px;
+}
+#aeternalis-atlas .ae-city-diptych { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px }
+#aeternalis-atlas .ae-city-diptych a {
+  --seal-size:min(18vw,245px); display:flex; flex-direction:column; gap:12px; align-items:center;
+  background:radial-gradient(ellipse at 50% 40%,#352e29,#18171a 76%);
+  border:1px solid #dcc19761; border-radius:4px; padding:17px 12px;
+  text-align:center; color:#f6e3c1; font:17px/1.36 Georgia,serif; text-decoration:none;
+}
+#aeternalis-atlas .ae-city-diptych a>img {
+  width:100%; height:var(--seal-size); object-fit:contain; display:block;
+}
+#aeternalis-atlas .ae-city-diptych a>span:last-child {
+  margin-top:auto; color:var(--ae-city-ink); font:600 12px/1.4 system-ui,sans-serif;
+}
+#aeternalis-atlas .ae-city-diptych a>small,
+#aeternalis-atlas #ae-city-cards small {
+  color:var(--ae-city-ink); font:600 10px/1.45 system-ui,sans-serif; text-transform:uppercase; letter-spacing:.1em;
+}
+#aeternalis-atlas .ae-city-diptych a:hover,
+#aeternalis-atlas .ae-city-emblem:hover { border-color:#ffe4b3; color:#fff5d7; box-shadow:0 3px 16px #03030393 }
+
+/* Registro de ciudades. Un folio de doce sellos por consulta. */
+#aeternalis-atlas .ae-city-register {
+  padding:0 clamp(18px,3vw,48px) clamp(20px,3vw,42px);
+  background:linear-gradient(155deg,#2c2726,#17191d 73%); min-height:min(68vh,730px);
+}
+#aeternalis-atlas .ae-city-register>header {
+  position:relative; isolation:isolate; padding:30px 58px 25px clamp(18px,3vw,48px);
+  margin:0 clamp(-48px,-3vw,-18px) 22px; border-bottom:1px solid #c4a27299;
+  background:linear-gradient(100deg,#151619 1%,#171716d9 35%,#15151a35 77%,#15151a99),
+    url('https://morpheus-eko.github.io/aeternalis/assets/decoracion/escenas/dec-014-escritorio-mapas-pluma-turquesa.webp') center 48%/cover;
+}
+#aeternalis-atlas .ae-city-register h2 {
+  margin:10px 0 0; padding:0; border:0; text-transform:none;
+  color:#ffebc7; text-shadow:0 2px 12px #090909; font:400 clamp(29px,3.3vw,49px)/1.08 Georgia,serif;
+}
+#aeternalis-atlas .ae-city-filter {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.72fr) auto; gap:12px; align-items:end;
+}
+#aeternalis-atlas .ae-city-filter label {
+  display:grid; gap:5px; min-width:0; font:600 12px/1.3 system-ui,sans-serif; color:#dfc297;
+}
+#aeternalis-atlas .ae-city-register :is(input,select,button) {
+  margin:0; padding:10px 13px; min-height:42px; color:#f0e2ce; background:#17171b;
+  border:1px solid #91785e; border-radius:4px; font:14px/1.35 system-ui,sans-serif;
+}
+#aeternalis-atlas .ae-city-register :is(input,select) { min-width:0; width:100%; color-scheme:dark }
+#aeternalis-atlas .ae-city-register input::placeholder { color:#b9ac9d }
+#aeternalis-atlas .ae-city-register button { cursor:pointer; background:#372e29; font-size:12px; font-weight:600 }
+#aeternalis-atlas .ae-city-register button:disabled { cursor:default; opacity:.48 }
+#aeternalis-atlas .ae-city-register button:hover:not(:disabled) { background:#4a3c32; border-color:#caae83 }
+#aeternalis-atlas .ae-city-pages {
+  display:flex; align-items:center; justify-content:space-between; text-align:center;
+  color:#e1ccb0; font:13px/1.4 Georgia,serif; gap:10px; margin:18px 0;
+}
+#aeternalis-atlas .ae-city-pages::before,
+#aeternalis-atlas .ae-city-pages::after {
+  content:''; flex:1; background:linear-gradient(to right,#ba9a6530,#ba9a65a8); height:1px;
+}
+#aeternalis-atlas .ae-city-pages::after { transform:rotate(180deg) }
+#aeternalis-atlas .ae-city-pages button:first-child { order:-1 }
+#aeternalis-atlas .ae-city-pages button:last-child { order:1 }
+#aeternalis-atlas #ae-city-cards {
+  display:grid; gap:12px; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch;
+}
+#aeternalis-atlas #ae-city-cards button {
+  --seal-size:clamp(68px,6vw,94px); display:flex; align-items:center; gap:14px; padding:13px;
+  text-align:left; background:linear-gradient(112deg,#121416,#252325);
+  border:1px solid #c7a87745; border-top-color:#c7a87780; box-shadow:0 4px 12px #0b0a0d52;
+}
+#aeternalis-atlas #ae-city-cards button:hover {
+  border-color:var(--ae-city-ink); background:linear-gradient(112deg,#1a191b,#3c342f);
+}
+#aeternalis-atlas #ae-city-cards button>span:last-child {
+  display:grid; gap:5px; font:12px/1.4 system-ui,sans-serif; color:#c2b7a9; overflow-wrap:anywhere;
+}
+#aeternalis-atlas #ae-city-cards strong {
+  color:#f5e5ca; font:400 clamp(18px,1.5vw,23px)/1.12 Georgia,serif;
+}
+#aeternalis-atlas :is(.ae-city-register,.ae-city-art) :is(button,input,a,select):focus-visible {
+  outline:2px solid #ffe4a9; outline-offset:3px;
+}
+@media (max-width:1000px) {
+  #aeternalis-atlas #ae-city-cards { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs { gap:5px }
+  #aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs button { padding:7px 9px }
+}
+@media (max-width:700px) {
+  #aeternalis-atlas .ae-city-register { padding-inline:16px }
+  #aeternalis-atlas .ae-city-register>header { margin-inline:-16px; padding-left:16px }
+  #aeternalis-atlas .ae-city-filter { grid-template-columns:minmax(0,1fr) auto; gap:10px }
+  #aeternalis-atlas .ae-city-filter label:first-child { grid-column:1/-1 }
+  #aeternalis-atlas .ae-city-filter :is(input,select) { font-size:16px; padding:8px }
+  #aeternalis-atlas .ae-city-pages { gap:7px }
+  #aeternalis-atlas .ae-city-pages::before,#aeternalis-atlas .ae-city-pages::after { display:none }
+  #aeternalis-atlas .ae-city-pages button { padding:7px 8px; flex-shrink:0 }
+  #aeternalis-atlas #ae-city-cards { grid-template-columns:1fr; gap:8px }
+  #aeternalis-atlas #ae-city-cards button { --seal-size:65px; padding:10px }
+  #aeternalis-atlas .ae-city-diptych a { --seal-size:min(34vw,240px) }
+  #aeternalis-atlas .ae-city-art .ae-atlas__modal-article { padding:14px 16px 32px }
+  #aeternalis-atlas .ae-city-links { gap:2px 12px; margin-right:38px }
+  #aeternalis-atlas .ae-city-title .ae-atlas__city-heading { gap:8px }
+  #aeternalis-atlas .ae-city-title .ae-atlas__city-heading__identity h2 { font-size:clamp(23px,6.6vw,31px) }
+  #aeternalis-atlas .ae-city-title .ae-atlas__city-subtitle { font-size:14px }
+  #aeternalis-atlas .ae-city-emblem { --seal-size:clamp(64px,18vw,94px); padding:4px }
+}
+@media (max-width:510px) {
+  #aeternalis-atlas .ae-city-diptych { grid-template-columns:1fr }
+  #aeternalis-atlas .ae-city-diptych a { --seal-size:min(64vw,260px) }
+  #aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs {
+    flex-wrap:nowrap; overflow-x:auto; margin:12px -8px 16px; padding:5px 8px 10px;
+  }
+  #aeternalis-atlas .ae-city-art .ae-atlas__civic-tabs button { min-height:43px }
+}
+@media (prefers-reduced-motion:reduce) {
+  #aeternalis-atlas .ae-city-art .ae-atlas__civic-panel { animation:none }
+}

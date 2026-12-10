@@ -2,9 +2,10 @@
     <!-- CSS correctivo independiente, cargado también por motores antiguos. -->
     <link rel="stylesheet" data-aet-plate-styles="v1410" href="https://morpheus-eko.github.io/aeternalis/biblioteca/css/laminas-v148.css?v=1.4.10">
     <link rel="stylesheet" href="https://morpheus-eko.github.io/aeternalis/biblioteca/css/colecciones.css?v=53.1">
+    <link rel="stylesheet" href="https://morpheus-eko.github.io/aeternalis/biblioteca/css/archivo-iluminado.css?v=1.5.0">
     <header class="aet-codex__topbar">
       <div class="aet-codex__identity">
-        <span class="aet-codex__sigil" aria-hidden="true">✧</span>
+        <span class="aet-codex__sigil" aria-hidden="true"></span>
         <div><span class="aet-codex__eyebrow">El códice del mundo conocido</span><h1>El gran archivo</h1></div>
       </div>
       <div class="aet-codex__tools">
@@ -28,29 +29,42 @@
       <div class="aet-codex__mobile-banner" aria-hidden="true"></div>
     </section>
 
-    <nav class="aet-codex__shelf" aria-label="Selección de tomos" id="aet-shelf"></nav>
+    <section class="aet-folios" aria-labelledby="aet-folios-title">
+      <h2 id="aet-folios-title">Los libros del archivo</h2>
+      <nav class="aet-codex__shelf" aria-label="Selección de tomos" id="aet-shelf">
+        <a class="aet-herbarium" id="aet-herbarium" href="https://morpheus-eko.github.io/aeternalis/herbario.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir el Herbario ilustrado en otra pestaña">
+          <img class="aet-herbarium__cover" src="https://morpheus-eko.github.io/aeternalis/assets/decoracion/libros/dec-003-libro-arbol-medallon-turquesa.webp" width="132" height="132" alt="" loading="lazy">
+          <span class="aet-herbarium__title">
+            <small>Flora de Aeternalis</small>
+            <strong>Herbario ilustrado</strong>
+            <span>51 láminas de campo y 16 fichas medicinales</span>
+          </span>
+          <span class="aet-herbarium__open">Abrir el libro ›</span>
+        </a>
+      </nav>
+    </section>
 
     <section class="aet-codex-collections" aria-labelledby="aet-collections-title">
-      <div class="aet-codex-collections__heading"><span>Los repertorios de los escribas</span><h2 id="aet-collections-title">Colecciones del archivo</h2></div>
+      <div class="aet-codex-collections__heading"><span>Los repertorios de los escribas</span><h2 id="aet-collections-title">Colecciones del archivo</h2><a href="https://morpheus-eko.github.io/aeternalis/assets/" target="_blank" rel="noopener noreferrer">Ver todas las ilustraciones y recursos ›</a></div>
       <div class="aet-codex-collections__grid">
         <a class="aet-codex-collection" href="https://morpheus-eko.github.io/aeternalis/assets/heraldica/" target="_blank" rel="noopener noreferrer" aria-label="Explorar el archivo heráldico, abre en otra pestaña">
-          <span class="aet-codex-collection__mark" aria-hidden="true">⚜</span>
-          <span class="aet-codex-collection__copy"><strong>Archivo heráldico</strong><span>Escudos, estandartes e insignias para historias, linajes y órdenes.</span><small>Explorar emblemas <span aria-hidden="true">↗</span></small></span>
+          <img class="aet-codex-collection__piece" src="https://morpheus-eko.github.io/aeternalis/assets/heraldica/insignias/her-013-arbol-plateado-dos-lobos.webp" loading="lazy" alt="">
+          <span class="aet-codex-collection__copy"><strong>Archivo heráldico</strong><span>Escudos, estandartes e insignias para historias, linajes y órdenes.</span><small>Explorar emblemas <span aria-hidden="true">›</span></small></span>
         </a>
         <a class="aet-codex-collection aet-codex-collection--ornaments" href="https://morpheus-eko.github.io/aeternalis/assets/decoracion/" target="_blank" rel="noopener noreferrer" aria-label="Explorar el archivo decorativo, abre en otra pestaña">
-          <span class="aet-codex-collection__mark" aria-hidden="true">❧</span>
-          <span class="aet-codex-collection__copy"><strong>Archivo decorativo</strong><span>Libros, cubiertas, joyas, mapas y escenas. Alfabetos y glifos con sus correspondencias.</span><small>Explorar la colección <span aria-hidden="true">↗</span></small></span>
+          <img class="aet-codex-collection__piece" src="https://morpheus-eko.github.io/aeternalis/assets/explorador/objetos/exp-004.webp" loading="lazy" alt="">
+          <span class="aet-codex-collection__copy"><strong>Archivo decorativo</strong><span>Libros, cubiertas, joyas, mapas y escenas. Alfabetos y glifos con sus correspondencias.</span><small>Explorar la colección <span aria-hidden="true">›</span></small></span>
         </a>
         <a class="aet-codex-collection aet-codex-collection--notebooks" href="https://morpheus-eko.github.io/aeternalis/cuadernos-explorador.html" target="_blank" rel="noopener noreferrer" aria-label="Explorar los cuadernos del explorador, abre en otra pestaña">
-          <span class="aet-codex-collection__mark" aria-hidden="true">✧</span>
-          <span class="aet-codex-collection__copy"><strong>Cuadernos del explorador</strong><span>Criaturas, plantas, objetos y paisajes con historias para recorrer el mundo.</span><small>Leer los cuadernos <span aria-hidden="true">↗</span></small></span>
+          <img class="aet-codex-collection__piece" src="https://morpheus-eko.github.io/aeternalis/assets/explorador/fauna/exp-134.webp" loading="lazy" alt="">
+          <span class="aet-codex-collection__copy"><strong>Cuadernos del explorador</strong><span>Criaturas, plantas, objetos y paisajes con historias para recorrer el mundo.</span><small>Leer los cuadernos <span aria-hidden="true">›</span></small></span>
         </a>
       </div>
     </section>
 
     <footer class="aet-codex__footbar">
       <span>✦ Biblioteca del mundo conocido</span>
-      <span>Versión 1.4 · Libro de lectura</span>
+      <span>Aeternalis</span>
     </footer>
 
     <div class="aet-reader-layer" id="aet-reader-layer" hidden>
@@ -91,6 +105,8 @@
               <div class="aet-reader__rule" aria-hidden="true"><img id="aet-art-divider" alt="" loading="lazy"></div>
               <p id="aet-reader-summary" class="aet-reader__summary"></p>
               <figure id="aet-art-chapter" class="aet-art__chapter" hidden><img id="aet-art-plate" alt="" loading="lazy"><figcaption id="aet-art-plate-caption"></figcaption></figure>
+              <figure id="aet-city-armorial" class="aet-city-armorial" hidden></figure>
+              <section id="aet-herb-index" class="aet-herb-index" aria-label="Índice del Herbario" hidden></section>
               <figure id="aet-creature-figure" class="aet-creature__figure" hidden><img id="aet-creature-portrait" alt="" loading="lazy"><figcaption>Ilustración recuperada del compendio documental</figcaption></figure>
               <button id="aet-reader-resume" class="aet-reader__resume" type="button" hidden></button>
               <div id="aet-dossier-hero" class="aet-dossier__hero" hidden>
@@ -112,6 +128,7 @@
               <div class="aet-entry-meta" id="aet-reader-meta" hidden></div>
               <div class="aet-reader__links" id="aet-reader-links"></div>
               <div class="aet-concordance" id="aet-reader-concordance" hidden></div>
+              <nav id="aet-opening-index" aria-label="Primeros capítulos" hidden></nav>
             </div>
           </div>
           <div class="aet-reader__spine" aria-hidden="true"></div>
@@ -189,7 +206,7 @@
               </select></label>
               <label for="aet-atlas-query">Buscar lugar<input id="aet-atlas-query" type="search" autocomplete="off" placeholder="Nombre, región o función…"></label>
               <span id="aet-atlas-shown" aria-live="polite"></span>
-              <a id="aet-atlas-map" class="aet-atlas__map-link" href="https://morpheus-eko.github.io/aeternalis/supermapa-rutas-preview.html" target="_blank" rel="noopener noreferrer">Abrir Supermapa completo ↗</a>
+              <a id="aet-atlas-map" class="aet-atlas__map-link" href="https://morpheus-eko.github.io/aeternalis/supermapa.html" target="_blank" rel="noopener noreferrer">Abrir Supermapa completo ›</a>
             </div>
             <div id="aet-economy-filter" class="aet-bestiar__filter aet-economy__filter" hidden aria-label="Filtros de economía y recursos">
               <label for="aet-economy-realm">Territorio<select id="aet-economy-realm"><option value="todos">Todos los territorios</option></select></label>

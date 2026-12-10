@@ -1,4 +1,4 @@
-/* Aeternalis · Tomo de Medicina v3.7.0 — encapsulado para Foroactivo. */
+/* Aeternalis · Tomo de Medicina v3.8.0 — encapsulado para Foroactivo. */
 #ae-codice-salud{--ac-ink:#473223;--ac-dark:#121811;--ac-brass:#baa06f;--ac-paper:#e9d5ae;display:block;width:100%;min-width:0;container-type:inline-size;color:#e6d4b3;box-sizing:border-box}
 #ae-codice-salud *{box-sizing:border-box}
 #ae-codice-salud button,#ae-codice-salud input,#ae-codice-salud select{font:inherit}
@@ -457,11 +457,6 @@
 #ae-codice-salud .ac-clinical-plate a:hover img{filter:sepia(.03) contrast(1.16)}
 #ae-codice-salud .ac-clinical-plate figcaption{font-family:inherit;font-style:italic;text-align:center;font-size:clamp(11px,.97vw,13px);line-height:1.45;color:#665039;max-width:100%;overflow-wrap:break-word}
 #ae-codice-salud .ac-clinical-plate--consequence img{max-height:clamp(150px,23vh,225px)}
-#ae-codice-salud .ac-herbal-apparatus{display:flex;align-items:center;gap:12px;clear:both;margin:11px 0 17px;padding:9px 12px;border:1px solid #9e805a77;border-left:3px solid #8d704c;background:linear-gradient(95deg,#bda17a34,transparent);min-width:0}
-#ae-codice-salud .ac-herbal-apparatus>a{display:block;flex:0 0 clamp(72px,22%,113px);min-width:0;outline-offset:3px}
-#ae-codice-salud .ac-herbal-apparatus img{width:100%;height:95px;object-fit:contain;mix-blend-mode:multiply}
-#ae-codice-salud .ac-herbal-apparatus p{display:flex;flex-direction:column;gap:3px;flex:1 1 auto;min-width:0;margin:0!important;font-family:inherit!important;font-size:clamp(12px,1vw,14px)!important;line-height:1.5!important;color:#5c462d!important}
-#ae-codice-salud .ac-herbal-apparatus strong{font-weight:700;color:#543a25}
 #ae-codice-salud .ac-care-illustrations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-width:0;margin:7px 0 17px}
 #ae-codice-salud .ac-care-illustration{margin:0;padding:8px 7px 9px;min-width:0;display:flex;align-items:center;flex-direction:column;gap:5px;text-align:center;border-top:2px solid #9b7650b3;border-bottom:1px solid #9b765077;background:#d4b48930}
 #ae-codice-salud .ac-care-illustration>a{display:flex;align-items:center;justify-content:center;max-width:100%;width:100%;height:104px;outline-offset:3px}
@@ -476,8 +471,6 @@
  #ae-codice-salud .ac-clinical-plate figcaption{font-size:11px}
  #ae-codice-salud .ac-care-illustrations{gap:6px}
  #ae-codice-salud .ac-care-illustration{padding:6px 4px}
- #ae-codice-salud .ac-herbal-apparatus{padding:7px 9px;gap:8px}
- #ae-codice-salud .ac-herbal-apparatus img{height:75px}
 }
 
 /* v2.6 · láminas originales de las tres pestilencias, pintadas en SVG sin texto incrustado */
@@ -709,15 +702,8 @@
 /* Las figuras permanecen en la hoja ilustrada, no delante de los comentarios clínicos. */
 #ae-codice-salud .ac-folio-display .ac-atlas-grid{margin:12px auto 18px;max-width:680px}
 #ae-codice-salud .ac-atlas-card img{max-height:clamp(210px,25vh,300px)!important}
-#ae-codice-salud .ac-leaf[data-layout="race-notes"] .ac-inset-art,
-#ae-codice-salud .ac-leaf[data-layout="herb"] .ac-inset-art{width:clamp(90px,20%,128px);margin-left:17px}
+#ae-codice-salud .ac-leaf[data-layout="race-notes"] .ac-inset-art{width:clamp(90px,20%,128px);margin-left:17px}
 #ae-codice-salud .ac-leaf[data-layout="herb-plate"] .ac-figure--botanical img{max-height:clamp(340px,52vh,620px)!important;max-width:85%!important}
-#ae-codice-salud .ac-leaf[data-layout="herb-plate"] .ac-herb-caption{
- display:flex;align-items:center;gap:9px;border-top:1px solid #ac8158a0;
- padding:8px 0;margin:8px 0 16px;font-style:italic;color:#60462b;
-}
-#ae-codice-salud .ac-herb-caption img{width:58px;height:46px;object-fit:contain;flex:none}
-#ae-codice-salud .ac-herb-caption p{font-size:14px!important;margin:0!important}
 #ae-codice-salud .ac-clinical-aside{float:right;clear:right;width:min(26%,155px);margin:4px 0 12px 14px}
 #ae-codice-salud .ac-clinical-aside .ac-pathology-art{max-width:100%;display:block;margin:0}
 #ae-codice-salud .ac-clinical-aside .ac-patology-plate{padding:0;border:0;box-shadow:none}
@@ -1195,4 +1181,155 @@
 }
 @container(max-width:600px){
  #ae-codice-salud .ac-leaf__body p.ac-offrol{font-size:13px!important;line-height:1.52!important;padding:7px 9px!important}
+}
+
+/* Materia médica · 3.8. La lámina en color y los grabados conservan sus proporciones. */
+#ae-codice-salud .ac-leaf[data-section="herbario"]{
+ --ac-verdigris:#204f45;--ac-gilt:#be9d66;--ac-bark:#5b3824;
+}
+#ae-codice-salud .ac-leaf[data-section="herbario"] .ac-overline{
+ color:var(--ac-verdigris);font-weight:700;letter-spacing:.12em;
+}
+#ae-codice-salud .ac-leaf[data-section="herbario"] .ac-leaf__heading{
+ border-bottom:3px double #8b744ea1;
+}
+#ae-codice-salud .ac-leaf[data-section="herbario"] .ac-leaf__heading h2{
+ color:var(--ac-verdigris);font-variant:small-caps;letter-spacing:.018em;
+}
+#ae-codice-salud .ac-leaf[data-section="herbario"] :is(a,button,summary):focus-visible{
+ outline:3px solid #96511b;outline-offset:4px;
+}
+#ae-codice-salud .ac-leaf[data-section="herbario"] :is(button,summary,a){
+ white-space:normal;overflow-wrap:anywhere;text-transform:none;text-shadow:none;
+}
+#ae-codice-salud .ac-herb-volume{
+ display:flex;align-items:center;gap:clamp(12px,1.5vw,24px);min-width:0;margin:23px 0;
+ padding:12px;border:1px solid #45321e;outline:1px solid var(--ac-gilt);outline-offset:-6px;
+ color:#f9eacb;text-decoration:none;
+ background:radial-gradient(ellipse at 82% 20%,#2d584b,transparent 70%),#102a27;
+ box-shadow:0 4px 10px #502e1530;
+}
+#ae-codice-salud .ac-herb-volume img{
+ width:41%;max-width:183px;max-height:none;flex:none;box-shadow:0 1px 5px #0007;
+}
+#ae-codice-salud .ac-herb-volume span{min-width:0;display:grid;gap:6px;line-height:1.3}
+#ae-codice-salud .ac-herb-volume strong{font-size:clamp(20px,1.9vw,28px);font-weight:500;color:#ffefc8}
+#ae-codice-salud .ac-herb-volume small{letter-spacing:.08em;font-size:11px;text-transform:uppercase;color:#ecd1a2}
+#ae-codice-salud .ac-herb-volume em{font-size:14px;color:#ecddc3}
+#ae-codice-salud .ac-herb-volume:hover strong{text-decoration:underline;text-underline-offset:4px}
+
+#ae-codice-salud .ac-botica-list{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,181px),1fr));gap:4px 16px;
+ border-bottom:3px double #86613b87;
+}
+#ae-codice-salud .ac-botica-list button{
+ display:flex;align-items:center;gap:10px;min-width:0;width:100%;padding:8px 3px;margin:0;
+ text-align:left;color:#402b1f;line-height:1.18;background:transparent;
+ border:0;border-radius:0;border-bottom:1px solid #9879586b;box-shadow:none;
+}
+#ae-codice-salud .ac-botica-list button:hover{background:#b8935340}
+#ae-codice-salud .ac-botanical-cut{
+ display:block;position:static;max-width:100%;height:auto;overflow:hidden;
+ color:inherit;mix-blend-mode:normal;filter:none;
+}
+#ae-codice-salud .ac-botica-list :is(img,.ac-botanical-cut){
+ width:clamp(44px,4.4vw,62px);flex:none;border:1px solid #957246;
+ padding:2px;background:#f0dbb4;box-shadow:0 2px 4px #37221020;
+}
+#ae-codice-salud .ac-botica-list span{display:grid;min-width:0;gap:5px}
+#ae-codice-salud .ac-botica-list strong{font-weight:600;font-size:clamp(16px,1.15vw,19px)}
+#ae-codice-salud .ac-botica-list small{color:#5d432d;font-style:italic;font-size:13px}
+
+#ae-codice-salud .ac-herb-portrait{
+ margin:0 auto 18px;padding:0;display:grid;justify-items:center;gap:16px;
+}
+#ae-codice-salud .ac-herb-portrait>a{
+ display:block;position:relative;width:min(100%,440px);min-width:0;background:#234e42;
+ border:1px solid #54442a;outline:1px solid #dab778;outline-offset:-5px;padding:9px;
+ box-shadow:0 5px 10px #552a1f38,inset 0 0 0 2px #90723852;
+}
+#ae-codice-salud .ac-herb-portrait>a:hover{outline-color:#fff2b2;box-shadow:0 5px 16px #552a1f60}
+#ae-codice-salud .ac-herb-portrait>a .ac-botanical-cut{width:100%;height:auto}
+#ae-codice-salud .ac-herb-portrait figcaption{
+ display:grid;gap:3px;text-align:center;line-height:1.3;font-size:15px;color:var(--ac-bark);font-style:italic;
+}
+#ae-codice-salud .ac-herb-portrait figcaption strong{
+ font-size:19px;color:var(--ac-verdigris);font-weight:600;font-style:normal;font-variant:small-caps;letter-spacing:.03em;
+}
+#ae-codice-salud .ac-field-comparison{
+ display:flow-root;margin:0;padding:15px 0 5px;border-top:3px double #8d744a99;
+}
+#ae-codice-salud .ac-field-print{
+ display:block;float:left;width:35%;margin:0 16px 7px 0;
+}
+#ae-codice-salud .ac-field-print img{
+ width:auto;max-width:100%;height:auto;max-height:240px;border:1px solid #5d4834;
+ padding:3px;background:#162c29;box-shadow:0 2px 5px #42231145;mix-blend-mode:normal;filter:none;
+}
+#ae-codice-salud .ac-field-comparison small{
+ display:block;color:#704c2b;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+}
+#ae-codice-salud .ac-field-comparison .ac-field-name{
+ color:var(--ac-verdigris);font-size:clamp(18px,1.5vw,23px);line-height:1.33;font-style:italic;
+ text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#91734e98;
+}
+#ae-codice-salud .ac-field-comparison .ac-field-name:hover{text-decoration-color:currentColor}
+#ae-codice-salud .ac-leaf__body .ac-field-comparison p{
+ margin:9px 0 0!important;font-size:clamp(16px,1.09vw,19px)!important;line-height:1.5!important;
+}
+#ae-codice-salud .ac-herb-archive{border-block:1px solid #a68c6c9c;margin:12px 0}
+#ae-codice-salud .ac-herb-archive summary{
+ padding:10px 4px;cursor:pointer;font-size:15px;color:var(--ac-bark);font-style:italic;
+}
+#ae-codice-salud .ac-herb-archive summary:hover{text-decoration:underline;text-underline-offset:3px}
+#ae-codice-salud .ac-herb-archive>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#ae-codice-salud .ac-herb-archive figure{min-width:0;margin:4px auto 14px}
+#ae-codice-salud .ac-herb-archive figure img{width:auto;max-height:170px;mix-blend-mode:normal;filter:none}
+#ae-codice-salud .ac-herb-archive figcaption{font-size:14px;color:var(--ac-bark)}
+#ae-codice-salud .ac-herb-nav{
+ display:flex;align-items:center;justify-content:center;gap:8px 14px;flex-wrap:wrap;padding:5px 0;
+}
+#ae-codice-salud .ac-herb-nav button,#ae-codice-salud .ac-herb-nav a,#ae-codice-salud .ac-herb-skip{
+ display:block;min-height:40px;padding:9px 10px;margin:0;line-height:1.35;
+ border:1px solid #92744d9c;border-radius:1px;font-size:15px;box-shadow:none;
+ background:#f6ebd040;color:var(--ac-verdigris);font-weight:600;text-align:center;text-decoration:none;
+}
+#ae-codice-salud .ac-herb-nav a,#ae-codice-salud .ac-herb-skip{
+ background:var(--ac-verdigris);color:#fff0d1;border-color:#81633a;
+}
+#ae-codice-salud .ac-herb-nav :is(a,button):hover,#ae-codice-salud .ac-herb-skip:hover{
+ text-decoration:underline;text-underline-offset:3px;
+}
+#ae-codice-salud .ac-herb-profile p{font-style:italic}
+#ae-codice-salud .ac-herb-profile p::first-letter{
+ float:left;font-size:3em;line-height:.83;padding:.08em .12em 0 0;color:var(--ac-verdigris);font-style:normal;
+}
+#ae-codice-salud .ac-leaf[data-layout="herb"] .ac-field{grid-template-columns:minmax(100px,27%) minmax(0,1fr);gap:12px}
+#ae-codice-salud .ac-leaf[data-layout="herb"] .ac-field dd{font-size:clamp(15px,1.12vw,17px);line-height:1.48}
+#ae-codice-salud .ac-leaf[data-layout="herb"] .ac-field dd::first-letter{text-transform:uppercase}
+#ae-codice-salud .ac-leaf[data-layout="herb"] .ac-field:last-child dt{color:#833c2c}
+#ae-codice-salud .ac-field-tale{
+ display:flow-root;clear:both;margin:20px 0 12px;padding:14px 10px;
+ border-block:3px double #8d744a99;background:linear-gradient(110deg,#bea37426,transparent);
+}
+#ae-codice-salud .ac-field-tale a{float:left;width:29%;max-width:132px;margin:3px 14px 3px 0}
+#ae-codice-salud .ac-field-tale img{
+ width:auto;height:auto;max-height:165px;border:1px solid #957648;padding:3px;
+ background:#ecdcba;box-shadow:0 3px 6px #3a1c0920;margin:auto;
+}
+#ae-codice-salud .ac-field-tale strong{
+ display:block;margin:2px 0 5px;color:var(--ac-verdigris);font-variant:small-caps;font-size:18px;letter-spacing:.03em;
+}
+#ae-codice-salud .ac-leaf__body .ac-field-tale p{margin:0!important;line-height:1.52!important;font-size:16px!important}
+@container(max-width:600px){
+ #ae-codice-salud .ac-leaf[data-layout="herb"] .ac-field{grid-template-columns:1fr;gap:2px}
+ #ae-codice-salud .ac-leaf[data-section="herbario"] .ac-leaf__heading{padding-right:0!important}
+ #ae-codice-salud .ac-leaf[data-section="herbario"] .ac-overline{padding-right:38px}
+ #ae-codice-salud .ac-leaf[data-section="herbario"] .ac-folio-corner{height:31px;width:31px;top:13px;right:10px}
+ #ae-codice-salud .ac-herb-nav>*{flex:1 1 100%}
+ #ae-codice-salud .ac-field-print{float:none;width:100%;margin:0 0 10px}
+ #ae-codice-salud .ac-field-print img{margin:auto;max-height:300px}
+ #ae-codice-salud .ac-field-tale{padding:12px 3px}
+ #ae-codice-salud .ac-herb-volume{flex-direction:column;text-align:center;gap:8px;padding:14px}
+ #ae-codice-salud .ac-herb-volume img{width:min(76%,200px)}
 }
