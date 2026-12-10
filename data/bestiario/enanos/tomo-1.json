@@ -1427,6 +1427,270 @@
       ],
       "explorerNote": "«La piedra estaba vacía por dentro; la vida que encontramos no buscaba oro, sino tres semillas». — Registro de Vorhel.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "enanos-30",
+      "number": 17,
+      "name": "Escolopendra de Hierro Rojo",
+      "subtitle": "La línea bermeja que recorre la entibación",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Artrópodo segmentado depredador de grietas minerales"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Galerías templadas de Dürnag, cavidades de Rhoslekk y escombreras antiguas de Kargast"
+        ],
+        [
+          "DIETA",
+          "Insectos de cueva, arañas, carroña pequeña y roedores juveniles"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Placas dorsales negras, vientre rojo y numerosas patas bajo una cabeza acorazada"
+        ],
+        [
+          "PRESENCIA",
+          "Localmente frecuente en cavidades húmedas con alimento; rara en túneles recién abiertos"
+        ],
+        [
+          "RIESGO",
+          "Alto al manipularla; mordedura dolorosa y apéndices anteriores fuertes"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Hierro por el color"
+        },
+        {
+          "type": "p",
+          "text": "El nombre procede del brillo oscuro de las placas y del rojo que aparece al curvarse el cuerpo. Los ejemplares grandes alcanzan una longitud semejante a un brazo humano. Cada segmento conserva movilidad, permitiendo que la escolopendra abrace irregularidades de roca y se introduzca en grietas más estrechas que su anchura extendida."
+        },
+        {
+          "type": "h",
+          "text": "La humedad detrás de los puntales"
+        },
+        {
+          "type": "p",
+          "text": "Aprovecha las rendijas donde se acumulan restos vegetales y presas pequeñas. Las entibaciones antiguas de Rhoslekk ofrecen refugios semejantes a los troncos caídos de superficie. En galerías secas permanece escondida durante largos intervalos; una filtración nueva puede concentrar varios individuos en torno a un punto que antes parecía vacío."
+        },
+        {
+          "type": "h",
+          "text": "Una cazadora de recorridos cortos"
+        },
+        {
+          "type": "p",
+          "text": "Patrulla bordes y juntas, tanteando el suelo con las antenas. Captura insectos, arañas y pequeños roedores sorprendidos en nidos accesibles. También consume cadáveres recientes. Su actividad disminuye la abundancia de animales que deterioran reservas y madera, aunque nunca justifica introducirla deliberadamente en un almacén ocupado por trabajadores."
+        },
+        {
+          "type": "h",
+          "text": "La curva que protege los huevos"
+        },
+        {
+          "type": "p",
+          "text": "La hembra se enrolla alrededor de la puesta en una cámara húmeda y retira suciedad de los huevos. Durante ese período permanece casi inmóvil y reacciona con rapidez si se levanta la piedra que la cubre. Los juveniles se dispersan después de las primeras mudas y buscan fisuras que los adultos no pueden ocupar."
+        },
+        {
+          "type": "h",
+          "text": "Trabajo bajo una veta ocupada"
+        },
+        {
+          "type": "p",
+          "text": "Los mineros reconocen mudas de placas ligeras y líneas de pequeñas huellas junto al polvo húmedo. Guardan guantes y botas sobre soportes despejados cuando una galería lleva días cerrada. El color rojo se copia en señales de aviso para cavidades ocupadas; ninguna muda constituye una pieza metálica útil para la fragua."
+        }
+      ],
+      "explorerNote": "«El rojo apareció cuando levantamos el puntal: debajo no había una veta, sino una madre cerrada sobre su puesta». — Cuaderno de Rhoslekk.",
+      "visualReferenceKeys": [
+        "040703-01"
+      ],
+      "imageRegion": {
+        "x": 0,
+        "y": 7,
+        "width": 225,
+        "height": 227,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      }
+    },
+    {
+      "id": "enanos-31",
+      "number": 18,
+      "name": "Araña de las Bóvedas Hondas",
+      "subtitle": "La cazadora suspendida en la altura de la caverna",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040932.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Arácnido depredador de grandes cavidades subterráneas"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bóvedas ventiladas de Dürnag, cámaras antiguas de Rhoslekk y cavernas húmedas de Kargast"
+        ],
+        [
+          "DIETA",
+          "Insectos de cueva, murciélagos pequeños y roedores que recorren paredes y repisas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo pardo, patas angulosas muy largas y quelíceros prominentes"
+        ],
+        [
+          "PRESENCIA",
+          "Dispersa; un adulto puede ocupar una cámara amplia durante varias estaciones"
+        ],
+        [
+          "RIESGO",
+          "Alto si se invade el refugio; caída de materiales al romper los hilos que lo rodean"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Patas contra la piedra"
+        },
+        {
+          "type": "p",
+          "text": "La araña de las bóvedas parece mayor que su cuerpo por la longitud de las patas, que abarcan repisas separadas y desaparecen entre sombras. El tono pardo de la cubierta se confunde con roca húmeda. Sus quelíceros sobresalen bajo la cabeza y se pliegan durante el reposo, cuando permanece pegada a un saliente alto."
+        },
+        {
+          "type": "h",
+          "text": "Hilos para escuchar la cámara"
+        },
+        {
+          "type": "p",
+          "text": "Tiende líneas de seda entre grietas y puntos de paso, más útiles para detectar movimiento que como una red cerrada. Reconoce vibraciones de insectos, pequeños murciélagos y roedores, y se aproxima por paredes que sus presas consideran refugio. Conserva algunos restos cerca del escondite, atrayendo insectos que después también pueden convertirse en alimento."
+        },
+        {
+          "type": "h",
+          "text": "La caverna que respira"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa cámaras con entradas de aire y conexiones con zonas donde vive su alimento. Las profundidades completamente aisladas sostienen pocas presas y rara vez mantienen un adulto. En Dürnag utiliza techos por encima de corredores inundables. Una apertura nueva altera las corrientes de aire y puede desplazarla hacia galerías que antes permanecían libres."
+        },
+        {
+          "type": "h",
+          "text": "Sacos bajo una repisa"
+        },
+        {
+          "type": "p",
+          "text": "La hembra fija un saco de huevos en una hendidura protegida y permanece cerca durante su desarrollo. Las crías usan fisuras estrechas, alimentándose de invertebrados diminutos. La dispersión sigue paredes y techos; solo una parte alcanza cámaras suficientemente amplias. Los períodos de muda vuelven vulnerables a los adultos, que refuerzan entonces los hilos del refugio."
+        },
+        {
+          "type": "h",
+          "text": "Reconocer antes de desmontar"
+        },
+        {
+          "type": "p",
+          "text": "Los canteros identifican mudas colgadas y acumulaciones de restos bajo salientes ocupados. Señalan esas cámaras para evitar que una cuadrilla corte hilos desde abajo sin reconocer el techo. La seda desprendida pierde pronto sus propiedades en ambientes secos; el valor de localizar un refugio consiste sobre todo en abrir una ruta de trabajo segura."
+        }
+      ],
+      "explorerNote": "«La cámara parecía vacía hasta que levantamos la lámpara: las patas estaban en tres paredes distintas». — Apunte de una cuadrilla de Dürnag.",
+      "visualReferenceKeys": [
+        "040932-02"
+      ],
+      "imageRegion": {
+        "x": 350,
+        "y": 11,
+        "width": 198,
+        "height": 341,
+        "sourceWidth": 548,
+        "sourceHeight": 847
+      }
+    },
+    {
+      "id": "enanos-32",
+      "number": 19,
+      "name": "Quebradunas de las Arenas de Reddas",
+      "subtitle": "El excavador de los bancos secos del valle",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040941.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Artrópodo acorazado excavador de arenas y gravas interiores"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bancos arenosos, terrazas de grava y cauces estacionales del fértil Valle de Reddas"
+        ],
+        [
+          "DIETA",
+          "Raíces gruesas, tubérculos, materia vegetal enterrada, invertebrados y carroña ocasional"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Coraza arenosa segmentada, grandes pinzas y patas largas que reparten el peso sobre suelo suelto"
+        ],
+        [
+          "PRESENCIA",
+          "Poco común; visible cuando la sequía expone bancos antes cubiertos por agua"
+        ],
+        [
+          "RIESGO",
+          "Muy alto cerca de galerías, montículos recientes o individuos bloqueados en un canal"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Arena entre campos fértiles"
+        },
+        {
+          "type": "p",
+          "text": "El quebradunas ocupa manchas de arena y grava dentro de Reddas, especialmente cauces que quedan secos parte del año. Las acumulaciones pueden formar pequeños lomos móviles sin convertir el valle en un desierto. La cubierta de tonos terrosos retiene polvo entre sus segmentos y oculta al animal cuando permanece semienterrado junto a una terraza."
+        },
+        {
+          "type": "h",
+          "text": "Pinzas que abren el suelo"
+        },
+        {
+          "type": "p",
+          "text": "Las pinzas anteriores aflojan costras y separan raíces gruesas, mientras las patas largas distribuyen el peso alrededor de la excavación. Los adultos alcanzan varios metros de longitud y necesitan espacio para cambiar de dirección. Una galería superficial puede derrumbarse bajo un carro incluso cuando el propietario del refugio permanece lejos de la entrada."
+        },
+        {
+          "type": "h",
+          "text": "Alimento conservado bajo tierra"
+        },
+        {
+          "type": "p",
+          "text": "Busca tubérculos, raíces y restos vegetales arrastrados por antiguas crecidas. Completa la dieta con invertebrados y carroña disponible. Sus excavaciones mezclan capas de suelo y dejan depresiones que después retienen humedad. Cerca de cultivos puede cortar raíces útiles, sobre todo cuando la sequía concentra alimento en los márgenes irrigados."
+        },
+        {
+          "type": "h",
+          "text": "El regreso de las aguas"
+        },
+        {
+          "type": "p",
+          "text": "Deposita huevos en cámaras altas sobre la zona que suele inundarse. Los juveniles permanecen cerca de depósitos vegetales blandos antes de abrir galerías propias. Cuando vuelve el caudal, los adultos ascienden a terrazas de grava y reutilizan refugios elevados. Las obras que cortan esas salidas pueden encerrarlos contra caminos o compuertas."
+        },
+        {
+          "type": "h",
+          "text": "Caminos trazados sobre firme"
+        },
+        {
+          "type": "p",
+          "text": "Los habitantes de Reddas reconocen montículos con marcas anchas de pinza y evitan apoyarlos con nuevas cargas. Desvían pasos hacia roca firme durante las semanas más secas y mantienen corredores de salida junto a los canales. Las placas de muda sirven como referencia de tamaño; arrancarlas de un animal vivo implica acercarse a pinzas capaces de quebrar madera."
+        }
+      ],
+      "explorerNote": "«El valle seguía verde; era el cauce viejo el que se había vuelto arena. Allí encontramos las pinzas, no entre los trigales». — Reconocimiento de Reddas.",
+      "visualReferenceKeys": [
+        "040941-06"
+      ],
+      "imageRegion": {
+        "x": 465,
+        "y": 250,
+        "width": 226,
+        "height": 225,
+        "sourceWidth": 712,
+        "sourceHeight": 486
+      }
     }
   ]
 }

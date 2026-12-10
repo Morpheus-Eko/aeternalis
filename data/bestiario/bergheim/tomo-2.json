@@ -13,7 +13,7 @@
   "creatures": [
     {
       "id": "bergheim-14",
-      "number": 26,
+      "number": 27,
       "name": "Cuervo Arpía",
       "subtitle": "",
       "imgurId": "YcZnWOj",
@@ -119,7 +119,7 @@
     },
     {
       "id": "bergheim-38",
-      "number": 27,
+      "number": 28,
       "name": "Valravn",
       "subtitle": "Cuervo de la tormenta y los campos de batalla",
       "imgurId": "byaU9Hx",
@@ -226,7 +226,7 @@
     },
     {
       "id": "bergheim-39",
-      "number": 28,
+      "number": 29,
       "name": "Águila de Hræsvelgr",
       "subtitle": "Gran rapaz de las cumbres nevadas",
       "imgurId": "8MMEtl3",
@@ -332,7 +332,7 @@
     },
     {
       "id": "bergheim-40",
-      "number": 29,
+      "number": 30,
       "name": "Murciélago de la Mare",
       "subtitle": "Gran quiróptero de los valles nevados",
       "imgurId": "jRr4mmr",
@@ -450,7 +450,7 @@
     },
     {
       "id": "bergheim-41",
-      "number": 30,
+      "number": 31,
       "name": "Búho de la Nieve Velada",
       "subtitle": "Ave nocturna de los pinares altos · cazadora silenciosa",
       "imgurId": "",
@@ -542,7 +542,7 @@
     },
     {
       "id": "bergheim-42",
-      "number": 31,
+      "number": 32,
       "name": "Quebrantahuesos de Grimskar",
       "subtitle": "Gran carroñera de los riscos · trituradora de huesos",
       "imgurId": "",
@@ -634,7 +634,7 @@
     },
     {
       "id": "bergheim-43",
-      "number": 32,
+      "number": 33,
       "name": "Albatros de Rabenfjord",
       "subtitle": "Viajero oceánico · planeador de aguas frías",
       "imgurId": "",
@@ -726,7 +726,7 @@
     },
     {
       "id": "bergheim-44",
-      "number": 33,
+      "number": 34,
       "name": "Halcón de Valgard",
       "subtitle": "Rapaz veloz · guardián de los pasos de roca",
       "imgurId": "",
@@ -818,7 +818,7 @@
     },
     {
       "id": "bergheim-45",
-      "number": 34,
+      "number": 35,
       "name": "Polilla de Escarcha",
       "subtitle": "Insecto de los claros nevados · especie de aparición breve",
       "imgurId": "",
@@ -910,7 +910,7 @@
     },
     {
       "id": "bergheim-47",
-      "number": 35,
+      "number": 36,
       "name": "Perdiz de la Ventisca de Valgard",
       "subtitle": "El ave blanca que se refugia bajo la nieve",
       "image": "assets/bestiario/bergheim/criaturas/perdiz-ventisca-valgard.webp",
@@ -996,6 +996,167 @@
       ],
       "explorerNote": "«Me miró desde la nieve y no la vi hasta que la montaña echó a volar». — Registro de un guardia de Valgard.",
       "habitatClass": "aereas"
+    },
+    {
+      "id": "bergheim-49",
+      "number": 37,
+      "name": "Quebrapicos de la Niebla",
+      "subtitle": "El gancho oscuro de los farallones húmedos",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040544.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Ave planeadora carroñera y cazadora de ribera"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Cornisas húmedas de Grimskar, gargantas occidentales y cabeceras de fiordos de Bergheim"
+        ],
+        [
+          "DIETA",
+          "Carroña reciente, peces varados, crustáceos y huevos expuestos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pico muy largo y curvado, cuello desnudo y plumas estrechas de bordes deshilachados"
+        ],
+        [
+          "PRESENCIA",
+          "Parejas dispersas; pequeños grupos en varaderos y después de temporales"
+        ],
+        [
+          "RIESGO",
+          "Moderado al defender nidos o alimento; peligro de caída bajo sus cornisas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Un pico entre la niebla"
+        },
+        {
+          "type": "p",
+          "text": "La silueta del quebrapicos se reconoce antes que el cuerpo: una curva oscura sobresale de la nube y después aparecen el cuello desnudo y las patas altas. El adulto supera el metro de altura. Recoge la cabeza bajo el manto de plumas cuando el viento enfría las repisas de Grimskar."
+        },
+        {
+          "type": "h",
+          "text": "El alimento que dejan las mareas"
+        },
+        {
+          "type": "p",
+          "text": "Introduce el pico entre costillas, grietas y raíces para extraer bocados que otras aves no alcanzan. Sigue el descenso del agua y aprovecha peces atrapados en pozas. Al retirar restos evita acumulaciones en pequeñas caletas, aunque disputa con violencia los cadáveres recientes y roba huevos cuando encuentra nidos desatendidos."
+        },
+        {
+          "type": "h",
+          "text": "Cornisas con salida al viento"
+        },
+        {
+          "type": "p",
+          "text": "Elige paredes húmedas que ofrecen un borde despejado para despegar. Necesita espacio para abrir las alas y gana altura rodeando el risco, sin remontarlo en línea recta. Durante las semanas de hielo persistente abandona las cabeceras y busca entradas de fiordo donde sigue habiendo agua abierta y alimento accesible."
+        },
+        {
+          "type": "h",
+          "text": "La puesta sobre piedra"
+        },
+        {
+          "type": "p",
+          "text": "La pareja acondiciona una oquedad con algas secas y ramillas. Cría uno o dos pollos después de los grandes temporales; ambos adultos transportan alimento en el pico. Los jóvenes conservan un plumón cervical que pierden gradualmente. Una subida excepcional del mar puede destruir toda la puesta en una sola noche."
+        },
+        {
+          "type": "h",
+          "text": "Lectura de un varadero"
+        },
+        {
+          "type": "p",
+          "text": "Sus reuniones orientan a pescadores hacia bancos varados, pero también anuncian restos que conviene retirar de una ruta. Los clanes aprovechan plumas caídas para adornos de viaje. Bajo una cornisa ocupada abundan conchas partidas y manchas claras; detener allí animales de carga provoca picotazos defensivos y maniobras peligrosas junto al borde."
+        }
+      ],
+      "explorerNote": "«Si todos miran hacia la misma grieta, deja la grieta para ellos y busca tu paso un poco más arriba». — Cuaderno de una guía de Grimskar.",
+      "visualReferenceKeys": [
+        "040544-01"
+      ]
+    },
+    {
+      "id": "bergheim-51",
+      "number": 38,
+      "name": "Sierpe Alada de la Aurora",
+      "subtitle": "La larga curva azul sobre los neveros",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040836.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Dracónido serpentiforme de alas emplumadas y clima frío"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Cumbres expuestas de las Cuatro Montañas, farallones de Grimskar y collados próximos a glaciares"
+        ],
+        [
+          "DIETA",
+          "Peces de lagos abiertos, aves grandes, lagomorfos y carroña de altura"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cabeza azul de pico curvo, alas rojizas y cuerpo prolongado de tonos azules y violetas"
+        ],
+        [
+          "PRESENCIA",
+          "Muy escasa; parejas separadas por amplios corredores de montaña"
+        ],
+        [
+          "RIESGO",
+          "Muy alto durante la crianza o cuando se intercepta un descenso de caza"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una curva que tarda en desaparecer"
+        },
+        {
+          "type": "p",
+          "text": "La cabeza azul y el pico curvo asoman primero sobre el collado; detrás pasan las alas rojizas y un cuerpo largo que corrige su posición con movimientos lentos. Las plumas del cuello se cierran contra el viento. El nombre aurora procede de los reflejos violetas del dorso bajo la luz baja del invierno."
+        },
+        {
+          "type": "h",
+          "text": "Vuelos ligados a la montaña"
+        },
+        {
+          "type": "p",
+          "text": "La sierpe utiliza corrientes ascendentes y bordea las cumbres para evitar descensos de aire que puedan desestabilizarla. La cola funciona como contrapeso durante los giros. Con temporal permanece en repisas amplias; los exploradores encuentran allí plumas rotas y zonas de nieve compactada, señales más útiles que buscarla en medio de una ventisca."
+        },
+        {
+          "type": "h",
+          "text": "La despensa bajo el hielo"
+        },
+        {
+          "type": "p",
+          "text": "Desciende hacia lagos que conservan agua abierta y sorprende peces cerca de las desembocaduras. También captura aves y aprovecha animales muertos en avalanchas. Cuando la nieve cubre los pastos cambia de corredor para seguir sus presas. La escasez mantiene las parejas alejadas entre sí y limita el número que puede sostener cada macizo."
+        },
+        {
+          "type": "h",
+          "text": "Una puesta entre temporadas"
+        },
+        {
+          "type": "p",
+          "text": "La reproducción exige una repisa seca junto a roca que conserve calor durante la noche. La pareja deposita uno o dos huevos y alterna vigilancia con búsqueda de alimento. Los jóvenes pasan una estación entera ejercitando las alas antes de cruzar collados. Si falta comida, los adultos omiten la siguiente puesta y permanecen dispersos."
+        },
+        {
+          "type": "h",
+          "text": "Pasos que conviene dejar libres"
+        },
+        {
+          "type": "p",
+          "text": "Una sierpe que transporta alimento repite la aproximación al nido por el mismo lado del risco. Las partidas de Faëandir marcan esos corredores para apartar campamentos y caravanas. Las plumas mudadas tienen valor ceremonial, pero subir a una repisa ocupada obliga al animal a defender un espacio donde el viajero apenas tiene salida."
+        }
+      ],
+      "explorerNote": "«La vimos volver tres veces por la cara soleada; movimos el campamento antes del cuarto regreso». — Reconocimiento de los collados de Grimskar.",
+      "visualReferenceKeys": [
+        "040836-01"
+      ],
+      "imageCredit": "© 2019 Jetpack7; LEGENDARY DRAGONS"
     }
   ]
 }

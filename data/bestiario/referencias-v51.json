@@ -1,0 +1,1436 @@
+{
+  "schema": "aeternalis-referencias-visuales-v51",
+  "revision": "2026-12-10",
+  "originalCount": 39,
+  "individualViews": 80,
+  "creatureGroups": 70,
+  "regionalAdditions": 53,
+  "supplementNewFromUploads": 14,
+  "existingSupplementMatches": 3,
+  "notes": [
+    "Cada panel representa una vista individual. Las vistas repetidas o alternativas conservan un mismo expediente.",
+    "Los 39 originales se conservan íntegros; el lector delimita cada panel al mostrarlo y ofrece un enlace a la lámina completa.",
+    "Los nombres de usuario y fechas de las capturas no se emplean como atribuciones de autoría. Las firmas y marcas visibles permanecen en el original."
+  ],
+  "files": [
+    {
+      "key": "010",
+      "originalName": "image(10).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-010.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "bd46ce2fc13f8ac6b394a5dbfea7e7418ff2d8582eb0ae7553b582bd8ac40650",
+      "bytes": 72506,
+      "panels": [
+        {
+          "key": "010-01",
+          "creatureId": "faeandir-zancudo-bruma",
+          "collection": "faeandir",
+          "description": "Cuadrúpedo oscuro de extremidades muy alargadas, cuerpo arqueado, pequeña cabeza de hocico largo, lengua bífida y cola enrollada, entre bruma y suelo seco."
+        }
+      ]
+    },
+    {
+      "key": "040544",
+      "originalName": "image(20261210-040544).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040544.webp",
+      "width": 896,
+      "height": 1344,
+      "sha256": "b2b1c465a74c7126fd0f100ae0c791e5885ea56275a220e1de5adc3c0a46a88a",
+      "bytes": 81586,
+      "panels": [
+        {
+          "key": "040544-01",
+          "creatureId": "bergheim-49",
+          "collection": "regional",
+          "regionId": "bergheim",
+          "description": "Ave oscura de cuello desnudo, pico extremadamente largo y curvado, patas altas y plumaje deshilachado sobre riscos brumosos."
+        }
+      ]
+    },
+    {
+      "key": "040549",
+      "originalName": "image(20261210-040549).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040549.webp",
+      "width": 736,
+      "height": 1288,
+      "sha256": "cdd892673ff1c7a05df0ec2bd9ec571bd017d18bdb85eb2d9b7792a3e6b3cc55",
+      "bytes": 122540,
+      "panels": [
+        {
+          "key": "040549-01",
+          "creatureId": "elfos-42",
+          "collection": "regional",
+          "regionId": "elfos",
+          "description": "Pequeño cuadrúpedo negro de rostro felino, ojos verdes, grandes orejas membranosas ámbar y alas oscuras sobre un tronco con musgo."
+        }
+      ]
+    },
+    {
+      "key": "040553",
+      "originalName": "image(20261210-040553).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040553.webp",
+      "width": 720,
+      "height": 1080,
+      "sha256": "17cfe598af2148e88845e9cc38dd0bd8b7070bb6a0a698c3f9f1483ca409c3ac",
+      "bytes": 57884,
+      "panels": [
+        {
+          "key": "040553-01",
+          "creatureId": "humanos-75",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Reptil cuadrúpedo de colores coral, negro y blanco, cresta de espinas o plumas, collar blanco y cola larga, sentado en un tronco.",
+          "credit": "Firma inferior parcialmente legible: «… Creations»; primer término no confirmado."
+        }
+      ]
+    },
+    {
+      "key": "040602",
+      "originalName": "image(20261210-040602).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040602.webp",
+      "width": 896,
+      "height": 1344,
+      "sha256": "583995721c354d83459432787f384b6267d43c63a77cc0a69077924efe806c5a",
+      "bytes": 67118,
+      "panels": [
+        {
+          "key": "040602-01",
+          "creatureId": "elfos-43",
+          "collection": "regional",
+          "regionId": "elfos",
+          "description": "Criatura aviana de pico ganchudo, cuello emplumado blanco, cresta naranja y negra, alas recogidas y cola larga serpentina.",
+          "credit": "Brecht Corbeel"
+        }
+      ]
+    },
+    {
+      "key": "040608",
+      "originalName": "image(20261210-040608).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040608.webp",
+      "width": 1200,
+      "height": 739,
+      "sha256": "b01faac1855cc39556e7e2b4b6e1cef538a34f635b6e8b213d3123ffc901b2b0",
+      "bytes": 198472,
+      "panels": [
+        {
+          "key": "040608-01",
+          "creatureId": "faeandir-isla-caminante",
+          "collection": "faeandir",
+          "description": "Quelonio colosal de caparazón rocoso con un árbol vivo de hojas rojas sobre el lomo; cabeza ancha con apéndices bajo la mandíbula."
+        }
+      ]
+    },
+    {
+      "key": "040614",
+      "originalName": "image(20261210-040614).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040614.webp",
+      "width": 496,
+      "height": 767,
+      "sha256": "85ca5426d5d090167603c8580b6ff377579ab41916da979ced2096bf83afd6e9",
+      "bytes": 35890,
+      "panels": [
+        {
+          "key": "040614-01",
+          "creatureId": "faeandir-lenador-hueco",
+          "collection": "faeandir",
+          "description": "Humanoide de madera y raíces con astas de ramas, varios cráneos incorporados y un punto rojo en el pecho; sostiene otro cráneo.",
+          "credit": "Firma y dirección inferiores parcialmente legibles; no se atribuye autor."
+        }
+      ]
+    },
+    {
+      "key": "040619",
+      "originalName": "image(20261210-040619).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040619.webp",
+      "width": 736,
+      "height": 1067,
+      "sha256": "cb493e9603cb73a83286a8d26c8909ea677b42f33b2c25954a5fc6a23f7ee1c7",
+      "bytes": 102686,
+      "panels": [
+        {
+          "key": "040619-01",
+          "creatureId": "faeandir-corona-sierpes",
+          "collection": "faeandir",
+          "description": "Gran criatura reptiliana verde de varios cuellos y cabezas, bocas oscuras con lenguas moradas y membranas laterales, entre vegetación selvática."
+        }
+      ]
+    },
+    {
+      "key": "040639",
+      "originalName": "image(20261210-040639).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040639.webp",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "fd216fd3872395462ddb4fa7d4c0191f414ddcd3ce8ad42f7919b939d5afd9fe",
+      "bytes": 98662,
+      "panels": [
+        {
+          "key": "040639-01",
+          "creatureId": "faeandir-cuatro-manos",
+          "collection": "faeandir",
+          "description": "Simio oscuro y corpulento de cuatro brazos con garras, colmillos y arreos de cuero, cuerdas y huesos."
+        }
+      ]
+    },
+    {
+      "key": "040647",
+      "originalName": "image(20261210-040647).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040647.webp",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9e1b167fd6bf19dc2cf18c5bad1649ab95111c13ee19226f027b126272088f10",
+      "bytes": 77990,
+      "panels": [
+        {
+          "key": "040647-01",
+          "creatureId": "faeandir-vuelo-verde",
+          "collection": "faeandir",
+          "description": "Bandada de una misma especie de ave rapaz oscura cuyas alas y colas muestran plumas o bordes turquesa translúcidos sobre un paisaje árido.",
+          "credit": "Marca inferior derecha parcialmente legible; no se atribuye autor."
+        }
+      ]
+    },
+    {
+      "key": "040651",
+      "originalName": "image(20261210-040651).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040651.webp",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "85a2c22be1095bc71103f9b46df0c9f2f4afbd70a7ef54df0f1584e8eaa04adf",
+      "bytes": 156724,
+      "panels": [
+        {
+          "key": "040651-01",
+          "creatureId": "amarant-32",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Serpiente verde y azul de ojos verdes brillantes, gola formada por hojas grandes y lianas que recorren el cuerpo."
+        }
+      ]
+    },
+    {
+      "key": "040703",
+      "originalName": "image(20261210-040703).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "width": 697,
+      "height": 707,
+      "sha256": "ba8152d5a71d936a249e66d3d2ade216562923d254773ba8aeb6fb7b086a57f9",
+      "bytes": 54628,
+      "panels": [
+        {
+          "key": "040703-01",
+          "creatureId": "enanos-30",
+          "collection": "regional",
+          "regionId": "enanos",
+          "description": "Ciempiés erguido de placas negras, vientre rojo, numerosas patas y cabeza acorazada con mandíbulas.",
+          "imageRegion": {
+            "x": 0,
+            "y": 7,
+            "width": 225,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-02",
+          "creatureId": "amarant-33",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Artrópodo segmentado amarillo y oscuro, con cabeza anaranjada y varios apéndices anteriores levantados, en una selva.",
+          "imageRegion": {
+            "x": 230,
+            "y": 7,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-03",
+          "creatureId": "amarant-34",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Criatura dracónica serpentiforme turquesa, de cuerpo segmentado, numerosos apéndices y cabeza cornuda sobre un entorno acuático.",
+          "imageRegion": {
+            "x": 461,
+            "y": 7,
+            "width": 227,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-04",
+          "creatureId": "amarant-35",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Depredador bípedo reptiliano negro y rojo, cuello erguido, boca abierta y espinas dorsales en un bosque oscuro.",
+          "imageRegion": {
+            "x": 0,
+            "y": 239,
+            "width": 225,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-05",
+          "creatureId": "yugen-46",
+          "collection": "regional",
+          "regionId": "yugen",
+          "description": "Criatura pisciforme verde de cuerpo enrollado, patas visibles, barbillones y aletas rojas en lomo y cola.",
+          "imageRegion": {
+            "x": 230,
+            "y": 239,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-06",
+          "creatureId": "amarant-36",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Ave de cuello largo pardo, pecho moteado y grandes alas oscuras, junto a vegetación y otras aves pequeñas lejanas.",
+          "imageRegion": {
+            "x": 461,
+            "y": 239,
+            "width": 227,
+            "height": 227,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-07",
+          "creatureId": "amarant-37",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Insecto volador grande y peludo, de ojos violetas, alas translúcidas y abdomen listado, sobre una colmena o estructura terrosa.",
+          "imageRegion": {
+            "x": 0,
+            "y": 470,
+            "width": 225,
+            "height": 226,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-08",
+          "creatureId": "norin-28",
+          "collection": "regional",
+          "regionId": "norin",
+          "description": "Escarabajo de gran tamaño, negro con placas rojas, antenas y patas robustas en el suelo de un bosque.",
+          "imageRegion": {
+            "x": 230,
+            "y": 470,
+            "width": 226,
+            "height": 226,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        },
+        {
+          "key": "040703-09",
+          "creatureId": "amarant-38",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Arácnido de patas largas, abdomen con numerosos bultos o sacos ámbar y telarañas entre ramas.",
+          "imageRegion": {
+            "x": 461,
+            "y": 470,
+            "width": 227,
+            "height": 226,
+            "sourceWidth": 697,
+            "sourceHeight": 707
+          }
+        }
+      ]
+    },
+    {
+      "key": "040715",
+      "originalName": "image(20261210-040715).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040715.webp",
+      "width": 667,
+      "height": 353,
+      "sha256": "35d9520f3fa41101f42548aadfc091d6be24c5108a28cf689f040445e56f341c",
+      "bytes": 14962,
+      "panels": [
+        {
+          "key": "040715-01",
+          "creatureId": "amarant-39",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Insecto oscuro alado de patas largas, aparato bucal puntiagudo y abdomen rojo segmentado, visto lateralmente.",
+          "imageRegion": {
+            "x": 0,
+            "y": 0,
+            "width": 333,
+            "height": 343,
+            "sourceWidth": 667,
+            "sourceHeight": 353
+          }
+        },
+        {
+          "key": "040715-02",
+          "creatureId": "amarant-40",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Organismos alargados rojos y brillantes adheridos por un extremo a una superficie orgánica; aspecto de sanguijuelas grandes.",
+          "imageRegion": {
+            "x": 338,
+            "y": 0,
+            "width": 329,
+            "height": 343,
+            "sourceWidth": 667,
+            "sourceHeight": 353
+          }
+        }
+      ]
+    },
+    {
+      "key": "040726",
+      "originalName": "image(20261210-040726).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040726.webp",
+      "width": 822,
+      "height": 818,
+      "sha256": "cbfcb19cb8e2a7d84812d827f8c0c79907ac6ff87b931afcab7398ba7dbd5013",
+      "bytes": 40904,
+      "panels": [
+        {
+          "key": "040726-01",
+          "creatureId": "amarant-41",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Organismo vegetal de tallo serpentino grueso y cabeza floral roja, rodeado de hojas oscuras y puntiagudas.",
+          "imageRegion": {
+            "x": 0,
+            "y": 0,
+            "width": 340,
+            "height": 342,
+            "sourceWidth": 822,
+            "sourceHeight": 818
+          }
+        },
+        {
+          "key": "040726-02",
+          "creatureId": "amarant-42",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Criatura vegetal rosada de tallos retorcidos y una gran flor carnosa abierta con estambres amarillos.",
+          "imageRegion": {
+            "x": 345,
+            "y": 0,
+            "width": 342,
+            "height": 342,
+            "sourceWidth": 822,
+            "sourceHeight": 818
+          }
+        },
+        {
+          "key": "040726-03",
+          "creatureId": "amarant-43",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Artrópodo de cuerpo negro y violeta, patas acorazadas y cola elevada con extremo curvo; hay varios individuos de la misma forma en la selva.",
+          "imageRegion": {
+            "x": 0,
+            "y": 400,
+            "width": 327,
+            "height": 414,
+            "sourceWidth": 822,
+            "sourceHeight": 818
+          }
+        }
+      ]
+    },
+    {
+      "key": "040739",
+      "originalName": "image(20261210-040739).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040739.webp",
+      "width": 698,
+      "height": 837,
+      "sha256": "338298967a6d262903e6f78917a2e4dd41994e54aa5dc271f7bb2fccb1bc2c86",
+      "bytes": 50020,
+      "panels": [
+        {
+          "key": "040739-01",
+          "creatureId": "amarant-44",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Cuadrúpedo oscuro semejante a un lobo, de cresta espinosa, ojos amarillos y cola larga terminada en aleta o punta roja, en un pantano.",
+          "imageRegion": {
+            "x": 5,
+            "y": 0,
+            "width": 582,
+            "height": 437,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        },
+        {
+          "key": "040739-02",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Humanoide voluminoso cubierto de musgo, vegetación y hongos; tres representaciones muestran variantes de un mismo concepto de guardián vegetal.",
+          "imageRegion": {
+            "x": 5,
+            "y": 449,
+            "width": 455,
+            "height": 383,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        },
+        {
+          "key": "040739-02-v2",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Representación adicional del mismo expediente: Humanoide voluminoso cubierto de musgo, vegetación y hongos; tres representaciones muestran variantes de un mismo concepto de guardián vegetal.",
+          "imageRegion": {
+            "x": 466,
+            "y": 449,
+            "width": 226,
+            "height": 216,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        },
+        {
+          "key": "040739-02-v3",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Representación adicional del mismo expediente: Humanoide voluminoso cubierto de musgo, vegetación y hongos; tres representaciones muestran variantes de un mismo concepto de guardián vegetal.",
+          "imageRegion": {
+            "x": 466,
+            "y": 670,
+            "width": 226,
+            "height": 162,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        }
+      ]
+    },
+    {
+      "key": "040750",
+      "originalName": "image(20261210-040750).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040750.webp",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "43b5ae30e4e53fab86565545022db83054e4e164ba160bf71b77b15a32c722bc",
+      "bytes": 95202,
+      "panels": [
+        {
+          "key": "040750-01",
+          "creatureId": "amarant-45",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Mamífero arbóreo robusto de garras largas, pelaje negro, máscara blanca, manchas rosas y cresta de pelo blanca y rosa."
+        }
+      ]
+    },
+    {
+      "key": "040813",
+      "originalName": "image(20261210-040813).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040813.webp",
+      "width": 693,
+      "height": 385,
+      "sha256": "32154af2369a6cabdbf1554a9ed934fb00c7544c174f93da4ce32e07d8b2fd5f",
+      "bytes": 20682,
+      "panels": [
+        {
+          "key": "040813-01",
+          "creatureId": "faeandir-leon-trenzado",
+          "collection": "faeandir",
+          "description": "Bestia cuadrúpeda rojiza con grandes cuernos curvos, melena larga trenzada, garras y fauces abiertas sobre una estructura de piedra.",
+          "credit": "Pequeña firma inferior derecha no legible."
+        }
+      ]
+    },
+    {
+      "key": "040818",
+      "originalName": "image(20261210-040818).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040818.webp",
+      "width": 564,
+      "height": 846,
+      "sha256": "1dc541c9e488ff4ea942f2745f8fe2297875016e527a9ea319c81163a4ea6493",
+      "bytes": 48688,
+      "panels": [
+        {
+          "key": "040818-01",
+          "creatureId": "bergheim-50",
+          "collection": "regional",
+          "regionId": "bergheim",
+          "description": "Cuadrúpedo de rostro canino oscuro, varios cuernos negros, melena blanca, pelaje manchado y grandes garras; lleva mechones trenzados."
+        }
+      ]
+    },
+    {
+      "key": "040826",
+      "originalName": "image(20261210-040826).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040826.webp",
+      "width": 692,
+      "height": 357,
+      "sha256": "9c876a1de708b608e928e88d3bb4faa9242f1eb7e97c8c13b9e1180d7b17b839",
+      "bytes": 35352,
+      "panels": [
+        {
+          "key": "040826-01",
+          "creatureId": "humanos-76",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Insecto de largas patas y grandes alas pálidas con manchas ocelares, levantadas sobre un cuerpo marrón, en terreno rocoso.",
+          "imageRegion": {
+            "x": 2,
+            "y": 2,
+            "width": 341,
+            "height": 341,
+            "sourceWidth": 692,
+            "sourceHeight": 357
+          }
+        },
+        {
+          "key": "040826-02",
+          "creatureId": "norin-29",
+          "collection": "regional",
+          "regionId": "norin",
+          "description": "Insecto negro y amarillo, velludo y de grandes alas amarillas, con antenas y patas delanteras curvadas, sobre flores.",
+          "imageRegion": {
+            "x": 348,
+            "y": 2,
+            "width": 341,
+            "height": 341,
+            "sourceWidth": 692,
+            "sourceHeight": 357
+          }
+        }
+      ]
+    },
+    {
+      "key": "040836",
+      "originalName": "image(20261210-040836).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040836.webp",
+      "width": 564,
+      "height": 698,
+      "sha256": "b87bf06f1c0ae8dd9f2a3e14a59f8663f2b594705c29a6fff4074fb680d5a556",
+      "bytes": 41070,
+      "panels": [
+        {
+          "key": "040836-01",
+          "creatureId": "bergheim-51",
+          "collection": "regional",
+          "regionId": "bergheim",
+          "description": "Sierpe alada de cabeza azul con pico curvo, alas emplumadas rojizas y cuerpo azul y violeta que rodea picos nevados.",
+          "credit": "© 2019 Jetpack7; LEGENDARY DRAGONS"
+        }
+      ]
+    },
+    {
+      "key": "040840",
+      "originalName": "image(20261210-040840).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040840.webp",
+      "width": 564,
+      "height": 665,
+      "sha256": "c554f020c03778ec77d17cc2a55f5a8eb373a81ebf964c335e52285dde8a1ff9",
+      "bytes": 31516,
+      "panels": [
+        {
+          "key": "040840-01",
+          "creatureId": "yugen-47",
+          "collection": "regional",
+          "regionId": "yugen",
+          "description": "Sierpe emplumada de alas turquesas y naranjas, rostro rojo con colmillos, pecho blanco y cuerpo rojo anillado.",
+          "credit": "Símbolo o firma inferior izquierda no legible."
+        }
+      ]
+    },
+    {
+      "key": "040846",
+      "originalName": "image(20261210-040846).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040846.webp",
+      "width": 564,
+      "height": 771,
+      "sha256": "dda75d0847ff9aff070143f635e3d6b81d31973df3a7b9b5d65521fcb6eb6dff",
+      "bytes": 62358,
+      "panels": [
+        {
+          "key": "040846-01",
+          "creatureId": "faeandir-sierpe-mediodia",
+          "collection": "faeandir",
+          "description": "Serpiente colosal verde con grandes manchas amarillas, cuello alzado, cresta espinosa y lengua bífida entre colinas arboladas.",
+          "credit": "Last Chronicle - ラストクロニクル; ©HOBBY JAPAN"
+        }
+      ]
+    },
+    {
+      "key": "040851",
+      "originalName": "image(20261210-040851).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040851.webp",
+      "width": 564,
+      "height": 829,
+      "sha256": "8de1ab781634a87425ac3d7ba965881c79d42fadfe469f959f02f0db741a788f",
+      "bytes": 52350,
+      "panels": [
+        {
+          "key": "040851-01",
+          "creatureId": "faeandir-corona-del-lago",
+          "collection": "faeandir",
+          "description": "Gran organismo vegetal de hojas o lóbulos verdes levantados, interiores rojizos y núcleo violeta, asentado sobre una cascada; una figura humana muestra la escala.",
+          "credit": "Monograma inferior derecho visible; autor no confirmado."
+        }
+      ]
+    },
+    {
+      "key": "040855",
+      "originalName": "image(20261210-040855).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040855.webp",
+      "width": 564,
+      "height": 690,
+      "sha256": "cee154d656da096c519353819cd9f19bff4b2f3872fe6ba59b1eaadb157a13d4",
+      "bytes": 48414,
+      "panels": [
+        {
+          "key": "040855-01",
+          "creatureId": "amarant-46",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Criatura serpentiforme acorazada turquesa con numerosas patas o espinas, grandes apéndices cefálicos y ojos rojos; se arquea entre árboles."
+        }
+      ]
+    },
+    {
+      "key": "040903",
+      "originalName": "image(20261210-040903).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040903.webp",
+      "width": 705,
+      "height": 461,
+      "sha256": "bf4f414c3e084063b6ff6ecf625c2b9e663a6fc57bfb9e7b8c6aacb5262aff91",
+      "bytes": 32020,
+      "panels": [
+        {
+          "key": "040903-01",
+          "creatureId": "amarant-47",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Cuadrúpedo robusto azul verdoso y peludo con un largo apéndice nasal o trompa levantado, dentro de un humedal.",
+          "imageRegion": {
+            "x": 7,
+            "y": 15,
+            "width": 341,
+            "height": 217,
+            "sourceWidth": 705,
+            "sourceHeight": 461
+          }
+        },
+        {
+          "key": "040903-02",
+          "creatureId": "elfos-44",
+          "collection": "regional",
+          "regionId": "elfos",
+          "description": "Ave forestal erguida de cuello y pecho escamosos verdosos, pico afilado y plumaje dorado y rojizo junto a hojas otoñales.",
+          "imageRegion": {
+            "x": 353,
+            "y": 15,
+            "width": 341,
+            "height": 217,
+            "sourceWidth": 705,
+            "sourceHeight": 461
+          }
+        },
+        {
+          "key": "040903-03",
+          "creatureId": "humanos-77",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Criatura alada gris de cuello largo, cabeza estrecha con cresta, cuerpo emplumado y alas membranosas plegadas.",
+          "imageRegion": {
+            "x": 7,
+            "y": 238,
+            "width": 341,
+            "height": 215,
+            "sourceWidth": 705,
+            "sourceHeight": 461
+          }
+        },
+        {
+          "key": "040903-04",
+          "creatureId": "yugen-48",
+          "collection": "regional",
+          "regionId": "yugen",
+          "description": "Reptil verde de cuello largo, hocico alargado, cuernos y barbillones, con escamas y espinas dorsales junto al agua.",
+          "imageRegion": {
+            "x": 353,
+            "y": 238,
+            "width": 341,
+            "height": 215,
+            "sourceWidth": 705,
+            "sourceHeight": 461
+          }
+        }
+      ]
+    },
+    {
+      "key": "040912",
+      "originalName": "image(20261210-040912).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040912.webp",
+      "width": 770,
+      "height": 722,
+      "sha256": "fc83a1f37a7e42395f57d47036799aadcd4d171431b48dc52eaeecd5fa87a407",
+      "bytes": 35234,
+      "panels": [
+        {
+          "key": "040912-01",
+          "creatureId": "amarant-48",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Lagarto de cuerpo verde, cabeza y cuello violetas, patas con dedos largos y cola curvada; dos pinturas muestran poses distintas entre ruinas y arroyo.",
+          "imageRegion": {
+            "x": 0,
+            "y": 0,
+            "width": 340,
+            "height": 341,
+            "sourceWidth": 770,
+            "sourceHeight": 722
+          }
+        },
+        {
+          "key": "040912-01-v2",
+          "creatureId": "amarant-48",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Representación adicional del mismo expediente: Lagarto de cuerpo verde, cabeza y cuello violetas, patas con dedos largos y cola curvada; dos pinturas muestran poses distintas entre ruinas y arroyo.",
+          "imageRegion": {
+            "x": 345,
+            "y": 0,
+            "width": 342,
+            "height": 341,
+            "sourceWidth": 770,
+            "sourceHeight": 722
+          }
+        },
+        {
+          "key": "040912-02",
+          "creatureId": "amarant-49",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Reptil cuadrúpedo azul de patas largas, hocico alargado y crestas violetas en lomo y cuello, encaramado en una roca.",
+          "imageRegion": {
+            "x": 0,
+            "y": 350,
+            "width": 351,
+            "height": 369,
+            "sourceWidth": 770,
+            "sourceHeight": 722
+          }
+        }
+      ]
+    },
+    {
+      "key": "040921",
+      "originalName": "image(20261210-040921).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040921.webp",
+      "width": 602,
+      "height": 855,
+      "sha256": "bfef0b917743987f6918401e409480ffe6a779b0805bd48db1e5a4606460dc9b",
+      "bytes": 34368,
+      "panels": [
+        {
+          "key": "040921-01",
+          "creatureId": "humanos-78",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Gran criatura cuadrúpeda alada con pico, plumas blancas, azules y doradas y patas robustas; interactúa con una figura humana ante una ciudad.",
+          "imageRegion": {
+            "x": 7,
+            "y": 7,
+            "width": 436,
+            "height": 326,
+            "sourceWidth": 602,
+            "sourceHeight": 855
+          }
+        },
+        {
+          "key": "040921-02",
+          "creatureId": "humanos-79",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Felino rojizo de melena oscura y clara, cola acabada en llama y crías de forma similar entre ruinas.",
+          "imageRegion": {
+            "x": 7,
+            "y": 425,
+            "width": 311,
+            "height": 419,
+            "sourceWidth": 602,
+            "sourceHeight": 855
+          }
+        }
+      ]
+    },
+    {
+      "key": "040932",
+      "originalName": "image(20261210-040932).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040932.webp",
+      "width": 548,
+      "height": 847,
+      "sha256": "bcca3f92fc60aadd7e63f98d836d3cb88b4b5b88d673fc7b9ad048c2e1102d49",
+      "bytes": 40510,
+      "panels": [
+        {
+          "key": "040932-01",
+          "creatureId": "general-aracnida-colosal",
+          "collection": "faeandir",
+          "description": "Araña gigantesca de patas largas levantadas entre árboles brumosos; tres figuras humanas muestran la escala.",
+          "imageRegion": {
+            "x": 4,
+            "y": 11,
+            "width": 341,
+            "height": 341,
+            "sourceWidth": 548,
+            "sourceHeight": 847
+          }
+        },
+        {
+          "key": "040932-02",
+          "creatureId": "enanos-31",
+          "collection": "regional",
+          "regionId": "enanos",
+          "description": "Araña marrón de grandes quelíceros y patas angulosas sobre un interior rocoso, con parte del cuerpo fuera del encuadre original.",
+          "imageRegion": {
+            "x": 350,
+            "y": 11,
+            "width": 198,
+            "height": 341,
+            "sourceWidth": 548,
+            "sourceHeight": 847
+          }
+        },
+        {
+          "key": "040932-03",
+          "creatureId": "elfos-45",
+          "collection": "regional",
+          "regionId": "elfos",
+          "description": "Cuadrúpedo de rostro mamífero, cuernos altos, pelaje o plumas azules y doradas y una cola larga; una figura humana alza la mano ante él.",
+          "imageRegion": {
+            "x": 4,
+            "y": 442,
+            "width": 438,
+            "height": 398,
+            "sourceWidth": 548,
+            "sourceHeight": 847
+          }
+        }
+      ]
+    },
+    {
+      "key": "040941",
+      "originalName": "image(20261210-040941).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040941.webp",
+      "width": 712,
+      "height": 486,
+      "sha256": "2bb8b1b032da36b58981e9e3f7d76418a951ded738270e5ce37457dbb8c181b4",
+      "bytes": 36802,
+      "panels": [
+        {
+          "key": "040941-01",
+          "creatureId": "amarant-34",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Criatura dracónica serpentiforme turquesa, segmentada y cornuda; es la misma ilustración que el panel superior derecho de 040703.",
+          "imageRegion": {
+            "x": 4,
+            "y": 18,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        },
+        {
+          "key": "040941-02",
+          "creatureId": "amarant-50",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Gran reptil verde y pardo cubierto de placas o vegetación, de fauces abiertas y cuello elevado en una selva.",
+          "imageRegion": {
+            "x": 234,
+            "y": 18,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        },
+        {
+          "key": "040941-03",
+          "creatureId": "humanos-80",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Reptil verde erguido de cola larga y gola desplegada amarilla y naranja, decorada con grandes ocelos.",
+          "imageRegion": {
+            "x": 465,
+            "y": 18,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        },
+        {
+          "key": "040941-04",
+          "creatureId": "humanos-81",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Cangrejo colosal oscuro de grandes pinzas y patas largas, frente a una figura humana sobre una playa.",
+          "imageRegion": {
+            "x": 4,
+            "y": 250,
+            "width": 226,
+            "height": 225,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        },
+        {
+          "key": "040941-05",
+          "creatureId": "humanos-82",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Pulpo gigante pardo en aguas someras, ante una figura humana de espaldas que sostiene una vara.",
+          "imageRegion": {
+            "x": 234,
+            "y": 250,
+            "width": 226,
+            "height": 225,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        },
+        {
+          "key": "040941-06",
+          "creatureId": "enanos-32",
+          "collection": "regional",
+          "regionId": "enanos",
+          "description": "Artrópodo gigantesco de coraza arenosa segmentada, grandes pinzas y patas largas sobre dunas, con una figura humana pequeña.",
+          "imageRegion": {
+            "x": 465,
+            "y": 250,
+            "width": 226,
+            "height": 225,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        }
+      ]
+    },
+    {
+      "key": "040951",
+      "originalName": "image(20261210-040951).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-040951.webp",
+      "width": 745,
+      "height": 832,
+      "sha256": "cbe9cd32fdaa2cd33935ab790a00eaebc4d56b275c9fca2193575cf06bea0815",
+      "bytes": 38616,
+      "panels": [
+        {
+          "key": "040951-01",
+          "creatureId": "elfos-46",
+          "collection": "regional",
+          "regionId": "elfos",
+          "description": "Reptil azul y violeta de cuatro patas, dientes visibles, crestas altas y numerosos puntos bioluminiscentes frente a flores luminosas en agua nocturna.",
+          "imageRegion": {
+            "x": 12,
+            "y": 7,
+            "width": 438,
+            "height": 411,
+            "sourceWidth": 745,
+            "sourceHeight": 832
+          }
+        },
+        {
+          "key": "040951-02",
+          "creatureId": "faeandir-bebedor-mareas",
+          "collection": "faeandir",
+          "description": "Lagarto gris colosal de cola larga serrada y cuello elevado, con lengua extensible junto a una presa en una orilla arenosa.",
+          "imageRegion": {
+            "x": 12,
+            "y": 430,
+            "width": 687,
+            "height": 399,
+            "sourceWidth": 745,
+            "sourceHeight": 832
+          },
+          "credit": "Dirección web pequeña en la esquina inferior derecha; no legible con certeza."
+        }
+      ]
+    },
+    {
+      "key": "041035",
+      "originalName": "image(20261210-041035).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041035.webp",
+      "width": 706,
+      "height": 862,
+      "sha256": "795f5e214dfbe1fb4c1fe27545650466247dac28aa047c884cbef85fdd840973",
+      "bytes": 34566,
+      "panels": [
+        {
+          "key": "041035-01",
+          "creatureId": "amarant-51",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Cuadrúpedo macizo de piel rayada y escamosa, rostro turquesa, melena rojiza y cola larga, sobre un tronco musgoso.",
+          "imageRegion": {
+            "x": 4,
+            "y": 6,
+            "width": 595,
+            "height": 384,
+            "sourceWidth": 706,
+            "sourceHeight": 862
+          },
+          "credit": "Dirección de blog inferior derecha parcialmente legible; no se atribuye autor."
+        },
+        {
+          "key": "041035-02",
+          "creatureId": "humanos-83",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Depredador reptiliano gris claro, de brazos largos musculosos, grandes garras, fauces abiertas y espinas negras en cuello y lomo, en terreno montañoso.",
+          "imageRegion": {
+            "x": 4,
+            "y": 404,
+            "width": 540,
+            "height": 438,
+            "sourceWidth": 706,
+            "sourceHeight": 862
+          }
+        }
+      ]
+    },
+    {
+      "key": "041041",
+      "originalName": "image(20261210-041041).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041041.webp",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "48a948257728d07cf283474abe4a39470219fc4b2ecd6c0a7421614561c131fb",
+      "bytes": 101564,
+      "panels": [
+        {
+          "key": "041041-01",
+          "creatureId": "amarant-52",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Gran felino negro azulado, de ojos dorados, rayas tenues y cuerpo musculoso, avanzando entre troncos bajo la lluvia."
+        }
+      ]
+    },
+    {
+      "key": "041047",
+      "originalName": "image(20261210-041047).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041047.webp",
+      "width": 960,
+      "height": 1200,
+      "sha256": "ba224f010c9881662d048094f319df3bfa3d73de935f016c0c226489a1bddfe2",
+      "bytes": 87884,
+      "panels": [
+        {
+          "key": "041047-01",
+          "creatureId": "faeandir-reina-caliza",
+          "collection": "faeandir",
+          "description": "Criatura serpentiforme blanca de cabeza estrecha, cresta y escamas semejantes a plumas; se yergue sobre un gran cuerpo enrollado en un desfiladero."
+        }
+      ]
+    },
+    {
+      "key": "041055",
+      "originalName": "image(20261210-041055).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+      "width": 710,
+      "height": 738,
+      "sha256": "39b4a5fac6d991f4149513d4a894109fb9156e6bcb09c0bd08516f06af48b3e4",
+      "bytes": 47458,
+      "panels": [
+        {
+          "key": "041055-01",
+          "creatureId": "general-dragon-buho-nieves",
+          "collection": "faeandir",
+          "description": "Dragón emplumado blanco moteado con cabeza de búho y alas membranosas en un paisaje nevado.",
+          "imageRegion": {
+            "x": 4,
+            "y": 10,
+            "width": 225,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-02",
+          "creatureId": "humanos-84",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Ave rapaz muy grande, negra y castaña, con pico ganchudo y alas oscuras semidesplegadas en terreno montañoso.",
+          "imageRegion": {
+            "x": 234,
+            "y": 10,
+            "width": 226,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-03",
+          "creatureId": "amarant-53",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Bestia baja y voluminosa de pelaje o vegetación oscura, grandes cuernos laterales y boca dentada, sobre hierba.",
+          "imageRegion": {
+            "x": 465,
+            "y": 10,
+            "width": 226,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-04",
+          "creatureId": "general-felison-crin-anillada",
+          "collection": "faeandir",
+          "description": "Gran mamífero blanco y gris, de cuerpo compacto, hocico corto y cola anillada, dormido sobre hierba.",
+          "imageRegion": {
+            "x": 4,
+            "y": 240,
+            "width": 225,
+            "height": 226,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-05",
+          "creatureId": "amarant-54",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Bestia negra y peluda de cabeza ancha, boca con muchos dientes, delanteras robustas y cola larga, presentada sobre fondo blanco.",
+          "imageRegion": {
+            "x": 234,
+            "y": 240,
+            "width": 226,
+            "height": 226,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          },
+          "credit": "“ALICE IN WONDERLAND” Concept Art Bandersnatch by Jason SEILER & Bobby …; © Disney Enterprises, Inc. All rights reserved. Último apellido no legible con certeza."
+        },
+        {
+          "key": "041055-06",
+          "creatureId": "humanos-85",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Animal cuadrúpedo de cuello largo y cabeza ensanchada lateralmente como un martillo; una pintura lo muestra libre y otra como montura con varios jinetes.",
+          "imageRegion": {
+            "x": 465,
+            "y": 240,
+            "width": 226,
+            "height": 226,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-06-v2",
+          "creatureId": "humanos-85",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Representación adicional del mismo expediente: Animal cuadrúpedo de cuello largo y cabeza ensanchada lateralmente como un martillo; una pintura lo muestra libre y otra como montura con varios jinetes.",
+          "imageRegion": {
+            "x": 4,
+            "y": 472,
+            "width": 225,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-07",
+          "creatureId": "enanos-33",
+          "collection": "regional",
+          "regionId": "enanos",
+          "description": "Criatura alada pálida de alas membranosas grandes, cuello fino y cabeza con orejas o cuernos; desciende ante figuras pequeñas en una superficie rocosa.",
+          "imageRegion": {
+            "x": 234,
+            "y": 472,
+            "width": 226,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        },
+        {
+          "key": "041055-08",
+          "creatureId": "humanos-86",
+          "collection": "regional",
+          "regionId": "humanos",
+          "description": "Cuadrúpedo alado de aspecto leonino con alas membranosas rojizas, patas con garras y cola larga, volando ante nubes anaranjadas.",
+          "imageRegion": {
+            "x": 465,
+            "y": 472,
+            "width": 226,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        }
+      ]
+    },
+    {
+      "key": "041101",
+      "originalName": "image(20261210-041101).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041101.webp",
+      "width": 638,
+      "height": 900,
+      "sha256": "ba8d0fc9f7fbde26fd87f83092aaebec5d33748383aefb4b02b3333e6d3a04cb",
+      "bytes": 72812,
+      "panels": [
+        {
+          "key": "041101-01",
+          "creatureId": "amarant-39",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Mosquito monstruoso de cuerpo negro y rojo, patas espinosas, grandes alas translúcidas y una probóscide curva muy larga; lámina con el título Mosquito Monster.",
+          "credit": "© PAIZO PUBLISHING | 2011; BURMAK.RU"
+        }
+      ]
+    },
+    {
+      "key": "041109",
+      "originalName": "image(20261210-041109).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-041109.webp",
+      "width": 574,
+      "height": 1024,
+      "sha256": "a4af7c789df38bca70b33bf39dc848acb1e09f16bec18ba586620a1a2246ae01",
+      "bytes": 44644,
+      "panels": [
+        {
+          "key": "041109-01",
+          "creatureId": "faeandir-perro-ultima-puerta",
+          "collection": "faeandir",
+          "description": "Bestia cuadrúpeda extremadamente delgada de rostro canino, ojos luminosos, dientes largos, grandes garras y patas alargadas, dentro de una construcción de piedra."
+        }
+      ]
+    },
+    {
+      "key": "007",
+      "originalName": "image(7).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-007.webp",
+      "width": 723,
+      "height": 378,
+      "sha256": "ab789fc0143b1c39d61a5ae37cb64db7a7ec092345b81f5d0f97c199377d7216",
+      "bytes": 31258,
+      "panels": [
+        {
+          "key": "007-01",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Guardián de forma humanoide cubierto de musgo y hongos, con ojos luminosos y brazos largos; la lámina incluye su forma recogida y anotaciones de campo.",
+          "imageRegion": {
+            "x": 159,
+            "y": 26,
+            "width": 187,
+            "height": 277,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "key": "007-01-v2",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Representación adicional del mismo expediente: Guardián de forma humanoide cubierto de musgo y hongos, con ojos luminosos y brazos largos; la lámina incluye su forma recogida y anotaciones de campo.",
+          "imageRegion": {
+            "x": 27,
+            "y": 151,
+            "width": 85,
+            "height": 86,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "key": "007-01-v3",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Representación adicional del mismo expediente: Guardián de forma humanoide cubierto de musgo y hongos, con ojos luminosos y brazos largos; la lámina incluye su forma recogida y anotaciones de campo.",
+          "imageRegion": {
+            "x": 201,
+            "y": 305,
+            "width": 47,
+            "height": 54,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "key": "007-01-v4",
+          "creatureId": "faeandir-guardian-elyssfor",
+          "collection": "faeandir",
+          "description": "Representación adicional del mismo expediente: Guardián de forma humanoide cubierto de musgo y hongos, con ojos luminosos y brazos largos; la lámina incluye su forma recogida y anotaciones de campo.",
+          "imageRegion": {
+            "x": 470,
+            "y": 202,
+            "width": 65,
+            "height": 66,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        }
+      ]
+    },
+    {
+      "key": "008",
+      "originalName": "image(8).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-008.webp",
+      "width": 441,
+      "height": 422,
+      "sha256": "af2b017726b34c3a38e4df311cc59a7e42942a0f8197e2561c5d31d2232267bd",
+      "bytes": 17500,
+      "panels": [
+        {
+          "key": "008-01",
+          "creatureId": "faeandir-boca-sin-rostro",
+          "collection": "faeandir",
+          "description": "Bestia negra y corpulenta de grandes brazos, superficie irregular y fauces verticales muy abiertas con numerosos dientes, junto a aguas pantanosas."
+        }
+      ]
+    },
+    {
+      "key": "009",
+      "originalName": "image(9).webp",
+      "dest": "assets/bestiario/avistamientos/v51/lamina-009.webp",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "2457df2d4334391c85d3d704db9b515a2caeaa1a4158fc2b64f70578733594b3",
+      "bytes": 71768,
+      "panels": [
+        {
+          "key": "009-01",
+          "creatureId": "amarant-55",
+          "collection": "regional",
+          "regionId": "amarant",
+          "description": "Primer plano de una cabeza serpentina o dracónica verde azulada, de grandes escamas, ojo amarillo, fauces abiertas y largos colmillos, sobre un humedal."
+        }
+      ]
+    }
+  ]
+}

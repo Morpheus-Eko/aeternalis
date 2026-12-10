@@ -3416,6 +3416,494 @@
       ],
       "explorerNote": "«Encontró un agujero del tamaño de una moneda donde nosotros jurábamos que había un muro». — Inspector de graneros de Kyder.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "humanos-75",
+      "number": 42,
+      "name": "Dracillo de Crin de Cobre",
+      "subtitle": "La pequeña crin rojinegra del bosque húmedo",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040553.webp",
+      "imageCredit": "Firma inferior parcialmente legible: «… Creations»; primer término no confirmado.",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Reptil cuadrúpedo arborícola de talla pequeña"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Bosques de Reeve y claros resguardados de Bosqueniebla"
+        ],
+        [
+          "DIETA",
+          "Insectos, larvas, frutos blandos y pequeños caracoles"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Crin coral y negra, collar blanco y larga cola anillada"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa; parejas dispersas en arboledas maduras"
+        ],
+        [
+          "RIESGO",
+          "Bajo; araña o muerde si lo sujetan"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Aspecto y reconocimiento"
+        },
+        {
+          "type": "p",
+          "text": "El dracillo apenas sobrepasa a un gato doméstico cuando recoge la cola. Camina sobre cuatro patas cortas, con dedos oscuros que se afirman en la corteza mojada. La crin mezcla púas flexibles y filamentos coral, negros y blancos; bajo la mandíbula forma un collar claro que resalta durante el cortejo."
+        },
+        {
+          "type": "h",
+          "text": "El refugio entre los troncos"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa bosques húmedos de Reeve y claros protegidos de Bosqueniebla. Necesita árboles viejos con oquedades secas y troncos caídos donde tomar el sol después de la lluvia. Evita tanto las plantaciones sin sotobosque como las laderas expuestas, pues pierde calor con rapidez cuando permanece inmóvil."
+        },
+        {
+          "type": "h",
+          "text": "Alimentación y pequeñas presas"
+        },
+        {
+          "type": "p",
+          "text": "Levanta cortezas sueltas para encontrar larvas y captura escarabajos con una sacudida breve del hocico. En otoño añade bayas maduras, cuyos restos aparecen en los posaderos. No derriba presas mayores que su cabeza; la dentadura menuda sirve para quebrar cubiertas de insectos y sujetar caracoles pequeños."
+        },
+        {
+          "type": "h",
+          "text": "Conducta y rastros"
+        },
+        {
+          "type": "p",
+          "text": "Las parejas mantienen varios dormideros y cambian de hueco si aparece una marta. El individuo que vigila se sienta erguido, apoyando la cola, mientras su compañero busca alimento. Las señales más claras son arañazos paralelos en madera blanda y cáscaras reunidas sobre una rama horizontal."
+        },
+        {
+          "type": "h",
+          "text": "Cría y desarrollo"
+        },
+        {
+          "type": "p",
+          "text": "La hembra deposita pocos huevos bajo fibras secas dentro de una cavidad. Ambos adultos retiran restos húmedos y distraen a los intrusos con chasquidos. Las crías nacen de tonos apagados; la crin cobriza aparece después de varias mudas, cuando empiezan a explorar árboles vecinos sin acompañamiento."
+        },
+        {
+          "type": "h",
+          "text": "Encuentros con los habitantes"
+        },
+        {
+          "type": "p",
+          "text": "Los guardabosques toleran sus incursiones en cestos de fruta, pero cerrar una cabaña con un dracillo dentro termina en cortinas desgarradas. Se observa mejor desde un sendero quieto. Una crin erizada y tres golpes de cola contra el tronco anuncian que el animal necesita espacio."
+        }
+      ],
+      "explorerNote": "«Tras la lluvia volvió al mismo tocón. Encontré seis élitros azules bajo sus patas y ninguna señal de que hubiera tocado nuestros huevos». — Guarda de Reeve.",
+      "habitatClass": "terrestres",
+      "visualReferenceKeys": [
+        "040553-01"
+      ]
+    },
+    {
+      "id": "humanos-79",
+      "number": 43,
+      "name": "León de la Cola de Brasa",
+      "subtitle": "La llama breve de los pedregales cálidos",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040921.webp",
+      "imageRegion": {
+        "x": 7,
+        "y": 425,
+        "width": 311,
+        "height": 419,
+        "sourceWidth": 602,
+        "sourceHeight": 855
+      },
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Felino de gran talla y secreción caudal inflamable"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pedregales de Isla Zafiro y laderas secas de Ávalon"
+        ],
+        [
+          "DIETA",
+          "Ungulados medianos y pequeños mamíferos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Pelaje rojizo, melena contrastada y penacho caudal encendido"
+        ],
+        [
+          "PRESENCIA",
+          "Rara; pequeños grupos familiares en territorios cálidos"
+        ],
+        [
+          "RIESGO",
+          "Alto por depredación y quemaduras; especial cautela en sequía"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Pelaje y penacho de fuego"
+        },
+        {
+          "type": "p",
+          "text": "Este león presenta pelaje rojizo, marcas oscuras y una melena que combina mechones negros con una franja clara alrededor del rostro. Una secreción oleosa alimenta la llama corta del extremo de la cola. La piel endurecida del penacho resiste el calor; el resto del cuerpo conserva sensibilidad al fuego."
+        },
+        {
+          "type": "h",
+          "text": "Pedregales y ruinas abiertas"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa laderas cálidas con grandes piedras, matorral disperso y agua accesible. En Isla Zafiro aprovecha ruinas abiertas como sombra para las crías y mira los senderos desde muros derruidos. Los grupos se mantienen apartados de los viñedos trabajados, aunque una presa herida puede llevarlos hasta sus lindes."
+        },
+        {
+          "type": "h",
+          "text": "La caza al amanecer"
+        },
+        {
+          "type": "p",
+          "text": "Caza por emboscada durante las horas frescas. La cola se mantiene baja y la llama disminuye mientras el felino espera detrás de una roca. Tras la captura arrastra la presa a un claro; los huesos partidos y el suelo renegrido permiten distinguir un lugar de alimentación reciente."
+        },
+        {
+          "type": "h",
+          "text": "El fuego como señal"
+        },
+        {
+          "type": "p",
+          "text": "El penacho se aviva durante las disputas y ayuda a que los miembros del grupo se localicen en el crepúsculo. Los adultos apartan instintivamente la cola del pelaje de las crías. Una sequía prolongada vuelve peligrosos los descansaderos con hierba acumulada, donde una chispa puede prender antes de que el grupo se retire."
+        },
+        {
+          "type": "h",
+          "text": "Familias y aprendizaje"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras comparten la vigilancia de camadas pequeñas. Los cachorros muestran una brasa débil antes de producir una llama estable y aprenden a tumbarse dejando libre la cola. Su mortalidad aumenta cuando faltan agua y sombra; el aspecto encendido del animal no lo protege de la deshidratación."
+        },
+        {
+          "type": "h",
+          "text": "Convivencia en las lindes"
+        },
+        {
+          "type": "p",
+          "text": "Los pastores trasladan los abrevaderos alejándolos de ruinas ocupadas y recogen el ganado antes del alba. Perseguir un grupo con antorchas puede dispersar felinos asustados hacia los cultivos. Las huellas frescas y las puntas chamuscadas de los arbustos permiten cerrar temporalmente un paso sin provocar una estampida."
+        }
+      ],
+      "explorerNote": "«La madre esperó a que sus dos crías cruzaran el arco. En la piedra quedó una mancha negra a la altura exacta del penacho». — Pastor de Zafiro.",
+      "habitatClass": "terrestres",
+      "visualReferenceKeys": [
+        "040921-02"
+      ]
+    },
+    {
+      "id": "humanos-80",
+      "number": 44,
+      "name": "Lagarto de la Gola Solar",
+      "subtitle": "Los falsos ojos que se abren sobre la roca",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040941.webp",
+      "imageRegion": {
+        "x": 465,
+        "y": 18,
+        "width": 226,
+        "height": 227,
+        "sourceWidth": 712,
+        "sourceHeight": 486
+      },
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Reptil escamoso de gola extensible"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Laderas soleadas de Isla Zafiro y muros de sus viñedos"
+        ],
+        [
+          "DIETA",
+          "Saltamontes, escarabajos y otros invertebrados terrestres"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Gola amarilla y naranja con ocelos y bordes puntiagudos"
+        ],
+        [
+          "PRESENCIA",
+          "Localizada; visible en las mañanas cálidas"
+        ],
+        [
+          "RIESGO",
+          "Bajo; mordedura defensiva si se lo atrapa"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una gola de color solar"
+        },
+        {
+          "type": "p",
+          "text": "El lagarto lleva escamas verdes, una cola larga y una gola plegada junto al cuello. Al desplegarla muestra paños amarillos y anaranjados sostenidos por varillas flexibles, con grandes ocelos a ambos lados. Los ojos verdaderos permanecen en la cabeza; las manchas engañan a un depredador durante el primer sobresalto."
+        },
+        {
+          "type": "h",
+          "text": "El territorio de una piedra"
+        },
+        {
+          "type": "p",
+          "text": "En las laderas soleadas de Isla Zafiro alterna grietas frescas con superficies donde calentarse. Los muros de viñedo ofrecen refugios adecuados cuando conservan huecos entre piedras. Un adulto ocupa varias rocas próximas y cambia de exposición con el sol, sin necesitar grandes desplazamientos por el paisaje."
+        },
+        {
+          "type": "h",
+          "text": "Cazador de insectos"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de saltamontes, escarabajos y otros invertebrados que encuentra entre hierbas bajas. Permanece inmóvil hasta que una presa cruza su alcance y entonces avanza en una carrera breve. En las mañanas frías espera a calentarse; un ejemplar quieto al amanecer no indica necesariamente enfermedad ni agotamiento."
+        },
+        {
+          "type": "h",
+          "text": "Despliegue y retirada"
+        },
+        {
+          "type": "p",
+          "text": "Ante un intruso alza el cuerpo, extiende la gola y balancea la cola para parecer mayor. Si esa advertencia falla, corre hacia una grieta, a veces sobre las patas posteriores durante unos pasos. Las persecuciones entre machos suelen terminar con uno oculto; el amplio despliegue evita muchos contactos físicos."
+        },
+        {
+          "type": "h",
+          "text": "Huevos en tierra templada"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras entierran la puesta en suelos sueltos orientados al sol. Las crías emergen con golas pequeñas y buscan insectos entre raíces, lejos de los posaderos de los adultos. Los muros conservados sin remover durante la estación de cría permiten que esos refugios sigan conectados con el matorral."
+        },
+        {
+          "type": "h",
+          "text": "La presencia en los viñedos"
+        },
+        {
+          "type": "p",
+          "text": "Los viticultores reconocen sus siluetas sobre las lindes y aprecian que capture insectos entre las cepas. Colgar una gola seca como amuleto elimina precisamente al cazador que protegía el lugar. Basta dejarle un corredor hacia las piedras para observar su retirada sin forzar una mordedura defensiva."
+        }
+      ],
+      "explorerNote": "«Creí ver cuatro ojos entre las hojas. Los dos mayores se cerraron de golpe cuando el lagarto plegó la gola y desapareció en el muro». — Vendimiador de Zafiro.",
+      "habitatClass": "terrestres",
+      "visualReferenceKeys": [
+        "040941-03"
+      ]
+    },
+    {
+      "id": "humanos-83",
+      "number": 45,
+      "name": "Guiverno de la Espina Negra",
+      "subtitle": "Las cuatro garras de los pasos septentrionales",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041035.webp",
+      "imageRegion": {
+        "x": 4,
+        "y": 404,
+        "width": 540,
+        "height": 438,
+        "sourceWidth": 706,
+        "sourceHeight": 862
+      },
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Reptil depredador terrestre de cuatro extremidades, sin alas"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Montañas del norte de Ávalon y pedreras sobre Bosqueniebla"
+        ],
+        [
+          "DIETA",
+          "Caprinos, ungulados de montaña y carroña reciente"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escamas grises, miembros anteriores musculosos y espinas negras"
+        ],
+        [
+          "PRESENCIA",
+          "Muy rara; adultos solitarios con extensos dominios"
+        ],
+        [
+          "RIESGO",
+          "Muy alto cerca de una presa o de su guarida"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Un guiverno sin alas"
+        },
+        {
+          "type": "p",
+          "text": "La espina negra es un guiverno terrestre de cuatro patas y carece de alas. Los miembros anteriores, largos y musculosos, sostienen el pecho cuando trepa sobre bloques. Las escamas gris claro y una hilera de espinas negras desde la nuca hasta el lomo rompen su silueta entre piedras mojadas."
+        },
+        {
+          "type": "h",
+          "text": "Montaña y temperatura"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa pasos del norte de Ávalon y pedreras situadas sobre Bosqueniebla. Alterna solanas, gargantas frescas y cuevas secas para regular la temperatura. Durante las nevadas prolongadas reduce sus recorridos y conserva energía en el refugio; los deshielos vuelven a abrir los corredores por los que sigue a los herbívoros."
+        },
+        {
+          "type": "h",
+          "text": "Caza desde el desnivel"
+        },
+        {
+          "type": "p",
+          "text": "Espera junto a pasos estrechos y se impulsa con las patas posteriores para sujetar una presa mediante las garras delanteras. Prefiere caprinos o ungulados debilitados, aunque consume cadáveres recientes. No mantiene carreras largas por terreno abierto: su ventaja procede del peso, del alcance y de escoger bien el punto de emboscada."
+        },
+        {
+          "type": "h",
+          "text": "Dominio y señales"
+        },
+        {
+          "type": "p",
+          "text": "Cada adulto recorre un amplio dominio y raspa la piedra blanda en lugares visibles. La cola ayuda a equilibrarlo al descender y puede barrer lateralmente cuando se siente cercado. Los gritos de garganta abierta resuenan entre paredes; escuchar uno no permite calcular la distancia sin atender a los ecos."
+        },
+        {
+          "type": "h",
+          "text": "La guarida de cría"
+        },
+        {
+          "type": "p",
+          "text": "La puesta queda en una cámara templada al fondo de una grieta amplia. La hembra permanece cerca mientras los jóvenes aprenden a despedazar alimento y reconocer rutas de retirada. Los pequeños tienen espinas cortas y un color más oscuro, apropiado para ocultarse entre raíces y piedras de la entrada."
+        },
+        {
+          "type": "h",
+          "text": "Rastros para los viajeros"
+        },
+        {
+          "type": "p",
+          "text": "Cuatro apoyos profundos, surcos de garras y restos arrastrados cuesta arriba señalan un paso utilizado. Los arrieros cambian de ladera cuando encuentran una presa cubierta de grava. Acercarse para recoger cuernos o piel mantiene al visitante justamente donde el depredador espera regresar a comer."
+        }
+      ],
+      "explorerNote": "«Había cuatro huellas en el barro y ninguna marca de despegue. Lo vimos subir después: se izaba con los brazos, una roca cada vez». — Arriero del norte de Ávalon.",
+      "habitatClass": "terrestres",
+      "visualReferenceKeys": [
+        "041035-02"
+      ]
+    },
+    {
+      "id": "humanos-85",
+      "number": 46,
+      "name": "Talar de Cabeza de Martillo",
+      "subtitle": "El ramoneador de la frente extendida",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+      "imageRegion": {
+        "x": 465,
+        "y": 240,
+        "width": 226,
+        "height": 226,
+        "sourceWidth": 710,
+        "sourceHeight": 738
+      },
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Gran herbívoro cuadrúpedo de cuello largo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Praderas arboladas del Hylain y corredores abiertos de Reeve"
+        ],
+        [
+          "DIETA",
+          "Hojas, brotes, hierbas altas y corteza tierna"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cabeza ensanchada lateralmente en forma de martillo"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa; manadas pequeñas y algunos ejemplares habituados al manejo"
+        ],
+        [
+          "RIESGO",
+          "Medio; pisotones y barridos del cuello cuando se sobresalta"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una cabeza para mirar lejos"
+        },
+        {
+          "type": "p",
+          "text": "El talar camina sobre cuatro patas firmes y eleva una cabeza estrecha de frente, pero extendida hacia los lados como un martillo. Los ojos situados en esos extremos abarcan un amplio campo alrededor del cuerpo. Su largo cuello alcanza ramas altas y requiere espacio para girar entre árboles."
+        },
+        {
+          "type": "h",
+          "text": "Praderas con árboles dispersos"
+        },
+        {
+          "type": "p",
+          "text": "Las manadas recorren praderas arboladas del Hylain y corredores abiertos de Reeve. Necesitan pastos abundantes, agua accesible y pasos amplios entre las arboledas. Evitan el bosque cerrado, donde la cabeza puede engancharse, y los terrenos pantanosos que ceden bajo su peso. Los jóvenes siguen sendas marcadas por los adultos."
+        },
+        {
+          "type": "h",
+          "text": "El trabajo del ramoneador"
+        },
+        {
+          "type": "p",
+          "text": "Arranca hojas, brotes y hierbas altas con labios resistentes, y mastica lentamente durante las horas cálidas. En la estación seca desprende corteza tierna de ramas caídas. Sus rutas mantienen claros entre matorrales y sus deposiciones dispersan semillas; una manada necesita moverse para no agotar las plantas a su alcance."
+        },
+        {
+          "type": "h",
+          "text": "Señales de la manada"
+        },
+        {
+          "type": "p",
+          "text": "Los individuos se llaman mediante sonidos bajos y rozan los cuellos al reunirse. Una cabeza elevada e inmóvil permite vigilar mientras los demás comen. Al sobresaltarse, toda la manada puede cambiar de dirección a la vez; el peligro para un viajero procede del volumen de los animales y del espacio que necesitan."
+        },
+        {
+          "type": "h",
+          "text": "Crías y cuidados"
+        },
+        {
+          "type": "p",
+          "text": "La cría nace con expansiones laterales pequeñas y permanece cerca de su madre durante los primeros recorridos. Varios adultos forman un contorno protector cuando aparece un depredador. El crecimiento lento limita la recuperación de las manadas; perder las hembras reproductoras afecta al grupo durante muchas estaciones."
+        },
+        {
+          "type": "h",
+          "text": "Ejemplares bajo manejo"
+        },
+        {
+          "type": "p",
+          "text": "Los caballerizos que conocen su temperamento acostumbran algunos talares al arnés y al peso distribuido sobre el lomo. La cabeza queda siempre libre y el cuello conserva su amplitud de movimiento. La lámina de un ejemplar con jinetes muestra ese trato particular; los animales silvestres mantienen distancia y no aceptan una carga por familiaridad de especie."
+        }
+      ],
+      "explorerNote": "«Esperamos junto al vado hasta que pasó la última cría. La madre nos miró de costado sin volver el cuello, y sólo entonces bajó a beber». — Caballeriza del Hylain.",
+      "habitatClass": "terrestres",
+      "visualReferenceKeys": [
+        "041055-06",
+        "041055-06-v2"
+      ],
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+          "caption": "Talar de Cabeza de Martillo habituado al arnés; el lomo sostiene a los jinetes y la cabeza conserva libre su extensión lateral.",
+          "region": {
+            "x": 4,
+            "y": 472,
+            "width": 225,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        }
+      ]
     }
   ]
 }

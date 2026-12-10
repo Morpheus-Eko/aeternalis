@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "enanos-15",
-      "number": 17,
+      "number": 20,
       "name": "Buitre del Valle de Reddas",
       "subtitle": "ave rapaz · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "enanos-16",
-      "number": 18,
+      "number": 21,
       "name": "Vencejo de Las Rocas",
       "subtitle": "ave insectívora · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "enanos-17",
-      "number": 19,
+      "number": 22,
       "name": "Murciélago de las Galerías de Dürnag",
       "subtitle": "quiróptero · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "enanos-18",
-      "number": 20,
+      "number": 23,
       "name": "Cuervo de Rhoslekk",
       "subtitle": "córvido · Fauna de Kargast · Bestiario Enano",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "enanos-26",
-      "number": 21,
+      "number": 24,
       "name": "Lechuza de los Umbrales de Neithem",
       "subtitle": "La guardiana de los silos y las torres",
       "image": "assets/bestiario/enanos/criaturas/lechuza-umbrales-neithem-v3.webp",
@@ -457,7 +457,7 @@
     },
     {
       "id": "enanos-27",
-      "number": 22,
+      "number": 25,
       "name": "Polilla de la Escoria de Rhoslekk",
       "subtitle": "Alas cenicientas sobre las forjas apagadas",
       "image": "assets/bestiario/enanos/criaturas/polilla-escoria-rhoslekk-v3.webp",
@@ -547,6 +547,94 @@
       ],
       "explorerNote": "«De día era parte de la roca; de noche cruzó la luz del horno como una chispa que hubiese elegido no arder». — Notas de Rhoslekk.",
       "habitatClass": "aereas"
+    },
+    {
+      "id": "enanos-33",
+      "number": 26,
+      "name": "Velador Pálido de las Simas",
+      "subtitle": "La vela clara que reconoce el borde de la sima",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Dracónido cavernícola de alas membranosas y hábitos crepusculares"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Simas ventiladas de Neithem, entradas profundas de Dürnag y paredes umbrosas de Kargast"
+        ],
+        [
+          "DIETA",
+          "Grandes insectos de cueva, pequeños vertebrados de repisa y carroña reciente"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Piel pálida, cuello fino, amplias membranas alares y apéndices cefálicos elevados"
+        ],
+        [
+          "PRESENCIA",
+          "Raro; pequeños grupos de descanso en repisas inaccesibles"
+        ],
+        [
+          "RIESGO",
+          "Alto al invadir una colonia; las maniobras evasivas junto al borde pueden provocar caídas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una membrana contra la oscuridad"
+        },
+        {
+          "type": "p",
+          "text": "El velador parece una vela clara cuando abre las alas frente a la boca de una sima. Su cuello fino sostiene una cabeza de apéndices elevados y mandíbulas estrechas. El cuerpo pálido conserva tonos más oscuros en las articulaciones. Se sujeta a las repisas con las patas y recoge las membranas para evitar que rocen la piedra."
+        },
+        {
+          "type": "h",
+          "text": "Vuelos por la corriente ascendente"
+        },
+        {
+          "type": "p",
+          "text": "Aprovecha el aire que sale de las cavidades y realiza giros amplios junto a paredes donde abundan insectos. Desciende hacia pequeñas presas de repisa y acepta carroña cuando la encuentra accesible. La búsqueda se concentra al anochecer y antes del alba; durante el día permanece protegido, con el cuello recogido bajo un pliegue del ala."
+        },
+        {
+          "type": "h",
+          "text": "El refugio necesita ventilación"
+        },
+        {
+          "type": "p",
+          "text": "Las colonias ocupan cavidades con entradas amplias y espacios libres para maniobrar. La clausura de una abertura puede alterar el aire y obligarlas a buscar otra salida. En Dürnag sus desplazamientos se vuelven evidentes tras cambios de explotación, cuando aparecen individuos en galerías que antes solo servían como conexión entre cámaras."
+        },
+        {
+          "type": "h",
+          "text": "Un huevo sobre roca seca"
+        },
+        {
+          "type": "p",
+          "text": "La hembra prepara un hueco con fibras y restos vegetales transportados desde el exterior. La puesta es pequeña y recibe vigilancia alterna de los adultos. Los jóvenes practican abriendo las alas contra corrientes suaves antes de abandonar la repisa. Las perturbaciones durante esa etapa pueden precipitarlos a zonas desde las que todavía no consiguen remontar."
+        },
+        {
+          "type": "h",
+          "text": "Lámparas lejos del borde"
+        },
+        {
+          "type": "p",
+          "text": "Los mineros dejan libres los accesos de vuelo y reconocen las colonias por restos bajo las perchas. Los veladores se acercan a veces a insectos reunidos en torno a una lámpara, conducta que suele interpretarse como ataque. Sostener la luz lejos del cuerpo y permanecer sobre firme evita retiradas impulsivas hacia la sima cuando pasa una sombra clara."
+        }
+      ],
+      "explorerNote": "«Vino por los insectos de la lámpara; fuimos nosotros quienes dimos el paso hacia el vacío». — Advertencia de una guía de Neithem.",
+      "visualReferenceKeys": [
+        "041055-07"
+      ],
+      "imageRegion": {
+        "x": 234,
+        "y": 472,
+        "width": 226,
+        "height": 224,
+        "sourceWidth": 710,
+        "sourceHeight": 738
+      }
     }
   ]
 }

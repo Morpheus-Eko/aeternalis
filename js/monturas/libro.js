@@ -8,7 +8,7 @@
   "use strict";
   const ROOT_ID = 'am-app';
   const STYLE_ID = 'am-monturas-v3-estilos';
-  const CSS_URL = 'https://morpheus-eko.github.io/aeternalis/css/monturas-libro.css?v=3.4.0';
+  const CSS_URL = 'https://morpheus-eko.github.io/aeternalis/css/monturas-libro.css?v=3.5.1';
   const CSS_START = '/* AM_BOOK_V3_CSS_START */';
   const CSS_END   = '/* AM_BOOK_V3_CSS_END */';
   const DEBUG = '[Aeternalis/Monturas v3.3]';
@@ -48,16 +48,16 @@
     "divider_alt": "https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/separador-nudo.webp",
     "feather": "https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/separador-pluma-buho.webp",
     "cover_plain": "https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/tapa-cuero-sin-titulo.webp",
-    "cover": "https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/tapa-cuero-sistema-monturas.webp"
+    "cover": "https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/portada-ilustrada-v51.webp"
 });
   const LEGACY_IMAGES = Object.freeze({"horse":"https://i.imgur.com/NKG3AOl.jpg","bison":"https://i.imgur.com/PcdV4A2.jpg","rhino":"https://i.imgur.com/JhyeQTo.jpg","goat":"https://i.imgur.com/AY9KD47.jpg","boar":"https://i.imgur.com/gu1MG3M.jpg","elk":"https://i.imgur.com/XLJDvMW.jpg","fox":"https://i.imgur.com/HETKWg4.jpg","lizard":"https://i.imgur.com/WpTX7T8.jpg","wolf":"https://i.imgur.com/1fH8aWT.jpg","sabertooth":"https://i.imgur.com/jWMXlug.jpg","icon_horse":"https://i.imgur.com/9GJYS8r.png","icon_bison":"https://i.imgur.com/H8IvTjE.png","icon_rhino":"https://i.imgur.com/9RFD6on.png","icon_goat":"https://i.imgur.com/BTL3qbT.png","icon_boar":"https://i.imgur.com/Kroq4UQ.png","icon_elk":"https://i.imgur.com/A59pgWY.png","icon_fox":"https://i.imgur.com/SDmow1I.png","icon_lizard":"https://i.imgur.com/JD0aqkO.png","icon_wolf":"https://i.imgur.com/QZ7DT3a.png","icon_sabertooth":"https://i.imgur.com/xjFMMuB.png","next":"https://i.imgur.com/eVt1Z5o.png","paper":"https://i.imgur.com/ttyLE4a.jpg","openbook":"https://i.imgur.com/6eMwDUd.jpg","ink":"https://i.imgur.com/oyLMYwv.png","prev":"https://i.imgur.com/ZB7RMBL.png","divider":"https://i.imgur.com/lMYG0rh.png","divider_alt":"https://i.imgur.com/mTtNeTg.jpg","feather":"https://i.imgur.com/PbzwkvY.png","cover_plain":"https://i.imgur.com/l21ChS9.jpg","cover":"https://i.imgur.com/RzfvzvB.jpg"});
 
   const MARKUP = `<div class="am-shell">
-    <div class="am-overline"><span>AETERNALIS · ARCHIVO DE LOS VIAJEROS</span><span class="am-overline-secondary">Cuaderno ilustrado de monturas</span></div>
+    <div class="am-overline"><span>AETERNALIS · ARCHIVO DE LOS VIAJEROS</span><a class="am-exit" href="https://morpheus-eko.github.io/aeternalis/bestiario-preview.html">Estantería del bestiario</a></div>
     <div class="am-stage">
       <div class="am-book is-cover" id="am-book" aria-label="Libro interactivo de monturas">
         <div class="am-book-inner"><div class="am-slot is-left" id="am-left"></div><div class="am-slot is-right" id="am-right"></div></div>
-        <div class="am-cover-spread" id="am-cover-spread"><button class="am-cover-card" id="am-open-cover" aria-label="Abrir el libro de monturas" title="Abrir el libro"><span>Abrir el libro</span></button></div>
+        <div class="am-cover-spread" id="am-cover-spread"><button class="am-cover-card" id="am-open-cover" aria-label="Abrir el libro de monturas" title="Abrir el libro"><strong class="am-cover-title">Libro de<br>Monturas</strong><span>Abrir el libro</span></button></div>
         <div class="am-turner" id="am-turner" aria-hidden="true"></div>
       </div>
     </div>

@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "elfos-20",
-      "number": 32,
+      "number": 36,
       "name": "Trucha de Cristal de Thalindor",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-21",
-      "number": 33,
+      "number": 37,
       "name": "Nutria de la Plata de Ithar’iamil",
       "subtitle": "mamífero semiacuático · acuáticos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-22",
-      "number": 34,
+      "number": 38,
       "name": "Esturión del Valle Velado",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-23",
-      "number": 35,
+      "number": 39,
       "name": "Anguila de las Raíces",
       "subtitle": "pez alargado · acuáticos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-24",
-      "number": 36,
+      "number": 40,
       "name": "Salamandra de Agua de Elorian",
       "subtitle": "anfibio acuático · acuáticos de Isilme",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "elfos-25",
-      "number": 37,
+      "number": 41,
       "name": "Gobio de los Puentes de Er’yelia",
       "subtitle": "pez · acuáticos de Isilme",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "elfos-36",
-      "number": 38,
+      "number": 42,
       "name": "Carpa de las Terrazas de Aurelith",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -608,7 +608,7 @@
     },
     {
       "id": "elfos-37",
-      "number": 39,
+      "number": 43,
       "name": "Cangrejo del Estuario de Calad",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -676,7 +676,7 @@
     },
     {
       "id": "elfos-38",
-      "number": 40,
+      "number": 44,
       "name": "Tritón de la Laguna de Baelwyn",
       "subtitle": "Registro naturalista de Isilme · aguas",
       "imgurId": "",
@@ -744,7 +744,7 @@
     },
     {
       "id": "elfos-41",
-      "number": 41,
+      "number": 45,
       "name": "Lamprea de los Saltos de Eledhyn",
       "subtitle": "La migrante de los cauces antiguos",
       "image": "assets/bestiario/elfos/criaturas/lamprea-de-los-saltos-de-eledhyn-pictorico-v49.webp",
@@ -834,6 +834,94 @@
       ],
       "explorerNote": "«En la misma piedra vi una larva que apenas se movía y una adulta que luchaba por subir: eran dos edades de una misma corriente». — Notas de Eledhyn.",
       "habitatClass": "acuaticas"
+    },
+    {
+      "id": "elfos-46",
+      "number": 46,
+      "name": "Tritón de la Corona Estelar",
+      "subtitle": "La constelación que se mueve entre las pozas",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040951.webp",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Gran anfibio acuático de cuatro patas y piel luminosa"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas sombreadas de Elorian, lagunas limpias de Baelwyn y remansos forestales de Isilme"
+        ],
+        [
+          "DIETA",
+          "Crustáceos, larvas grandes, peces pequeños y otros animales de las pozas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo azul y violeta, cuatro patas, crestas altas y numerosos puntos luminosos"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso; más visible durante la reproducción y las noches cálidas sin viento"
+        ],
+        [
+          "RIESGO",
+          "Moderado; mordedura fuerte al sujetarlo y defensa del refugio durante la cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Puntos vivos bajo el agua"
+        },
+        {
+          "type": "p",
+          "text": "El tritón estelar tiene cuerpo robusto, cuatro patas y una cola que impulsa la marcha entre plantas sumergidas. Crestas elevadas prolongan el perfil de la cabeza y del lomo. Sobre la piel azul y violeta se distribuyen puntos luminosos cuya intensidad cambia con la actividad, haciendo visible el contorno en noches tranquilas."
+        },
+        {
+          "type": "h",
+          "text": "Una luz para reconocerse"
+        },
+        {
+          "type": "p",
+          "text": "Durante el cortejo, los adultos se muestran de lado y recorren pequeñas distancias frente a otro individuo. Las luces permiten mantener contacto en aguas oscuras sin permanecer juntos todo el tiempo. La misma señal puede atraer depredadores; por eso los animales se ocultan en grietas cuando aumenta la iluminación exterior o aparece movimiento brusco sobre la superficie."
+        },
+        {
+          "type": "h",
+          "text": "Cazador entre tallos"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de pequeños peces, crustáceos y larvas que encuentra alrededor de raíces y piedras. Espera inmóvil antes de avanzar con un impulso corto de la cola. Las patas le permiten sostenerse en pendientes resbaladizas y buscar entre plantas. Su presencia depende de una comunidad acuática diversa, no solo de que la poza conserve agua."
+        },
+        {
+          "type": "h",
+          "text": "Huevos protegidos por hojas"
+        },
+        {
+          "type": "p",
+          "text": "La hembra fija los huevos a vegetación sumergida en zonas de corriente débil. Las larvas utilizan refugios poco profundos y se dispersan gradualmente cuando crecen. Las pozas de Baelwyn se conectan durante las lluvias, facilitando ese movimiento. Una limpieza completa del fondo puede retirar puestas y alimento aun cuando se deje intacta la ribera visible."
+        },
+        {
+          "type": "h",
+          "text": "Contar sin vaciar la noche"
+        },
+        {
+          "type": "p",
+          "text": "Los cuidadores registran ejemplares desde la orilla sin añadir luces intensas que alteren su conducta. En Elorian los motivos estelares aparecen en bordados y pequeñas piezas de vidrio. La piel pierde su brillo al dañarse; conservar animales vivos y agua limpia ofrece observaciones duraderas, mientras perseguir un supuesto material luminoso destruye aquello que se quería admirar."
+        }
+      ],
+      "explorerNote": "«Contamos siete constelaciones hasta que una giró: eran dos tritones cruzándose detrás de la misma hoja». — Cuaderno de las pozas de Baelwyn.",
+      "visualReferenceKeys": [
+        "040951-01"
+      ],
+      "imageRegion": {
+        "x": 12,
+        "y": 7,
+        "width": 438,
+        "height": 411,
+        "sourceWidth": 745,
+        "sourceHeight": 832
+      }
     }
   ]
 }

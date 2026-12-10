@@ -1,0 +1,55 @@
+{
+  "title": "Suplemento de Faëandir V51 — ilustraciones de anfibios",
+  "method": "image_gen.imagegen built-in",
+  "status": "Dos ilustraciones originales integradas en los expedientes de la Madre del Agua Quieta y el Corista del Fango.",
+  "images": [
+    {
+      "id": "madre-agua-quieta",
+      "name": "La Madre del Agua Quieta",
+      "image": "assets/bestiario/suplemento/madre-agua-quieta-v51.webp",
+      "method": "image_gen.imagegen built-in",
+      "prompt": "Use case: stylized-concept. Create ONE finished individual painting for the secret Faëandir bestiary of Aeternalis. Portrait 2:3, 1024x1536. Subject: La Madre del Agua Quieta, a gigantic 12–20 metre salamander-like amphibian emerging from an absolutely still underground lake. Show one whole coherent body, long low torso with translucent milky white skin, broad flattened head with NO visible eyes, a closed subtle mouth, exactly four wide webbed limbs, a long powerful tapering tail. Exactly three pairs of fine branching external gills behind the head, delicate ivory filaments with pale pearly blue translucent edges. Natural amphibian anatomy with four legs, not a dragon, not an axolotl toy, no wings, no horns. Composition: three-quarter view from the rocky bank, head and two forelegs clearly above the dark glassy water, hindlegs and the long tail still visible through shallow water or soft shadow; the silhouette reads as one vast creature. Scale comes from huge old tree roots descending into the cavern and small stones along the lake, no people. Vast worn stone vault fading into black, root tangles, surface mist, distant cold pearly-blue reflected light, a concealed moonlike light source, eerie serene dread. Fine naturalist ink linework with rich dark watercolor and gouache on aged ivory parchment, very subtle tarnished silver border, an exquisite clandestine natural-history atlas. Detailed wet skin, translucent membranes and faint water ripples, sophisticated painterly texture, not a render. The entire animal fits inside the frame with breathing room, a part of the silhouette remains submerged or in shadow to preserve uncertainty. No text, letters, symbols, numbers, labels, signature, watermark, gore, blood, open wounds, extra creature, human figure, collage, panels, lowpoly or geometric placeholders. The image itself must be a completed atmospheric illustration, not a diagram.",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "conversion": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6,
+        "resized": false,
+        "cropped": false
+      },
+      "key": "madre-agua-quieta",
+      "source": "exec-03385dfd-56d7-4b3f-9506-56cd1f9655a1.png",
+      "sourceSha256": "c43d813c2c8631783a1b71ea71c425773959e4d518a6d50616cf870dfe8408fa",
+      "webpSha256": "31bc3d0f05ae48023b590a4ceea9c984ac52b07b87a17dc557bf495e8db6a946",
+      "bytes": 476928,
+      "visualReview": "PNG inspeccionado: salamandra gigante blanca translúcida, cabeza aplanada sin ojos evidentes, branquias filamentosas ramificadas, patas palmeadas y cola sumergida en lago cavernoso entre raíces; el miembro posterior lejano queda oculto por cuerpo/agua, no se verifica independientemente el conteo de cuatro patas. Tres pares de branquias parcialmente superpuestos; la forma general y el ambiente cumplen el concepto."
+    },
+    {
+      "id": "corista-fango",
+      "name": "El Corista del Fango",
+      "image": "assets/bestiario/suplemento/corista-fango-v51.webp",
+      "method": "image_gen.imagegen built-in",
+      "prompt": "Use case: stylized-concept. Create ONE finished individual painting for the secret Faëandir bestiary of Aeternalis. Portrait 2:3, 1024x1536. Subject: El Corista del Fango, an enormous ominous amphibian like a massive moss-grey and black toad, sitting completely still in a night peat bog. One single animal, exactly four articulated limbs: unusually LONG sturdy forearms planted in mud with wide amphibian fingers, two powerful bent hind legs, natural heavy low amphibian torso, broad toad head with its real small eyes partly in shadow and NO human face. The defining feature is exactly THREE translucent ivory vocal sacs inflated beneath the lower jaw, one central sac with one smaller sac on each side, thin wet skin gently catching distant light, as if an inaudible chord resonates inside. Closed mouth, no human teeth, no gore. Full creature seen in an alert low three-quarter pose, both forearms and both rear legs anatomically readable; some back and rear silhouette dissolve into shadow and shallow black water, preserving the uncertainty of a field sighting. Reeds, sedge, sphagnum, peat pools and low silver mist; scale through small broken reeds and marsh roots only, no people. An obscured moon behind cloud, a far pale light on the bog, cold charcoal/grey-green landscape with pearl ivory throat sacs, quiet dread rather than action. Extremely fine naturalist ink, atmospheric dark watercolor and opaque gouache highlights on old ivory parchment, delicate blackened silver ornamental border, refined secret natural-history atlas of Faëandir. Detailed coarse wet toad skin and reflective mucus, believable living anatomy, not cartoon, not 3D. Entire animal in frame with wide margins. No text, letters, runes, labels, numbers, signatures, watermark, human faces, detailed humans, gore, extra animals, collage, panels, multiple heads, more than four limbs or more than three vocal sacs.",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "conversion": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6,
+        "resized": false,
+        "cropped": false
+      },
+      "key": "corista-fango",
+      "source": "exec-4c365424-d578-462f-a843-4bd72d6ea59d.png",
+      "sourceSha256": "41f6ecd835a04f11dfc35211dc3047e8335d20d810f3a583215bd951525bf062",
+      "webpSha256": "eb59bf8eceb3ace5883fedc8eaefee0d1de585a06dc8e8081c0b8d7c14d0bc1f",
+      "bytes": 546896,
+      "visualReview": "PNG inspeccionado: anfibio oscuro de piel rugosa/musgosa, dos antebrazos largos y dos patas traseras flexionadas legibles; tres sacos vocales marfil bajo mandíbula, el central mayor. Turbera nocturna, juncos, agua y luna velada. Sin rostro humano, texto ni gore."
+    }
+  ]
+}

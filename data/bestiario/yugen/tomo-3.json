@@ -13,7 +13,7 @@
   "creatures": [
     {
       "id": "yugen-23",
-      "number": 17,
+      "number": 18,
       "name": "Kappa",
       "subtitle": "",
       "imgurId": "uU5QKF4",
@@ -108,7 +108,7 @@
     },
     {
       "id": "yugen-24",
-      "number": 18,
+      "number": 19,
       "name": "Suiko",
       "subtitle": "",
       "imgurId": "ouHOzHX",
@@ -203,7 +203,7 @@
     },
     {
       "id": "yugen-25",
-      "number": 19,
+      "number": 20,
       "name": "Ōnamazu",
       "subtitle": "",
       "imgurId": "3ybSr8k",
@@ -297,7 +297,7 @@
     },
     {
       "id": "yugen-26",
-      "number": 20,
+      "number": 21,
       "name": "Kawauso",
       "subtitle": "",
       "imgurId": "hmgOumO",
@@ -391,7 +391,7 @@
     },
     {
       "id": "yugen-27",
-      "number": 21,
+      "number": 22,
       "name": "Mizuchi",
       "subtitle": "",
       "imgurId": "Mu88QXK",
@@ -485,7 +485,7 @@
     },
     {
       "id": "yugen-30",
-      "number": 22,
+      "number": 23,
       "name": "Shachihoko",
       "subtitle": "",
       "imgurId": "KU03M4E",
@@ -615,7 +615,7 @@
     },
     {
       "id": "yugen-31",
-      "number": 23,
+      "number": 24,
       "name": "Bake-kujira",
       "subtitle": "La ballena de las costillas visibles",
       "imgurId": "suSdtkL",
@@ -705,7 +705,7 @@
     },
     {
       "id": "yugen-32",
-      "number": 24,
+      "number": 25,
       "name": "Koromodako",
       "subtitle": "El pulpo que despliega su manto",
       "imgurId": "bjbxEx1",
@@ -796,7 +796,7 @@
     },
     {
       "id": "yugen-33",
-      "number": 25,
+      "number": 26,
       "name": "Isonade",
       "subtitle": "El tiburón de la cola espinosa",
       "imgurId": "7ygzdz9",
@@ -886,7 +886,7 @@
     },
     {
       "id": "yugen-35",
-      "number": 26,
+      "number": 27,
       "name": "Sazae-oni",
       "subtitle": "El caracol acorazado de las rompientes",
       "imgurId": "Uw6cRas",
@@ -977,7 +977,7 @@
     },
     {
       "id": "yugen-44",
-      "number": 27,
+      "number": 28,
       "name": "Cangrejo de Jade de Shiranui",
       "subtitle": "El guardián de las pozas volcánicas",
       "imgurId": null,
@@ -1080,7 +1080,7 @@
     },
     {
       "id": "yugen-45",
-      "number": 28,
+      "number": 29,
       "name": "Medusa de las Campanas de Shiranui",
       "subtitle": "Las luminarias vivas del estrecho",
       "imgurId": null,
@@ -1180,6 +1180,182 @@
       ],
       "explorerNote": "«Pensé que el agua guardaba cien lámparas. Mi maestro me hizo contar primero las corrientes, y sólo entonces me permitió admirar las luces». — Diario de un navegante de Shiranui.",
       "habitatClass": "acuaticas"
+    },
+    {
+      "id": "yugen-46",
+      "number": 30,
+      "name": "Bagre de la Cresta de Coral",
+      "subtitle": "El pez que se afirma entre las piedras",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Pez bentónico de aletas pares reforzadas y barbillones sensoriales"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas fluviales de Hanamori y tramos poco salobres de los estuarios de Shiranui"
+        ],
+        [
+          "DIETA",
+          "Moluscos blandos, larvas acuáticas, gusanos y restos orgánicos del fondo"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo verde flexible, aletas rojas y apoyos cortos derivados de las aletas pares"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso en fondos con raíces; se concentra en remansos tras las crecidas"
+        ],
+        [
+          "RIESGO",
+          "Moderado al sacarlo del agua por las espinas de las aletas y la fuerza del cuerpo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Apoyos bajo un cuerpo de pez"
+        },
+        {
+          "type": "p",
+          "text": "Este bagre conserva branquias, aletas y piel lisa sobre un cuerpo flexible que puede recogerse contra la orilla. Las aletas pares forman apoyos cortos con los que se afirma en piedras y raíces. La cresta roja del dorso recuerda ramificaciones de coral, pero pertenece al propio pez y se pliega al nadar."
+        },
+        {
+          "type": "h",
+          "text": "Barbillones en agua turbia"
+        },
+        {
+          "type": "p",
+          "text": "Revisa el fondo con barbillones largos, levantando pequeñas nubes de sedimento al buscar alimento. Consume larvas, gusanos y moluscos blandos; aprovecha restos de peces sin perseguir de manera habitual presas grandes. Al remover las capas superficiales libera nutrientes y deja surcos curvos que los pescadores distinguen de las excavaciones de cangrejos."
+        },
+        {
+          "type": "h",
+          "text": "Entre la poza y el estuario"
+        },
+        {
+          "type": "p",
+          "text": "Tolera cambios moderados de salinidad, pero busca agua dulce para reproducirse. Los individuos de Shiranui remontan brazos tranquilos después de las lluvias. Los apoyos les permiten resistir pequeñas corrientes sin gastar energía; fuera del agua solo avanzan tramos breves sobre barro húmedo y quedan expuestos con rapidez al sol."
+        },
+        {
+          "type": "h",
+          "text": "Huevos bajo una raíz"
+        },
+        {
+          "type": "p",
+          "text": "La pareja limpia una cavidad sumergida y fija allí los huevos, lejos del sedimento que podría cubrirlos. Un adulto mantiene el agua en movimiento mediante las aletas. Los alevines permanecen juntos hasta desarrollar barbillones funcionales y después ocupan raíces vecinas. La extracción de troncos sumergidos reduce las puestas aunque el cauce conserve su anchura."
+        },
+        {
+          "type": "h",
+          "text": "Redes que respetan el fondo"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades ribereñas lo capturan fuera de la época de puesta y devuelven los individuos pequeños antes de que se sequen sus aletas. La cresta puede trabarse en mallas cerradas. Conservar pozas conectadas entre sí sostiene mejor la pesca que vaciar el último remanso cuando una estación seca estrecha el río."
+        }
+      ],
+      "explorerNote": "«Parecía caminar, hasta que abrió las branquias: sus apoyos sujetaban un pez que esperaba la corriente». — Apunte de los canales de Hanamori.",
+      "visualReferenceKeys": [
+        "040703-05"
+      ],
+      "imageRegion": {
+        "x": 230,
+        "y": 239,
+        "width": 226,
+        "height": 227,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      }
+    },
+    {
+      "id": "yugen-48",
+      "number": 31,
+      "name": "Dragón de los Juncales de Jade",
+      "subtitle": "El reptil que mantiene la cabeza sobre el junco",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040903.webp",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Gran reptil acuático de cuatro patas y respiración pulmonar"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Brazos fluviales de Hanamori, lagunas con juncos y aguas dulces próximas a los estuarios de Shiranui"
+        ],
+        [
+          "DIETA",
+          "Peces, crustáceos, aves de ribera y pequeños animales que cruzan el agua"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Hocico alargado de perfil cocodriliano, cuello flexible y collar de barbillones entre cuernos y escamas"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso; adultos territoriales en humedales conectados"
+        ],
+        [
+          "RIESGO",
+          "Muy alto cerca de nidos, canales estrechos y pasos habituales entre pozas"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Un hocico entre tallos verdes"
+        },
+        {
+          "type": "p",
+          "text": "El dragón de los juncales asoma primero las narinas y los ojos sobre la superficie. Posee cuatro patas robustas, cuello flexible y hocico alargado de cierre potente. Los barbillones forman un collar alrededor de la cabeza cornuda. Su cuerpo verde y escamoso se distingue del perfil más serpentiforme que caracteriza a Mizuchi."
+        },
+        {
+          "type": "h",
+          "text": "El borde como lugar de caza"
+        },
+        {
+          "type": "p",
+          "text": "Permanece cerca de los pasos utilizados por peces y aves, ocultando gran parte del cuerpo bajo raíces y vegetación. Se impulsa con la cola y utiliza las patas para fijarse antes de girar. Los juveniles consumen crustáceos y peces pequeños; los adultos aprovechan presas mayores, pero pasan largos períodos inmóviles después de alimentarse."
+        },
+        {
+          "type": "h",
+          "text": "Canales que unen refugios"
+        },
+        {
+          "type": "p",
+          "text": "Necesita pozas profundas para resguardarse y orillas accesibles donde tomar el sol. En la estación seca recorre canales entre lagunas, dejando arrastres de cola y cuatro series de huellas. El cierre de esos pasos concentra individuos en pocos remansos y aumenta los encuentros con quienes revisan compuertas o conducen animales al agua."
+        },
+        {
+          "type": "h",
+          "text": "La puesta sobre la crecida"
+        },
+        {
+          "type": "p",
+          "text": "La hembra reúne vegetación en un montículo apartado de la línea habitual de inundación. Permanece cerca durante la incubación y abre paso a las crías cuando emergen. Los pequeños buscan refugio entre tallos sumergidos. Una crecida excepcional o la retirada de toda la vegetación de margen puede eliminar la puesta y los primeros escondites."
+        },
+        {
+          "type": "h",
+          "text": "Trabajo junto al juncal"
+        },
+        {
+          "type": "p",
+          "text": "Las comunidades de Hanamori reconocen las entradas anchas entre juncos y evitan instalar abrevaderos en ellas. Conservar una ribera alternativa permite separar usos sin vaciar el humedal. Los barbillones se describen como órganos de contacto sensibles; las historias que les atribuyen dominio sobre las lluvias no explican los desplazamientos que siguen a cada cambio de caudal."
+        }
+      ],
+      "explorerNote": "«Las huellas pequeñas salían del montículo y las grandes seguían junto al agua; la madre aún estaba allí». — Reconocimiento de una laguna de Hanamori.",
+      "visualReferenceKeys": [
+        "040903-04"
+      ],
+      "imageRegion": {
+        "x": 353,
+        "y": 238,
+        "width": 341,
+        "height": 215,
+        "sourceWidth": 705,
+        "sourceHeight": 461
+      }
     }
   ]
 }

@@ -38,7 +38,41 @@
   function imageSource(creature) {
     return creature.image || 'https://i.imgur.com/' + encodeURIComponent(creature.imgurId) + 'h.png';
   }
+  function panelRegion(value) {
+    if (value === undefined) return null;
+    if (value === null || typeof value !== 'object') return false;
+    const region = Object.fromEntries(['x', 'y', 'width', 'height', 'sourceWidth', 'sourceHeight'].map(key => [key, value[key]]));
+    if (!Object.values(region).every(number => typeof number === 'number' && Number.isFinite(number))) return false;
+    if (region.x < 0 || region.y < 0 || region.width <= 0 || region.height <= 0 || region.sourceWidth <= 0 || region.sourceHeight <= 0 || region.x + region.width > region.sourceWidth || region.y + region.height > region.sourceHeight) return false;
+    return region;
+  }
+  function configurePanel(img, selection) {
+    let frame = img.parentElement;
+    if (!frame.classList.contains('artwork-window')) {
+      frame = element('span', undefined, 'artwork-window');
+      img.before(frame); frame.append(img);
+    }
+    frame.className = 'artwork-window';
+    frame.removeAttribute('style');
+    frame.querySelector('.artwork-error')?.remove();
+    img.hidden = false;
+    const region = panelRegion(selection);
+    if (region === false) {
+      img.hidden = true; img.onerror = null; img.removeAttribute('src');
+      frame.classList.add('is-invalid');
+      frame.append(element('span', 'El encuadre de esta lámina no está disponible.', 'artwork-error'));
+      return false;
+    }
+    if (region) {
+      frame.classList.add('is-crop');
+      for (const [key, value] of Object.entries({ratio: region.width / region.height, width: 100 * region.sourceWidth / region.width + '%', height: 100 * region.sourceHeight / region.height + '%', left: -100 * region.x / region.width + '%', top: -100 * region.y / region.height + '%'})) {
+        frame.style.setProperty('--art-panel-' + key, String(value));
+      }
+    }
+    return true;
+  }
   function configureImage(img, creature) {
+    if (!configurePanel(img, creature.imageRegion)) return;
     let attempt = 0;
     const formats = ['png', 'jpg', 'jpeg', 'webp'];
     img.alt = 'Ilustración de ' + creature.name;
@@ -47,12 +81,31 @@
         img.src = 'https://i.imgur.com/' + encodeURIComponent(creature.imgurId) + 'h.' + formats[attempt];
       } else {
         img.alt = 'Lámina de ' + creature.name + ' no disponible';
-        if (img.parentElement.classList.contains('card-art') && !img.parentElement.querySelector('.image-error')) {
-          img.parentElement.append(element('span', 'La ficha sigue disponible', 'image-error'));
+        const card = img.closest('.card-art');
+        if (card && !card.querySelector('.image-error')) {
+          card.append(element('span', 'La ficha sigue disponible', 'image-error'));
         }
       }
     };
     img.src = imageSource(creature);
+  }
+  function additionalIllustrations(creature) {
+    const entries = (Array.isArray(creature.illustrations) ? creature.illustrations : []).filter(item => item && typeof item.image === 'string' && item.image);
+    if (!entries.length) return null;
+    const section = element('section', undefined, 'detail-illustrations');
+    section.append(element('h3', 'Láminas complementarias'));
+    const plates = element('div', undefined, 'detail-illustration-grid');
+    for (const item of entries) {
+      const figure = element('figure');
+      const image = element('img'); image.loading = 'lazy'; image.decoding = 'async'; figure.append(image);
+      configureImage(image, {name: creature.name, image: item.image, imageRegion: item.region});
+      const caption = element('figcaption');
+      if (item.caption) caption.append(element('span', item.caption));
+      if (item.credit) caption.append(element('span', item.credit, 'image-credit'));
+      const original = element('a', 'Ver lámina completa'); original.href = item.image; original.target = '_blank'; original.rel = 'noopener noreferrer'; caption.append(original);
+      figure.append(caption); plates.append(figure);
+    }
+    section.append(plates); return section;
   }
   function updateURL() {
     const url = new URL(location.href);
@@ -123,6 +176,13 @@
     byId('detail-subtitle').textContent = creature.subtitle || '';
     configureImage(byId('detail-image'), creature);
     byId('full-image').href = creature.image || 'https://imgur.com/' + encodeURIComponent(creature.imgurId);
+    byId('full-image').textContent = 'Ver lámina completa';
+    let credit = byId('detail-image-credit');
+    if (!credit) {
+      credit = element('span', undefined, 'image-credit'); credit.id = 'detail-image-credit';
+      byId('full-image').before(credit);
+    }
+    credit.textContent = creature.imageCredit || ''; credit.hidden = !creature.imageCredit;
     byId('detail-facts').replaceChildren();
     for (const [label, value] of creature.facts || []) {
       byId('detail-facts').append(element('dt', label), element('dd', value));
@@ -131,6 +191,8 @@
     for (const block of creature.blocks || []) {
       byId('detail-story').append(element(block.type === 'h' ? 'h3' : 'p', block.text));
     }
+    const extraArt = additionalIllustrations(creature);
+    if (extraArt) byId('detail-story').append(extraArt);
     byId('detail-note').textContent = creature.explorerNote || '';
     byId('detail-note').hidden = !creature.explorerNote;
     byId('detail-prev').disabled = index === 0;

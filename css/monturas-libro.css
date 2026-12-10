@@ -24,7 +24,7 @@ body.am-v3-open{overflow:hidden!important}
 #am-app .am-leaf .am-smallcaps{display:block;font:600 10px Georgia,serif;text-align:center;letter-spacing:.13em;color:#795b3a;text-transform:uppercase;margin-bottom:9px}
 #am-app .am-page-num{position:absolute;bottom:12px;left:0;width:100%;text-align:center;font-size:12px;color:#835c3a;letter-spacing:.12em}
 #am-app .am-cover-spread{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;z-index:12;perspective:1800px;pointer-events:none}
-#am-app .am-cover-card{width:51%;height:100%;position:relative;transform-origin:left center;background:#241713 url('https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/tapa-cuero-sistema-monturas.webp') center/cover no-repeat;box-shadow:6px 15px 30px #000b,inset 0 0 20px #0008;border:5px solid #78512e;border-radius:10px;color:#e9d7b1;pointer-events:auto;padding:0}
+#am-app .am-cover-card{width:51%;height:100%;position:relative;transform-origin:left center;background:#241713 url('https://morpheus-eko.github.io/aeternalis/assets/monturas/03-libro-y-decoracion/portada-ilustrada-v51.webp') center/cover no-repeat;box-shadow:6px 15px 30px #000b,inset 0 0 20px #0008;border:5px solid #78512e;border-radius:10px;color:#e9d7b1;pointer-events:auto;padding:0}
 #am-app .am-cover-card span{position:absolute;bottom:13px;left:0;right:0;padding:7px;color:#e7cf9e;font:italic 13px Georgia,serif;background:#100905b5;text-shadow:0 1px 4px #000;text-align:center}
 #am-app .am-book.is-cover .am-book-inner{opacity:0;pointer-events:none}
 #am-app .am-book:not(.is-cover):not(.am-show-cover) .am-cover-spread{display:none}
@@ -123,4 +123,13 @@ body.am-v3-open{overflow:hidden!important}
 @media(max-width:700px){#am-app .am-book::after{inset:-7px}#am-app .am-photo-frame{border-width:2px}}
 @media(prefers-reduced-motion:reduce){#am-app .am-photo-frame img,#am-app .am-index-link{transition:none!important}}
 
+/* Portada del noveno libro · edición ilustrada V51. */
+#am-app .am-book.is-cover{border-color:transparent;box-shadow:none}
+#am-app .am-book.is-cover::before,#am-app .am-book.is-cover::after{display:none}
+#am-app .am-cover-card{width:auto;height:100%;aspect-ratio:2/3;max-width:100%;background-size:100% 100%;border:2px solid #ab7d42;border-radius:5px 10px 10px 5px;box-shadow:10px 18px 42px #000d,inset 4px 0 8px #2b160e80}
+#am-app .am-cover-title{position:absolute;top:7%;left:8%;right:8%;font:500 clamp(23px,3.6vh,39px)/1.2 Georgia,serif;text-align:center;letter-spacing:.10em;text-transform:uppercase;color:#efd49a;text-shadow:0 2px 3px #160c06,0 0 12px #0008}
+#am-app .am-cover-card span{bottom:3%;left:9%;right:9%;font-size:12px;border-top:1px solid #bc91565c;border-bottom:1px solid #bc91565c;background:#211208c9}
+#am-app .am-exit{color:#e6c68f;font-size:11px;letter-spacing:.03em;text-transform:none;text-decoration:none;border-bottom:1px solid #b5915a88;padding:6px 0}
+#am-app .am-exit:hover{color:#fff0c7;border-color:currentColor}
+@media(max-width:420px){#am-app .am-overline{flex-wrap:wrap;justify-content:center;gap:3px 15px}#am-app .am-cover-title{font-size:clamp(22px,6vw,30px)}}
 /* AM_BOOK_V3_CSS_END */

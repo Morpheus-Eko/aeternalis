@@ -2546,6 +2546,86 @@
       ],
       "explorerNote": "«La montaña conserva rutas más antiguas que nuestras calzadas. Las manadas las recuerdan cuando nosotros sólo vemos nieve». — Diario de un explorador montaraz.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "bergheim-50",
+      "number": 26,
+      "name": "Cuernonegro de la Melena Invernal",
+      "subtitle": "El cazador de cuernos oscuros y manto blanco",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040818.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Gran depredador cuadrúpedo cornudo de bosques fríos"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pinares altos de Valgard, gargantas boscosas y laderas protegidas alrededor de Jorundathr"
+        ],
+        [
+          "DIETA",
+          "Ungulados medianos, roedores grandes y carroña durante el invierno"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Rostro oscuro de perfil canino, varios cuernos negros y melena blanca de mechones largos"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso; adultos solitarios y grupos familiares durante la crianza"
+        ],
+        [
+          "RIESGO",
+          "Alto cerca de una presa abatida, una madriguera o un paso sin salida"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El manto que rompe la silueta"
+        },
+        {
+          "type": "p",
+          "text": "El cuernonegro tiene el volumen de un gran oso, aunque su rostro alargado y su marcha recuerdan a un cazador canino. Varios cuernos oscuros nacen sobre la cabeza. La melena blanca protege cuello y hombros; los mechones se anudan con humedad y resina, formando haces que las láminas suelen representar como trenzas."
+        },
+        {
+          "type": "h",
+          "text": "Caza en corredores de bosque"
+        },
+        {
+          "type": "p",
+          "text": "Acecha donde las rutas de ungulados se estrechan entre troncos o pedregales. Avanza lentamente hasta una distancia corta y utiliza las garras delanteras para afianzarse al girar. No sostiene persecuciones largas sobre nieve profunda. En inviernos difíciles aprovecha cadáveres y puede permanecer varios días defendiendo una misma fuente de alimento."
+        },
+        {
+          "type": "h",
+          "text": "Descensos cuando cierra la nieve"
+        },
+        {
+          "type": "p",
+          "text": "Las áreas de refugio combinan bosque denso, rocas y agua accesible. Si el hielo cierra los arroyos altos, desciende por gargantas protegidas y cruza caminos próximos a Jorundathr. Ese movimiento explica encuentros estacionales con viajeros; las apariciones junto a un camino no significan que el animal haya establecido allí una guarida permanente."
+        },
+        {
+          "type": "h",
+          "text": "Cachorros detrás del pedregal"
+        },
+        {
+          "type": "p",
+          "text": "La hembra cría uno o dos pequeños en oquedades amplias al final del invierno. Sus cuernos comienzan como puntas cortas y el manto claro tarda en cubrir los hombros. Los jóvenes acompañan a la madre durante una estación completa, aprendiendo pasos y refugios antes de ocupar territorios propios."
+        },
+        {
+          "type": "h",
+          "text": "Rastros que aconsejan rodear"
+        },
+        {
+          "type": "p",
+          "text": "Deja surcos anchos de garras en troncos bajos, pelo claro adherido a resina y senderos cortos entre lugares de descanso. Los clanes recogen mechones desprendidos para amuletos de camino, pero no confunden un adorno con protección. Las partidas de Faëandir prefieren reconocer salidas y retirar ganado antes de acercarse a una presa que el animal aún conserva."
+        }
+      ],
+      "explorerNote": "«El pelo blanco estaba fresco y los cuervos esperaban lejos: cambiamos de paso sin buscar el cadáver». — Reconocimiento de Valgard.",
+      "visualReferenceKeys": [
+        "040818-01"
+      ]
     }
   ]
 }

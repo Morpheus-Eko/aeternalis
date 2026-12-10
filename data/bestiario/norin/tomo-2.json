@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "norin-13",
-      "number": 15,
+      "number": 16,
       "name": "Lechuza del Molino",
       "subtitle": "ave rapaz · aéreos de Ennor",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "norin-14",
-      "number": 16,
+      "number": 17,
       "name": "Cernícalo de la Gran Llanura",
       "subtitle": "ave rapaz · aéreos de Ennor",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "norin-15",
-      "number": 17,
+      "number": 18,
       "name": "Golondrina de los Lagares",
       "subtitle": "ave insectívora · aéreos de Ennor",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "norin-16",
-      "number": 18,
+      "number": 19,
       "name": "Abejaruco del Manzanal",
       "subtitle": "ave · aéreos de Ennor",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "norin-25",
-      "number": 19,
+      "number": 20,
       "name": "Garza Ceniza de la Bahía de Eirae",
       "subtitle": "La paciencia de los bajos de marea",
       "image": "assets/bestiario/norin/criaturas/garza-ceniza-bahia-eirae.webp",
@@ -453,7 +453,7 @@
     },
     {
       "id": "norin-26",
-      "number": 20,
+      "number": 21,
       "name": "Mariposa de Sidra de Dulcesidra",
       "subtitle": "La visitante dorada de los manzanares",
       "image": "assets/bestiario/norin/criaturas/mariposa-sidra-dulcesidra.webp",
@@ -539,6 +539,94 @@
       ],
       "explorerNote": "«No había sidra en sus alas, pero el sol las hizo parecer llenas de la cosecha». — Apunte de una recolectora de Dulcesidra.",
       "habitatClass": "aereas"
+    },
+    {
+      "id": "norin-29",
+      "number": 22,
+      "name": "Abeja Mariposa de los Prados",
+      "subtitle": "La gran polinizadora de las franjas floridas",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040826.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Insecto polinizador velludo de alas anchas"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Prados de la Gran Llanura, lindes floridos de Comarca Esmeralda y huertos de Dulcesidra"
+        ],
+        [
+          "DIETA",
+          "Néctar y polen; las larvas consumen provisiones florales reunidas por la madre"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo negro y amarillo, alas amarillas amplias y patas delanteras curvadas"
+        ],
+        [
+          "PRESENCIA",
+          "Frecuente durante la floración; colonias pequeñas y dispersas"
+        ],
+        [
+          "RIESGO",
+          "Bajo lejos del nido; defensa dolorosa si se comprime el cuerpo o se destruye una cámara de cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Alas sobre las cabezas de trébol"
+        },
+        {
+          "type": "p",
+          "text": "La abeja mariposa tiene cuerpo compacto, cubierto de pelo negro y amarillo, y alas anchas que se pliegan sobre el dorso al descansar. Su tamaño supera al de las abejas comunes y dobla flores de tallo fino. Las patas delanteras curvadas le permiten sujetarse mientras introduce la cabeza en corolas profundas."
+        },
+        {
+          "type": "h",
+          "text": "Rutas que enlazan floraciones"
+        },
+        {
+          "type": "p",
+          "text": "Recorre franjas de trébol, frutales y hierbas de seto siguiendo el momento en que cada planta ofrece alimento. Transporta polen entre manchas separadas por cultivos y favorece la producción de semillas. Los días fríos limita los vuelos a horas templadas; con viento fuerte busca flores bajas que quedan protegidas por el relieve."
+        },
+        {
+          "type": "h",
+          "text": "Cámaras bajo la hierba"
+        },
+        {
+          "type": "p",
+          "text": "Acondiciona cavidades abandonadas de pequeños roedores y huecos bajo raíces, siempre por encima de las zonas que se inundan. Las agrupaciones son reducidas y cada cámara conserva reservas de polen y néctar. La acumulación de agua pudre esas provisiones, por lo que una franja florida necesita también suelo donde el nido pueda permanecer seco."
+        },
+        {
+          "type": "h",
+          "text": "El relevo de la primavera"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras que superan el invierno reanudan la actividad cuando se abren las primeras flores. Depositan huevos junto a las reservas y mantienen limpias las cámaras. Las nuevas generaciones amplían la búsqueda a medida que avanza la estación. Al terminar la floración sobreviven pocos individuos, ocultos en refugios que no deben confundirse con nidos abandonados."
+        },
+        {
+          "type": "h",
+          "text": "El valor de dejar una franja"
+        },
+        {
+          "type": "p",
+          "text": "Los agricultores nórin conservan bordes sin segar hasta que las semillas maduran y señalizan los nidos encontrados junto a senderos. Este cuidado sostiene visitas a los frutales sin encerrar los insectos. La especie produce pequeñas reservas para su cría; abrir las cámaras para aprovecharlas suele destruir más trabajo del que permite recoger."
+        }
+      ],
+      "explorerNote": "«Segaron el prado entero y culparon al frío cuando los manzanos quedaron sin visitas». — Notas de un cuidador de la Comarca Esmeralda.",
+      "visualReferenceKeys": [
+        "040826-02"
+      ],
+      "imageRegion": {
+        "x": 348,
+        "y": 2,
+        "width": 341,
+        "height": 341,
+        "sourceWidth": 692,
+        "sourceHeight": 357
+      }
     }
   ]
 }
