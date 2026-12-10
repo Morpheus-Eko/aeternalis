@@ -1,0 +1,49 @@
+{
+  "revision": "v52",
+  "date": "2026-12-10",
+  "tool": "image_gen.imagegen (built-in)",
+  "styleReference": "assets/bestiario/suplemento/portada-faeandir-v51.webp",
+  "policy": "Cubiertas sin texto, un emblema central y detalles integrados en cuero y herrajes. Faëandir se conserva intacta.",
+  "processing": "Conversión PNG a WebP, calidad 91, sin recorte ni redimensionado.",
+  "covers": [
+    {
+      "region": "bergheim",
+      "asset": "assets/bestiario/bergheim/portada-simbolo-v52.webp",
+      "source": "exec-15cde45e-cbed-42cc-a023-2ecca46a0e58.png",
+      "prompt": "Use case: product-mockup. Create a finished bookbinding cover asset for the fantasy region Bergheim. The supplied image is ONLY the style reference for this matching nine-book collection: aged leather, physical metal fittings, central embossed symbol, restrained engraved scenery. Produce exactly one full front cover, portrait 2:3, 1024x1536, perfectly straight-on orthographic view, cover filling the entire canvas edge-to-edge, all four corners visible. Not a mockup on a table, no outside background, no tilted perspective, no open pages. The cover must read as a real old leather-bound volume, with tactile slate-blue and charcoal leather grain, stitched edges, worn raised bands near the binding, slim aged silver border and modest hammered silver corner guards. Centerpiece: ONE unified circular emblem of a noble wolf's head facing forward, sculpted in worn silver relief, framed within a circular interlaced northern knot. Make this central heraldic symbol clear, beautiful and dominant but with generous plain leather around it. Lower part of the leather has discreet low-contrast embossed pine trees, a snow mountain ridge and a narrow fjord, engraved into the same material rather than a colorful painted illustration. Silver highlights, cold blue-black patina, subtle craftsmanship and wear. Balanced understated artifact photography; dramatic yet soft raking light reveals the embossing. All decoration physically integrated into the binding. ABSOLUTELY NO TEXT ANYWHERE: no title, no letters, no numbers, no written words, no pseudo-writing, no runes, no signage, no typographic marks, no blank title plaques, no banners, no watermarks, no logo text. No additional focal animal or symbol. Keep the central wolf and circular knot as the only emblem.",
+      "review": {
+        "noText": true,
+        "fullBinding": true,
+        "centralSymbol": "Cabeza de lobo con nudo circular",
+        "palette": "Cuero pizarra y plata envejecida",
+        "details": "Fjordo, pinos y cordillera grabados"
+      }
+    },
+    {
+      "region": "yugen",
+      "asset": "assets/bestiario/yugen/portada-simbolo-v52.webp",
+      "source": "exec-1d2359af-2f7f-4626-b9e4-62d93f632493.png",
+      "prompt": "Use case: product-mockup. Create one finished real bookbinding cover asset for the fantasy islands Amatsura, culture Yugen. Supplied image is STYLE REFERENCE ONLY for its tactile antique leather binding, restrained border and central symbol. Matching collection, but this volume has its own indigo, muted red lacquer and jade accents. Portrait 2:3, 1024x1536, full front cover edge-to-edge, all four corners visible, perfectly frontal flat orthographic view, no tabletop/background/mockup/perspective/open pages. A slender visible bound spine along the left; no lettering there. Rich aged indigo leather with fine grain, subtle restrained lacquer accents in deep burgundy red, thin antique brass border, delicate bronze corner guards with floral curls. One single central emblem: a heraldic fox with elegant curved flowing tails circling into one round seal, carved and embossed in old gold/bronze, a small dull jade inlay in the seal's center. It must be a coherent graphic metal emblem physically affixed to leather, not a living animal portrait or a painting. Readable clear silhouette, gracefully balanced, beautiful artisanal metalwork, ample plain indigo leather around the emblem. Subtle stylized wave lines and a few flowering branches blind-tooled in the lower leather and corners as quiet supporting patterns, low contrast physically engraved into the surface. No giant landscape scene. Natural patina and rubbed edges, soft raking lighting showing shallow relief, realistic deluxe old fantasy volume. ABSOLUTELY NO TEXT OR WRITING ANYWHERE: no title, no words, letters, characters, numbers, calligraphy, runes, pseudo-writing, inscriptions, captions, logo lettering, watermark. No empty title label/plaque/banner. Only the one central fox emblem and restrained decorative craftsmanship.",
+      "review": {
+        "noText": true,
+        "fullBinding": true,
+        "centralSymbol": "Zorro con colas curvas en sello circular",
+        "palette": "Cuero índigo, bronce, laca burdeos y jade",
+        "details": "Olas y ramas florales en bajorrelieve"
+      }
+    },
+    {
+      "region": "norin",
+      "asset": "assets/bestiario/norin/portada-simbolo-v52.webp",
+      "source": "exec-0506f699-5614-4c44-97df-4eaab7eed4c2.png",
+      "prompt": "Use case: product-mockup. Create a finished antique bookbinding cover asset for the green farmland fantasy region Ennor, the Norin people. Supplied image is STYLE REFERENCE ONLY: real aged leather, metal corners, refined central symbol and very subtle scenery integrated into the binding. Make a matching companion volume with its own warm olive-green and old bronze palette. Portrait 2:3, 1024x1536. Exactly ONE full cover filling the canvas edge to edge, perfectly straight-on flat orthographic view, all four corners visible. No table or outer background, no tilted mockup, no open pages. A narrow bound spine on the left, rich olive and forest-green leather grain, hand-sewn edge, lightly weathered, a thin old-bronze border and restrained bronze corner fittings engraved with small leaves. ONE coherent central emblem: a powerful tusked wild boar in side profile, worked in raised aged bronze, encircled by a single connected wreath of oak leaves and wheat ears. The boar and wreath form a clear single heraldic seal, elegant embossed metal rather than a living animal painting. Center the emblem, give it calm generous breathing room on the leather. Low relief blind-tooling below: broad rolling hills, a winding country path and small meadow/field contours, very subtle same-material embossed lines. Quiet warm brass highlights, tiny verdigris patina, realistic tactile premium old leather binding. Good craft and light wear rather than excessive damage. Side and bottom ornament secondary to the central seal. ABSOLUTELY NO TEXT ANYWHERE: no title, lettering, words, numbers, calligraphy, pseudo-writing, runes, signs, captions, inscriptions, watermarks or logo text. No blank title box, ribbon or plaque. Only the one central boar emblem and understated binding detail. It must look like a real book, not an illustrated fantasy poster.",
+      "review": {
+        "noText": true,
+        "fullBinding": true,
+        "centralSymbol": "Jabalí entre espigas y hojas de roble",
+        "palette": "Cuero verde oliva y bronce antiguo",
+        "details": "Lomas y campos grabados discretamente"
+      }
+    }
+  ]
+}

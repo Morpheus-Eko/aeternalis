@@ -138,10 +138,10 @@ function renderLauncher(){
 function renderShelf(){
  const supplement=BESTIARY_CONFIG.supplement;
  const annex=supplement&&supplement.cover&&supplement.viewer?
-  '<a class="aeb-region-card aeb-supplement-card" href="'+escapeHtml(cdnPath(supplement.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+supplement.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(supplement.cover,'aeb-cover-image','Cubierta de los archivos de Faëandir')+'</span><strong>'+escapeHtml(supplement.title)+'</strong><span class="aeb-supplement-subtitle">'+escapeHtml(supplement.subtitle)+'</span><small>'+Number(supplement.creatures)+' expedientes · Faëandir</small></a>':'';
+  '<a class="aeb-region-card aeb-supplement-card" href="'+escapeHtml(cdnPath(supplement.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+supplement.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(supplement.cover,'aeb-cover-image','Cubierta de los archivos de Faëandir')+'</span><strong>'+escapeHtml(supplement.title)+'</strong><small>'+Number(supplement.creatures)+' expedientes · Faëandir</small></a>':'';
  const mounts=BESTIARY_CONFIG.mounts;
  const mountsBook=mounts&&mounts.cover&&mounts.viewer?
-  '<a class="aeb-region-card aeb-mounts-card" href="'+escapeHtml(cdnPath(mounts.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+mounts.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(mounts.cover,'aeb-cover-image','Cubierta del Libro de Monturas')+'</span><strong>'+escapeHtml(mounts.title)+'</strong><span class="aeb-supplement-subtitle">'+escapeHtml(mounts.subtitle)+'</span><small>'+Number(mounts.count)+' monturas · Archivo de viajeros</small></a>':'';
+  '<a class="aeb-region-card aeb-mounts-card" href="'+escapeHtml(cdnPath(mounts.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+mounts.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(mounts.cover,'aeb-cover-image','Cubierta del Libro de Monturas')+'</span><strong>'+escapeHtml(mounts.title)+'</strong><small>'+Number(mounts.count)+' monturas · Archivo de viajeros</small></a>':'';
  return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DEL ATLAS · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
  '<div class="aeb-shelf-volumes">'+REGION_KEYS.map(k=>{
   const r=REGION[k],amount=totalRegion(k);
