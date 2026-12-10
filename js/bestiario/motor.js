@@ -4,7 +4,7 @@
  CSS: css/bestiario.css alojado en GitHub; no depende de h4.
  Instalar SIN etiquetas <script> en Gestión de JavaScript, preferentemente «En los temas».
  NO instalar el motor antiguo ni los dos catálogos regionales. Este motor
- se carga desde GitHub Pages después de descargar ocho tomos JSON.
+ se carga desde GitHub Pages después de descargar los tomos del manifiesto.
 */
 (function(){
 'use strict';
@@ -73,7 +73,7 @@ function fetchStyles(){
  if(document.getElementById(STYLE_ID))return Promise.resolve();
  return new Promise((resolve,reject)=>{
   const link=document.createElement('link');link.rel='stylesheet';link.id=STYLE_ID;
-  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v=3.1.0';
+  link.href='https://morpheus-eko.github.io/aeternalis/css/bestiario.css?v='+encodeURIComponent(BESTIARY_CONFIG.revision||'3.1.0');
   link.onload=resolve;link.onerror=()=>{link.remove();reject(Error('No fue posible cargar el CSS del Bestiario desde GitHub.'));};
   (document.head||document.documentElement).appendChild(link);
  });
@@ -97,8 +97,32 @@ function themeForVolume(region,volume){
  return (r.themes&&r.themes[Math.max(0,Number(volume)-1)])||{separator:r.separator,emblem:r.emblem,corner:r.corner};
 }
 function imageFromSpecies(spec){
- if(spec.image)return '<img class="aeb-creature-image" src="'+escapeHtml(cdnPath(spec.image))+'" alt="Ilustración de '+escapeHtml(spec.name)+'" loading="eager" decoding="async" fetchpriority="high">';
+ if(spec.image)return illustrationImage(spec.image,spec.imageRegion,spec.name,false);
  return '<img class="aeb-creature-image" data-aeb-img="'+dataAttr(spec.imgurId)+'" alt="Ilustración: '+escapeHtml(spec.name)+'" loading="eager" decoding="async" fetchpriority="high">';
+}
+function panelRegion(value){
+ if(value===undefined)return null;
+ if(value===null||typeof value!=='object')return false;
+ const region=Object.fromEntries(['x','y','width','height','sourceWidth','sourceHeight'].map(key=>[key,value[key]]));
+ if(!Object.values(region).every(number=>typeof number==='number'&&Number.isFinite(number)))return false;
+ if(region.x<0||region.y<0||region.width<=0||region.height<=0||region.sourceWidth<=0||region.sourceHeight<=0||region.x+region.width>region.sourceWidth||region.y+region.height>region.sourceHeight)return false;
+ return region;
+}
+function illustrationImage(path,selection,name,additional){
+ const region=panelRegion(selection);
+ if(region===false)return '<span class="aeb-panel-unavailable">El encuadre de esta lámina no está disponible.</span>';
+ const source=' src="'+escapeHtml(cdnPath(path))+'" alt="Ilustración de '+escapeHtml(name)+'" loading="'+(additional?'lazy':'eager')+'" decoding="async"';
+ if(!region)return '<img class="'+(additional?'aeb-additional-image':'aeb-creature-image')+'"'+source+'>';
+ const style='--aeb-panel-ratio:'+region.width/region.height+';--aeb-panel-width:'+100*region.sourceWidth/region.width+'%;--aeb-panel-height:'+100*region.sourceHeight/region.height+'%;--aeb-panel-left:'+(-100*region.x/region.width)+'%;--aeb-panel-top:'+(-100*region.y/region.height)+'%';
+ return '<span class="aeb-image-panel" style="'+style+'"><img class="aeb-panel-source"'+source+'></span>';
+}
+function illustrationProvenance(path,credit){
+ return '<div class="aeb-art-provenance">'+(credit?'<span class="aeb-image-credit">'+escapeHtml(credit)+'</span>':'')+'<a href="'+escapeHtml(cdnPath(path))+'" target="_blank" rel="noopener noreferrer">Ver lámina completa</a></div>';
+}
+function additionalIllustrations(spec){
+ const entries=(Array.isArray(spec.illustrations)?spec.illustrations:[]).filter(item=>item&&typeof item.image==='string'&&item.image);
+ if(!entries.length)return '';
+ return '<section class="aeb-additional-art"><h3>Láminas complementarias</h3><div class="aeb-illustration-grid">'+entries.map(item=>'<figure>'+illustrationImage(item.image,item.region,spec.name,true)+'<figcaption>'+(item.caption?'<span>'+escapeHtml(item.caption)+'</span>':'')+illustrationProvenance(item.image,item.credit)+'</figcaption></figure>').join('')+'</div></section>';
 }
 function shellTop(){
   return `<div class="aeb-topline"><div><span class="aeb-sigil">✥</span> AETERNALIS <span class="aeb-top-muted">/ Registros naturalistas</span></div><button type="button" class="aeb-close" data-action="close" aria-label="Cerrar bestiario">✕ <span>Cerrar</span></button></div>`;
@@ -112,11 +136,17 @@ function renderLauncher(){
  bindImages(app);
 }
 function renderShelf(){
+ const supplement=BESTIARY_CONFIG.supplement;
+ const annex=supplement&&supplement.cover&&supplement.viewer?
+  '<a class="aeb-region-card aeb-supplement-card" href="'+escapeHtml(cdnPath(supplement.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+supplement.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(supplement.cover,'aeb-cover-image','Cubierta de los archivos de Faëandir')+'</span><strong>'+escapeHtml(supplement.title)+'</strong><span class="aeb-supplement-subtitle">'+escapeHtml(supplement.subtitle)+'</span><small>'+Number(supplement.creatures)+' expedientes · Faëandir</small></a>':'';
+ const mounts=BESTIARY_CONFIG.mounts;
+ const mountsBook=mounts&&mounts.cover&&mounts.viewer?
+  '<a class="aeb-region-card aeb-mounts-card" href="'+escapeHtml(cdnPath(mounts.viewer))+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml('Abrir '+mounts.title+' en otra pestaña')+'"><span class="aeb-cover-frame">'+assetTag(mounts.cover,'aeb-cover-image','Cubierta del Libro de Monturas')+'</span><strong>'+escapeHtml(mounts.title)+'</strong><span class="aeb-supplement-subtitle">'+escapeHtml(mounts.subtitle)+'</span><small>'+Number(mounts.count)+' monturas · Archivo de viajeros</small></a>':'';
  return '<div class="aeb-shelf"><div class="aeb-shelf-title"><p>REGISTROS DEL ATLAS · TOMOS ILUSTRADOS</p><h1>Bestiario de Aeternalis</h1><div>La memoria de los caminos, las huellas y las criaturas que los habitan.</div></div>'+
  '<div class="aeb-shelf-volumes">'+REGION_KEYS.map(k=>{
   const r=REGION[k],amount=totalRegion(k);
   return '<button type="button" class="aeb-region-card" data-action="choose-region" data-region="'+escapeHtml(k)+'"><span class="aeb-cover-frame">'+assetTag(r.cover,'aeb-cover-image','Cubierta de '+r.name)+'</span><strong>'+escapeHtml(r.name)+'</strong><small>'+amount+' criaturas · 3 tomos</small></button>';
- }).join('')+'</div><p class="aeb-supplement-portal"><a href="https://morpheus-eko.github.io/aeternalis/bestiario-suplemento-preview.html" target="_blank" rel="noopener noreferrer">✦ Suplemento del explorador ↗</a></p></div>';
+ }).join('')+annex+mountsBook+'</div></div>';
 }
 function indexList(region){
  const names=INDEX[region]||[];
@@ -146,7 +176,8 @@ function renderDetails(){
   const facts=spec.facts.map(([k,v])=>`<div class="aeb-fact"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('');
   const blocks=(spec.blocks||[]).map(b=>b.type==='h'?'<h3>'+escapeHtml(b.text)+'</h3>':'<p>'+escapeHtml(b.text)+'</p>').join('');
  const note=spec.explorerNote?'<aside class="aeb-explorer-note"><strong>✎ Nota del explorador</strong><p>'+escapeHtml(spec.explorerNote)+'</p></aside>':'';
-  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div>${trophies}</div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}${note}</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/${totalRegion(state.region)} · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
+ const provenance=illustrationProvenance(spec.image||urlImgur(spec.imgurId),spec.imageCredit),extraArt=additionalIllustrations(spec);
+  return `<div class="aeb-book"><div class="aeb-spread"><section class="aeb-page aeb-page-left"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-illustration-page"><p class="aeb-kicker">LÁMINA ${String(spec.number).padStart(2,'0')} · TOMO ${romanTome(state.region,state.volume)}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-hero-frame${spec.imageRegion?' aeb-panel-frame':''}">${imageFromSpecies(spec)}</div><div class="aeb-creature-caption">${escapeHtml(spec.subtitle||'Observación de campo')}</div>${provenance}${trophies}</div></section><section class="aeb-page aeb-page-right"><div class="aeb-page-bg">${assetTag(r.paper,'aeb-page-image','Papel del tomo')}</div><div class="aeb-page-content aeb-record-page"><p class="aeb-kicker">REGISTROS NATURALISTAS · ${escapeHtml(r.name.toUpperCase())}</p><h2>${escapeHtml(spec.name)}</h2><div class="aeb-details-scroll" id="aeb-reader"><p class="aeb-creature-subtitle">${escapeHtml(spec.subtitle)}</p><div class="aeb-divider aeb-decor-frame">${assetTag(themed.separator,'aeb-divider-image','Separador ornamental')}</div>${facts?`<dl class="aeb-facts">${facts}</dl>`:''}<div class="aeb-natural-history">${blocks}${note}${extraArt}</div></div><div class="aeb-reading-foot">CUADERNO DEL EXPLORADOR · ${escapeHtml(spec.number)}/${totalRegion(state.region)} · ${escapeHtml(r.name)}</div></div></section></div><div class="aeb-page-turner" aria-hidden="true"></div></div>`;
 }
 function chooseTrophies(spec){
   // Clasificar la criatura, no sus presas, su hábitat ni fragmentos de palabras.

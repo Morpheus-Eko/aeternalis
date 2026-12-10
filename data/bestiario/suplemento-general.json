@@ -1,114 +1,907 @@
 {
-  "schema": "aeternalis-bestiario-suplemento-v1",
-  "revision": "2026-11-29-fuentes-revisadas",
-  "source": "Bestiario.docx",
-  "title": "Bestiario general — Registros recuperados",
-  "status": "documental-no-regional",
-  "note": "Cuaderno complementario al bestiario de Bergheim y Yūgen. No altera sus ochenta especies ni atribuye criaturas a Elenya/Amarant cuando el documento no lo confirma.",
+  "schema": "aeternalis-bestiario-suplemento-v2",
+  "revision": "2026-12-10-faeandir-v51",
+  "source": "Archivo de avistamientos del Círculo de Faëandir",
+  "title": "Suplemento del explorador",
+  "subtitle": "Relatos de lo que no ha sido probado",
+  "status": "registro-de-campo-no-regional",
+  "note": "Los cazadores de Faëandir regresan a veces sin trofeo y con una sola certeza: algo les hizo abandonar el camino. Estos cuadernos reúnen dibujos de memoria, mapas corregidos y noticias de viajeros. Cada expediente conserva una presencia supuesta o un episodio que nadie ha logrado esclarecer; no demuestra una especie, una guarida ni un poder. Las láminas ayudan a reconocer lo descrito, pero no son pruebas del encuentro. En el Salón Lunar, admitir lo que falta por saber también prepara la siguiente salida.",
   "creatures": [
     {
       "id": "general-dragon-buho-nieves",
       "name": "Dragón Búho de las Nieves",
-      "taxon": "Strigodraco Nivalis",
-      "classification": "Bestia dracónida alada",
-      "habitat": "Cordilleras heladas, laderas nevadas y desfiladeros de Northia; sin ciudad o reino específico atribuido.",
-      "size": "2,1–2,8 m de longitud",
-      "speed": "12 m de carrera; 8 m para trepar",
-      "stats": {
-        "FUE": 20,
-        "DES": 19,
-        "CON": 18,
-        "INT": 3,
-        "SAB": 12,
-        "CAR": 6
-      },
-      "appearance": "Cuadrúpedo de gran tamaño, plumaje blanco moteado, cabeza semejante a un búho real y ojos ámbar. Sus alas combinan plumas dorsales con membranas en el reverso, y posee una cola muscular.",
-      "behavior": "Depredador solitario y territorial. Prefiere emboscadas desde rocas elevadas y vuelos cortos o planeos, con ataques sorpresivos contra la presa.",
-      "properties": "Sus plumas tienen capacidades aislantes excepcionales según el registro. Los relatos atribuyen a sus ojos frescos una visión nocturna temporal, sin verificación concluyente.",
-      "danger": "Alto",
+      "classification": "Presunta bestia alada de aspecto dracónico y estrigiforme; nombre de campo, sin filiación establecida.",
+      "category": "bestias",
+      "habitat": "Dos viajeros sitúan el encuentro en pasos nevados de Bergheim. Sus croquis señalan laderas distintas y ninguno permite fijar una guarida.",
+      "size": "El arriero calculó entre 2,1 y 2,8 metros de cuerpo al compararlo con su mula. La vigía lo recordó menor; ninguno llegó a ver ambas alas desplegadas.",
+      "appearance": "En el primer dibujo aparece un cuadrúpedo blanco moteado, cabeza de búho, ojos ámbar y cola gruesa. El segundo añade membranas bajo las plumas, aunque su autora admite haber completado esa parte después de escuchar al arriero. Ambos recuerdan una mancha oscura junto al pico; el parecido sostiene la conjetura de un mismo visitante.",
+      "behavior": "Las declaraciones describen una figura inmóvil sobre una cornisa y un descenso breve entre remolinos de nieve. El arriero lo interpretó como una emboscada; la vigía sostuvo que saltó para alejarse de la campana del ganado. No se observó alimentación.",
+      "properties": "Al supuesto animal se le atribuye atravesar la ventisca sin batir las alas. La promesa de obtener visión nocturna de sus ojos procede de una versión posterior, sin testigo del efecto ni resto conservado que permita examinarlo.",
+      "danger": "Se le achaca la pérdida de una mula. El animal fue hallado al pie de un cortado y no se estableció qué lo hizo caer. Una partida que regrese tendrá que asegurar primero el paso.",
       "testimonies": [
-        "«No grazna ni ruge. El silencio es su mayor arma».",
-        "Los relatos de los cazadores describen descensos repentinos desde riscos y dificultades para prever el ataque."
+        {
+          "witness": "Einar, arriero de paso",
+          "quote": "Era más largo que mi mula. No oí alas: la nieve se abrió encima de ella y ya no había nada en la cornisa.",
+          "context": "Declaración al regreso, con un compañero que no presenció el descenso."
+        },
+        {
+          "witness": "Hedvi, vigía de una caravana",
+          "quote": "Le vi los ojos antes del salto. A mí me pareció pequeño; buscaba otra roca, no nuestros cuellos.",
+          "context": "Relato recogido varios días después y tras conocer la primera declaración."
+        }
       ],
-      "image": "assets/bestiario/suplemento/dragon-buho-nieves.webp"
+      "evidence": [
+        "Dos dibujos de memoria con una mancha semejante junto al pico.",
+        "Noticia de la mula despeñada, sin marcas que identifiquen a un atacante."
+      ],
+      "contradictions": [
+        "Los tamaños y la intención atribuida al descenso difieren.",
+        "La membrana alar solo aparece en el testimonio posterior y pudo proceder de la conversación entre viajeros."
+      ],
+      "archiveNote": "Los cazadores conservan juntas las noticias por la mancha del pico, no por haber reconocido una presa. Quien vuelva a buscarla deberá distinguir el riesgo de la cornisa del peligro que atribuye a su sombra.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/suplemento/dragon-buho-nieves.webp",
+      "visualReferenceKeys": [
+        "041055-01"
+      ],
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 4,
+            "y": 10,
+            "width": 225,
+            "height": 224,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        }
+      ]
     },
     {
       "id": "general-felison-crin-anillada",
       "name": "Felisón de Crin Anillada",
-      "taxon": "Felis magna annulis",
-      "classification": "Mamífero depredador de gran tamaño",
-      "habitat": "Gran Bosque de Veridia; no se atribuye a una localidad concreta.",
-      "size": "2,4–3,2 m de altura erguido",
-      "speed": "14 m de carrera; 10 m de salto o trepa corta",
-      "stats": {
-        "FUE": 24,
-        "DES": 17,
-        "CON": 19,
-        "INT": 5,
-        "SAB": 14,
-        "CAR": 7
-      },
-      "appearance": "Gran felino robusto, de pelaje gris plateado y extremidades oscuras; la cola muestra franjas anilladas. Posee hocico corto, ojos pálidos y garras retráctiles.",
-      "behavior": "Se oculta durante gran parte del día entre maleza y afluentes; caza mediante emboscadas, saltos cortos y mordiscos, y puede utilizar su cola para golpear y desestabilizar.",
-      "properties": "Cazadores afirman que puede desplazarse sin ruido sobre hojarasca. Se atribuyen capacidades de ocultación a capas confeccionadas con su piel, sin pruebas documentadas.",
-      "danger": "Alto",
+      "classification": "Silueta atribuida a un gran felino; identificación apoyada en recuerdos incompletos.",
+      "category": "bestias",
+      "habitat": "Mara señaló un claro carbonero de los bosques de Veridia. Orel habló de un afluente sin nombre en el mismo bosque. Los croquis no permiten hacer coincidir ambos lugares ni marcar una guarida.",
+      "size": "Una carbonera lo estimó entre 2,4 y 3,2 metros al incorporarse. Un buscador de resina aseguró que, sobre cuatro patas, apenas superaba la altura de un ciervo.",
+      "appearance": "La carbonera describió pelo gris plateado, patas oscuras, hocico corto y ojos pálidos. Lo que llamó crin eran bandas que continuaban hacia la cola. El resinero solo distinguió una cola anillada tras un tronco; creyó ver una interrupción blanca cerca de la punta, detalle que después otros incorporaron a sus versiones.",
+      "behavior": "Se dice que habría acompañado a viajeros desde la espesura sin exponerse por completo. La carbonera atribuyó a un coletazo su caída junto al horno; el resinero recordó un roce, seguido de la desaparición de la figura. Ninguno pudo describir una persecución sostenida.",
+      "properties": "El silencio sobre la hojarasca dio origen a historias de una piel capaz de ocultar a quien la vistiera. No consta piel examinada ni persona que haya demostrado tal facultad; tampoco puede saberse cuánto apagó el ruido la lluvia de aquella noche.",
+      "danger": "Se temen aproximaciones repentinas. La lesión de la carbonera es compatible con su caída y no permite atribuir fuerza o conducta a la presencia descrita.",
       "testimonies": [
-        "Un testigo recuerda el golpe de la cola antes de recibir el ataque.",
-        "El texto advierte contra encuentros directos por sus sentidos agudos."
+        {
+          "witness": "Mara, carbonera",
+          "quote": "Se levantó detrás del horno y me tapó las ramas. Lo último fue la cola: un golpe de cuerda mojada.",
+          "context": "Recuerdo escrito mientras se recuperaba de una caída, sin observadores cercanos."
+        },
+        {
+          "witness": "Orel, recolector de resina",
+          "quote": "No era una torre. Pasó bajo una rama baja, como un ciervo que supiera agacharse, y el suelo no crujió.",
+          "context": "Encuentro que el declarante situó una estación antes del de Mara."
+        }
       ],
-      "image": "assets/bestiario/suplemento/felison-crin-anillada.webp"
+      "evidence": [
+        "Un croquis del horno con la altura que Mara señaló desde el suelo.",
+        "Una descripción de la cola registrada antes de que circulara la historia de la piel."
+      ],
+      "contradictions": [
+        "La altura declarada y el paso bajo la rama no permiten reconstruir una misma proporción.",
+        "Solo una testigo refiere contacto violento; los lugares tampoco han podido hacerse coincidir."
+      ],
+      "archiveNote": "La cola anillada basta para reunir las noticias, pero no para decidir qué seguir. Un explorador que recupere el camino hasta el horno aportará más a la próxima partida que otra promesa sobre el valor de la piel.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/suplemento/felison-crin-anillada.webp",
+      "visualReferenceKeys": [
+        "041055-04"
+      ],
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-041055.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 4,
+            "y": 240,
+            "width": 225,
+            "height": 226,
+            "sourceWidth": 710,
+            "sourceHeight": 738
+          }
+        }
+      ]
     },
     {
       "id": "general-aracnida-colosal",
       "name": "Arácnida Colosal",
-      "taxon": "Araneae titanis",
-      "classification": "Arácnido gigante depredador",
-      "habitat": "Bosques neblinosos y selvas densas de árboles altos; no se asigna a un reino concreto.",
-      "size": "1,8–2,5 m de longitud según la ficha; testimonios la describen considerablemente más alta por sus patas",
-      "speed": "18 m de carrera; 14 m para trepar",
-      "stats": {
-        "FUE": 18,
-        "DES": 20,
-        "CON": 17,
-        "INT": 4,
-        "SAB": 13,
-        "CAR": 5
-      },
-      "appearance": "Arácnido de patas largas rematadas en garras curvas; cefalotórax quitinoso pardo rojizo, múltiples ojos oscuros y abdomen con glándulas de seda extraordinariamente resistente.",
-      "behavior": "Cazadora paciente que teje redes inmensas entre árboles, paraliza con veneno y envuelve vivas a las presas antes de alimentarse.",
-      "properties": "La seda ha servido para cuerdas de gran resistencia. Se investigan usos del veneno como base de narcóticos o toxinas rituales; las atribuciones proféticas a sus colmillos son relatos de chamanes.",
-      "danger": "Extremo",
+      "classification": "Presencia de apariencia arácnida descrita sobre el dosel; el número de extremidades sigue siendo discutido.",
+      "category": "bestias",
+      "habitat": "Edrin Valt señaló una hondonada de bosque neblinoso. Una recogedora de corteza situó su visión en árboles altos junto a un cauce seco; no reconoció el croquis del explorador.",
+      "size": "Valt calculó entre 1,8 y 2,5 metros de cuerpo, con patas que alcanzarían las ramas bajas. La segunda testigo creyó que todo el conjunto era del tamaño de una carreta.",
+      "appearance": "El cuaderno de Valt presenta un centro pardo rojizo suspendido de patas largas y puntas curvas. Alrededor de la cabeza trazó puntos negros que llamó ojos. La recogedora recordó un bulto oscuro, casi liso, sin poder separar abdomen y tronco. Los hilos que ambos mencionan podrían explicar que las ramas pareciesen unidas a la figura.",
+      "behavior": "Según el explorador, la presencia bajó de frente y se detuvo al balancearse su lámpara. La otra declaración habla de algo que permaneció sobre una envoltura blanca mientras caía la tarde. La interpretación de una presa envuelta se añadió al copiar el relato: ella nunca vio qué había dentro.",
+      "properties": "Se atribuyen a sus hilos una resistencia extraordinaria y a su mordedura un sueño del que algunos no regresarían. Ningún material entregado al Círculo puede vincularse con seguridad al encuentro; los usos de seda y veneno son conjeturas de quienes oyeron la historia.",
+      "danger": "Valt creyó estar siendo acechado. La desaparición de un guardabosques en esa estación permanece sin relación demostrada con el avistamiento.",
       "testimonies": [
-        "El explorador Edrin Valt dejó testimonio de su descenso desde los árboles.",
-        "Un guardabosques desaparecido dejó anotaciones sobre una presencia que lo acechaba en la hojarasca."
+        {
+          "witness": "Edrin Valt, explorador",
+          "quote": "Conté ocho apoyos y luego perdí la cuenta. La lámpara se movía; aquello parecía esperar a que dejara de hacerlo.",
+          "context": "Entrada de cuaderno fechada al salir del bosque, sin dibujo del terreno completo."
+        },
+        {
+          "witness": "Sela, recogedora de corteza",
+          "quote": "Vi seis patas, o seis ramas. Lo blanco no se movió; tampoco sé si lo estaba guardando.",
+          "context": "Descripción recibida sin que se le mostrase antes la lámina de Valt."
+        }
       ],
-      "image": "assets/bestiario/suplemento/aracnida-colosal.webp"
+      "evidence": [
+        "El cuaderno de Valt y una declaración independiente de una envoltura blanca.",
+        "Fibras presentadas como seda del lugar, sin procedencia que pueda seguirse hasta la supuesta red."
+      ],
+      "contradictions": [
+        "Difieren el número de patas y las proporciones del cuerpo.",
+        "Los dos declarantes no identifican el mismo paraje; la caza y el veneno no fueron observados."
+      ],
+      "archiveNote": "Valt regresó sin trofeo y con un mapa que no alcanza a guiar otra salida. Reconocerlo preserva lo útil de su cuaderno: mirar también por encima del sendero y no cortar una cuerda sin saber qué sostiene.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/suplemento/aracnida-colosal.webp",
+      "visualReferenceKeys": [
+        "040932-01"
+      ],
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-040932.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 4,
+            "y": 11,
+            "width": 341,
+            "height": 341,
+            "sourceWidth": 548,
+            "sourceHeight": 847
+          }
+        }
+      ]
     },
     {
       "id": "general-serpalea-silvana",
       "name": "Serpalea Silvana",
-      "taxon": "Serpalea foliumminor",
-      "classification": "Bestia feérica reptiloide con alimentación descrita como herbívora",
-      "habitat": "Bosques; localización regional todavía en desarrollo.",
-      "size": "0,25–0,40 m de longitud",
-      "speed": "6 m de deslizamiento; 4 m al trepar raíces",
-      "stats": {
-        "FUE": 4,
-        "DES": 15,
-        "CON": 10,
-        "INT": 6,
-        "SAB": 13,
-        "CAR": 14
-      },
-      "appearance": "Pequeña criatura serpentiforme de escamas semejantes a hojas; ojos grandes, cabeza casi felina y formaciones foliares móviles a modo de orejas.",
-      "behavior": "Se muestra dócil, pero es territorial y puede morder o secretar compuestos que provocan parálisis, mareos y alteraciones emocionales. La ficha la considera no domesticable y advierte de riesgos severos del cautiverio.",
-      "properties": "Saliva y secreciones contienen sustancias aprovechables en laboratorios arcanos para somnolencia y visiones; su manipulación directa no se considera segura en la fuente.",
-      "danger": "Moderado–alto",
+      "classification": "Pequeña figura reptiloide de aspecto foliar; su condición feérica pertenece a la interpretación de los testigos.",
+      "category": "bestias",
+      "habitat": "Una herbolaria indicó raíces junto a una charca de bosque; un aprendiz recordó el borde de un sendero húmedo. No facilitaron un trazado que permita regresar al lugar.",
+      "size": "La herbolaria la comparó con su antebrazo: unos 25 a 40 centímetros. El aprendiz sostuvo que cabía entera en la palma, aunque solo la vio asomar entre hojas.",
+      "appearance": "La primera versión describe un cuerpo sinuoso de escamas semejantes a hojas, cabeza casi felina y dos láminas móviles sobre los ojos. El aprendiz recordó brotes donde ella dibujó orejas. Ambos mencionaron una punta rojiza en la cola, demasiado breve observación para reconocer a un mismo individuo.",
+      "behavior": "Habría permanecido inmóvil hasta que la herbolaria separó las raíces y después se habría deslizado bajo ellas. El aprendiz afirmó que siguió su mano sin morderla. De ese gesto nacieron las versiones de una criatura dócil; de un mareo posterior, las de una guardiana ferozmente territorial.",
+      "properties": "La somnolencia, los sueños extraños y la alteración del ánimo se atribuyeron después a su proximidad. La herbolaria había respirado humo de un brasero y el aprendiz llevaba muchas horas sin comer. No hay secreción identificada, utilidad arcana probada ni cautiverio verificado.",
+      "danger": "Las advertencias sobre tenerla como mascota proceden de relatos de segunda mano. Una figura menuda no ofrece por sí sola garantía de inocuidad; tampoco demuestra un veneno que nadie examinó.",
       "testimonies": [
-        "Una erudita del Círculo Verde advierte de no trasladarla ni mantenerla como mascota.",
-        "El relato de un herbolario describe deterioro físico y mental de quienes intentaron criarla."
+        {
+          "witness": "Iria, herbolaria",
+          "quote": "Creí apartar una hoja y la hoja cerró los ojos. Medía como mi brazo; lo rojo quedó fuera cuando se escondió.",
+          "context": "Recuerdo dictado tras abandonar la búsqueda por mareos."
+        },
+        {
+          "witness": "Narel, aprendiz",
+          "quote": "Era poco más que mi mano. La seguía con la cabeza; fui yo quien se durmió, y no sé si llegó a tocarme.",
+          "context": "Declaración posterior que niega haber capturado al supuesto animal."
+        }
       ],
+      "evidence": [
+        "Dos bocetos con una punta caudal rojiza.",
+        "Relación de malestares sin examen ni causa establecida."
+      ],
+      "contradictions": [
+        "Las estimaciones de longitud apenas coinciden.",
+        "No consta mordedura, y ninguno pudo distinguir si las láminas descritas eran parte del cuerpo o vegetación interpuesta."
+      ],
+      "archiveNote": "En el Salón Lunar se conserva este expediente sin promesa de captura. Si una partida encuentra la charca, convendrá dibujar primero las raíces: una punta roja se recuerda mejor que el camino que permitiría volver a verla.",
+      "certainty": "Avistamiento no corroborado",
       "image": "assets/bestiario/suplemento/serpalea-silvana.webp"
+    },
+    {
+      "id": "faeandir-madre-agua-quieta",
+      "name": "Madre del Agua Quieta",
+      "classification": "Figura anfibia de aspecto salamandrino, reconstruida a partir de encuentros que podrían referirse a una sola presencia.",
+      "category": "anfibios",
+      "habitat": "El balsero sitúa el encuentro en una laguna bajo una bóveda de roca, a la que habría llegado siguiendo raíces entre laderas boscosas. La buscadora de turba recuerda un remanso abierto al cielo. Sus indicaciones no permiten comprobar que hablan de la misma agua.",
+      "size": "El balsero estimó entre doce y veinte metros desde la cabeza hasta la cola. La buscadora de turba recordó un cuerpo menor y creyó que una raíz prolongaba su silueta.",
+      "appearance": "La lámina conserva una cabeza ancha y aplanada, piel marfileña casi translúcida, cuerpo horizontal y una cola musculosa que se pierde bajo el agua. Del cuello parten filamentos semejantes a branquias. Se distinguen apoyos palmeados; el posterior más lejano queda oculto. La segunda testigo describió una masa negra y confundió los costados con un talud socavado: donde el balsero vio patas, ella recordó raíces.",
+      "behavior": "Habría descansado sin moverse durante buena parte del encuentro, dejando huecos oscuros entre el vientre y la orilla. El balsero aseguró que uno de esos huecos se cerró al aproximarse una vara. La otra testigo había pensado utilizarlo como abrigo de la lluvia y solo retrocedió cuando comenzó a ondularse el agua.",
+      "properties": "Se dice que junto a ella las voces pierden eco y el agua deja de correr. Las declaraciones conservadas hablan de un remanso silencioso, sin mediciones de corriente ni respuesta que permita atribuirle una facultad sobrenatural.",
+      "danger": "Una pasarela improvisada cedió al volver el balsero. Él la relacionó con el movimiento de la cola; también había descrito soportes podridos antes del encuentro.",
+      "testimonies": [
+        {
+          "witness": "Coren, balsero",
+          "quote": "Metí la vara bajo el arco y el arco bajó. No era una cueva: la piedra de encima tenía la misma piel que aquella cabeza.",
+          "context": "Relato recogido después de perder una cesta de carga."
+        },
+        {
+          "witness": "Mila, buscadora de turba",
+          "quote": "Yo vi un hueco entre raíces. Lo negro era largo, sí, pero la mitad pudo ser la orilla; no vi que cerrara nada.",
+          "context": "Observación desde la ribera contraria, sin contacto con la figura."
+        }
+      ],
+      "evidence": [
+        "Dos croquis de un cuerpo bajo y de huecos próximos a la orilla.",
+        "Noticia de la pasarela hundida, sin restos vinculables a la presencia."
+      ],
+      "contradictions": [
+        "El balsero recuerda piel pálida y filamentos junto al cuello; la observadora distante solo vio una silueta negra. Los apoyos se describen como patas o raíces.",
+        "La longitud depende de qué parte del talud se incluya en la figura; solo un testigo refiere un cierre deliberado."
+      ],
+      "archiveNote": "Madre es un nombre dado a la anchura que parecía cobijar, no un dato sobre descendencia. Para otra partida, la advertencia útil es reconocer desde terreno firme cualquier hueco que parezca ofrecer refugio junto al agua.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/suplemento/madre-agua-quieta-v51.webp"
+    },
+    {
+      "id": "faeandir-corista-fango",
+      "name": "Corista del Fango",
+      "classification": "Presunto anfibio de cuerpo anuro; la relación entre la silueta y las voces permanece discutida.",
+      "category": "anfibios",
+      "habitat": "Un cortador de juncos señaló una poza del Hylain. Una viajera habló de una zanja anegada junto a un camino rural, sin reconocer el trazado del primer testigo.",
+      "size": "El cortador calculó un cuerpo de cuatro metros de anchura. La viajera recordó un bulto mucho menor, cuyo contorno se mezclaba con el barro acumulado.",
+      "appearance": "En la primera lámina aparece un sapo aplanado, semienterrado, sostenido por cuatro patas. Bajo la mandíbula destacan tres sacos pálidos que el declarante creyó ver transparentarse. La viajera dibujó una sola bolsa plegada y no distinguió dónde terminaba el lomo y empezaba la orilla.",
+      "behavior": "Según el cortador, los sacos se hinchaban por turnos mientras las llamadas parecían salir de varios puntos del juncal. La viajera oyó un tono continuo y observó solo el temblor de una superficie clara. Ninguno alcanzó a ver que el supuesto animal abandonara su hueco.",
+      "properties": "Se le atribuye repetir las voces de quienes se extravían cerca. No existe una frase anotada antes de que los presentes compararan sus recuerdos. Tampoco consta que una voluntad ajena condujera a nadie: quienes se acercaron dicen haber creído que un compañero pedía ayuda.",
+      "danger": "Un ayudante pasó la noche perdido entre los juncos. Regresó agotado y mojado, sin poder identificar qué lo llamó ni describir una agresión.",
+      "testimonies": [
+        {
+          "witness": "Pavel, cortador de juncos",
+          "quote": "El saco del medio se levantó y oí a mi hermano. Había vuelto a casa antes de anochecer; por eso fui a buscarlo.",
+          "context": "Declaración durante el regreso del ayudante extraviado."
+        },
+        {
+          "witness": "Ressa, viajera",
+          "quote": "No entendí palabras. Había una bolsa blanca y un sonido largo; las otras dos podían ser sus pliegues.",
+          "context": "Versión recogida una semana después, sin seguridad de que describa la misma poza."
+        }
+      ],
+      "evidence": [
+        "Dos bocetos de una superficie clara bajo una figura semienterrada.",
+        "La declaración del ayudante, que oyó una llamada pero no vio ningún animal."
+      ],
+      "contradictions": [
+        "Tres sacos independientes frente a una bolsa plegada.",
+        "Voces reconocibles frente a un sonido sin articulación; los lugares no han podido hacerse coincidir."
+      ],
+      "archiveNote": "Quien regrese deberá marcar el lugar desde el que oye y aquel donde cree ver. Confundir ambos puede llevar una partida entera a la poza equivocada; llamar a eso hechizo no vuelve más seguro el camino.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/suplemento/corista-fango-v51.webp"
+    },
+    {
+      "id": "faeandir-guardian-elyssfor",
+      "name": "Guardián del Pantano de Elyssfor",
+      "classification": "Presencia de apariencia pétrea y vegetal, interpretada por algunos narradores como un guardián animado.",
+      "category": "horrores",
+      "habitat": "Elyssfor es el nombre que emplea una narración de camino para un pantano rodeado de bosque. Ningún mapa acompañado de referencias suficientes permite fijar ese lugar o incorporarlo a una ruta del Círculo.",
+      "size": "Una exploradora recordó un torso de cinco o seis metros. El carbonero que transmitió el nombre habló de una figura apenas más alta que un carro cargado.",
+      "appearance": "Los dibujos reúnen roca oscura, musgo espeso y grupos de hongos anaranjados sobre hombros y espalda. Una versión distingue miembros articulados y una cabeza hundida entre las losas; otra presenta un tocón rocoso cuyo rostro aparece solo al mirarlo de frente. La disposición de los hongos cambia entre copias.",
+      "behavior": "La exploradora afirmó que la figura se interpuso cuando su partida intentó cruzar una lengua de fango. El carbonero recuerda un estruendo detrás de ellos, después de que la carga rozara un tronco. Ninguno observó un trayecto completo ni pudo regresar por la misma senda.",
+      "properties": "Los relatos le atribuyen distinguir a quienes respetan el pantano de quienes pretenden dañarlo. Esa intención procede de la huida y de lo que cada narrador creyó haber hecho mal; no consta una señal repetida, una respuesta a palabras ni una prueba de voluntad protectora.",
+      "danger": "Dos animales de carga quedaron atrapados durante la retirada. La aparición pudo precipitar el pánico, pero el fango ya había detenido la marcha antes de que alguien la describiera.",
+      "testimonies": [
+        {
+          "witness": "Vaela, exploradora",
+          "quote": "Los hongos se volvieron con el hombro. La roca no cayó: dio un paso hacia donde queríamos pasar.",
+          "context": "Anotación en un cuaderno mojado, con parte de la ruta ilegible."
+        },
+        {
+          "witness": "Harn, carbonero",
+          "quote": "Fue el árbol que empujó la carga. Cuando miré atrás vi una cara en el musgo, pero nunca le vi pies.",
+          "context": "Relato que introduce el nombre Elyssfor sin indicar quién se lo enseñó."
+        }
+      ],
+      "evidence": [
+        "Un croquis incompleto y varias copias con hongos anaranjados.",
+        "Pérdida de animales en un terreno anegado, sin huellas de apoyos diferenciables."
+      ],
+      "contradictions": [
+        "Un paso articulado frente a un derrumbe detrás de la partida.",
+        "Tamaño, cabeza y distribución de los hongos varían; las versiones podrían representar parajes distintos."
+      ],
+      "archiveNote": "No se marca Elyssfor como un pantano confirmado ni se promete trato con su supuesto guardián. Antes de organizar una cacería hace falta algo más sencillo y difícil: recuperar una ruta de entrada que también permita salir.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040739.webp",
+      "visualReferenceKeys": [
+        "040739-02",
+        "040739-02-v2",
+        "040739-02-v3",
+        "007-01",
+        "007-01-v2",
+        "007-01-v3",
+        "007-01-v4"
+      ],
+      "imageRegion": {
+        "x": 5,
+        "y": 449,
+        "width": 455,
+        "height": 383,
+        "sourceWidth": 698,
+        "sourceHeight": 837
+      },
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-040739.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 466,
+            "y": 449,
+            "width": 226,
+            "height": 216,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        },
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-040739.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 466,
+            "y": 670,
+            "width": 226,
+            "height": 162,
+            "sourceWidth": 698,
+            "sourceHeight": 837
+          }
+        },
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-007.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 159,
+            "y": 26,
+            "width": 187,
+            "height": 277,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-007.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 27,
+            "y": 151,
+            "width": 85,
+            "height": 86,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-007.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 201,
+            "y": 305,
+            "width": 47,
+            "height": 54,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        },
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-007.webp",
+          "caption": "Lámina complementaria del expediente.",
+          "region": {
+            "x": 470,
+            "y": 202,
+            "width": 65,
+            "height": 66,
+            "sourceWidth": 723,
+            "sourceHeight": 378
+          }
+        }
+      ]
+    },
+    {
+      "id": "faeandir-boca-sin-rostro",
+      "name": "La Boca sin Rostro",
+      "classification": "Bestia de contorno incierto cuya supuesta cabeza fue descrita como una abertura casi completa.",
+      "category": "horrores",
+      "habitat": "Una carretería sitúa la visión en una rodada inundada al borde de un bosque de Ávalon. Un cazador de paso señaló un barranco fangoso, sin reconocer el vado del otro relato.",
+      "size": "Los carreteros hablaron de una masa del tamaño de sus dos mulas juntas. El cazador calculó un lomo más bajo, aunque reconoció que lo observó desde arriba.",
+      "appearance": "La lámina reconstruye un cuerpo negro e hinchado, zarpas alargadas y una boca rojiza que ocupa cuanto los testigos llamaron cabeza. Dientes claros rodean la abertura. No se describen ojos de manera consistente: un carretero recordó brillos laterales, mientras el cazador sostuvo que solo reflejaban luz el agua y los dientes.",
+      "behavior": "Se habría incorporado desde el barro cuando una rueda quedó atascada. Los carreteros dicen que abrió la boca antes de avanzar; el cazador vio algo arrastrarse hacia una oquedad y no pudo establecer qué extremo llevaba delante. La idea de una emboscada es de quienes se hallaban cerca del carro.",
+      "properties": "Después del suceso se dijo que no necesitaba ver para encontrar el miedo. Los declarantes describen resoplidos, movimiento y una oscuridad difícil de penetrar; ninguno puede convertir esos recuerdos en prueba de un sentido extraordinario.",
+      "danger": "Una mula huyó con los arneses y la carretería perdió el carro al agua. No se recuperó una herida que permita vincular la pérdida con mordeduras o garras.",
+      "testimonies": [
+        {
+          "witness": "Seran, carretero",
+          "quote": "No se le abrió la cara: la cara ya era la boca. Los dedos salieron del barro antes de que aquello se levantara.",
+          "context": "Recuerdo compartido con su compañera tras abandonar el vehículo."
+        },
+        {
+          "witness": "Veld, cazador de paso",
+          "quote": "Lo vi retirarse. La mancha roja podía ir detrás; desde mi roca no distinguí cabeza ni ojos.",
+          "context": "Versión de un barranco cuya cercanía al vado no pudo establecerse."
+        }
+      ],
+      "evidence": [
+        "Dibujos coincidentes en zarpas largas y una abertura rojiza.",
+        "Arneses rotos durante la huida, sin procedencia que señale contacto con la figura."
+      ],
+      "contradictions": [
+        "No coincide la orientación del cuerpo ni la presencia de ojos.",
+        "La masa parece incorporarse para atacar o arrastrarse para retirarse, según el lugar del observador."
+      ],
+      "archiveNote": "El título conserva lo que más costó olvidar, no una anatomía resuelta. Una partida deberá dejar libre la retirada antes de aproximarse a otra rodada: el barro ya demostró poder inmovilizar un carro, aunque la boca siga sin probarse.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-008.webp",
+      "visualReferenceKeys": [
+        "008-01"
+      ]
+    },
+    {
+      "id": "faeandir-zancudo-bruma",
+      "name": "Zancudo de la Bruma",
+      "classification": "Presunta figura reptiloide de miembros extraordinariamente largos; identificación provisional hecha a distancia.",
+      "category": "reptiles",
+      "habitat": "Un correo lo situó entre matorrales de una ladera cubierta por niebla. Una rastreadora habló de la salida de un bosque húmedo. Los croquis comparten una roca hendida, pero no suficientes referencias para equiparar los lugares.",
+      "size": "El correo creyó que la cabeza alcanzaba cuatro metros de altura. La rastreadora la recordó a la altura de su montura y sostuvo que el talud alteraba las proporciones.",
+      "appearance": "Se dibuja un reptil enjuto apoyado en cuatro miembros largos, con tres garfas visibles en cada extremo delantero, cola estrecha y lengua en horquilla. El correo no vio la cola completa. La rastreadora distinguió solo tres apoyos a la vez y no pudo decidir si el cuarto quedaba oculto o si era una rama.",
+      "behavior": "Según el correo, la figura avanzó por encima del matorral sin moverlo y se detuvo al desplegar la lengua. La rastreadora vio doblarse la hierba y atribuyó la aparente suspensión a las patas escondidas por la niebla. No se describen saltos, vuelo ni un ataque seguido hasta su término.",
+      "properties": "Se cuenta que sus zancas no dejan rastro. Los observadores no recorrieron el tramo inmediatamente después: el correo huyó y la rastreadora llegó cuando llovía. Esa falta de pisadas conservadas no demuestra que fuese incapaz de marcarlas.",
+      "danger": "El correo abandonó el camino y perdió a su caballo entre árboles. Atribuyó la huida al movimiento de la lengua; nadie pudo examinar al animal ni observar contacto.",
+      "testimonies": [
+        {
+          "witness": "Talen, correo",
+          "quote": "Caminaba por encima de las ramas. Le vi tres cuchillos en una mano y luego aquella lengua partida buscó el aire.",
+          "context": "Relato al llegar a pie, sin poder recuperar de inmediato su itinerario."
+        },
+        {
+          "witness": "Yrsa, rastreadora",
+          "quote": "Las ramas sí se movían. Estaba en la ladera de arriba; desde abajo parecería mucho más alto de lo que era.",
+          "context": "Reconocimiento posterior de un paso parecido bajo lluvia persistente."
+        }
+      ],
+      "evidence": [
+        "Dos perfiles de patas largas junto a una roca hendida.",
+        "Ramas dobladas cuya antigüedad no permite asociarlas con una única pasada."
+      ],
+      "contradictions": [
+        "La altura depende de una diferencia de nivel que el primer croquis omite.",
+        "Un desplazamiento sin tocar el matorral contradice la vegetación removida que describe la rastreadora."
+      ],
+      "archiveNote": "Los Exploradores conservan la roca como posible referencia. Antes de llamar incorpórea a la presa habrá que verla desde dos alturas y dibujar el terreno que la niebla dejó fuera del recuerdo.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-010.webp",
+      "visualReferenceKeys": [
+        "010-01"
+      ]
+    },
+    {
+      "id": "faeandir-isla-caminante",
+      "name": "La Isla Caminante",
+      "classification": "Supuesto coloso de aspecto quelonio; nombre de un relieve que habría cambiado de lugar.",
+      "category": "colosos",
+      "habitat": "Un barquero recordó un remanso ancho junto a una ribera boscosa. Una exploradora situó la misma silueta en terreno seco, más allá de una garganta. No existe un recorrido observado entre ambos lugares.",
+      "size": "El barquero calculó un lomo de varias decenas de metros, bastante para sostener un árbol adulto. La exploradora creyó ver un cuerpo menor, ampliado por rocas y vegetación superpuestas.",
+      "appearance": "La reconstrucción muestra una tortuga descomunal, con caparazón parecido a roca cubierta de musgo y un árbol rojizo sobre la espalda. Algunos dibujos separan cabeza y patas del relieve; otros solo muestran una elevación baja y una rama encendida por el ocaso. El color del árbol es la coincidencia más persistente.",
+      "behavior": "El barquero afirmó que la isla se apartó de la orilla mientras su bote permanecía amarrado. La exploradora vio polvo bajo lo que interpretó como un apoyo delantero, pero no alcanzó a observar el siguiente paso. Ninguno presenció al árbol balancearse de manera independiente del terreno que lo sostenía.",
+      "properties": "Los relatos le atribuyen llevar estaciones distintas: primavera en el musgo y otoño en la copa. Nadie recogió hojas ni siguió el lugar durante el año; el supuesto prodigio depende de un contraste de colores.",
+      "danger": "Un banco de barro cedió junto a la amarra del barquero. La partida de la exploradora se retiró al oír rocas caer; ambos incidentes pueden describir un terreno inestable sin probar qué lo movió.",
+      "testimonies": [
+        {
+          "witness": "Elian, barquero",
+          "quote": "El árbol rojo estaba frente a la cuerda. Cuando tensé la amarra, el árbol seguía alejándose y la cuerda no se movía.",
+          "context": "Observación desde un bote que pudo oscilar con la corriente."
+        },
+        {
+          "witness": "Hessa, exploradora",
+          "quote": "Vi una pata, creo. Pero aquel árbol podía estar en la ladera de atrás; el polvo no me dejó separar las dos cosas.",
+          "context": "Anotación de campo realizada antes de recibir el relato del barquero."
+        }
+      ],
+      "evidence": [
+        "Bocetos de una copa rojiza sobre una silueta baja y redondeada.",
+        "Dos posiciones sin escala ni punto fijo común."
+      ],
+      "contradictions": [
+        "Los testimonios sitúan la figura en agua o en terreno seco, sin conexión comprobada.",
+        "El árbol puede formar parte del lomo o pertenecer al paisaje posterior."
+      ],
+      "archiveNote": "No se añade una isla a las cartas. Si vuelve a verse la copa roja, el primer trabajo será fijar dos referencias en tierra y conservarlas durante la observación, antes de que el nombre obligue a todo el paisaje a caminar.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040608.webp",
+      "visualReferenceKeys": [
+        "040608-01"
+      ]
+    },
+    {
+      "id": "faeandir-lenador-hueco",
+      "name": "El Leñador Hueco",
+      "classification": "Presencia de forma humanoide compuesta, según los relatos, por madera, raíces y restos que semejan cráneos.",
+      "category": "horrores",
+      "habitat": "Un leñador lo situó en un claro de Veridia abierto por una tormenta. Una buscadora de hongos describió una antigua senda de saca. No identificó el claro cuando se le mostró el primer dibujo.",
+      "size": "El leñador habló de una figura de cuatro metros hasta la rama más alta. La segunda testigo calculó poco más de dos y recordó que el terreno descendía detrás de ella.",
+      "appearance": "El croquis reúne un tronco abierto, extremidades de raíces entrelazadas y dedos largos como garras de madera. En la hendidura central aparece una claridad rojiza. Entre los nudos se dibujan formas craneales; la buscadora insistió en que algunas eran piedras y otras podían ser huecos vistos de lejos.",
+      "behavior": "Habría permanecido junto a un árbol recién caído y vuelto lentamente el torso al oír un hacha. La buscadora solo vio levantarse ramas después de una ráfaga. El apodo leñador nació de un golpe seco que se repetía en el claro, sin que nadie viera un instrumento en sus manos.",
+      "properties": "Se dice que guarda en sus nudos los rostros de quienes talan el bosque. Los declarantes no reconocieron a ninguna persona en las formas descritas; tampoco pudieron demostrar que la luz interior fuese propia y no una brasa o un reflejo entre la madera.",
+      "danger": "El primer testigo perdió el hacha al retroceder y sufrió heridas de ramas. La segunda rodeó el lugar sin aproximarse; ninguno describe contacto deliberado de la figura.",
+      "testimonies": [
+        {
+          "witness": "Rodel, leñador",
+          "quote": "Mi golpe tuvo respuesta desde el tronco abierto. Luego los dedos se despegaron del suelo, uno tras otro.",
+          "context": "Relato recogido durante el regreso, antes de recuperar sus herramientas."
+        },
+        {
+          "witness": "Siv, buscadora de hongos",
+          "quote": "No vi dedos levantarse. Vi ramas y un hueco rojo; las calaveras aparecieron después, cuando él me dijo que buscara caras.",
+          "context": "Declaración que distingue expresamente la visión de su interpretación posterior."
+        }
+      ],
+      "evidence": [
+        "Dos dibujos de un tronco hendido, con distinta disposición de las raíces.",
+        "Un hacha abandonada, sin señales que expliquen el golpe de respuesta."
+      ],
+      "contradictions": [
+        "Articulaciones voluntarias frente a ramas movidas por viento.",
+        "Las formas craneales y el brillo rojo solo adquieren significado compartido después de hablar los testigos."
+      ],
+      "archiveNote": "El Círculo guarda el hacha como referencia del lugar, no como trofeo. Para una nueva salida será necesario mirar el claro antes de escuchar su historia: una cara sugerida entre los nudos resulta difícil de dejar de ver.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040614.webp",
+      "visualReferenceKeys": [
+        "040614-01"
+      ],
+      "imageCredit": "Firma y dirección inferiores parcialmente legibles; no se atribuye autor."
+    },
+    {
+      "id": "faeandir-corona-sierpes",
+      "name": "La Corona de Sierpes",
+      "classification": "Conjunto de cuellos reptilianos interpretado como una sola presencia semejante a una hidra.",
+      "category": "reptiles",
+      "habitat": "Una exploradora sitúa la visión entre árboles cerrados del Verdanteyl. Un recolector habla de una ribera selvática que no reconoce en su mapa. Ambos señalan vegetación que ocultaba por completo la base de los cuellos.",
+      "size": "La exploradora estimó que las cabezas se elevaban seis u ocho metros. El recolector las recordó a poca altura y supuso que nacían de una pendiente situada detrás de la maleza.",
+      "appearance": "Las láminas muestran varios cuellos verdes, largos y escamosos, rematados en cabezas con capuchas semejantes a las de una cobra. El número oscila entre cinco, siete y nueve según la copia. Nadie dibujó el cuerpo completo, y algunas líneas podrían repetir una cabeza que cambió de lugar durante la observación.",
+      "behavior": "Según la exploradora, varias cabezas siguieron a la partida mientras otra miraba hacia el río. El recolector vio aparecer y desaparecer perfiles de uno en uno; no asegura que todos estuviesen presentes a la vez. La impresión de coordinación sostiene el nombre de corona, sin resolver cuántos cuerpos habría detrás.",
+      "properties": "Los cuentos añaden que cada cabeza guarda un pensamiento y que una cortada vuelve a nacer. No consta combate, corte ni herida presenciada por los declarantes. La regeneración pertenece a las versiones transmitidas junto al fuego.",
+      "danger": "La partida de la exploradora perdió una ruta de regreso al rodear la maleza. Un silbido prolongado precipitó la retirada; no se registró mordedura ni contacto que permita hablar de veneno.",
+      "testimonies": [
+        {
+          "witness": "Maera, exploradora",
+          "quote": "Conté siete. Tres nos miraban y una seguía el agua; las otras se cruzaban como ramas cuando baja una ráfaga.",
+          "context": "Entrada de cuaderno que corrige un primer número tachado."
+        },
+        {
+          "witness": "Tovin, recolector",
+          "quote": "Nunca vi siete juntas. Vi una, luego dos, y otra más allá; podían salir del mismo sitio o de sitios distintos.",
+          "context": "Relato dictado sin haber consultado el cuaderno de la partida."
+        }
+      ],
+      "evidence": [
+        "Tres recuentos incompatibles y una lámina con un número corregido.",
+        "Un dibujo de capuchas y cuellos que no incluye la base del supuesto cuerpo."
+      ],
+      "contradictions": [
+        "El número de cabezas cambia incluso dentro de la primera declaración.",
+        "Una presencia con varios cuellos y varios animales ocultos explican de forma distinta los mismos perfiles."
+      ],
+      "archiveNote": "No habrá una cacería mejor preparada por elegir el número más terrible. La siguiente partida necesita saber qué sostiene los cuellos y por dónde puede retirarse cuando la vegetación vuelva a ocultarlos.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040619.webp",
+      "visualReferenceKeys": [
+        "040619-01"
+      ]
+    },
+    {
+      "id": "faeandir-cuatro-manos",
+      "name": "El Señor de las Cuatro Manos",
+      "classification": "Presunta figura simiesca de cuatro brazos; su organización, inteligencia y parentesco con otras bestias no están establecidos.",
+      "category": "bestias",
+      "habitat": "Un trampero señaló un paso rocoso junto a la selva. Una porteadora situó el encuentro entre árboles sobre un sendero abandonado. Las indicaciones podrían pertenecer a vertientes distintas, pero no hay enlace conocido entre ellas.",
+      "size": "El trampero lo describió de cinco metros al incorporarse. La porteadora lo recordó más bajo y creyó que una roca detrás de los hombros había aumentado la silueta.",
+      "appearance": "Se dibuja un simio corpulento, de colmillos prominentes y cuatro brazos que se extienden desde dos alturas del tronco. Cruzan el cuerpo bandas semejantes a correajes; de ellas cuelgan formas interpretadas como trofeos. La porteadora no pudo distinguir si eran piezas sujetas, lianas o restos enredados en el pelo.",
+      "behavior": "Según el trampero, dos manos apartaban ramas mientras las otras golpeaban una piedra. La porteadora vio una figura agachada con varios apoyos, pero no contó movimientos independientes. El supuesto saludo o desafío con que lo recuerdan las canciones no figura en la primera declaración.",
+      "properties": "Al título de señor se añadieron historias de una corte de bestias y de armas escondidas. Ningún testigo describe una comunidad, habla inteligible o uso comprobado de herramientas. Tampoco la presencia aparente de correas demuestra por sí sola que las fabricara o conociese su función.",
+      "danger": "El ruido provocó la desbandada de animales de carga. El trampero asegura que una piedra cayó delante de ellos; no vio salir la piedra de una mano.",
+      "testimonies": [
+        {
+          "witness": "Beral, trampero",
+          "quote": "Dos manos sujetaban el árbol y otras dos golpeaban abajo. Llevaba cosas colgando, como quien vuelve de una cacería.",
+          "context": "Relato después de perder una parte de sus trampas durante la retirada."
+        },
+        {
+          "witness": "Sana, porteadora",
+          "quote": "Vi brazos, pero no cuatro trabajando. Lo que llevaba en el pecho podía ser una liana; la piedra ya estaba suelta cuando llegamos.",
+          "context": "Versión recogida separadamente, con un croquis de una ladera diferente."
+        }
+      ],
+      "evidence": [
+        "Dos dibujos de un torso ancho atravesado por bandas.",
+        "Ramas quebradas y caída de piedras, sin señales que identifiquen su causa."
+      ],
+      "contradictions": [
+        "Cuatro brazos activos frente a apoyos cuyo número no pudo contarse.",
+        "Correas y trofeos frente a vegetación enredada; no se conoce una piedra lanzada de manera observada."
+      ],
+      "archiveNote": "El nombre ayuda a reunir las noticias, no a coronar a nadie. Para una partida importa distinguir manos de apoyos y un desprendimiento de un proyectil antes de decidir desde dónde aproximarse.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040639.webp",
+      "visualReferenceKeys": [
+        "040639-01"
+      ]
+    },
+    {
+      "id": "faeandir-vuelo-verde",
+      "name": "El Vuelo Verde",
+      "classification": "Expediente de un fenómeno colectivo: una bandada que varios viajeros recuerdan iluminada desde las alas.",
+      "category": "fenomenos",
+      "habitat": "Los relatos proceden de travesías sobre arenales próximos a la costa y de una franja pedregosa más interior. No se han podido enlazar las jornadas ni establecer una ruta de paso común.",
+      "size": "Un vigía calculó aves de varios metros de envergadura. Una caravanera las creyó del tamaño de carroñeras corrientes, multiplicadas por la distancia y por una luz que borraba los límites.",
+      "appearance": "Las imágenes reúnen aves de silueta carroñera, cuellos recogidos y alas rodeadas por un resplandor turquesa verdoso. Algunas presentan bordes luminosos definidos; otras se disuelven en manchas sobre la arena. Ningún dibujo permite reconocer de manera estable una marca individual o determinar cuántos cuerpos había.",
+      "behavior": "El vigía afirmó que giraban sobre un punto sin descender y mantenían la misma posición unas respecto de otras. La caravanera recordó un paso desordenado que coincidió con polvo levantado por el viento. Ambos dicen haber perdido de vista la bandada antes de alcanzar el supuesto centro de los círculos.",
+      "properties": "Se atribuye al Vuelo Verde anunciar cadáveres que todavía no han caído. Ninguno de los declarantes observó un desenlace que permita sostenerlo. La luz podría pertenecer a las alas o al aire que las rodeaba; no se ha recuperado pluma de procedencia identificable.",
+      "danger": "Una caravana cambió de rumbo para evitar el lugar y agotó parte de sus reservas. No consta ataque de las aves ni señal de que la luz hiriera a los presentes.",
+      "testimonies": [
+        {
+          "witness": "Nerin, vigía embarcado",
+          "quote": "No batían juntas, pero ninguna perdía su sitio. Desde la cubierta parecían llevar el agua verde pegada al borde de las alas.",
+          "context": "Observación de un arenal desde una nave que continuó su marcha."
+        },
+        {
+          "witness": "Dera, caravanera",
+          "quote": "Se deshacían en el polvo. Vi aves oscuras dentro de la claridad, no alas encendidas; quizá no eran mayores que cualquier buitre.",
+          "context": "Recuerdo de una jornada sin posición segura, recogido lejos de la costa."
+        }
+      ],
+      "evidence": [
+        "Tres apuntes de color y dos direcciones de vuelo incompatibles.",
+        "Relato de un desvío de caravana, sin hallazgo del lugar sobrevolado."
+      ],
+      "contradictions": [
+        "Formación estable frente a movimiento irregular entre polvo.",
+        "Grandes aves luminosas frente a carroñeras corrientes vistas dentro de un resplandor."
+      ],
+      "archiveNote": "Este expediente cuenta un episodio compartido por muchas siluetas, no una nueva especie por cada ave. Los Cartógrafos necesitan recuperar la jornada y el rumbo: perseguir el color sin ellos solo repetiría el extravío.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040647.webp",
+      "visualReferenceKeys": [
+        "040647-01"
+      ],
+      "imageCredit": "Marca inferior derecha parcialmente legible; no se atribuye autor."
+    },
+    {
+      "id": "faeandir-leon-trenzado",
+      "name": "El León Trenzado",
+      "classification": "Gran figura felina de aspecto cornudo; las trenzas descritas podrían ser mechones apelmazados, no una labor deliberada.",
+      "category": "bestias",
+      "habitat": "Un correo sitúa el encuentro sobre un puente de piedra de Ávalon. Una guardesa señaló otro cruce, medio cubierto por vegetación. Los arcos dibujados no corresponden con claridad a una misma construcción.",
+      "size": "El correo estimó que los hombros superaban la altura del pretil y alcanzarían tres metros. La guardesa vio la figura desde abajo y admitió que el desnivel podía hacerla parecer mucho mayor.",
+      "appearance": "La lámina presenta un felino rojo de gran volumen, cuernos enroscados y una melena dispuesta en largos haces semejantes a trenzas. El correo recordó puntas oscuras y brillo húmedo. La guardesa describió mechones irregulares, con hojas atrapadas, y creyó que uno de los cuernos era una rama situada detrás.",
+      "behavior": "Se habría detenido en el centro del paso, mirando alternativamente las dos orillas. El correo interpretó la quietud como una espera dirigida a él; la guardesa vio la figura retirarse cuando apareció un carro. Nadie observó de dónde venía ni si tenía relación habitual con aquel puente.",
+      "properties": "Los viajeros añadieron que el puente cambiaba de destino después de su paso. Las primeras noticias solo describen niebla y miedo a cruzar. No consta un portal, un conjuro ni un trayecto que terminara en lugar imposible.",
+      "danger": "El correo intentó vadear y perdió las alforjas en la corriente. La guardesa no refiere ataque; la amenaza que ambos sintieron no permite determinar qué habría ocurrido al acercarse.",
+      "testimonies": [
+        {
+          "witness": "Lior, correo",
+          "quote": "Las trenzas le golpeaban el pecho. No rugió; se quedó en el centro como si supiera que yo tenía que pasar.",
+          "context": "Relato tras buscar otra ruta y perder parte de su carga."
+        },
+        {
+          "witness": "Ansa, guardesa de camino",
+          "quote": "Aquello tenía hojas en la melena. Cuando oyó las ruedas se apartó; el cuerno de atrás quizá perteneciera al árbol.",
+          "context": "Observación desde la orilla baja, sin contacto con el correo."
+        }
+      ],
+      "evidence": [
+        "Dos croquis de un felino sobre piedra, con diferente número de arcos.",
+        "Descripción de mechones largos, sin pelo o cuerno recogido."
+      ],
+      "contradictions": [
+        "Melena ordenada en trenzas frente a pelo irregular con vegetación.",
+        "Una espera que parece deliberada contrasta con la retirada ante el carro; no coinciden los puentes."
+      ],
+      "archiveNote": "Si otra partida encuentra el paso, convendrá dibujar sus arcos antes de buscar al supuesto guardián. El nombre de león no prueba una especie, y una melena trenzada no basta para inventarle dueño ni encantamiento.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040813.webp",
+      "visualReferenceKeys": [
+        "040813-01"
+      ],
+      "imageCredit": "Pequeña firma inferior derecha no legible."
+    },
+    {
+      "id": "faeandir-corona-del-lago",
+      "name": "La Corona del Lago",
+      "classification": "Presunta estructura vegetal de dimensiones extraordinarias, interpretada como una boca por quienes la vieron abrirse.",
+      "category": "colosos",
+      "habitat": "Un pescador señaló un lago encajonado entre paredes de roca. Una exploradora reconoció la forma general del cañón, pero no el punto desde el que dijo haber observado la abertura.",
+      "size": "El pescador calculó entre doce y veinte metros de diámetro, comparándola con su bote. La exploradora consideró menor la parte emergida y atribuyó el resto a hojas y reflejos superpuestos.",
+      "appearance": "Las láminas muestran capas de hojas verdes y rojas que se levantan alrededor de un centro oscuro, como una flor carnívora gigantesca. Algunas puntas parecen plegarse hacia dentro. La exploradora distinguió grandes láminas flotantes, pero no consiguió separar un tallo, una raíz o una estructura central continua.",
+      "behavior": "El pescador afirmó que la corona se abrió al paso de un pez grande y se cerró después de que el agua lo ocultara. No vio al pez entrar en el centro. La exploradora solo observó hojas girando cuando una ráfaga cruzó el lago; no presenció el cierre.",
+      "properties": "Se dice que exhala un perfume capaz de atraer a cualquiera que haya perdido algo querido. El pescador recordó olor a vegetación húmeda y pensó en su hogar durante la retirada. Ninguna declaración permite atribuir ese recuerdo a una influencia ejercida por la figura.",
+      "danger": "El bote giró cerca de la abertura y el pescador dejó caer un remo. Puede tratarse de una corriente o del efecto de su maniobra; no se conservan daños que indiquen captura.",
+      "testimonies": [
+        {
+          "witness": "Danel, pescador",
+          "quote": "Lo rojo se abrió por capas. El pez desapareció delante y después solo vi hojas; no sé si lo tragó o si se hundió.",
+          "context": "Declaración que limita expresamente la observación de una supuesta presa."
+        },
+        {
+          "witness": "Eira, exploradora",
+          "quote": "Vi las hojas moverse con el viento. Había un hueco oscuro, pero desde mi repisa no pude saber si era una boca o agua entre plantas.",
+          "context": "Reconocimiento posterior sin descenso hasta la ribera."
+        }
+      ],
+      "evidence": [
+        "Dibujos de hojas rojas y verdes dispuestas en círculo.",
+        "Un remo perdido y un pez que dejó de verse, sin rastros de ingestión."
+      ],
+      "contradictions": [
+        "Apertura deliberada frente a hojas movidas por el viento.",
+        "El diámetro y la continuidad del centro cambian según la altura de observación."
+      ],
+      "archiveNote": "La semejanza con una flor devoradora justifica cautela, no una dieta confirmada. Otra partida necesitará reconocer la corriente y fijar una salida a tierra antes de comprobar qué hay bajo aquella corona.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040851.webp",
+      "visualReferenceKeys": [
+        "040851-01"
+      ],
+      "imageCredit": "Monograma inferior derecho visible; autor no confirmado."
+    },
+    {
+      "id": "faeandir-sierpe-mediodia",
+      "name": "La Sierpe del Mediodía",
+      "classification": "Presunta serpiente de dimensiones muy superiores a las fieras corrientes; un nombre para un avistamiento excepcional, no para una población conocida.",
+      "category": "reptiles",
+      "habitat": "Un cazador la situó sobre el dosel de un bosque de Ávalon. Una viajera la recordó al otro lado de un valle, sin identificar el claro del primer mapa.",
+      "size": "El cazador estimó entre cincuenta y ochenta metros de longitud. La viajera consideró que varias ondulaciones eran colinas y no llegó a ver simultáneamente cabeza y cola.",
+      "appearance": "El dibujo más extendido muestra un cuerpo amarillo verdoso, cuello elevado y una cresta de espinas oscuras que sigue parte del lomo. La luz intensa borra detalles de las escamas. La viajera recordó una sola línea espinosa y no pudo decidir si pertenecía a la figura o a árboles que sobresalían detrás.",
+      "behavior": "Según el cazador, la cabeza cruzó por encima de las copas mientras el bosque se abría en una franja baja. La viajera vio una elevación lenta y luego perdió el contorno en el resplandor. Nadie siguió el supuesto desplazamiento hasta el suelo ni encontró una trayectoria completa de árboles derribados.",
+      "properties": "El nombre dio lugar a cuentos de una criatura que solo puede existir cuando el sol está alto. Ambos testigos hablaron de luz de mediodía, pero no volvieron al lugar al anochecer. La coincidencia horaria no demuestra condición mágica alguna.",
+      "danger": "El cazador oyó fracturas de madera y abandonó el valle. El origen de los ruidos quedó oculto; la otra declarante no oyó nada desde su posición distante.",
+      "testimonies": [
+        {
+          "witness": "Arven, cazador",
+          "quote": "Las espinas pasaban sobre las copas y todavía no acababa el cuerpo. Me fui antes de que llegara lo que debía de ser la cola.",
+          "context": "Recuerdo de una retirada sin reconocimiento posterior del terreno."
+        },
+        {
+          "witness": "Tessa, viajera",
+          "quote": "Vi levantarse la cabeza, si era una cabeza. Las otras curvas podían ser monte; la claridad me hacía llorar los ojos.",
+          "context": "Observación lejana que no coincide con la posición del cazador."
+        }
+      ],
+      "evidence": [
+        "Dos perfiles amarillentos y un croquis del valle sin ruta de desplazamiento.",
+        "Noticia de crujidos, sin árbol señalado que pueda atribuirse al paso de la figura."
+      ],
+      "contradictions": [
+        "La longitud depende de incluir relieves que quizá pertenezcan al paisaje.",
+        "Las espinas se describen como parte del cuerpo o como árboles posteriores."
+      ],
+      "archiveNote": "Faëandir conserva la posibilidad de una presa descomunal sin convertir cada sierpe del bosque en su descendencia. La próxima salida deberá recuperar el valle y medir el terreno; la memoria del tamaño ya hizo cuanto podía.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040846.webp",
+      "visualReferenceKeys": [
+        "040846-01"
+      ],
+      "imageCredit": "Last Chronicle - ラストクロニクル; ©HOBBY JAPAN"
+    },
+    {
+      "id": "faeandir-reina-caliza",
+      "name": "La Reina de Caliza",
+      "classification": "Presunta presencia serpentiforme cubierta de placas claras; reina es el apodo de una guía, sin jerarquía conocida.",
+      "category": "reptiles",
+      "habitat": "Una guía señaló una garganta de roca pálida en Kargast. Un arriero describió una salida de cañón más ancha y no reconoció el primer itinerario.",
+      "size": "La guía calculó entre treinta y sesenta metros sumando los bucles visibles. El arriero creyó que algunos eran paredes y solo atribuyó a la figura el cuello que sobresalía.",
+      "appearance": "Las láminas presentan una sierpe blanca de cuello elevado, cresta clara y placas superpuestas semejantes a plumas. El cuerpo forma grandes vueltas entre las rocas. La guía recordó bordes translúcidos; el arriero habló de piedra estriada y no vio ninguna pieza desprenderse, plegarse o batir como un ala.",
+      "behavior": "Habría levantado la cabeza al paso de la recua y retirado lentamente un bucle de la salida. El arriero solo vio cambiar una sombra, después de que las nubes cubrieran el sol. Ninguno pudo marcar los apoyos o describir cómo un cuerpo tan grande habría atravesado el estrechamiento.",
+      "properties": "Los relatos le atribuyen blanquear cuanto roza y dejar muda la garganta cuando pasa. No se examinó objeto alterado; el silencio que recuerda la guía llegó después de ordenar a la recua que se detuviera. Las placas parecidas a plumas no prueban vuelo ni naturaleza espiritual.",
+      "danger": "La guía hizo retroceder las cargas por temor a quedar encerrada. El arriero menciona un desprendimiento pequeño, pero no establece contacto entre la figura y la pared.",
+      "testimonies": [
+        {
+          "witness": "Brina, guía de montaña",
+          "quote": "La llamé reina por la cresta. El último bucle se retiró del paso y entonces pude volver a ver la salida.",
+          "context": "Declaración acompañada por una ruta de retorno, sin ubicación de todos los bucles."
+        },
+        {
+          "witness": "Torek, arriero",
+          "quote": "Lo blanco de abajo era pared. Arriba sí vi moverse algo largo, o quizá cambiar la sombra; las nubes entraron de golpe.",
+          "context": "Relato de un cañón que podría no ser el recorrido por Brina."
+        }
+      ],
+      "evidence": [
+        "Un itinerario y dos siluetas con una cresta elevada.",
+        "Dibujos de placas claras, sin material recogido que permita distinguir piedra de tegumento."
+      ],
+      "contradictions": [
+        "La longitud cambia al separar bucles del cuerpo y paredes del cañón.",
+        "Movimiento de una presa frente a cambio de iluminación, con lugares aún no reconciliados."
+      ],
+      "archiveNote": "La ruta de regreso de Brina vale más que el rango que dio a la visión. Si los Capas Negras reconocen la garganta, necesitarán un paso alternativo antes de decidir qué parte de la blancura están siguiendo.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041047.webp",
+      "visualReferenceKeys": [
+        "041047-01"
+      ]
+    },
+    {
+      "id": "faeandir-perro-ultima-puerta",
+      "name": "El Perro de la Última Puerta",
+      "classification": "Figura canina deformada por proporciones inusuales; no se ha resuelto si las versiones corresponden al mismo individuo.",
+      "category": "horrores",
+      "habitat": "Un buscador de hierro señaló un callejón entre ruinas abandonadas. Una mensajera habló de la última casa habitada antes de un barrio vacío. Sus descripciones coinciden en una puerta sin hoja y un muro vencido.",
+      "size": "El buscador estimó más de dos metros hasta los hombros, apoyados en patas delanteras muy altas. La mensajera recordó un perro grande sobre un escalón que pudo exagerar esa altura.",
+      "appearance": "Se dibuja un can negro y demacrado, con el lomo cayendo hacia atrás, ojos blanquecinos y una boca que muestra numerosos dientes estrechos. El buscador no distinguió pupilas. La mensajera creyó que los brillos eran reflejos de su farol y que parte de los dientes pertenecía a una reja situada detrás.",
+      "behavior": "Habría esperado en la entrada al fondo del callejón sin ladrar. El buscador aseguró que cambiaba de puerta cada vez que apartaba la vista; la mensajera lo vio permanecer quieto hasta que dobló una esquina. Ninguno observó una desaparición o un cruce imposible entre muros.",
+      "properties": "El apodo procede de quienes dijeron encontrarlo siempre junto a la última salida. Más tarde se contó que reconoce a quien va a morir. No hay seguimiento de esas personas ni relación establecida entre una muerte y el encuentro.",
+      "danger": "El buscador retrocedió hasta caer entre cascotes. La mensajera salió sin que la siguieran. El número de dientes y el silencio provocaron temor, pero no acreditan una mordedura o persecución.",
+      "testimonies": [
+        {
+          "witness": "Jarek, buscador de hierro",
+          "quote": "Las patas de delante eran como postes. Miré el suelo para no caer y, al levantar la vista, lo tenía en otra puerta.",
+          "context": "Recuerdo de un recorrido interrumpido por una caída entre ruinas."
+        },
+        {
+          "witness": "Nela, mensajera",
+          "quote": "Había un escalón bajo él. No se movió mientras lo miré; lo que vi blanco pudo ser el farol en sus ojos.",
+          "context": "Declaración sobre una salida del barrio realizada antes del anochecer completo."
+        }
+      ],
+      "evidence": [
+        "Dos dibujos de un can con cuartos delanteros elevados.",
+        "Un callejón parcialmente reconocido, con varias entradas de aspecto semejante."
+      ],
+      "contradictions": [
+        "Altura propia del cuerpo frente a desnivel del suelo.",
+        "Cambio de puerta inferido al apartar la vista frente a quietud observada; no coincide la forma de los dientes."
+      ],
+      "archiveNote": "Los compañeros que reconozcan las ruinas deberán señalar las salidas antes de seguir el negro entre ellas. Confundir puertas parecidas puede encerrar una partida sin que ningún monstruo haya cerrado el camino.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041109.webp",
+      "visualReferenceKeys": [
+        "041109-01"
+      ]
+    },
+    {
+      "id": "faeandir-bebedor-mareas",
+      "name": "El Bebedor de Mareas",
+      "classification": "Presunto coloso reptiliano de cuello largo, recordado por dos grupos que observaron la costa desde posiciones distintas.",
+      "category": "colosos",
+      "habitat": "Un marinero señaló una playa fuera de las rutas habituales de Torvask. Una recogedora de algas situó la escena en una ensenada de rocas bajas y no reconoció la costa dibujada.",
+      "size": "El marinero estimó varias decenas de metros hasta la cola sumergida. La recogedora rechazó calcular una longitud que el agua no permitía ver.",
+      "appearance": "La reconstrucción presenta un lagarto gris beige de cuello prolongado, patas robustas terminadas en garras y cola que continúa dentro del agua. Varias aves vuelan cerca del lomo. En otro dibujo, los apoyos se confunden con rocas y las aves parecen estar bastante más cerca del observador que la figura.",
+      "behavior": "Según el marinero, inclinó la cabeza y el mar retrocedió alrededor de sus patas. La recogedora recordó la retirada del agua antes de que la figura bajara el cuello. Ninguno observó una garganta tragando ni pudo determinar dónde se encontraba el borde de la ola anterior.",
+      "properties": "De esa secuencia nace la historia de un ser capaz de beber la marea. No existe medición del nivel, y los testigos no coinciden en qué ocurrió primero. Las aves próximas tampoco prueban que lo siguieran como parásitos, compañeras o anunciadoras.",
+      "danger": "La recogedora abandonó sus sacos al cambiar el agua. El marinero alteró el rumbo por temor a acercarse; no refiere ataque contra su embarcación.",
+      "testimonies": [
+        {
+          "witness": "Dovan, marinero",
+          "quote": "Bajó el cuello y aparecieron las piedras. El agua se fue hacia su boca; desde la borda parecía que la playa creciera a cada trago.",
+          "context": "Relato desde una nave que seguía moviéndose, sin señal fija en tierra."
+        },
+        {
+          "witness": "Erna, recogedora de algas",
+          "quote": "Las piedras ya estaban fuera cuando lo vi inclinarse. Las aves levantaron antes; lo de beber se lo oí contar después a otros.",
+          "context": "Declaración tomada en la costa, con dudas sobre el lugar dibujado por Dovan."
+        }
+      ],
+      "evidence": [
+        "Dos dibujos de cuello largo y una cola que se pierde bajo la superficie.",
+        "Un recuerdo de bajada del agua, sin marcas de altura ni duración registradas."
+      ],
+      "contradictions": [
+        "La retirada del mar precede o sigue al movimiento de la cabeza.",
+        "La escala cambia según la distancia atribuida a las aves y a los supuestos apoyos."
+      ],
+      "archiveNote": "Una próxima partida necesitará referencias de marea y un punto alto de retirada. Afirmar que el coloso bebe el mar no ayuda a prever la siguiente ola; observar cuál llega primero podría evitar otra pérdida.",
+      "certainty": "Avistamiento no corroborado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040951.webp",
+      "visualReferenceKeys": [
+        "040951-02"
+      ],
+      "imageRegion": {
+        "x": 12,
+        "y": 430,
+        "width": 687,
+        "height": 399,
+        "sourceWidth": 745,
+        "sourceHeight": 832
+      },
+      "imageCredit": "Dirección web pequeña en la esquina inferior derecha; no legible con certeza."
     }
-  ]
+  ],
+  "totalCreatures": 20
 }

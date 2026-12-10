@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "amarant-22",
-      "number": 24,
+      "number": 43,
       "name": "Caimán del Río Negro",
       "subtitle": "reptil acuático · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "amarant-23",
-      "number": 25,
+      "number": 44,
       "name": "Pez Diente de Piranha",
       "subtitle": "pez · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "amarant-24",
-      "number": 26,
+      "number": 45,
       "name": "Anguila del Trueno Bajo",
       "subtitle": "pez de cuerpo alargado · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "amarant-25",
-      "number": 27,
+      "number": 46,
       "name": "Raya de Arcilla del Estuario",
       "subtitle": "pez cartilaginoso · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "amarant-26",
-      "number": 28,
+      "number": 47,
       "name": "Nutria de la Cascada Esmeralda",
       "subtitle": "mamífero semiacuático · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "amarant-27",
-      "number": 29,
+      "number": 48,
       "name": "Ajolote del Pozo Sombrío",
       "subtitle": "anfibio · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "amarant-28",
-      "number": 30,
+      "number": 49,
       "name": "Bagre de Raíz de Hierro",
       "subtitle": "pez bentónico · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -628,7 +628,7 @@
     },
     {
       "id": "amarant-31",
-      "number": 31,
+      "number": 50,
       "name": "Cangrejo Violinista de Surkei",
       "subtitle": "La pinza de los bancos de marea",
       "image": "assets/bestiario/amarant/criaturas/cangrejo-violinista-surkei-v3.webp",
@@ -726,6 +726,453 @@
       ],
       "explorerNote": "«Se saludaban cientos de pinzas, pero cada una defendía apenas un agujero en el fango». — Cuaderno de un cartógrafo del estuario de Surkei.",
       "habitatClass": "acuaticas"
+    },
+    {
+      "id": "amarant-34",
+      "number": 51,
+      "name": "Sierpe Acorazada de los Manglares",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Bestia acuática de cuerpo segmentado"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Canales profundos de manglar y estuarios de Punta Veneno"
+        ],
+        [
+          "DIETA",
+          "Peces grandes, crustáceos y carroña arrastrada por la marea"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Coraza turquesa articulada y apéndices de sujeción"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa; recorridos estuarinos amplios"
+        ],
+        [
+          "RIESGO",
+          "Muy alto en canales estrechos"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una cadena bajo la superficie"
+        },
+        {
+          "type": "p",
+          "text": "La sierpe acorazada mide entre siete y once metros, aunque los relatos sobre longitudes mayores carecen de referencias fiables. Sus placas turquesa se solapan sobre un cuerpo flexible. Los apéndices laterales sujetan raíces sumergidas y estabilizan los giros; no son las patas de una escolopendra terrestre, pese al parecido que ofrecen las láminas."
+        },
+        {
+          "type": "h",
+          "text": "La frontera de las mareas"
+        },
+        {
+          "type": "p",
+          "text": "Vive en brazos de manglar con agua suficiente para ocultar el tronco aun durante la bajamar. Tolera cambios moderados de salinidad, pero rara vez remonta más allá de la influencia estuarina. Cuando el agua pierde oxígeno se aproxima a bocas ventiladas, donde su movimiento puede confundirse con raíces desplazadas por la corriente."
+        },
+        {
+          "type": "h",
+          "text": "Capturas entre las raíces"
+        },
+        {
+          "type": "p",
+          "text": "Acecha peces que entran con la marea y quiebra caparazones de crustáceos contra apoyos firmes. También aprovecha carroña atrapada en las raíces, por lo que los restos de pesca atraen visitas repetidas. Una comida grande permite largos descansos. El animal pesado gira mal entre pilotes muy juntos y evita aguas demasiado someras."
+        },
+        {
+          "type": "h",
+          "text": "Cría en canales protegidos"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras depositan huevos coriáceos en cámaras vegetales húmedas, por encima del alcance habitual de las mareas. Los juveniles tienen placas blandas y permanecen en canales pequeños, alimentándose de alevines. Las tormentas que destruyen esos refugios explican temporadas enteras con pocos nacimientos, incluso donde continúan observándose adultos robustos."
+        },
+        {
+          "type": "h",
+          "text": "La prudencia de los pasos"
+        },
+        {
+          "type": "p",
+          "text": "Las patrullas Surkei reconocen sus rutas por arañazos bajos en raíces vivas y placas mudadas entre el fango. Las mareas arrastran los restos ligeros, por lo que revisan apoyos fijos antes de dar un paso por abandonado. En los pasos ocupados evitan descargar pescado y dejan libre el canal: intentar ahuyentarla desde una embarcación ligera puede provocar un vuelco."
+        }
+      ],
+      "explorerNote": "«La raíz se desplazó contra la corriente y dejó seis surcos paralelos en el barro. Esperamos a la siguiente marea». — Registro de Punta Veneno.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "visualReferenceKeys": [
+        "040703-03",
+        "040941-01"
+      ],
+      "imageRegion": {
+        "x": 461,
+        "y": 7,
+        "width": 227,
+        "height": 227,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      },
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-040941.webp",
+          "caption": "Otro registro gráfico de la sierpe acorazada de los manglares.",
+          "region": {
+            "x": 4,
+            "y": 18,
+            "width": 226,
+            "height": 227,
+            "sourceWidth": 712,
+            "sourceHeight": 486
+          }
+        }
+      ]
+    },
+    {
+      "id": "amarant-40",
+      "number": 52,
+      "name": "Sanguijuela de Branquia Roja",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Anélido acuático parásito"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas tibias y cauces lentos bajo raíces de Elenya"
+        ],
+        [
+          "DIETA",
+          "Sangre y fluidos de peces y otros animales acuáticos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuerpo rojo brillante y pliegues laterales respiratorios"
+        ],
+        [
+          "PRESENCIA",
+          "Común en remansos concretos; ausente de rápidos"
+        ],
+        [
+          "RIESGO",
+          "Medio; la abundancia puede debilitar animales grandes"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Rojo bajo el agua parda"
+        },
+        {
+          "type": "p",
+          "text": "La sanguijuela de branquia roja mide entre diez y treinta centímetros. Sus pliegues laterales, a los que las rastreadoras llaman branquias, aumentan la superficie húmeda del cuerpo. Dos extremos de sujeción le permiten avanzar alternadamente sobre raíces. El color se oscurece después de alimentarse y palidece cuando lleva mucho tiempo sin huésped."
+        },
+        {
+          "type": "h",
+          "text": "Los refugios del remanso"
+        },
+        {
+          "type": "p",
+          "text": "Se concentra en pozas donde las raíces frenan el agua y retienen restos orgánicos. La corriente rápida dificulta mantener el apoyo, mientras que el secado prolongado destruye los refugios. Durante una bajada de nivel permanece bajo madera sumergida, agrupándose en bolsas de humedad que pueden pasar inadvertidas hasta mover el tronco."
+        },
+        {
+          "type": "h",
+          "text": "Una comida de larga duración"
+        },
+        {
+          "type": "p",
+          "text": "Los juveniles se adhieren a peces pequeños; los mayores buscan superficies donde la piel queda expuesta o es más fina. Después de una comida completa se ocultan durante días. No persiguen animales por tierra seca. Sus concentraciones alimentan a ciertos peces y aves zancudas, que las desprenden de raíces o las capturan cuando cambian de apoyo."
+        },
+        {
+          "type": "h",
+          "text": "Cápsulas sobre barro húmedo"
+        },
+        {
+          "type": "p",
+          "text": "La reproducción deja cápsulas resistentes entre fibras vegetales, fuera del agua abierta pero cerca de su nivel habitual. Las crías alcanzan la poza al salir. Las crecidas demasiado violentas arrastran esas cápsulas; los periodos secos las endurecen antes de tiempo. Una estación favorable explica aumentos locales sin que todo el río esté ocupado."
+        },
+        {
+          "type": "h",
+          "text": "Reconocer la poza cargada"
+        },
+        {
+          "type": "p",
+          "text": "Las Avari observan peces que se frotan repetidamente contra piedras y revisan las raíces antes de usar un remanso para sus animales. No consideran limpia una poza solo porque el agua parece transparente. Las pieles teñidas de rojo o los racimos inmóviles señalan un lugar de reposo; removerlos dispersa los individuos hacia otros apoyos cercanos."
+        }
+      ],
+      "explorerNote": "«El pez se rozó tres veces contra la misma raíz. En el reverso colgaban las cintas rojas que no habíamos visto desde la orilla». — Cuaderno de las pozas de Elenya.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040715.webp",
+      "visualReferenceKeys": [
+        "040715-02"
+      ],
+      "imageRegion": {
+        "x": 338,
+        "y": 0,
+        "width": 329,
+        "height": 343,
+        "sourceWidth": 667,
+        "sourceHeight": 353
+      }
+    },
+    {
+      "id": "amarant-47",
+      "number": 53,
+      "name": "Trompalarga de los Nenúfares",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Mamífero herbívoro semiacuático"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Lagunas de nenúfares y cauces lentos de Elenya"
+        ],
+        [
+          "DIETA",
+          "Rizomas, hojas flotantes, juncos y frutos caídos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Trompa flexible y pelaje azul verdoso que retiene humedad"
+        ],
+        [
+          "PRESENCIA",
+          "Poco común; pequeños grupos familiares"
+        ],
+        [
+          "RIESGO",
+          "Bajo en reposo; alto si se separa una cría del grupo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "La trompa entre las hojas"
+        },
+        {
+          "type": "p",
+          "text": "El trompalarga presenta un cuerpo robusto y bajo, cuatro patas fuertes y un apéndice nasal flexible que mantiene levantado cuando vadea. Su pelaje oscuro adquiere tonos azul verdosos al mojarse. Los adultos llegan al tamaño de un gran tapir, aunque parecen mayores cuando el agua oculta la forma real del vientre y las patas."
+        },
+        {
+          "type": "h",
+          "text": "Un jardín que se desplaza"
+        },
+        {
+          "type": "p",
+          "text": "Dedica buena parte del día a lagunas someras cubiertas de nenúfares. Abre pequeños corredores al caminar sobre el fondo y mantiene claros que utilizan peces e invertebrados. Necesita orillas suaves para salir y sectores suficientemente profundos donde refrescarse. No respira bajo el agua: incluso en reposo eleva periódicamente el extremo de la trompa."
+        },
+        {
+          "type": "h",
+          "text": "El herbívoro de los rizomas"
+        },
+        {
+          "type": "p",
+          "text": "Arranca hojas, recoge frutos que caen al agua y desentierra rizomas con el hocico y las patas delanteras. Su dieta es vegetal; las estampidas y los golpes defensivos no lo convierten en depredador. Una familia cambia de laguna antes de agotar las plantas blandas, dejando tiempo para que los tallos vuelvan a cubrir los pasos abiertos."
+        },
+        {
+          "type": "h",
+          "text": "La cría y el borde firme"
+        },
+        {
+          "type": "p",
+          "text": "La hembra pare una sola cría en una orilla resguardada. Durante las primeras semanas el grupo utiliza recorridos cortos, con salidas frecuentes a terreno firme. Los adultos rodean al pequeño cuando deben atravesar un cauce más abierto. Una crecida que borra las rampas de acceso puede separar familias aunque todavía exista alimento suficiente."
+        },
+        {
+          "type": "h",
+          "text": "Vecinos de las recolectoras"
+        },
+        {
+          "type": "p",
+          "text": "Las Avari reconocen su presencia por hojas cortadas limpiamente y senderos de fondo removido que terminan en huellas anchas. En torno a sus lagunas evitan tender barreras continuas. Las Surkei dejan libre la orilla detrás de un grupo: un animal que intenta volver junto a su cría puede empujar una canoa sin estar buscando pelea."
+        }
+      ],
+      "explorerNote": "«La trompa tomó el nenúfar, no el pez que descansaba debajo. La cría llegó siguiendo el pasillo recién abierto». — Cuaderno de humedales Avari.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040903.webp",
+      "visualReferenceKeys": [
+        "040903-01"
+      ],
+      "imageRegion": {
+        "x": 7,
+        "y": 15,
+        "width": 341,
+        "height": 217,
+        "sourceWidth": 705,
+        "sourceHeight": 461
+      }
+    },
+    {
+      "id": "amarant-50",
+      "number": 54,
+      "name": "Caimán de Corteza Viva",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Reptil cocodriliano de cauces forestales"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Brazos fluviales con troncos hundidos y vegetación densa de Elenya"
+        ],
+        [
+          "DIETA",
+          "Peces, crustáceos, aves de ribera y carroña"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Escudos rugosos semejantes a corteza, con algas adheridas"
+        ],
+        [
+          "PRESENCIA",
+          "Muy disperso; poblaciones pequeñas en cauces maduros"
+        ],
+        [
+          "RIESGO",
+          "Alto en orillas cerradas y durante la cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Un tronco con mandíbula"
+        },
+        {
+          "type": "p",
+          "text": "El caimán de corteza viva luce escudos irregulares de tonos verdes y pardos sobre cuello y lomo. Las algas adheridas a los adultos inmóviles refuerzan la apariencia vegetal; su piel no produce ramas ni raíces. Los ejemplares maduros suelen medir entre tres y cuatro metros. La cabeza se eleva mucho al amenazar, descubriendo la forma verdadera del animal."
+        },
+        {
+          "type": "h",
+          "text": "Cauces que conservan madera"
+        },
+        {
+          "type": "p",
+          "text": "Prefiere brazos de río con troncos hundidos, agua lenta y orillas cubiertas. Allí encuentra apoyos para descansar sin exponerse del todo. Se diferencia del caimán del río negro por la textura de los escudos y su dependencia de refugios leñosos. Las playas abiertas y removidas por tránsito constante ofrecen poca cobertura para su modo de acecho."
+        },
+        {
+          "type": "h",
+          "text": "La emboscada del remanso"
+        },
+        {
+          "type": "p",
+          "text": "Captura peces y crustáceos cerca de pasos estrechos, y aprovecha aves que se acercan a beber o a recoger alimento. También consume carroña retenida por la madera. No necesita derribar animales grandes cada día: después de una comida abundante reduce la actividad. Los juveniles comen sobre todo invertebrados, evitando las zonas donde descansan adultos mayores."
+        },
+        {
+          "type": "h",
+          "text": "Una orilla para el nido"
+        },
+        {
+          "type": "p",
+          "text": "La hembra reúne vegetación en un montículo situado por encima de la crecida ordinaria y vigila sus alrededores. Las variaciones del agua pueden destruir la puesta antes de que aparezcan las crías. Estas se refugian entre raíces finas, mientras los adultos utilizan troncos más abiertos. La separación de tamaños reduce encuentros peligrosos dentro del mismo cauce."
+        },
+        {
+          "type": "h",
+          "text": "Reconocer lo que no flota"
+        },
+        {
+          "type": "p",
+          "text": "Las Surkei observan si una supuesta corteza cambia de orientación sin que lo haga la corriente. Las Avari mantienen despejados los accesos de uso cotidiano, conservando a la vez refugios alejados de esos pasos. Una señal de peligro localizada resulta más útil que declarar inhabitable todo el río: el caimán vuelve repetidamente a sectores concretos."
+        }
+      ],
+      "explorerNote": "«El tronco respiró y las algas del cuello subieron con él. No había raíces sujetándolo al fondo». — Patrulla de un cauce de Elenya.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040941.webp",
+      "visualReferenceKeys": [
+        "040941-02"
+      ],
+      "imageRegion": {
+        "x": 234,
+        "y": 18,
+        "width": 226,
+        "height": 227,
+        "sourceWidth": 712,
+        "sourceHeight": 486
+      }
+    },
+    {
+      "id": "amarant-55",
+      "number": 55,
+      "name": "Colmillo Verde de las Pozas",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "acuaticas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Reptil serpentino de grandes pozas"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Pozas profundas y brazos fluviales tranquilos del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "Peces grandes y animales que entran en el agua"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cabeza azul verdosa de grandes escamas y colmillos largos"
+        ],
+        [
+          "PRESENCIA",
+          "Muy escaso; avistamientos repetidos en pocas pozas"
+        ],
+        [
+          "RIESGO",
+          "Muy alto al entrar en una poza ocupada"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "La parte que deja ver"
+        },
+        {
+          "type": "p",
+          "text": "El colmillo verde suele conocerse por la cabeza que emerge junto a raíces y rocas. Sus escamas azul verdosas y los dientes largos permiten distinguirlo a corta distancia, precisamente cuando observarlo resulta menos prudente. Los registros completos son raros: las estimaciones de cinco a ocho metros proceden de cuerpos vistos parcialmente bajo agua y deben mantenerse como aproximaciones."
+        },
+        {
+          "type": "h",
+          "text": "La profundidad necesaria"
+        },
+        {
+          "type": "p",
+          "text": "Utiliza pozas profundas con entradas laterales, sombra y pasos hacia otros tramos tranquilos del río. Una charca aislada que se seca durante semanas no sostiene a un adulto. Descansa entre raíces hundidas y necesita salir a respirar, aunque puede permanecer inmóvil mucho tiempo. Su distribución depende más de esos refugios profundos que de la anchura visible del cauce."
+        },
+        {
+          "type": "h",
+          "text": "Capturar dentro del agua"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de peces grandes y puede apresar animales que nadan entre orillas. Los colmillos sujetan cuerpos resbaladizos; la imagen de una boca abierta no demuestra que inocule un veneno desconocido. Prefiere emboscadas y abandona persecuciones prolongadas contra corriente. Una captura abundante reduce sus salidas, dejando intervalos largos sin nuevas señales en la misma poza."
+        },
+        {
+          "type": "h",
+          "text": "Indicios de un ciclo incompleto"
+        },
+        {
+          "type": "p",
+          "text": "Las mudas encontradas entre raíces muestran que los jóvenes utilizan brazos menores antes de ocupar refugios profundos. Las puestas se atribuyen a cavidades húmedas por encima del agua, pero son difíciles de asignar sin observar a la hembra. Las Avari conservan esa incertidumbre en sus cuadernos en vez de convertir huevos no identificados en una reproducción confirmada."
+        },
+        {
+          "type": "h",
+          "text": "El límite de una observación"
+        },
+        {
+          "type": "p",
+          "text": "Las Surkei anotan hora, nivel del agua y lugar exacto de cada aparición. Una cabeza en una poza no permite declarar poblado todo el río ni calcular cuántos adultos existen. Las Avari prefieren pasos abiertos y mantienen a los animales jóvenes lejos de las raíces sumergidas; las salpicaduras de una presa retenida no deben confundirse con una invitación a acercarse."
+        }
+      ],
+      "explorerNote": "«Vi un ojo amarillo, dos hileras de dientes y agua que subía bajo las raíces. El resto de su longitud quedó fuera de mi cuenta». — Cuaderno de una poza del Infierno Verde.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-009.webp",
+      "visualReferenceKeys": [
+        "009-01"
+      ]
     }
   ]
 }

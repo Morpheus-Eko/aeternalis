@@ -1251,6 +1251,94 @@
       ],
       "explorerNote": "«Lo culpábamos de detener el agua, hasta que llegó el verano y fue su estanque el último que conservó peces». — Notas de un molinero nórin.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "norin-28",
+      "number": 15,
+      "name": "Escarabajo de la Coraza Bermeja",
+      "subtitle": "El carro oscuro que trabaja bajo la hojarasca",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Coleóptero terrestre detritívoro de gran tamaño"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Lindes boscosos de Comarca Esmeralda, setos viejos y frutales de Dulcesidra"
+        ],
+        [
+          "DIETA",
+          "Madera muy degradada, hongos blandos, hojas descompuestas y fruta caída"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Coraza negra con placas bermejas, antenas sensibles y patas excavadoras robustas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en montones viejos de hojas; escaso en huertos demasiado limpios"
+        ],
+        [
+          "RIESGO",
+          "Bajo; pinza defensiva si se aprisionan las patas o se levanta el cuerpo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "La coraza entre las manzanas"
+        },
+        {
+          "type": "p",
+          "text": "El escarabajo bermejo alcanza el tamaño de una mano abierta y avanza con un movimiento pesado, empujando hojas con las patas delanteras. Sobre la cubierta negra destacan placas rojizas de bordes lisos. Las antenas recorren grietas antes de que el cuerpo intente pasar; el animal retrocede si no encuentra espacio para las patas posteriores."
+        },
+        {
+          "type": "h",
+          "text": "Una dieta de materia vencida"
+        },
+        {
+          "type": "p",
+          "text": "Se alimenta de madera blanda, hongos y fruta que ya ha comenzado a degradarse. No perfora troncos sanos ni corta raíces vigorosas. Al desmenuzar los restos facilita su incorporación al suelo. En huertos de Dulcesidra puede reunirse bajo una manzana caída, acompañado de otros invertebrados que completan el mismo trabajo."
+        },
+        {
+          "type": "h",
+          "text": "Setos con profundidad"
+        },
+        {
+          "type": "p",
+          "text": "Los adultos buscan sombra bajo las capas inferiores de hojarasca. Durante períodos secos se refugian junto a troncos podridos y salen después del rocío. Un seto estrecho puede sostenerlos si conserva restos acumulados; retirar todas las hojas cada estación elimina tanto el alimento como la protección frente a aves y pequeños mamíferos."
+        },
+        {
+          "type": "h",
+          "text": "Larvas dentro del mantillo"
+        },
+        {
+          "type": "p",
+          "text": "La hembra deposita grupos pequeños de huevos en cavidades de madera muy descompuesta. Las larvas pasan gran parte de su desarrollo ocultas y dejan conductos rellenos de partículas oscuras. La transformación ocurre en una cámara compactada. Los nuevos adultos permanecen bajo tierra hasta que las lluvias ablandan la salida y reducen el peligro de desecación."
+        },
+        {
+          "type": "h",
+          "text": "Aliado de los huertos"
+        },
+        {
+          "type": "p",
+          "text": "Los hortelanos de Comarca Esmeralda reservan montones de hojas lejos de los semilleros y trasladan allí los ejemplares encontrados en caminos. Las cubiertas vacías inspiran broches y piezas talladas, mientras las vivas se dejan trabajar. Su presencia indica disponibilidad de materia orgánica, sin garantizar por sí sola que un huerto esté sano."
+        }
+      ],
+      "explorerNote": "«Bajo la fruta olvidada había más trabajo que en el bancal recién barrido». — Cuaderno de un hortelano de Dulcesidra.",
+      "visualReferenceKeys": [
+        "040703-08"
+      ],
+      "imageRegion": {
+        "x": 230,
+        "y": 470,
+        "width": 226,
+        "height": 226,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      }
     }
   ]
 }

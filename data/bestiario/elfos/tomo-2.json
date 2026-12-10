@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "elfos-15",
-      "number": 23,
+      "number": 24,
       "name": "Águila de Galanor",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "elfos-16",
-      "number": 24,
+      "number": 25,
       "name": "Halcón de los Balcones de Rhori’len",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "elfos-17",
-      "number": 25,
+      "number": 26,
       "name": "Lechuza de las Vidrieras",
       "subtitle": "ave rapaz · aéreos de Isilme",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "elfos-18",
-      "number": 26,
+      "number": 27,
       "name": "Abeja Dorada de Aurelith",
       "subtitle": "himenóptero · aéreos de Isilme",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "elfos-19",
-      "number": 27,
+      "number": 28,
       "name": "Luciérnaga de la Voz",
       "subtitle": "coleóptero · aéreos de Isilme",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "elfos-33",
-      "number": 28,
+      "number": 29,
       "name": "Azor de los Arcos de Ithar’iamil",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -520,7 +520,7 @@
     },
     {
       "id": "elfos-34",
-      "number": 29,
+      "number": 30,
       "name": "Martín Pescador de Er’yelia",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -588,7 +588,7 @@
     },
     {
       "id": "elfos-35",
-      "number": 30,
+      "number": 31,
       "name": "Mariposa Cometa de Sylvanis",
       "subtitle": "Registro naturalista de Isilme · vuelo",
       "imgurId": "",
@@ -656,7 +656,7 @@
     },
     {
       "id": "elfos-40",
-      "number": 31,
+      "number": 32,
       "name": "Murciélago de la Vidriera de Ithar’iamil",
       "subtitle": "El cazador de insectos entre arcos azules",
       "image": "assets/bestiario/elfos/criaturas/murcielago-vidriera-ithariamil.webp",
@@ -746,6 +746,255 @@
       ],
       "explorerNote": "«No rompió un solo cristal. Fue la noche la que aprendió a pasar entre ellos». — Registro de un conservador de Ithar’iamil.",
       "habitatClass": "aereas"
+    },
+    {
+      "id": "elfos-42",
+      "number": 33,
+      "name": "Noctilio de los Sauces",
+      "subtitle": "El pequeño dracónido que escucha entre las hojas",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040549.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Dracónido arborícola de pequeño tamaño y vuelo membranoso"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Saucedales de Sylvanis y galerías húmedas del valle de Ithar’iamil"
+        ],
+        [
+          "DIETA",
+          "Polillas, escarabajos nocturnos, arañas y pequeños vertebrados de las copas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuatro patas prensiles, rostro felino y grandes pabellones membranosos ámbar"
+        ],
+        [
+          "PRESENCIA",
+          "Escaso; parejas en árboles viejos con cavidades secas"
+        ],
+        [
+          "RIESGO",
+          "Bajo a distancia; mordedura y arañazos al sujetarlo o invadir una cavidad"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Una cabeza felina bajo el sauce"
+        },
+        {
+          "type": "p",
+          "text": "El noctilio es un dracónido de cuerpo corto y oscuro, aproximadamente del tamaño de un gato pequeño. Camina sobre cuatro patas antes de abrir las alas membranosas. Sus ojos verdes reflejan la luz y los grandes pabellones ámbar giran hacia sonidos que quedan ocultos por el rumor constante del río."
+        },
+        {
+          "type": "h",
+          "text": "Cazador de claros estrechos"
+        },
+        {
+          "type": "p",
+          "text": "Sale cuando las polillas comienzan a recorrer los huecos del dosel. Alterna vuelos breves con esperas sobre ramas bajas y recoge presas contra la corteza usando las patas delanteras. Las arañas y los insectos representan la mayor parte de su alimento; los pequeños vertebrados son capturas ocasionales durante la crianza."
+        },
+        {
+          "type": "h",
+          "text": "Refugios por encima de la crecida"
+        },
+        {
+          "type": "p",
+          "text": "Ocupa cavidades cuyo fondo permanece seco, aunque la entrada mire hacia el agua. En Sylvanis aprovecha sauces viejos y árboles inclinados que conservan ramas conectadas. El vaciado de troncos para iluminar jardines elimina refugios difíciles de reemplazar. Al llegar el frío reduce sus salidas y utiliza huecos más profundos."
+        },
+        {
+          "type": "h",
+          "text": "Dos huevos bajo el musgo"
+        },
+        {
+          "type": "p",
+          "text": "La pareja reúne fragmentos de musgo seco y deposita normalmente dos huevos de cubierta flexible. Un adulto permanece en la cavidad mientras el otro busca alimento. Las crías trepan antes de volar; sus primeras salidas consisten en descensos entre ramas cercanas, siempre con posibilidad de regresar por la corteza."
+        },
+        {
+          "type": "h",
+          "text": "Vecino de huertos ribereños"
+        },
+        {
+          "type": "p",
+          "text": "Los cuidadores valoran su consumo de insectos, pero dejan que ocupe huecos naturales en vez de encerrarlo. Las membranas se desgarran con facilidad en redes de jardín. Su llegada se reconoce por restos de élitros bajo una rama y pequeñas marcas de garras alrededor de la entrada que utiliza de manera repetida."
+        }
+      ],
+      "explorerNote": "«Los élitros estaban secos aunque había llovido: la cavidad seguía ocupada y el cazador había cenado bajo techo». — Apunte de los sauces de Sylvanis.",
+      "visualReferenceKeys": [
+        "040549-01"
+      ]
+    },
+    {
+      "id": "elfos-43",
+      "number": 34,
+      "name": "Serpental de la Cresta Solar",
+      "subtitle": "El ave que conduce la cola entre las copas",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040602.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Ave forestal de cola prolongada y pico ganchudo"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Copas abiertas de Aurelith, árboles antiguos de Elorian y laderas soleadas de Fallenor"
+        ],
+        [
+          "DIETA",
+          "Pequeños roedores, lagartijas, insectos grandes y frutos carnosos estacionales"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuello blanco emplumado, cresta naranja y negra y cola larga de apariencia serpentina"
+        ],
+        [
+          "PRESENCIA",
+          "Poco común; parejas territoriales en arbolado maduro"
+        ],
+        [
+          "RIESGO",
+          "Moderado cerca de nidos; puede herir manos y rostro con el pico"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Plumas a lo largo de la curva"
+        },
+        {
+          "type": "p",
+          "text": "Aunque la cola recuerda una serpiente al rodear una rama, el serpental conserva patas de ave, alas emplumadas y un cuello cubierto de plumas blancas. La cresta naranja y negra se levanta durante las disputas. Su largo apéndice caudal lleva plumas estrechas que suavizan el perfil y ayudan a corregir giros."
+        },
+        {
+          "type": "h",
+          "text": "Saltos antes del vuelo"
+        },
+        {
+          "type": "p",
+          "text": "Se desplaza por las copas mediante saltos, sujetándose con las patas mientras la cola equilibra el cuerpo. Para cruzar un claro bate las alas con fuerza y después planea hacia una rama alta. La tala de árboles intermedios lo obliga a descender, donde queda expuesto a depredadores y a la perturbación de caminos."
+        },
+        {
+          "type": "h",
+          "text": "El reparto de una despensa"
+        },
+        {
+          "type": "p",
+          "text": "Busca roedores y lagartijas en cortezas y pequeños claros; durante la abundancia de frutos incorpora pulpa a la dieta y dispersa semillas lejos del árbol de origen. Deja bajo sus perchas restos compactos de pelo, huesecillos y semillas. Las parejas evitan agotar una misma franja alternando rutas de búsqueda a lo largo del día."
+        },
+        {
+          "type": "h",
+          "text": "Nidos sobre horquillas firmes"
+        },
+        {
+          "type": "p",
+          "text": "Construye una plataforma entre ramas principales, protegida de las ráfagas laterales. La puesta suele ser de dos huevos y comienza cuando aumentan los insectos de primavera. El adulto que incuba recoge la cola junto al borde del nido. Los jóvenes lucen crestas apagadas y necesitan varias semanas para dominar vuelos entre troncos."
+        },
+        {
+          "type": "h",
+          "text": "La cresta y los jardines"
+        },
+        {
+          "type": "p",
+          "text": "En los jardines de Aurelith su cresta se asocia al regreso de la luz templada. Los artesanos recogen plumas de muda para pequeños adornos, conservando las perchas donde las encuentran. Alimentarlo desde balcones altera sus recorridos y favorece robos de animales domésticos pequeños; los guardabosques prefieren proteger corredores de copa continuos."
+        }
+      ],
+      "explorerNote": "«Vi pasar la cola dos veces antes de descubrir el ave; estaba equilibrándose, no rodeando una presa». — Registro de una cuidadora de Elorian.",
+      "visualReferenceKeys": [
+        "040602-01"
+      ],
+      "imageCredit": "Brecht Corbeel"
+    },
+    {
+      "id": "elfos-44",
+      "number": 35,
+      "name": "Faisán de las Hojas de Bronce",
+      "subtitle": "El brillo de una hoja que levanta el vuelo",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040903.webp",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Ave galliforme forestal de vuelo corto y plumaje laminar"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Hayales de Galanor, sotobosques de Aurelith y terrazas arboladas de Fallenor"
+        ],
+        [
+          "DIETA",
+          "Semillas, frutos pequeños, brotes, larvas y otros invertebrados de la hojarasca"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuello verde de plumas solapadas y manto dorado rojizo semejante a hojas secas"
+        ],
+        [
+          "PRESENCIA",
+          "Habitual en bosques maduros con claros; discreto fuera del cortejo"
+        ],
+        [
+          "RIESGO",
+          "Bajo; machos y hembras con pollos pueden golpear al ser acorralados"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El bronce bajo las hayas"
+        },
+        {
+          "type": "p",
+          "text": "El faisán permanece inmóvil entre hojas caídas hasta que el cuello verde rompe el dibujo del suelo. Las plumas del pecho se superponen como pequeñas escamas, mientras el manto mezcla tonos rojizos y dorados. El pico fino recoge semillas de grietas sin removerlas por completo. Los machos adultos muestran colores más intensos durante la reproducción."
+        },
+        {
+          "type": "h",
+          "text": "Una jornada a ras de tierra"
+        },
+        {
+          "type": "p",
+          "text": "Busca alimento caminando y aparta la hojarasca con golpes cortos de las patas. Combina semillas y frutos con larvas, especialmente cuando necesita alimentar a los pollos. Su paso mezcla capas superficiales de hojas y deja pequeñas zonas de suelo descubierto donde germinan plantas. Al atardecer sube a ramas bajas para dormir protegido de depredadores terrestres."
+        },
+        {
+          "type": "h",
+          "text": "El claro y su cobertura"
+        },
+        {
+          "type": "p",
+          "text": "Necesita claros donde crezcan hierbas junto a bordes densos que permitan ocultarse. Los bosques de Aurelith ofrecen ese mosaico cuando conservan árboles caídos y aberturas naturales. Tolera senderos tranquilos, pero abandona parcelas donde desaparece toda cobertura baja. Sus vuelos son explosivos y breves, suficientes para cruzar un camino o alcanzar una percha."
+        },
+        {
+          "type": "h",
+          "text": "Polladas entre hojas nuevas"
+        },
+        {
+          "type": "p",
+          "text": "La hembra prepara una depresión oculta y deposita varios huevos moteados. Los pollos caminan poco después de nacer y siguen llamadas suaves entre plantas bajas. Durante las primeras semanas comen abundantes insectos. Las lluvias frías y la siega temprana de los claros provocan más pérdidas que el invierno para los adultos bien resguardados."
+        },
+        {
+          "type": "h",
+          "text": "Caza y jardines de otoño"
+        },
+        {
+          "type": "p",
+          "text": "En Galanor se conserva parte de las semillas bajo los setos para que las bandadas pequeñas no dependan de comederos. Las plumas mudadas se emplean en adornos de tonos otoñales. La caza se concentra fuera de la crianza y evita los dormideros compartidos, cuya destrucción deja sin refugio a aves que pasan desapercibidas durante el día."
+        }
+      ],
+      "explorerNote": "«Creí que el viento levantaba una hoja de bronce; la hoja me devolvió la mirada y corrió bajo el helecho». — Cuaderno de Galanor.",
+      "visualReferenceKeys": [
+        "040903-02"
+      ],
+      "imageRegion": {
+        "x": 353,
+        "y": 15,
+        "width": 341,
+        "height": 217,
+        "sourceWidth": 705,
+        "sourceHeight": 461
+      }
     }
   ]
 }

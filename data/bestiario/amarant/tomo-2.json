@@ -12,7 +12,7 @@
   "creatures": [
     {
       "id": "amarant-16",
-      "number": 17,
+      "number": 33,
       "name": "Águila Harpía de Veridia",
       "subtitle": "ave rapaz · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -100,7 +100,7 @@
     },
     {
       "id": "amarant-17",
-      "number": 18,
+      "number": 34,
       "name": "Guacamayo del Estandarte Rojo",
       "subtitle": "psitácido · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -188,7 +188,7 @@
     },
     {
       "id": "amarant-18",
-      "number": 19,
+      "number": 35,
       "name": "Tucán de la Hoja Lunar",
       "subtitle": "ave frugívora · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -276,7 +276,7 @@
     },
     {
       "id": "amarant-19",
-      "number": 20,
+      "number": 36,
       "name": "Colibrí Lanza de Alandra",
       "subtitle": "ave nectarívora · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -364,7 +364,7 @@
     },
     {
       "id": "amarant-20",
-      "number": 21,
+      "number": 37,
       "name": "Murciélago Frutero de Punta Veneno",
       "subtitle": "quiróptero · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -452,7 +452,7 @@
     },
     {
       "id": "amarant-21",
-      "number": 22,
+      "number": 38,
       "name": "Vencejo del Gran Dosel",
       "subtitle": "ave insectívora · Fauna de Elenya · Bestiario Amarant",
       "imgurId": "",
@@ -540,7 +540,7 @@
     },
     {
       "id": "amarant-30",
-      "number": 23,
+      "number": 39,
       "name": "Cigarra Tambor del Gran Dosel",
       "subtitle": "El latido de las copas de Vermintayl",
       "image": "assets/bestiario/amarant/criaturas/cigarra-tambor-dosel-v3.webp",
@@ -638,6 +638,278 @@
       ],
       "explorerNote": "«No vimos el árbol que golpeaba el tambor. Cuando el canto cesó, descubrimos que todo el bosque había sido el instrumento». — Diario de una exploradora de Vermintayl.",
       "habitatClass": "aereas"
+    },
+    {
+      "id": "amarant-36",
+      "number": 40,
+      "name": "Garzón de Cuello Moteado",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Ave zancuda planeadora"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Lagunas abiertas y árboles ribereños de Elenya"
+        ],
+        [
+          "DIETA",
+          "Peces pequeños, ranas e invertebrados acuáticos"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuello largo pardo, pecho moteado y alas negras anchas"
+        ],
+        [
+          "PRESENCIA",
+          "Disperso; pequeñas colonias de nidificación"
+        ],
+        [
+          "RIESGO",
+          "Bajo; picotazos defensivos cerca del nido"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "El vigía de cuello largo"
+        },
+        {
+          "type": "p",
+          "text": "El garzón de cuello moteado alcanza una altura cercana a la de una persona cuando se estira. Sus alas oscuras son amplias y sus manchas pectorales se vuelven poco visibles entre luces partidas por las hojas. Permanece inmóvil durante largos minutos; el movimiento rápido llega cuando lanza el pico hacia el agua."
+        },
+        {
+          "type": "h",
+          "text": "De la percha a la laguna"
+        },
+        {
+          "type": "p",
+          "text": "Necesita árboles fuertes para dormir y orillas con sectores abiertos donde despegar sin chocar con el dosel. Vuela entre lagunas al amanecer, aprovechando corrientes suaves sobre los claros. No permanece en aguas profundas: busca bordes donde sus patas alcanzan el fondo y el cuello puede cubrir pequeñas distancias sin mover el cuerpo."
+        },
+        {
+          "type": "h",
+          "text": "Una pesca de paciencia"
+        },
+        {
+          "type": "p",
+          "text": "Consume peces pequeños, ranas y animales que salen del fango al bajar el nivel. Cambia de postura para que su sombra no cubra la zona de captura. Cuando una crecida enturbia el agua, busca charcas laterales en vez de agotar energía persiguiendo peces invisibles. Los juveniles aprenden siguiendo a adultos tolerantes."
+        },
+        {
+          "type": "h",
+          "text": "Colonias sobre el cauce"
+        },
+        {
+          "type": "p",
+          "text": "Varias parejas pueden reunir nidos de ramas en un mismo árbol, dejando separación suficiente para desplegar las alas. Los pollos reciben alimento regurgitado hasta que pueden reconocer presas por sí mismos. La caída de un árbol de cría afecta a toda una colonia; no basta con que existan orillas abundantes alrededor."
+        },
+        {
+          "type": "h",
+          "text": "Compañero de los embarcaderos"
+        },
+        {
+          "type": "p",
+          "text": "Las Avari aprovechan sus desplazamientos para localizar descensos de nivel y pequeñas concentraciones de peces. Sus visitas a un embarcadero no lo convierten en ave doméstica. Las manchas blancas bajo una percha y las plumas largas permiten reconocer el dormidero; dejar tranquilas esas ramas evita una defensa de nidos innecesaria."
+        }
+      ],
+      "explorerNote": "«La mancha del cuello estuvo una hora en la misma rama. Cuando alzó las alas, dejó pasar a los pequeños antes que a nadie». — Observación ribereña de Elenya.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "visualReferenceKeys": [
+        "040703-06"
+      ],
+      "imageRegion": {
+        "x": 461,
+        "y": 239,
+        "width": 227,
+        "height": 227,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      }
+    },
+    {
+      "id": "amarant-37",
+      "number": 41,
+      "name": "Abejorro de Ojos Violeta",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Insecto polinizador social"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Claros floridos y taludes de tierra del Verdanteyl suroriental"
+        ],
+        [
+          "DIETA",
+          "Néctar, polen y sales disueltas"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Ojos violetas, tórax velludo y abdomen listado"
+        ],
+        [
+          "PRESENCIA",
+          "Colonias locales; sensible a la pérdida de floración"
+        ],
+        [
+          "RIESGO",
+          "Medio junto a colonias; bajo durante el pecoreo"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Ojos entre el polen"
+        },
+        {
+          "type": "p",
+          "text": "El abejorro de ojos violeta tiene el tamaño de un puño grande; las reinas son algo mayores. La pilosidad del tórax retiene polen y sus ojos compuestos muestran reflejos violáceos con luz oblicua. El abdomen listado se arquea durante el vuelo lento. Su volumen produce un zumbido grave, perceptible antes de verlo."
+        },
+        {
+          "type": "h",
+          "text": "Una estación de flores"
+        },
+        {
+          "type": "p",
+          "text": "Cada colonia depende de varias floraciones sucesivas, no de una sola planta monumental. Recorre claros del Verdanteyl y regresa por pasos abiertos entre lianas. Cuando escasea el néctar reduce las salidas y consume reservas; una lluvia continua durante la floración puede debilitarla incluso si el bosque permanece aparentemente exuberante."
+        },
+        {
+          "type": "h",
+          "text": "El trabajo sobre las corolas"
+        },
+        {
+          "type": "p",
+          "text": "Obtiene néctar de flores profundas y polen de anteras resistentes que otros insectos no abren con facilidad. Las vibraciones de su cuerpo ayudan a desprenderlo. También bebe en barro húmedo, donde recoge sales. No caza pequeños animales ni devora madera, aunque amplíe con sus mandíbulas la entrada de una cavidad ocupada."
+        },
+        {
+          "type": "h",
+          "text": "Las cámaras del talud"
+        },
+        {
+          "type": "p",
+          "text": "Anida en huecos secos de tierra, revestidos con fibras y ceras oscuras, por encima de las crecidas habituales. Las obreras ventilan las cámaras moviendo las alas en la entrada. La colonia rechaza hongos que invaden las reservas y retira crías muertas; los restos pequeños al pie del talud no indican una batalla entre enjambres."
+        },
+        {
+          "type": "h",
+          "text": "Cosechar con flores alrededor"
+        },
+        {
+          "type": "p",
+          "text": "Las recolectoras Avari conservan manchas de plantas nectaríferas entre las sendas que utilizan. Una colonia estable mejora la fructificación próxima, pero abrir el nido destruye ese beneficio. Las patrullas marcan discretamente los taludes activos para que las expediciones no instalen sus hamacas encima: las sacudidas del suelo desencadenan defensas rápidas."
+        }
+      ],
+      "explorerNote": "«Traía las patas amarillas y los ojos de violeta. Dejó tres granos en la misma flor antes de cargar de nuevo». — Cuaderno de floraciones Avari.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040703.webp",
+      "visualReferenceKeys": [
+        "040703-07"
+      ],
+      "imageRegion": {
+        "x": 0,
+        "y": 470,
+        "width": 225,
+        "height": 226,
+        "sourceWidth": 697,
+        "sourceHeight": 707
+      }
+    },
+    {
+      "id": "amarant-39",
+      "number": 42,
+      "name": "Zancudo Aguja de Sangre",
+      "subtitle": "Fauna de Elenya · Bestiario Amarant",
+      "habitatClass": "aereas",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Insecto hematófago de vuelo crepuscular"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Charcas estacionales y sotobosque encharcado del Infierno Verde"
+        ],
+        [
+          "DIETA",
+          "Néctar; las hembras reproductoras también toman sangre"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Probóscide larga y curva, patas espinosas y abdomen rojizo"
+        ],
+        [
+          "PRESENCIA",
+          "Estacional; concentrado tras lluvias cálidas"
+        ],
+        [
+          "RIESGO",
+          "Alto ante varios ejemplares; picadura profunda"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "La aguja que llega con la noche"
+        },
+        {
+          "type": "p",
+          "text": "El zancudo aguja de sangre supera la longitud de una mano, con patas mucho más largas que el tronco. El aparato bucal curvo perfora piel gruesa cuando encuentra un apoyo estable. Las espinas de las patas sirven para sujetarse al pelo o a la vegetación, no para abrirse camino como cuchillas."
+        },
+        {
+          "type": "h",
+          "text": "Del agua inmóvil al aire"
+        },
+        {
+          "type": "p",
+          "text": "Sus larvas se desarrollan en charcas temporales con materia vegetal, siempre que duren suficiente para completar el crecimiento. Los adultos emergen de manera concentrada después de periodos cálidos y húmedos. Una corriente viva reduce los lugares adecuados de cría; por eso dos campamentos separados por poca distancia pueden recibir visitas muy diferentes."
+        },
+        {
+          "type": "h",
+          "text": "Alimento y reproducción"
+        },
+        {
+          "type": "p",
+          "text": "Machos y hembras consumen líquidos azucarados de flores y frutos dañados. Las hembras que preparan la puesta buscan además sangre de mamíferos grandes. El abdomen se distiende después de alimentarse y vuelve torpe el vuelo. Esa vulnerabilidad sostiene a aves nocturnas y murciélagos, que aprovechan su regreso lento hacia las charcas."
+        },
+        {
+          "type": "h",
+          "text": "La búsqueda del huésped"
+        },
+        {
+          "type": "p",
+          "text": "El insecto sigue aire cálido, respiración y movimiento, pero pierde eficacia con viento sostenido. Prefiere aproximarse por zonas oscuras y descansar cerca antes de posarse. No atraviesa cortezas gruesas ni telas resistentes con facilidad. Los relatos de animales vaciados de inmediato exageran su capacidad: el verdadero riesgo surge de picaduras repetidas y del agotamiento."
+        },
+        {
+          "type": "h",
+          "text": "Campamentos sin agua estancada"
+        },
+        {
+          "type": "p",
+          "text": "Las expediciones Surkei revisan cuencos y telas donde se acumula lluvia antes de asentarse varios días. Las Avari distinguen los zancudos cargados por su vuelo bajo y evitan instalar luces junto a los lugares de descanso. Con el primer viento de madrugada disminuyen las visitas y los adultos buscan el reverso de hojas protegidas."
+        }
+      ],
+      "explorerNote": "«Llegó del lado donde no soplaba el aire y se sostuvo en la manta antes de buscar piel». — Registro de un campamento Surkei.",
+      "image": "assets/bestiario/avistamientos/v51/lamina-041101.webp",
+      "visualReferenceKeys": [
+        "041101-01",
+        "040715-01"
+      ],
+      "imageCredit": "© PAIZO PUBLISHING | 2011; BURMAK.RU",
+      "illustrations": [
+        {
+          "image": "assets/bestiario/avistamientos/v51/lamina-040715.webp",
+          "caption": "Vista lateral del zancudo, con alas y abdomen extendidos.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 333,
+            "height": 343,
+            "sourceWidth": 667,
+            "sourceHeight": 353
+          }
+        }
+      ]
     }
   ]
 }

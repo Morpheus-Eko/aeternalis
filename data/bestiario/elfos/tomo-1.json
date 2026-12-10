@@ -1810,6 +1810,94 @@
       ],
       "explorerNote": "«Nos pidieron dibujar el gran roble; dibujé también los diez pasos de hierba que escondían un reino diminuto». — Folio de Aurelith.",
       "habitatClass": "terrestres"
+    },
+    {
+      "id": "elfos-45",
+      "number": 23,
+      "name": "Astalarga de la Bruma Dorada",
+      "subtitle": "La gran ramoneadora del amanecer dorado",
+      "image": "assets/bestiario/avistamientos/v51/lamina-040932.webp",
+      "habitatClass": "terrestres",
+      "facts": [
+        [
+          "CLASIFICACIÓN",
+          "Gran herbívoro cuadrúpedo cornudo de cobertura plumosa"
+        ],
+        [
+          "DISTRIBUCIÓN",
+          "Claros de Aurelith, praderas boscosas de Galanor y laderas húmedas de Fallenor"
+        ],
+        [
+          "DIETA",
+          "Hojas, brotes tiernos, hierbas altas, frutos caídos y cortezas blandas estacionales"
+        ],
+        [
+          "RASGO DISTINTIVO",
+          "Cuernos altos, rostro de perfil mamífero, cobertura azul y dorada y cola prolongada"
+        ],
+        [
+          "PRESENCIA",
+          "Escasa; grupos pequeños de hembras y jóvenes, adultos solitarios en parte del año"
+        ],
+        [
+          "RIESGO",
+          "Alto si se acorrala o se interpone alguien entre una madre y su cría"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Oro sobre cuatro apoyos"
+        },
+        {
+          "type": "p",
+          "text": "El astalarga supera en altura a los ciervos de los claros y sostiene largos cuernos sobre un rostro ancho. Camina sobre cuatro miembros fuertes, mientras una cola prolongada equilibra los giros. La cobertura azul y dorada combina fibras suaves y plumas largas sobre cuello y lomo, especialmente visibles cuando la bruma deja gotas en sus bordes."
+        },
+        {
+          "type": "h",
+          "text": "La altura que alcanza el ramoneo"
+        },
+        {
+          "type": "p",
+          "text": "Aprovecha hojas y brotes por encima del alcance de herbívoros menores. Inclina ramas flexibles con el pecho y recoge frutos caídos durante las estaciones abundantes. Al abrir pasos entre matorrales permite crecer hierbas en pequeñas franjas. Una concentración prolongada puede frenar la regeneración de árboles jóvenes, por lo que los grupos cambian de claros con frecuencia."
+        },
+        {
+          "type": "h",
+          "text": "Rutas bajo la niebla"
+        },
+        {
+          "type": "p",
+          "text": "Los recorridos conectan zonas de pasto con arroyos tranquilos y espacios donde el cuerpo puede girar sin enredar los cuernos. En Fallenor desciende cuando se hielan las laderas altas. Las cercas continuas interrumpen esas rutas y empujan a los grupos hacia jardines o caminos, donde su tamaño hace difícil retroceder sin dañar obstáculos."
+        },
+        {
+          "type": "h",
+          "text": "La cría entre helechos"
+        },
+        {
+          "type": "p",
+          "text": "Las hembras paren habitualmente una cría al comenzar la estación de brotes. El pequeño permanece oculto durante los primeros días y su cobertura tiene tonos apagados. Luego acompaña al grupo y aprende las rutas de agua. Los jóvenes practican empujes con cuernos todavía cortos; los adultos los apartan antes de que una disputa cierre el paso."
+        },
+        {
+          "type": "h",
+          "text": "Respeto sin acercamiento"
+        },
+        {
+          "type": "p",
+          "text": "Los cuidadores élficos dejan corredores entre claros y recogen plumas mudadas para ornamentos. Que un individuo tolere una mano alzada no autoriza a tocarlo: puede estar atento a otro miembro del grupo. Las señales más claras de tensión son la cabeza baja, el bloqueo de una senda y los golpes cortos de las patas delanteras."
+        }
+      ],
+      "explorerNote": "«No miraba mi mano, sino a la cría que seguía detrás de mí. Retrocedí de lado y le devolví el sendero». — Observación en los claros de Aurelith.",
+      "visualReferenceKeys": [
+        "040932-03"
+      ],
+      "imageRegion": {
+        "x": 4,
+        "y": 442,
+        "width": 438,
+        "height": 398,
+        "sourceWidth": 548,
+        "sourceHeight": 847
+      }
     }
   ]
 }
